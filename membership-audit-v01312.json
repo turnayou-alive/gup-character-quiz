@@ -1,0 +1,73 @@
+{
+  "version": "0.13.12",
+  "status": "proposed audit rubric; no scoring changes",
+  "anchors": [
+    {
+      "value": 0,
+      "meaning": "有證據支持不符合；不可用於未知"
+    },
+    {
+      "value": 0.25,
+      "meaning": "微弱但可辨識的符合"
+    },
+    {
+      "value": 0.5,
+      "meaning": "明確符合但非主要魅力"
+    },
+    {
+      "value": 0.75,
+      "meaning": "鮮明且具代表性"
+    },
+    {
+      "value": 1,
+      "meaning": "極具代表性的核心魅力"
+    }
+  ],
+  "unknown": "未觀察或證據不足；不等於零",
+  "interpolation": "允許中間值，但不為拉開排名而任意微調",
+  "evidence": "證據可信度與隸屬度分開；不以出場次數直接推導強度",
+  "scope": "個性、外型、故事共用尺度；不要求分布平均；候選隊長LOVE同尺度",
+  "statistics": {
+    "p": {
+      "entries": 521,
+      "histogram": {
+        "1": 13,
+        "0.85": 241,
+        "0.8": 223,
+        "0.7": 27,
+        "0.4": 17
+      },
+      "concentrated": 464,
+      "invalid": 0
+    },
+    "v": {
+      "entries": 387,
+      "histogram": {
+        "1": 25,
+        "0.85": 140,
+        "0.8": 185,
+        "0.7": 23,
+        "0.4": 12,
+        "0.75": 1,
+        "0.65": 1
+      },
+      "concentrated": 325,
+      "invalid": 0
+    },
+    "a": {
+      "entries": 195,
+      "histogram": {
+        "1": 34,
+        "0.8": 57,
+        "0.7": 67,
+        "0.4": 31,
+        "0.65": 1,
+        "0.6": 1,
+        "0.9": 3,
+        "0.85": 1
+      },
+      "concentrated": 58,
+      "invalid": 0
+    }
+  }
+}
