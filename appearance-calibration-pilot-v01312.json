@@ -1,0 +1,409 @@
+{
+  "base": "0.13.12",
+  "status": "offline candidate only",
+  "samples": [
+    {
+      "id": 3,
+      "name": "秋山優花里",
+      "before": {
+        "playful": 0.85,
+        "distinct": 0.85,
+        "sunny": 0.85,
+        "soft": 0.8,
+        "unique": 0.8,
+        "bright": 0.8,
+        "warmlook": 1
+      },
+      "after": {
+        "playful": 0.75,
+        "distinct": 0.9,
+        "sunny": 0.65,
+        "soft": 0.8,
+        "unique": 0.8,
+        "bright": 0.8,
+        "warmlook": 0.95
+      },
+      "patch": {
+        "warmlook": 0.95,
+        "playful": 0.75,
+        "distinct": 0.9,
+        "sunny": 0.65
+      },
+      "evidence": "棕色蓬鬆短髮、生動表情",
+      "status": "hypothesis; not independently image-reviewed in this round"
+    },
+    {
+      "id": 13,
+      "name": "艾爾文（松本里子）",
+      "before": {
+        "bookish": 0.85,
+        "boyish": 0.85,
+        "relaxed": 0.85,
+        "distinct": 0.85,
+        "unique": 0.8,
+        "cool": 0.8,
+        "low": 0.8,
+        "military": 1,
+        "personalcostume": 1
+      },
+      "after": {
+        "bookish": 0.55,
+        "boyish": 0.85,
+        "relaxed": 0.8,
+        "distinct": 0.9,
+        "unique": 0.8,
+        "cool": 0.8,
+        "low": 0.8,
+        "military": 1,
+        "personalcostume": 1
+      },
+      "patch": {
+        "bookish": 0.55,
+        "boyish": 0.85,
+        "relaxed": 0.8,
+        "distinct": 0.9
+      },
+      "evidence": "金色短髮、軍帽、英氣造型",
+      "status": "hypothesis; not independently image-reviewed in this round"
+    },
+    {
+      "id": 22,
+      "name": "そど子（園 みどり子）",
+      "before": {
+        "petite": 0.85,
+        "cute": 0.8,
+        "bold": 0.8,
+        "sharp": 0.8
+      },
+      "after": {
+        "petite": 0.85,
+        "cute": 0.45,
+        "bold": 0.8,
+        "sharp": 0.65
+      },
+      "patch": {
+        "cute": 0.45,
+        "sharp": 0.65
+      },
+      "evidence": "prior user observation: doll-like bob and petite silhouette",
+      "status": "hypothesis; not independently image-reviewed in this round"
+    },
+    {
+      "id": 33,
+      "name": "大吉嶺",
+      "before": {
+        "heroine": 0.85,
+        "classic": 0.85,
+        "ornate": 0.85,
+        "elegant": 0.8,
+        "soft": 0.8,
+        "gentle": 0.8,
+        "mature": 0.7,
+        "military": 1
+      },
+      "after": {
+        "heroine": 0.85,
+        "classic": 0.95,
+        "ornate": 0.55,
+        "elegant": 0.95,
+        "soft": 0.8,
+        "gentle": 0.8,
+        "mature": 0.7,
+        "military": 1
+      },
+      "patch": {
+        "classic": 0.95,
+        "elegant": 0.95,
+        "ornate": 0.55
+      },
+      "evidence": "金色髮型、端莊姿態",
+      "status": "hypothesis; not independently image-reviewed in this round"
+    },
+    {
+      "id": 37,
+      "name": "凱伊",
+      "before": {
+        "heroine": 0.85,
+        "sunny": 0.85,
+        "sport": 0.8,
+        "bold": 0.8,
+        "bright": 0.8,
+        "mature": 0.7,
+        "military": 0.4
+      },
+      "after": {
+        "heroine": 0.85,
+        "sunny": 0.95,
+        "sport": 0.8,
+        "bold": 0.8,
+        "bright": 0.8,
+        "mature": 0.75,
+        "military": 0.4
+      },
+      "patch": {
+        "sunny": 0.95,
+        "mature": 0.75
+      },
+      "evidence": "金色長髮、爽朗笑容",
+      "status": "hypothesis; not independently image-reviewed in this round"
+    },
+    {
+      "id": 43,
+      "name": "卡秋沙",
+      "before": {
+        "petite": 0.85,
+        "distinct": 0.85,
+        "command": 0.85,
+        "cute": 0.8,
+        "bold": 0.8,
+        "sharp": 0.8,
+        "military": 0.7,
+        "personalcostume": 0.4
+      },
+      "after": {
+        "petite": 1,
+        "distinct": 0.85,
+        "command": 0.85,
+        "cute": 0.75,
+        "bold": 0.8,
+        "sharp": 0.8,
+        "military": 0.7,
+        "personalcostume": 0.4
+      },
+      "patch": {
+        "petite": 1,
+        "cute": 0.75,
+        "command": 0.85
+      },
+      "evidence": "金色短髮、嬌小身形",
+      "status": "hypothesis; not independently image-reviewed in this round"
+    },
+    {
+      "id": 63,
+      "name": "赤星小梅",
+      "before": {
+        "warmlook": 0.85,
+        "cute": 0.7,
+        "playful": 0.4,
+        "bookish": 0.75,
+        "military": 0.85
+      },
+      "after": {
+        "warmlook": 0.85,
+        "cute": 0.7,
+        "playful": 0.4,
+        "bookish": 0.75,
+        "military": 0.85
+      },
+      "patch": {},
+      "evidence": "棕色蓬鬆短髮、柔和眼神、內斂神態、纖細自然身形、黑森峰軍裝；無相對身高證據。",
+      "status": "hypothesis; not independently image-reviewed in this round"
+    },
+    {
+      "id": 64,
+      "name": "優克莉莉",
+      "before": {
+        "playful": 0.85,
+        "sunny": 0.8,
+        "cute": 0.7,
+        "warmlook": 0.65
+      },
+      "after": {
+        "playful": 0.85,
+        "sunny": 0.8,
+        "cute": 0.7,
+        "warmlook": 0.65
+      },
+      "patch": {},
+      "evidence": "棕色側辮、圓潤臉部輪廓、開朗笑容、握拳抬腿姿勢、纖細身形、學院制服。",
+      "status": "hypothesis; not independently image-reviewed in this round"
+    }
+  ],
+  "statistics": {
+    "before": {
+      "n": 52,
+      "concentrated": 38,
+      "meanPairDistance": 2.5427596921911424
+    },
+    "after": {
+      "n": 52,
+      "concentrated": 25,
+      "meanPairDistance": 2.512868992248172
+    }
+  },
+  "pairs": [
+    {
+      "a": "秋山優花里",
+      "b": "艾爾文（松本里子）",
+      "before": 3.028613544181562,
+      "after": 2.848245073725223
+    },
+    {
+      "a": "秋山優花里",
+      "b": "そど子（園 みどり子）",
+      "before": 2.780287754891569,
+      "after": 2.5700194551792794
+    },
+    {
+      "a": "秋山優花里",
+      "b": "大吉嶺",
+      "before": 3.0634947364080785,
+      "after": 2.98956518577535
+    },
+    {
+      "a": "秋山優花里",
+      "b": "凱伊",
+      "before": 2.5253712598348783,
+      "after": 2.5238858928247927
+    },
+    {
+      "a": "秋山優花里",
+      "b": "卡秋沙",
+      "before": 2.8948229652260262,
+      "after": 2.832843094843059
+    },
+    {
+      "a": "秋山優花里",
+      "b": "赤星小梅",
+      "before": 2.316246964380094,
+      "after": 2.249444375840399
+    },
+    {
+      "a": "秋山優花里",
+      "b": "優克莉莉",
+      "before": 1.8048545647780045,
+      "after": 1.8282505298782221
+    },
+    {
+      "a": "艾爾文（松本里子）",
+      "b": "そど子（園 みどり子）",
+      "before": 3.074491827928642,
+      "after": 2.8952547383606855
+    },
+    {
+      "a": "艾爾文（松本里子）",
+      "b": "大吉嶺",
+      "before": 3.2229644738966643,
+      "after": 3.1614869919074473
+    },
+    {
+      "a": "艾爾文（松本里子）",
+      "b": "凱伊",
+      "before": 3.166228039797513,
+      "after": 3.1404617494884413
+    },
+    {
+      "a": "艾爾文（松本里子）",
+      "b": "卡秋沙",
+      "before": 2.8111385593741196,
+      "after": 2.7572631357924475
+    },
+    {
+      "a": "艾爾文（松本里子）",
+      "b": "赤星小梅",
+      "before": 2.5480384612481815,
+      "after": 2.5548972582082436
+    },
+    {
+      "a": "艾爾文（松本里子）",
+      "b": "優克莉莉",
+      "before": 3.014133374620307,
+      "after": 2.944486372867092
+    },
+    {
+      "a": "そど子（園 みどり子）",
+      "b": "大吉嶺",
+      "before": 2.8670542373662906,
+      "after": 2.754541704167864
+    },
+    {
+      "a": "そど子（園 みどり子）",
+      "b": "凱伊",
+      "before": 2.3189437250610463,
+      "after": 2.2304708023195463
+    },
+    {
+      "a": "そど子（園 みどり子）",
+      "b": "卡秋沙",
+      "before": 1.4474114826130127,
+      "after": 1.493318452306808
+    },
+    {
+      "a": "そど子（園 みどり子）",
+      "b": "赤星小梅",
+      "before": 2.0445048300260873,
+      "after": 2.0037464909513876
+    },
+    {
+      "a": "そど子（園 みどり子）",
+      "b": "優克莉莉",
+      "before": 1.948717526990508,
+      "after": 1.905911855254592
+    },
+    {
+      "a": "大吉嶺",
+      "b": "凱伊",
+      "before": 2.5233905761891084,
+      "after": 2.563688748658854
+    },
+    {
+      "a": "大吉嶺",
+      "b": "卡秋沙",
+      "before": 2.9857997253667237,
+      "after": 3.022829800038368
+    },
+    {
+      "a": "大吉嶺",
+      "b": "赤星小梅",
+      "before": 2.5563646062328433,
+      "after": 2.5607616054603755
+    },
+    {
+      "a": "大吉嶺",
+      "b": "優克莉莉",
+      "before": 2.802231253840411,
+      "after": 2.806243040080456
+    },
+    {
+      "a": "凱伊",
+      "b": "卡秋沙",
+      "before": 2.6291633650269817,
+      "after": 2.7138533490223824
+    },
+    {
+      "a": "凱伊",
+      "b": "赤星小梅",
+      "before": 2.44795833297873,
+      "after": 2.49899979991996
+    },
+    {
+      "a": "凱伊",
+      "b": "優克莉莉",
+      "before": 2.2203603311174516,
+      "after": 2.2410934831014973
+    },
+    {
+      "a": "卡秋沙",
+      "b": "赤星小梅",
+      "before": 2.2549944567559366,
+      "after": 2.314087293081227
+    },
+    {
+      "a": "卡秋沙",
+      "b": "優克莉莉",
+      "before": 2.427447218787671,
+      "after": 2.4824383174612823
+    },
+    {
+      "a": "赤星小梅",
+      "b": "優克莉莉",
+      "before": 1.4722431864335457,
+      "after": 1.4722431864335457
+    }
+  ],
+  "limitations": [
+    "Distance treats missing tags as zero solely for diagnostic comparison, not scoring.",
+    "No independent visual verification or player ranking regression.",
+    "Changes are illustrative hypotheses, not accepted values."
+  ]
+}
