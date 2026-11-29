@@ -1,0 +1,1475 @@
+{
+  "seed": 13712,
+  "base": "0.13.12-focus-alpha",
+  "method": "280 synthetic sessions; 7 opening profiles x 40; half random and half target-biased; 8% skip; 1–3 selections within UI cap; original pick/rank/shouldStop; no browser",
+  "total": {
+    "n": 280,
+    "questions": {
+      "1": 68,
+      "4": 120,
+      "7": 137,
+      "10": 62,
+      "13": 151,
+      "18": 124,
+      "21": 9,
+      "29": 280
+    },
+    "tags": {
+      "heroine": {
+        "exposed": 0,
+        "chosen": 0
+      },
+      "fresh": {
+        "exposed": 0,
+        "chosen": 0
+      },
+      "understated": {
+        "exposed": 137,
+        "chosen": 27
+      },
+      "soft": {
+        "exposed": 225,
+        "chosen": 67
+      },
+      "plain": {
+        "exposed": 187,
+        "chosen": 62
+      },
+      "gentle": {
+        "exposed": 239,
+        "chosen": 100
+      },
+      "warmlook": {
+        "exposed": 280,
+        "chosen": 46
+      },
+      "sunny": {
+        "exposed": 280,
+        "chosen": 41
+      },
+      "bright": {
+        "exposed": 270,
+        "chosen": 113
+      },
+      "bookish": {
+        "exposed": 280,
+        "chosen": 48
+      },
+      "classic": {
+        "exposed": 280,
+        "chosen": 71
+      },
+      "elegant": {
+        "exposed": 121,
+        "chosen": 33
+      },
+      "mature": {
+        "exposed": 280,
+        "chosen": 33
+      },
+      "playful": {
+        "exposed": 280,
+        "chosen": 49
+      },
+      "distinct": {
+        "exposed": 137,
+        "chosen": 33
+      },
+      "unique": {
+        "exposed": 187,
+        "chosen": 58
+      },
+      "petite": {
+        "exposed": 280,
+        "chosen": 50
+      },
+      "relaxed": {
+        "exposed": 280,
+        "chosen": 40
+      },
+      "cute": {
+        "exposed": 62,
+        "chosen": 18
+      },
+      "cool": {
+        "exposed": 232,
+        "chosen": 90
+      },
+      "low": {
+        "exposed": 127,
+        "chosen": 44
+      },
+      "maternal": {
+        "exposed": 0,
+        "chosen": 0
+      },
+      "command": {
+        "exposed": 0,
+        "chosen": 0
+      },
+      "sharp": {
+        "exposed": 127,
+        "chosen": 45
+      },
+      "athletic": {
+        "exposed": 280,
+        "chosen": 72
+      },
+      "boyish": {
+        "exposed": 280,
+        "chosen": 78
+      },
+      "sport": {
+        "exposed": 68,
+        "chosen": 22
+      },
+      "bold": {
+        "exposed": 242,
+        "chosen": 100
+      },
+      "military": {
+        "exposed": 137,
+        "chosen": 37
+      },
+      "personalcostume": {
+        "exposed": 137,
+        "chosen": 32
+      },
+      "delicate": {
+        "exposed": 0,
+        "chosen": 0
+      },
+      "ornate": {
+        "exposed": 280,
+        "chosen": 52
+      },
+      "icy": {
+        "exposed": 280,
+        "chosen": 29
+      }
+    },
+    "both4and21": 2,
+    "lengths": {
+      "8": 21,
+      "9": 9,
+      "10": 250
+    },
+    "meanV": 3.3964285714285714
+  },
+  "byGroup": {
+    "0": {
+      "n": 40,
+      "questions": {
+        "1": 10,
+        "4": 11,
+        "7": 13,
+        "10": 13,
+        "13": 21,
+        "18": 16,
+        "21": 2,
+        "29": 40
+      },
+      "tags": {
+        "heroine": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "fresh": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "understated": {
+          "exposed": 13,
+          "chosen": 2
+        },
+        "soft": {
+          "exposed": 35,
+          "chosen": 9
+        },
+        "plain": {
+          "exposed": 26,
+          "chosen": 9
+        },
+        "gentle": {
+          "exposed": 31,
+          "chosen": 14
+        },
+        "warmlook": {
+          "exposed": 40,
+          "chosen": 7
+        },
+        "sunny": {
+          "exposed": 40,
+          "chosen": 8
+        },
+        "bright": {
+          "exposed": 39,
+          "chosen": 16
+        },
+        "bookish": {
+          "exposed": 40,
+          "chosen": 6
+        },
+        "classic": {
+          "exposed": 40,
+          "chosen": 9
+        },
+        "elegant": {
+          "exposed": 20,
+          "chosen": 6
+        },
+        "mature": {
+          "exposed": 40,
+          "chosen": 5
+        },
+        "playful": {
+          "exposed": 40,
+          "chosen": 8
+        },
+        "distinct": {
+          "exposed": 13,
+          "chosen": 5
+        },
+        "unique": {
+          "exposed": 26,
+          "chosen": 4
+        },
+        "petite": {
+          "exposed": 40,
+          "chosen": 7
+        },
+        "relaxed": {
+          "exposed": 40,
+          "chosen": 9
+        },
+        "cute": {
+          "exposed": 13,
+          "chosen": 5
+        },
+        "cool": {
+          "exposed": 37,
+          "chosen": 14
+        },
+        "low": {
+          "exposed": 13,
+          "chosen": 5
+        },
+        "maternal": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "command": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "sharp": {
+          "exposed": 13,
+          "chosen": 9
+        },
+        "athletic": {
+          "exposed": 40,
+          "chosen": 8
+        },
+        "boyish": {
+          "exposed": 40,
+          "chosen": 7
+        },
+        "sport": {
+          "exposed": 10,
+          "chosen": 5
+        },
+        "bold": {
+          "exposed": 33,
+          "chosen": 15
+        },
+        "military": {
+          "exposed": 13,
+          "chosen": 1
+        },
+        "personalcostume": {
+          "exposed": 13,
+          "chosen": 4
+        },
+        "delicate": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "ornate": {
+          "exposed": 40,
+          "chosen": 6
+        },
+        "icy": {
+          "exposed": 40,
+          "chosen": 3
+        }
+      },
+      "both4and21": 0,
+      "lengths": {
+        "8": 3,
+        "10": 37
+      },
+      "meanV": 3.15
+    },
+    "1": {
+      "n": 40,
+      "questions": {
+        "1": 10,
+        "4": 30,
+        "7": 32,
+        "10": 15,
+        "13": 19,
+        "18": 16,
+        "21": 0,
+        "29": 40
+      },
+      "tags": {
+        "heroine": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "fresh": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "understated": {
+          "exposed": 32,
+          "chosen": 3
+        },
+        "soft": {
+          "exposed": 34,
+          "chosen": 10
+        },
+        "plain": {
+          "exposed": 25,
+          "chosen": 11
+        },
+        "gentle": {
+          "exposed": 39,
+          "chosen": 22
+        },
+        "warmlook": {
+          "exposed": 40,
+          "chosen": 4
+        },
+        "sunny": {
+          "exposed": 40,
+          "chosen": 7
+        },
+        "bright": {
+          "exposed": 40,
+          "chosen": 14
+        },
+        "bookish": {
+          "exposed": 40,
+          "chosen": 8
+        },
+        "classic": {
+          "exposed": 40,
+          "chosen": 10
+        },
+        "elegant": {
+          "exposed": 24,
+          "chosen": 4
+        },
+        "mature": {
+          "exposed": 40,
+          "chosen": 7
+        },
+        "playful": {
+          "exposed": 40,
+          "chosen": 7
+        },
+        "distinct": {
+          "exposed": 32,
+          "chosen": 4
+        },
+        "unique": {
+          "exposed": 25,
+          "chosen": 11
+        },
+        "petite": {
+          "exposed": 40,
+          "chosen": 6
+        },
+        "relaxed": {
+          "exposed": 40,
+          "chosen": 4
+        },
+        "cute": {
+          "exposed": 15,
+          "chosen": 2
+        },
+        "cool": {
+          "exposed": 33,
+          "chosen": 15
+        },
+        "low": {
+          "exposed": 30,
+          "chosen": 10
+        },
+        "maternal": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "command": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "sharp": {
+          "exposed": 30,
+          "chosen": 11
+        },
+        "athletic": {
+          "exposed": 40,
+          "chosen": 14
+        },
+        "boyish": {
+          "exposed": 40,
+          "chosen": 14
+        },
+        "sport": {
+          "exposed": 10,
+          "chosen": 3
+        },
+        "bold": {
+          "exposed": 38,
+          "chosen": 8
+        },
+        "military": {
+          "exposed": 32,
+          "chosen": 8
+        },
+        "personalcostume": {
+          "exposed": 32,
+          "chosen": 5
+        },
+        "delicate": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "ornate": {
+          "exposed": 40,
+          "chosen": 11
+        },
+        "icy": {
+          "exposed": 40,
+          "chosen": 5
+        }
+      },
+      "both4and21": 0,
+      "lengths": {
+        "10": 40
+      },
+      "meanV": 4.05
+    },
+    "2": {
+      "n": 40,
+      "questions": {
+        "1": 13,
+        "4": 8,
+        "7": 14,
+        "10": 5,
+        "13": 24,
+        "18": 10,
+        "21": 0,
+        "29": 40
+      },
+      "tags": {
+        "heroine": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "fresh": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "understated": {
+          "exposed": 14,
+          "chosen": 2
+        },
+        "soft": {
+          "exposed": 28,
+          "chosen": 12
+        },
+        "plain": {
+          "exposed": 23,
+          "chosen": 9
+        },
+        "gentle": {
+          "exposed": 29,
+          "chosen": 6
+        },
+        "warmlook": {
+          "exposed": 40,
+          "chosen": 9
+        },
+        "sunny": {
+          "exposed": 40,
+          "chosen": 6
+        },
+        "bright": {
+          "exposed": 38,
+          "chosen": 14
+        },
+        "bookish": {
+          "exposed": 40,
+          "chosen": 6
+        },
+        "classic": {
+          "exposed": 40,
+          "chosen": 8
+        },
+        "elegant": {
+          "exposed": 18,
+          "chosen": 9
+        },
+        "mature": {
+          "exposed": 40,
+          "chosen": 3
+        },
+        "playful": {
+          "exposed": 40,
+          "chosen": 8
+        },
+        "distinct": {
+          "exposed": 14,
+          "chosen": 2
+        },
+        "unique": {
+          "exposed": 23,
+          "chosen": 5
+        },
+        "petite": {
+          "exposed": 40,
+          "chosen": 5
+        },
+        "relaxed": {
+          "exposed": 40,
+          "chosen": 6
+        },
+        "cute": {
+          "exposed": 5,
+          "chosen": 0
+        },
+        "cool": {
+          "exposed": 37,
+          "chosen": 11
+        },
+        "low": {
+          "exposed": 8,
+          "chosen": 3
+        },
+        "maternal": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "command": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "sharp": {
+          "exposed": 8,
+          "chosen": 2
+        },
+        "athletic": {
+          "exposed": 40,
+          "chosen": 8
+        },
+        "boyish": {
+          "exposed": 40,
+          "chosen": 7
+        },
+        "sport": {
+          "exposed": 13,
+          "chosen": 3
+        },
+        "bold": {
+          "exposed": 29,
+          "chosen": 11
+        },
+        "military": {
+          "exposed": 14,
+          "chosen": 4
+        },
+        "personalcostume": {
+          "exposed": 14,
+          "chosen": 5
+        },
+        "delicate": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "ornate": {
+          "exposed": 40,
+          "chosen": 11
+        },
+        "icy": {
+          "exposed": 40,
+          "chosen": 4
+        }
+      },
+      "both4and21": 0,
+      "lengths": {
+        "8": 10,
+        "9": 3,
+        "10": 27
+      },
+      "meanV": 2.85
+    },
+    "0,1": {
+      "n": 40,
+      "questions": {
+        "1": 6,
+        "4": 17,
+        "7": 21,
+        "10": 6,
+        "13": 27,
+        "18": 25,
+        "21": 1,
+        "29": 40
+      },
+      "tags": {
+        "heroine": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "fresh": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "understated": {
+          "exposed": 21,
+          "chosen": 4
+        },
+        "soft": {
+          "exposed": 32,
+          "chosen": 8
+        },
+        "plain": {
+          "exposed": 31,
+          "chosen": 10
+        },
+        "gentle": {
+          "exposed": 37,
+          "chosen": 13
+        },
+        "warmlook": {
+          "exposed": 40,
+          "chosen": 5
+        },
+        "sunny": {
+          "exposed": 40,
+          "chosen": 7
+        },
+        "bright": {
+          "exposed": 38,
+          "chosen": 20
+        },
+        "bookish": {
+          "exposed": 40,
+          "chosen": 4
+        },
+        "classic": {
+          "exposed": 40,
+          "chosen": 14
+        },
+        "elegant": {
+          "exposed": 11,
+          "chosen": 2
+        },
+        "mature": {
+          "exposed": 40,
+          "chosen": 6
+        },
+        "playful": {
+          "exposed": 40,
+          "chosen": 7
+        },
+        "distinct": {
+          "exposed": 21,
+          "chosen": 5
+        },
+        "unique": {
+          "exposed": 31,
+          "chosen": 13
+        },
+        "petite": {
+          "exposed": 40,
+          "chosen": 7
+        },
+        "relaxed": {
+          "exposed": 40,
+          "chosen": 2
+        },
+        "cute": {
+          "exposed": 6,
+          "chosen": 4
+        },
+        "cool": {
+          "exposed": 32,
+          "chosen": 15
+        },
+        "low": {
+          "exposed": 17,
+          "chosen": 5
+        },
+        "maternal": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "command": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "sharp": {
+          "exposed": 17,
+          "chosen": 5
+        },
+        "athletic": {
+          "exposed": 40,
+          "chosen": 9
+        },
+        "boyish": {
+          "exposed": 40,
+          "chosen": 10
+        },
+        "sport": {
+          "exposed": 6,
+          "chosen": 2
+        },
+        "bold": {
+          "exposed": 38,
+          "chosen": 12
+        },
+        "military": {
+          "exposed": 21,
+          "chosen": 7
+        },
+        "personalcostume": {
+          "exposed": 21,
+          "chosen": 8
+        },
+        "delicate": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "ornate": {
+          "exposed": 40,
+          "chosen": 4
+        },
+        "icy": {
+          "exposed": 40,
+          "chosen": 7
+        }
+      },
+      "both4and21": 1,
+      "lengths": {
+        "8": 1,
+        "9": 1,
+        "10": 38
+      },
+      "meanV": 3.575
+    },
+    "0,2": {
+      "n": 40,
+      "questions": {
+        "1": 6,
+        "4": 12,
+        "7": 18,
+        "10": 9,
+        "13": 22,
+        "18": 13,
+        "21": 2,
+        "29": 40
+      },
+      "tags": {
+        "heroine": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "fresh": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "understated": {
+          "exposed": 18,
+          "chosen": 6
+        },
+        "soft": {
+          "exposed": 26,
+          "chosen": 6
+        },
+        "plain": {
+          "exposed": 19,
+          "chosen": 5
+        },
+        "gentle": {
+          "exposed": 32,
+          "chosen": 10
+        },
+        "warmlook": {
+          "exposed": 40,
+          "chosen": 10
+        },
+        "sunny": {
+          "exposed": 40,
+          "chosen": 4
+        },
+        "bright": {
+          "exposed": 36,
+          "chosen": 9
+        },
+        "bookish": {
+          "exposed": 40,
+          "chosen": 8
+        },
+        "classic": {
+          "exposed": 40,
+          "chosen": 8
+        },
+        "elegant": {
+          "exposed": 15,
+          "chosen": 2
+        },
+        "mature": {
+          "exposed": 40,
+          "chosen": 6
+        },
+        "playful": {
+          "exposed": 40,
+          "chosen": 7
+        },
+        "distinct": {
+          "exposed": 18,
+          "chosen": 6
+        },
+        "unique": {
+          "exposed": 19,
+          "chosen": 6
+        },
+        "petite": {
+          "exposed": 40,
+          "chosen": 9
+        },
+        "relaxed": {
+          "exposed": 40,
+          "chosen": 10
+        },
+        "cute": {
+          "exposed": 9,
+          "chosen": 4
+        },
+        "cool": {
+          "exposed": 33,
+          "chosen": 17
+        },
+        "low": {
+          "exposed": 14,
+          "chosen": 9
+        },
+        "maternal": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "command": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "sharp": {
+          "exposed": 14,
+          "chosen": 5
+        },
+        "athletic": {
+          "exposed": 40,
+          "chosen": 9
+        },
+        "boyish": {
+          "exposed": 40,
+          "chosen": 13
+        },
+        "sport": {
+          "exposed": 6,
+          "chosen": 0
+        },
+        "bold": {
+          "exposed": 31,
+          "chosen": 17
+        },
+        "military": {
+          "exposed": 18,
+          "chosen": 5
+        },
+        "personalcostume": {
+          "exposed": 18,
+          "chosen": 4
+        },
+        "delicate": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "ornate": {
+          "exposed": 40,
+          "chosen": 5
+        },
+        "icy": {
+          "exposed": 40,
+          "chosen": 5
+        }
+      },
+      "both4and21": 0,
+      "lengths": {
+        "8": 2,
+        "9": 2,
+        "10": 36
+      },
+      "meanV": 3.05
+    },
+    "1,2": {
+      "n": 40,
+      "questions": {
+        "1": 9,
+        "4": 22,
+        "7": 20,
+        "10": 5,
+        "13": 18,
+        "18": 24,
+        "21": 2,
+        "29": 40
+      },
+      "tags": {
+        "heroine": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "fresh": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "understated": {
+          "exposed": 20,
+          "chosen": 6
+        },
+        "soft": {
+          "exposed": 35,
+          "chosen": 11
+        },
+        "plain": {
+          "exposed": 32,
+          "chosen": 10
+        },
+        "gentle": {
+          "exposed": 38,
+          "chosen": 17
+        },
+        "warmlook": {
+          "exposed": 40,
+          "chosen": 3
+        },
+        "sunny": {
+          "exposed": 40,
+          "chosen": 4
+        },
+        "bright": {
+          "exposed": 39,
+          "chosen": 23
+        },
+        "bookish": {
+          "exposed": 40,
+          "chosen": 7
+        },
+        "classic": {
+          "exposed": 40,
+          "chosen": 10
+        },
+        "elegant": {
+          "exposed": 13,
+          "chosen": 5
+        },
+        "mature": {
+          "exposed": 40,
+          "chosen": 3
+        },
+        "playful": {
+          "exposed": 40,
+          "chosen": 5
+        },
+        "distinct": {
+          "exposed": 20,
+          "chosen": 3
+        },
+        "unique": {
+          "exposed": 32,
+          "chosen": 8
+        },
+        "petite": {
+          "exposed": 40,
+          "chosen": 8
+        },
+        "relaxed": {
+          "exposed": 40,
+          "chosen": 2
+        },
+        "cute": {
+          "exposed": 5,
+          "chosen": 1
+        },
+        "cool": {
+          "exposed": 26,
+          "chosen": 6
+        },
+        "low": {
+          "exposed": 24,
+          "chosen": 6
+        },
+        "maternal": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "command": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "sharp": {
+          "exposed": 24,
+          "chosen": 6
+        },
+        "athletic": {
+          "exposed": 40,
+          "chosen": 15
+        },
+        "boyish": {
+          "exposed": 40,
+          "chosen": 18
+        },
+        "sport": {
+          "exposed": 9,
+          "chosen": 3
+        },
+        "bold": {
+          "exposed": 38,
+          "chosen": 18
+        },
+        "military": {
+          "exposed": 20,
+          "chosen": 7
+        },
+        "personalcostume": {
+          "exposed": 20,
+          "chosen": 4
+        },
+        "delicate": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "ornate": {
+          "exposed": 40,
+          "chosen": 9
+        },
+        "icy": {
+          "exposed": 40,
+          "chosen": 3
+        }
+      },
+      "both4and21": 0,
+      "lengths": {
+        "8": 3,
+        "9": 2,
+        "10": 35
+      },
+      "meanV": 3.5
+    },
+    "equal": {
+      "n": 40,
+      "questions": {
+        "1": 14,
+        "4": 20,
+        "7": 19,
+        "10": 9,
+        "13": 20,
+        "18": 20,
+        "21": 2,
+        "29": 40
+      },
+      "tags": {
+        "heroine": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "fresh": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "understated": {
+          "exposed": 19,
+          "chosen": 4
+        },
+        "soft": {
+          "exposed": 35,
+          "chosen": 11
+        },
+        "plain": {
+          "exposed": 31,
+          "chosen": 8
+        },
+        "gentle": {
+          "exposed": 33,
+          "chosen": 18
+        },
+        "warmlook": {
+          "exposed": 40,
+          "chosen": 8
+        },
+        "sunny": {
+          "exposed": 40,
+          "chosen": 5
+        },
+        "bright": {
+          "exposed": 40,
+          "chosen": 17
+        },
+        "bookish": {
+          "exposed": 40,
+          "chosen": 9
+        },
+        "classic": {
+          "exposed": 40,
+          "chosen": 12
+        },
+        "elegant": {
+          "exposed": 20,
+          "chosen": 5
+        },
+        "mature": {
+          "exposed": 40,
+          "chosen": 3
+        },
+        "playful": {
+          "exposed": 40,
+          "chosen": 7
+        },
+        "distinct": {
+          "exposed": 19,
+          "chosen": 8
+        },
+        "unique": {
+          "exposed": 31,
+          "chosen": 11
+        },
+        "petite": {
+          "exposed": 40,
+          "chosen": 8
+        },
+        "relaxed": {
+          "exposed": 40,
+          "chosen": 7
+        },
+        "cute": {
+          "exposed": 9,
+          "chosen": 2
+        },
+        "cool": {
+          "exposed": 34,
+          "chosen": 12
+        },
+        "low": {
+          "exposed": 21,
+          "chosen": 6
+        },
+        "maternal": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "command": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "sharp": {
+          "exposed": 21,
+          "chosen": 7
+        },
+        "athletic": {
+          "exposed": 40,
+          "chosen": 9
+        },
+        "boyish": {
+          "exposed": 40,
+          "chosen": 9
+        },
+        "sport": {
+          "exposed": 14,
+          "chosen": 6
+        },
+        "bold": {
+          "exposed": 35,
+          "chosen": 19
+        },
+        "military": {
+          "exposed": 19,
+          "chosen": 5
+        },
+        "personalcostume": {
+          "exposed": 19,
+          "chosen": 2
+        },
+        "delicate": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "ornate": {
+          "exposed": 40,
+          "chosen": 6
+        },
+        "icy": {
+          "exposed": 40,
+          "chosen": 2
+        }
+      },
+      "both4and21": 1,
+      "lengths": {
+        "8": 2,
+        "9": 1,
+        "10": 37
+      },
+      "meanV": 3.6
+    }
+  },
+  "sensitivity": {
+    "heroine": {
+      "cases": 14,
+      "changedScore": 0,
+      "changedRank": 0,
+      "meanAbsDelta": 0,
+      "maxAbsDelta": 0
+    },
+    "fresh": {
+      "cases": 14,
+      "changedScore": 0,
+      "changedRank": 0,
+      "meanAbsDelta": 0,
+      "maxAbsDelta": 0
+    },
+    "understated": {
+      "cases": 14,
+      "changedScore": 0,
+      "changedRank": 0,
+      "meanAbsDelta": 0,
+      "maxAbsDelta": 0
+    },
+    "soft": {
+      "cases": 14,
+      "changedScore": 4,
+      "changedRank": 2,
+      "meanAbsDelta": 0.0037499999999999994,
+      "maxAbsDelta": 0.025499999999999967
+    },
+    "plain": {
+      "cases": 14,
+      "changedScore": 3,
+      "changedRank": 3,
+      "meanAbsDelta": 0.008749999999999996,
+      "maxAbsDelta": 0.08499999999999996
+    },
+    "gentle": {
+      "cases": 14,
+      "changedScore": 6,
+      "changedRank": 4,
+      "meanAbsDelta": 0.012714285714285721,
+      "maxAbsDelta": 0.068
+    },
+    "warmlook": {
+      "cases": 14,
+      "changedScore": 4,
+      "changedRank": 3,
+      "meanAbsDelta": 0.007619047619047621,
+      "maxAbsDelta": 0.03600000000000003
+    },
+    "sunny": {
+      "cases": 14,
+      "changedScore": 3,
+      "changedRank": 1,
+      "meanAbsDelta": 0.004732142857142851,
+      "maxAbsDelta": 0.04249999999999998
+    },
+    "bright": {
+      "cases": 14,
+      "changedScore": 9,
+      "changedRank": 7,
+      "meanAbsDelta": 0.014589285714285716,
+      "maxAbsDelta": 0.051000000000000045
+    },
+    "bookish": {
+      "cases": 14,
+      "changedScore": 2,
+      "changedRank": 0,
+      "meanAbsDelta": 0.0005357142857142823,
+      "maxAbsDelta": 0.0050000000000000044
+    },
+    "classic": {
+      "cases": 14,
+      "changedScore": 1,
+      "changedRank": 1,
+      "meanAbsDelta": 0.00042857142857142893,
+      "maxAbsDelta": 0.006000000000000005
+    },
+    "elegant": {
+      "cases": 14,
+      "changedScore": 2,
+      "changedRank": 1,
+      "meanAbsDelta": 0.00642857142857143,
+      "maxAbsDelta": 0.08500000000000002
+    },
+    "mature": {
+      "cases": 14,
+      "changedScore": 3,
+      "changedRank": 3,
+      "meanAbsDelta": 0.007011904761904765,
+      "maxAbsDelta": 0.04999999999999999
+    },
+    "playful": {
+      "cases": 14,
+      "changedScore": 3,
+      "changedRank": 2,
+      "meanAbsDelta": 0.003619047619047615,
+      "maxAbsDelta": 0.033999999999999975
+    },
+    "distinct": {
+      "cases": 14,
+      "changedScore": 0,
+      "changedRank": 0,
+      "meanAbsDelta": 0,
+      "maxAbsDelta": 0
+    },
+    "unique": {
+      "cases": 14,
+      "changedScore": 4,
+      "changedRank": 1,
+      "meanAbsDelta": 0.0040476190476190456,
+      "maxAbsDelta": 0.02833333333333332
+    },
+    "petite": {
+      "cases": 14,
+      "changedScore": 4,
+      "changedRank": 2,
+      "meanAbsDelta": 0.005047619047619039,
+      "maxAbsDelta": 0.033999999999999975
+    },
+    "relaxed": {
+      "cases": 14,
+      "changedScore": 2,
+      "changedRank": 1,
+      "meanAbsDelta": 0.0018749999999999997,
+      "maxAbsDelta": 0.02124999999999999
+    },
+    "cute": {
+      "cases": 14,
+      "changedScore": 2,
+      "changedRank": 2,
+      "meanAbsDelta": 0.008904761904761907,
+      "maxAbsDelta": 0.068
+    },
+    "cool": {
+      "cases": 14,
+      "changedScore": 2,
+      "changedRank": 1,
+      "meanAbsDelta": 0.004119047619047618,
+      "maxAbsDelta": 0.051000000000000045
+    },
+    "low": {
+      "cases": 14,
+      "changedScore": 5,
+      "changedRank": 5,
+      "meanAbsDelta": 0.013154761904761909,
+      "maxAbsDelta": 0.0566666666666667
+    },
+    "maternal": {
+      "cases": 14,
+      "changedScore": 0,
+      "changedRank": 0,
+      "meanAbsDelta": 0,
+      "maxAbsDelta": 0
+    },
+    "command": {
+      "cases": 14,
+      "changedScore": 0,
+      "changedRank": 0,
+      "meanAbsDelta": 0,
+      "maxAbsDelta": 0
+    },
+    "sharp": {
+      "cases": 14,
+      "changedScore": 2,
+      "changedRank": 1,
+      "meanAbsDelta": 0.0020714285714285735,
+      "maxAbsDelta": 0.02400000000000002
+    },
+    "athletic": {
+      "cases": 14,
+      "changedScore": 1,
+      "changedRank": 1,
+      "meanAbsDelta": 0.0015178571428571441,
+      "maxAbsDelta": 0.02125000000000002
+    },
+    "boyish": {
+      "cases": 14,
+      "changedScore": 2,
+      "changedRank": 2,
+      "meanAbsDelta": 0.004553571428571433,
+      "maxAbsDelta": 0.04250000000000004
+    },
+    "sport": {
+      "cases": 14,
+      "changedScore": 1,
+      "changedRank": 1,
+      "meanAbsDelta": 0.0010119047619047614,
+      "maxAbsDelta": 0.01416666666666666
+    },
+    "bold": {
+      "cases": 14,
+      "changedScore": 6,
+      "changedRank": 4,
+      "meanAbsDelta": 0.013410714285714284,
+      "maxAbsDelta": 0.068
+    },
+    "military": {
+      "cases": 14,
+      "changedScore": 1,
+      "changedRank": 1,
+      "meanAbsDelta": 0.007285714285714289,
+      "maxAbsDelta": 0.10200000000000004
+    },
+    "personalcostume": {
+      "cases": 14,
+      "changedScore": 1,
+      "changedRank": 1,
+      "meanAbsDelta": 0.004761904761904761,
+      "maxAbsDelta": 0.06666666666666665
+    },
+    "delicate": {
+      "cases": 14,
+      "changedScore": 0,
+      "changedRank": 0,
+      "meanAbsDelta": 0,
+      "maxAbsDelta": 0
+    },
+    "ornate": {
+      "cases": 14,
+      "changedScore": 3,
+      "changedRank": 3,
+      "meanAbsDelta": 0.003976190476190479,
+      "maxAbsDelta": 0.03400000000000003
+    },
+    "icy": {
+      "cases": 14,
+      "changedScore": 2,
+      "changedRank": 2,
+      "meanAbsDelta": 0.0034404761904761943,
+      "maxAbsDelta": 0.03400000000000003
+    }
+  },
+  "sensitivityMethod": "14 fixed-answer sessions, one sampled target per session; set one membership to 1 (or 0 if already 1), restore after; no adaptive replay; not proposed edits",
+  "limitations": [
+    "Synthetic choices are not actual player preferences.",
+    "Exposure means shown in at least one question; chosen means selected at least once.",
+    "Single-tag perturbation not evidence of real-world accuracy."
+  ]
+}
