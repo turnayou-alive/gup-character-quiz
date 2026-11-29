@@ -1,0 +1,689 @@
+{
+  "base": "0.13.12-focus-alpha",
+  "dimensions": {
+    "p": {
+      "rows": [
+        {
+          "tag": "resourceful",
+          "label": "足智多謀",
+          "count": 9,
+          "questions": [
+            30,
+            31
+          ],
+          "broad": true
+        },
+        {
+          "tag": "leader",
+          "label": "領導氣質",
+          "count": 20,
+          "questions": [
+            30
+          ],
+          "broad": true
+        },
+        {
+          "tag": "kind",
+          "label": "溫柔體貼",
+          "count": 10,
+          "questions": [
+            30,
+            31
+          ],
+          "broad": true
+        },
+        {
+          "tag": "dependable",
+          "label": "可靠有責任感",
+          "count": 15,
+          "questions": [
+            30
+          ],
+          "broad": true
+        },
+        {
+          "tag": "care",
+          "label": "體貼",
+          "count": 15,
+          "questions": [
+            0,
+            6,
+            9,
+            12,
+            15,
+            22,
+            26,
+            27
+          ],
+          "broad": false
+        },
+        {
+          "tag": "wit",
+          "label": "靈活機智",
+          "count": 10,
+          "questions": [
+            3,
+            15,
+            22,
+            24,
+            26
+          ],
+          "broad": false
+        },
+        {
+          "tag": "lead",
+          "label": "領導",
+          "count": 18,
+          "questions": [
+            3,
+            15,
+            24,
+            27
+          ],
+          "broad": false
+        },
+        {
+          "tag": "bond",
+          "label": "友情",
+          "count": 20,
+          "questions": [
+            19
+          ],
+          "broad": false
+        },
+        {
+          "tag": "calm",
+          "label": "從容",
+          "count": 19,
+          "questions": [
+            3,
+            12,
+            22,
+            24,
+            26
+          ],
+          "broad": false
+        },
+        {
+          "tag": "lively",
+          "label": "活潑開朗",
+          "count": 12,
+          "questions": [
+            30,
+            31
+          ],
+          "broad": true
+        },
+        {
+          "tag": "witty",
+          "label": "幽默俏皮",
+          "count": 6,
+          "questions": [
+            30,
+            31
+          ],
+          "broad": true
+        },
+        {
+          "tag": "friendly",
+          "label": "喜歡與夥伴相處",
+          "count": 19,
+          "questions": [],
+          "broad": false
+        },
+        {
+          "tag": "energy",
+          "label": "活力",
+          "count": 20,
+          "questions": [
+            0,
+            3,
+            6,
+            9,
+            12,
+            19,
+            24,
+            26,
+            27
+          ],
+          "broad": false
+        },
+        {
+          "tag": "humor",
+          "label": "幽默",
+          "count": 6,
+          "questions": [
+            0,
+            6,
+            16,
+            27
+          ],
+          "broad": false
+        },
+        {
+          "tag": "enthusiasm",
+          "label": "熱情洋溢",
+          "count": 26,
+          "questions": [
+            30
+          ],
+          "broad": true
+        },
+        {
+          "tag": "reserved",
+          "label": "內斂細膩",
+          "count": 12,
+          "questions": [
+            30,
+            31
+          ],
+          "broad": true
+        },
+        {
+          "tag": "technical",
+          "label": "專業能幹",
+          "count": 23,
+          "questions": [
+            31
+          ],
+          "broad": false
+        },
+        {
+          "tag": "skill",
+          "label": "專業能力",
+          "count": 25,
+          "questions": [
+            0,
+            3,
+            9,
+            12,
+            15,
+            24,
+            26,
+            27
+          ],
+          "broad": false
+        },
+        {
+          "tag": "focus",
+          "label": "專注投入",
+          "count": 31,
+          "questions": [
+            30
+          ],
+          "broad": true
+        },
+        {
+          "tag": "passion",
+          "label": "興趣執著",
+          "count": 13,
+          "questions": [
+            31
+          ],
+          "broad": false
+        },
+        {
+          "tag": "devoted",
+          "label": "忠誠重情義",
+          "count": 27,
+          "questions": [
+            30,
+            31
+          ],
+          "broad": true
+        },
+        {
+          "tag": "hobby",
+          "label": "興趣熱忱",
+          "count": 13,
+          "questions": [
+            0,
+            6,
+            19,
+            22,
+            26,
+            27
+          ],
+          "broad": false
+        },
+        {
+          "tag": "loyal",
+          "label": "忠誠",
+          "count": 36,
+          "questions": [
+            9
+          ],
+          "broad": false
+        },
+        {
+          "tag": "composed",
+          "label": "冷靜沉著",
+          "count": 10,
+          "questions": [
+            30
+          ],
+          "broad": true
+        },
+        {
+          "tag": "easygoing",
+          "label": "悠然自在",
+          "count": 8,
+          "questions": [
+            30,
+            31
+          ],
+          "broad": true
+        },
+        {
+          "tag": "quiet",
+          "label": "內斂",
+          "count": 11,
+          "questions": [
+            0,
+            9,
+            19,
+            26
+          ],
+          "broad": false
+        },
+        {
+          "tag": "eccentric",
+          "label": "古靈精怪",
+          "count": 5,
+          "questions": [],
+          "broad": false
+        },
+        {
+          "tag": "serious",
+          "label": "認真努力",
+          "count": 13,
+          "questions": [
+            30,
+            31
+          ],
+          "broad": true
+        },
+        {
+          "tag": "competitive",
+          "label": "好勝不服輸",
+          "count": 11,
+          "questions": [
+            30,
+            31
+          ],
+          "broad": true
+        },
+        {
+          "tag": "strict",
+          "label": "紀律",
+          "count": 8,
+          "questions": [
+            12,
+            26,
+            27
+          ],
+          "broad": false
+        },
+        {
+          "tag": "pride",
+          "label": "自尊競爭",
+          "count": 10,
+          "questions": [
+            9,
+            12,
+            16,
+            26,
+            27
+          ],
+          "broad": false
+        },
+        {
+          "tag": "direct",
+          "label": "率直坦誠",
+          "count": 11,
+          "questions": [
+            30
+          ],
+          "broad": true
+        },
+        {
+          "tag": "individual",
+          "label": "堅持自我風格",
+          "count": 10,
+          "questions": [
+            30,
+            31
+          ],
+          "broad": true
+        },
+        {
+          "tag": "mystery",
+          "label": "神秘難以捉摸",
+          "count": 3,
+          "questions": [
+            30
+          ],
+          "broad": true
+        },
+        {
+          "tag": "odd",
+          "label": "獨特",
+          "count": 3,
+          "questions": [
+            0,
+            6,
+            12,
+            24
+          ],
+          "broad": false
+        },
+        {
+          "tag": "free",
+          "label": "隨性",
+          "count": 7,
+          "questions": [
+            6,
+            12,
+            16,
+            24,
+            26,
+            27
+          ],
+          "broad": false
+        },
+        {
+          "tag": "fairplay",
+          "label": "重視公平",
+          "count": 3,
+          "questions": [],
+          "broad": false
+        },
+        {
+          "tag": "fair",
+          "label": "公平",
+          "count": 3,
+          "questions": [
+            3,
+            16,
+            24,
+            27
+          ],
+          "broad": false
+        }
+      ],
+      "pairs": [
+        {
+          "a": "witty",
+          "b": "humor",
+          "both": 6,
+          "jaccard": 1
+        },
+        {
+          "a": "passion",
+          "b": "hobby",
+          "both": 13,
+          "jaccard": 1
+        },
+        {
+          "a": "fairplay",
+          "b": "fair",
+          "both": 3,
+          "jaccard": 1
+        },
+        {
+          "a": "technical",
+          "b": "skill",
+          "both": 23,
+          "jaccard": 0.92
+        },
+        {
+          "a": "reserved",
+          "b": "quiet",
+          "both": 11,
+          "jaccard": 0.9166666666666666
+        },
+        {
+          "a": "competitive",
+          "b": "pride",
+          "both": 10,
+          "jaccard": 0.9090909090909091
+        },
+        {
+          "a": "leader",
+          "b": "lead",
+          "both": 18,
+          "jaccard": 0.9
+        },
+        {
+          "a": "bond",
+          "b": "friendly",
+          "both": 17,
+          "jaccard": 0.7727272727272727
+        },
+        {
+          "a": "devoted",
+          "b": "loyal",
+          "both": 27,
+          "jaccard": 0.75
+        },
+        {
+          "a": "technical",
+          "b": "focus",
+          "both": 22,
+          "jaccard": 0.6875
+        },
+        {
+          "a": "kind",
+          "b": "care",
+          "both": 10,
+          "jaccard": 0.6666666666666666
+        },
+        {
+          "a": "skill",
+          "b": "focus",
+          "both": 22,
+          "jaccard": 0.6470588235294118
+        },
+        {
+          "a": "serious",
+          "b": "strict",
+          "both": 8,
+          "jaccard": 0.6153846153846154
+        },
+        {
+          "a": "eccentric",
+          "b": "odd",
+          "both": 3,
+          "jaccard": 0.6
+        }
+      ],
+      "duplicateTagSets": [],
+      "questionTagsWithoutMembership": [],
+      "questionCount": 14
+    },
+    "a": {
+      "rows": [
+        {
+          "tag": "belong",
+          "label": "找到歸屬",
+          "count": 21,
+          "questions": [
+            2,
+            11,
+            17,
+            23
+          ],
+          "broad": false
+        },
+        {
+          "tag": "own",
+          "label": "找到自己的道路",
+          "count": 5,
+          "questions": [
+            2,
+            8,
+            11,
+            17,
+            20
+          ],
+          "broad": false
+        },
+        {
+          "tag": "duty",
+          "label": "承擔責任",
+          "count": 8,
+          "questions": [
+            5,
+            8,
+            14,
+            20
+          ],
+          "broad": false
+        },
+        {
+          "tag": "path",
+          "label": "突破既有框架，走出自己的道路",
+          "count": 9,
+          "questions": [
+            25
+          ],
+          "broad": true
+        },
+        {
+          "tag": "teamwork",
+          "label": "夥伴之間培養出令人感動的默契",
+          "count": 41,
+          "questions": [
+            25
+          ],
+          "broad": true
+        },
+        {
+          "tag": "respect",
+          "label": "即使立場不同，仍展現值得敬佩的風度",
+          "count": 9,
+          "questions": [
+            25
+          ],
+          "broad": true
+        },
+        {
+          "tag": "acceptance",
+          "label": "找到能夠理解自己、接納自己的夥伴",
+          "count": 11,
+          "questions": [
+            25
+          ],
+          "broad": true
+        },
+        {
+          "tag": "recognition",
+          "label": "獲得認可",
+          "count": 2,
+          "questions": [
+            5,
+            8,
+            11,
+            14,
+            20
+          ],
+          "broad": false
+        },
+        {
+          "tag": "effort",
+          "label": "默默累積努力，在關鍵時刻開花結果",
+          "count": 15,
+          "questions": [
+            25
+          ],
+          "broad": true
+        },
+        {
+          "tag": "showcase",
+          "label": "發揮專長，展現令人拍案叫絕的表現",
+          "count": 31,
+          "questions": [
+            25
+          ],
+          "broad": true
+        },
+        {
+          "tag": "reveal",
+          "label": "平常不為人知的一面，在某個瞬間流露出來",
+          "count": 9,
+          "questions": [
+            25
+          ],
+          "broad": true
+        },
+        {
+          "tag": "resilience",
+          "label": "即使遭遇挫折，依然保有自己的風格",
+          "count": 13,
+          "questions": [
+            25
+          ],
+          "broad": true
+        },
+        {
+          "tag": "change",
+          "label": "改變觀念",
+          "count": 12,
+          "questions": [
+            5,
+            20
+          ],
+          "broad": false
+        },
+        {
+          "tag": "persist",
+          "label": "堅持自我",
+          "count": 4,
+          "questions": [
+            2,
+            5,
+            14,
+            17,
+            23
+          ],
+          "broad": false
+        },
+        {
+          "tag": "rival",
+          "label": "理解對手",
+          "count": 3,
+          "questions": [
+            2,
+            11,
+            14,
+            23
+          ],
+          "broad": false
+        },
+        {
+          "tag": "tradition",
+          "label": "突破慣例",
+          "count": 2,
+          "questions": [
+            8,
+            17,
+            23
+          ],
+          "broad": false
+        }
+      ],
+      "pairs": [
+        {
+          "a": "acceptance",
+          "b": "effort",
+          "both": 10,
+          "jaccard": 0.625
+        }
+      ],
+      "duplicateTagSets": [],
+      "questionTagsWithoutMembership": [],
+      "questionCount": 9
+    }
+  },
+  "policy": "Overlap is diagnostic, not a deletion criterion; preserve cross-dimensional coherence and contrast; no scoring changes."
+}
