@@ -1,0 +1,926 @@
+{
+  "version": "0.13.3-focus-alpha",
+  "scope": "Structural audit only; not canon verification",
+  "characters": [
+    {
+      "id": 0,
+      "name": "西住美穗",
+      "counts": {
+        "p": 9,
+        "v": 7,
+        "a": 7
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 1,
+      "name": "武部沙織",
+      "counts": {
+        "p": 9,
+        "v": 4,
+        "a": 2
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 2,
+      "name": "五十鈴華",
+      "counts": {
+        "p": 7,
+        "v": 6,
+        "a": 3
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 3,
+      "name": "秋山優花里",
+      "counts": {
+        "p": 11,
+        "v": 7,
+        "a": 5
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 4,
+      "name": "冷泉麻子",
+      "counts": {
+        "p": 9,
+        "v": 5,
+        "a": 4
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 5,
+      "name": "角谷杏",
+      "counts": {
+        "p": 10,
+        "v": 5,
+        "a": 3
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 6,
+      "name": "小山柚子",
+      "counts": {
+        "p": 8,
+        "v": 5,
+        "a": 2
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 7,
+      "name": "河嶋桃",
+      "counts": {
+        "p": 7,
+        "v": 4,
+        "a": 4
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 8,
+      "name": "磯邊典子",
+      "counts": {
+        "p": 12,
+        "v": 5,
+        "a": 4
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 9,
+      "name": "近藤妙子",
+      "counts": {
+        "p": 5,
+        "v": 6,
+        "a": 3
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 10,
+      "name": "河西忍",
+      "counts": {
+        "p": 9,
+        "v": 5,
+        "a": 2
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 11,
+      "name": "佐佐木木通",
+      "counts": {
+        "p": 5,
+        "v": 5,
+        "a": 3
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 12,
+      "name": "凱薩（鈴木貴子）",
+      "counts": {
+        "p": 9,
+        "v": 8,
+        "a": 3
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 13,
+      "name": "艾爾文（松本里子）",
+      "counts": {
+        "p": 10,
+        "v": 9,
+        "a": 3
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 14,
+      "name": "左衛門佐（杉山清美）",
+      "counts": {
+        "p": 11,
+        "v": 8,
+        "a": 3
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 15,
+      "name": "阿龍（野上武子）",
+      "counts": {
+        "p": 9,
+        "v": 7,
+        "a": 3
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 16,
+      "name": "澤梓",
+      "counts": {
+        "p": 9,
+        "v": 6,
+        "a": 7
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 17,
+      "name": "山鄉步",
+      "counts": {
+        "p": 5,
+        "v": 7,
+        "a": 5
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 18,
+      "name": "丸山紗希",
+      "counts": {
+        "p": 6,
+        "v": 6,
+        "a": 4
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 19,
+      "name": "阪口桂利奈",
+      "counts": {
+        "p": 6,
+        "v": 6,
+        "a": 6
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 20,
+      "name": "宇津木優季",
+      "counts": {
+        "p": 6,
+        "v": 6,
+        "a": 5
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 21,
+      "name": "大野綾",
+      "counts": {
+        "p": 6,
+        "v": 5,
+        "a": 5
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 22,
+      "name": "園綠子",
+      "counts": {
+        "p": 7,
+        "v": 4,
+        "a": 0
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "missing"
+      }
+    },
+    {
+      "id": 23,
+      "name": "後藤茂代子",
+      "counts": {
+        "p": 5,
+        "v": 4,
+        "a": 1
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 24,
+      "name": "金春希美",
+      "counts": {
+        "p": 5,
+        "v": 4,
+        "a": 1
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 25,
+      "name": "中嶋（中嶋麗羅）",
+      "counts": {
+        "p": 11,
+        "v": 5,
+        "a": 2
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 26,
+      "name": "鈴木（鈴木真莉阿）",
+      "counts": {
+        "p": 8,
+        "v": 6,
+        "a": 2
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 27,
+      "name": "星野（星野慶子）",
+      "counts": {
+        "p": 9,
+        "v": 6,
+        "a": 2
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 28,
+      "name": "土屋（土屋夢屯）",
+      "counts": {
+        "p": 9,
+        "v": 7,
+        "a": 2
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 29,
+      "name": "貓喵（貓田舞）",
+      "counts": {
+        "p": 6,
+        "v": 6,
+        "a": 5
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 30,
+      "name": "桃桃虎（百瀨多希）",
+      "counts": {
+        "p": 6,
+        "v": 5,
+        "a": 5
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 31,
+      "name": "噗喲炭（日吉葵）",
+      "counts": {
+        "p": 6,
+        "v": 6,
+        "a": 5
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 32,
+      "name": "阿銀",
+      "counts": {
+        "p": 7,
+        "v": 7,
+        "a": 1
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 33,
+      "name": "大吉嶺",
+      "counts": {
+        "p": 11,
+        "v": 8,
+        "a": 4
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 34,
+      "name": "橙黃白毫",
+      "counts": {
+        "p": 8,
+        "v": 9,
+        "a": 0
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "missing"
+      }
+    },
+    {
+      "id": 35,
+      "name": "阿薩姆",
+      "counts": {
+        "p": 7,
+        "v": 6,
+        "a": 1
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 36,
+      "name": "玫瑰果",
+      "counts": {
+        "p": 9,
+        "v": 7,
+        "a": 1
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 37,
+      "name": "凱伊",
+      "counts": {
+        "p": 11,
+        "v": 7,
+        "a": 2
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 38,
+      "name": "直美",
+      "counts": {
+        "p": 9,
+        "v": 8,
+        "a": 1
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 39,
+      "name": "亞理紗",
+      "counts": {
+        "p": 4,
+        "v": 4,
+        "a": 1
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 40,
+      "name": "安丘比（安齋千代美）",
+      "counts": {
+        "p": 13,
+        "v": 8,
+        "a": 5
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 41,
+      "name": "卡爾帕喬（小雛）",
+      "counts": {
+        "p": 7,
+        "v": 8,
+        "a": 2
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 42,
+      "name": "佩帕羅尼",
+      "counts": {
+        "p": 9,
+        "v": 7,
+        "a": 2
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 43,
+      "name": "卡秋沙",
+      "counts": {
+        "p": 7,
+        "v": 8,
+        "a": 5
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 44,
+      "name": "諾娜",
+      "counts": {
+        "p": 12,
+        "v": 9,
+        "a": 2
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 45,
+      "name": "庫拉拉",
+      "counts": {
+        "p": 7,
+        "v": 7,
+        "a": 1
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 46,
+      "name": "西住真穗",
+      "counts": {
+        "p": 14,
+        "v": 7,
+        "a": 6
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 47,
+      "name": "逸見艾莉卡",
+      "counts": {
+        "p": 10,
+        "v": 6,
+        "a": 9
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "counts": {
+        "p": 11,
+        "v": 7,
+        "a": 6
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 49,
+      "name": "福田",
+      "counts": {
+        "p": 7,
+        "v": 6,
+        "a": 5
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 50,
+      "name": "玉田",
+      "counts": {
+        "p": 8,
+        "v": 5,
+        "a": 1
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 51,
+      "name": "細見",
+      "counts": {
+        "p": 6,
+        "v": 6,
+        "a": 1
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 52,
+      "name": "米卡",
+      "counts": {
+        "p": 12,
+        "v": 7,
+        "a": 5
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 53,
+      "name": "亞紀",
+      "counts": {
+        "p": 9,
+        "v": 6,
+        "a": 2
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 54,
+      "name": "米科",
+      "counts": {
+        "p": 8,
+        "v": 6,
+        "a": 2
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 55,
+      "name": "洋子",
+      "counts": {
+        "p": 8,
+        "v": 5,
+        "a": 1
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 56,
+      "name": "島田愛里壽",
+      "counts": {
+        "p": 10,
+        "v": 5,
+        "a": 2
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 57,
+      "name": "惠",
+      "counts": {
+        "p": 7,
+        "v": 4,
+        "a": 0
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "missing"
+      }
+    },
+    {
+      "id": 58,
+      "name": "安曇（アズミ）",
+      "counts": {
+        "p": 7,
+        "v": 4,
+        "a": 0
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "missing"
+      }
+    },
+    {
+      "id": 59,
+      "name": "留美",
+      "counts": {
+        "p": 9,
+        "v": 3,
+        "a": 0
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "missing"
+      }
+    },
+    {
+      "id": 60,
+      "name": "瑪麗",
+      "counts": {
+        "p": 7,
+        "v": 6,
+        "a": 0
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "missing"
+      }
+    },
+    {
+      "id": 61,
+      "name": "安藤",
+      "counts": {
+        "p": 6,
+        "v": 3,
+        "a": 1
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 62,
+      "name": "押田",
+      "counts": {
+        "p": 6,
+        "v": 4,
+        "a": 1
+      },
+      "status": {
+        "p": "provisional",
+        "v": "provisional",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 63,
+      "name": "赤星小梅",
+      "counts": {
+        "p": 1,
+        "v": 0,
+        "a": 1
+      },
+      "status": {
+        "p": "provisional",
+        "v": "missing",
+        "a": "provisional"
+      }
+    },
+    {
+      "id": 64,
+      "name": "優克莉莉",
+      "counts": {
+        "p": 4,
+        "v": 0,
+        "a": 1
+      },
+      "status": {
+        "p": "provisional",
+        "v": "missing",
+        "a": "provisional"
+      }
+    }
+  ],
+  "missing": [
+    22,
+    34,
+    57,
+    58,
+    59,
+    60,
+    63,
+    64
+  ]
+}
