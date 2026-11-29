@@ -1,0 +1,356 @@
+{
+  "base": "0.13.12",
+  "rows": [
+    {
+      "tag": "heroine",
+      "count": 5,
+      "questions": [],
+      "broad": false,
+      "optionCount": 0
+    },
+    {
+      "tag": "fresh",
+      "count": 8,
+      "questions": [],
+      "broad": false,
+      "optionCount": 0
+    },
+    {
+      "tag": "understated",
+      "count": 9,
+      "questions": [
+        7
+      ],
+      "broad": false,
+      "optionCount": 1
+    },
+    {
+      "tag": "soft",
+      "count": 12,
+      "questions": [
+        1,
+        10,
+        18
+      ],
+      "broad": false,
+      "optionCount": 3
+    },
+    {
+      "tag": "plain",
+      "count": 14,
+      "questions": [
+        1,
+        18
+      ],
+      "broad": false,
+      "optionCount": 2
+    },
+    {
+      "tag": "gentle",
+      "count": 15,
+      "questions": [
+        4,
+        13,
+        21
+      ],
+      "broad": false,
+      "optionCount": 3
+    },
+    {
+      "tag": "warmlook",
+      "count": 15,
+      "questions": [
+        29
+      ],
+      "broad": true,
+      "optionCount": 1
+    },
+    {
+      "tag": "sunny",
+      "count": 11,
+      "questions": [
+        29
+      ],
+      "broad": true,
+      "optionCount": 1
+    },
+    {
+      "tag": "bright",
+      "count": 22,
+      "questions": [
+        1,
+        4,
+        13,
+        21
+      ],
+      "broad": false,
+      "optionCount": 4
+    },
+    {
+      "tag": "bookish",
+      "count": 11,
+      "questions": [
+        29
+      ],
+      "broad": true,
+      "optionCount": 1
+    },
+    {
+      "tag": "classic",
+      "count": 9,
+      "questions": [
+        7,
+        29
+      ],
+      "broad": true,
+      "optionCount": 2
+    },
+    {
+      "tag": "elegant",
+      "count": 12,
+      "questions": [
+        1,
+        10
+      ],
+      "broad": false,
+      "optionCount": 2
+    },
+    {
+      "tag": "mature",
+      "count": 10,
+      "questions": [
+        29
+      ],
+      "broad": true,
+      "optionCount": 1
+    },
+    {
+      "tag": "playful",
+      "count": 10,
+      "questions": [
+        29
+      ],
+      "broad": true,
+      "optionCount": 1
+    },
+    {
+      "tag": "distinct",
+      "count": 12,
+      "questions": [
+        7
+      ],
+      "broad": false,
+      "optionCount": 1
+    },
+    {
+      "tag": "unique",
+      "count": 17,
+      "questions": [
+        1,
+        18
+      ],
+      "broad": false,
+      "optionCount": 2
+    },
+    {
+      "tag": "petite",
+      "count": 12,
+      "questions": [
+        29
+      ],
+      "broad": true,
+      "optionCount": 1
+    },
+    {
+      "tag": "relaxed",
+      "count": 5,
+      "questions": [
+        29
+      ],
+      "broad": true,
+      "optionCount": 1
+    },
+    {
+      "tag": "cute",
+      "count": 19,
+      "questions": [
+        10
+      ],
+      "broad": false,
+      "optionCount": 1
+    },
+    {
+      "tag": "cool",
+      "count": 18,
+      "questions": [
+        1,
+        10,
+        13
+      ],
+      "broad": false,
+      "optionCount": 3
+    },
+    {
+      "tag": "low",
+      "count": 14,
+      "questions": [
+        4,
+        21
+      ],
+      "broad": false,
+      "optionCount": 2
+    },
+    {
+      "tag": "maternal",
+      "count": 3,
+      "questions": [],
+      "broad": false,
+      "optionCount": 0
+    },
+    {
+      "tag": "command",
+      "count": 8,
+      "questions": [],
+      "broad": false,
+      "optionCount": 0
+    },
+    {
+      "tag": "sharp",
+      "count": 12,
+      "questions": [
+        4,
+        21
+      ],
+      "broad": false,
+      "optionCount": 2
+    },
+    {
+      "tag": "athletic",
+      "count": 14,
+      "questions": [
+        7,
+        29
+      ],
+      "broad": true,
+      "optionCount": 2
+    },
+    {
+      "tag": "boyish",
+      "count": 9,
+      "questions": [
+        7,
+        29
+      ],
+      "broad": true,
+      "optionCount": 2
+    },
+    {
+      "tag": "sport",
+      "count": 20,
+      "questions": [
+        1
+      ],
+      "broad": false,
+      "optionCount": 1
+    },
+    {
+      "tag": "bold",
+      "count": 11,
+      "questions": [
+        10,
+        13,
+        18
+      ],
+      "broad": false,
+      "optionCount": 3
+    },
+    {
+      "tag": "military",
+      "count": 24,
+      "questions": [
+        7
+      ],
+      "broad": false,
+      "optionCount": 1
+    },
+    {
+      "tag": "personalcostume",
+      "count": 12,
+      "questions": [
+        7
+      ],
+      "broad": false,
+      "optionCount": 1
+    },
+    {
+      "tag": "delicate",
+      "count": 5,
+      "questions": [],
+      "broad": false,
+      "optionCount": 0
+    },
+    {
+      "tag": "ornate",
+      "count": 4,
+      "questions": [
+        7,
+        29
+      ],
+      "broad": true,
+      "optionCount": 2
+    },
+    {
+      "tag": "icy",
+      "count": 5,
+      "questions": [
+        29
+      ],
+      "broad": true,
+      "optionCount": 1
+    }
+  ],
+  "pairs": [
+    {
+      "a": "classic",
+      "b": "elegant",
+      "both": 9,
+      "jaccard": 0.75
+    },
+    {
+      "a": "distinct",
+      "b": "personalcostume",
+      "both": 11,
+      "jaccard": 0.8461538461538461
+    },
+    {
+      "a": "petite",
+      "b": "cute",
+      "both": 12,
+      "jaccard": 0.631578947368421
+    },
+    {
+      "a": "cool",
+      "b": "low",
+      "both": 13,
+      "jaccard": 0.6842105263157895
+    },
+    {
+      "a": "athletic",
+      "b": "sport",
+      "both": 14,
+      "jaccard": 0.7
+    }
+  ],
+  "duplicateTagSets": [
+    [
+      4,
+      21
+    ]
+  ],
+  "limitations": "Static reachability, not actual adaptive exposure or player preference. Missing tag affinity defaults to .15. Co-occurrence not semantic equivalence.",
+  "recommendations": [
+    "Review duplicate questions",
+    "Review unused tags before calibration",
+    "Measure adaptive exposure before changing weights"
+  ]
+}
