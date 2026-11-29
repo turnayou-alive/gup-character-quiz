@@ -1,0 +1,656 @@
+{
+  "schema": 1,
+  "enabled": false,
+  "assets": [
+    {
+      "id": 0,
+      "name": "西住美穗",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 1,
+      "name": "武部沙織",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 2,
+      "name": "五十鈴華",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 3,
+      "name": "秋山優花里",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 4,
+      "name": "冷泉麻子",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 5,
+      "name": "角谷杏",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 6,
+      "name": "小山柚子",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 7,
+      "name": "河嶋桃",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 8,
+      "name": "磯邊典子",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 9,
+      "name": "近藤妙子",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 10,
+      "name": "河西忍",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 11,
+      "name": "佐佐木木通",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 12,
+      "name": "凱撒",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 13,
+      "name": "艾爾文",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 14,
+      "name": "左衛門佐",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 15,
+      "name": "阿龍",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 16,
+      "name": "澤梓",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 17,
+      "name": "山鄉步",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 18,
+      "name": "丸山紗希",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 19,
+      "name": "阪口桂利奈",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 20,
+      "name": "宇津木優季",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 21,
+      "name": "大野綾",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 22,
+      "name": "園綠子",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 23,
+      "name": "後藤茂代子",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 24,
+      "name": "金春希美",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 25,
+      "name": "中嶋麗羅",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 26,
+      "name": "鈴木真莉阿",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 27,
+      "name": "星野慶子",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 28,
+      "name": "土屋夢屯",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 29,
+      "name": "貓田",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 30,
+      "name": "桃川",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 31,
+      "name": "日吉",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 32,
+      "name": "阿銀",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 33,
+      "name": "大吉嶺",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 34,
+      "name": "橙黃白毫",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 35,
+      "name": "阿薩姆",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 36,
+      "name": "玫瑰果",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 37,
+      "name": "凱伊",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 38,
+      "name": "直美",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 39,
+      "name": "亞理紗",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 40,
+      "name": "安丘比（安齋千代美）",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 41,
+      "name": "卡爾帕喬（小雛）",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 42,
+      "name": "佩帕羅尼",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 43,
+      "name": "卡秋沙",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 44,
+      "name": "諾娜",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 45,
+      "name": "庫拉拉",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 46,
+      "name": "西住真穗",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 47,
+      "name": "逸見艾莉卡",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 49,
+      "name": "福田",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 50,
+      "name": "玉田",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 51,
+      "name": "細見",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 52,
+      "name": "米卡",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 53,
+      "name": "亞紀",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 54,
+      "name": "米科",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 55,
+      "name": "洋子",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 56,
+      "name": "島田愛里壽",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 57,
+      "name": "惠",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 58,
+      "name": "安曇（アズミ）",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 59,
+      "name": "留美",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 60,
+      "name": "瑪麗",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 61,
+      "name": "安藤",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 62,
+      "name": "押田",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 63,
+      "name": "赤星小梅",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    },
+    {
+      "id": 64,
+      "name": "優克莉莉",
+      "file": null,
+      "sourcePage": null,
+      "credit": null,
+      "reviewed": false,
+      "rightsStatus": "unconfirmed",
+      "enabled": false
+    }
+  ]
+}
