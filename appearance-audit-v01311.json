@@ -1,0 +1,205 @@
+{
+  "version": "0.13.11-focus-alpha",
+  "characters": 65,
+  "distribution": [
+    {
+      "tag": "military",
+      "count": 23,
+      "high": 11,
+      "mean": 0.765
+    },
+    {
+      "tag": "bright",
+      "count": 22,
+      "high": 22,
+      "mean": 0.8
+    },
+    {
+      "tag": "sport",
+      "count": 20,
+      "high": 20,
+      "mean": 0.8
+    },
+    {
+      "tag": "cute",
+      "count": 19,
+      "high": 17,
+      "mean": 0.789
+    },
+    {
+      "tag": "cool",
+      "count": 18,
+      "high": 18,
+      "mean": 0.8
+    },
+    {
+      "tag": "unique",
+      "count": 17,
+      "high": 17,
+      "mean": 0.8
+    },
+    {
+      "tag": "gentle",
+      "count": 15,
+      "high": 15,
+      "mean": 0.8
+    },
+    {
+      "tag": "warmlook",
+      "count": 15,
+      "high": 6,
+      "mean": 0.787
+    },
+    {
+      "tag": "plain",
+      "count": 14,
+      "high": 14,
+      "mean": 0.8
+    },
+    {
+      "tag": "low",
+      "count": 14,
+      "high": 14,
+      "mean": 0.8
+    },
+    {
+      "tag": "athletic",
+      "count": 14,
+      "high": 14,
+      "mean": 0.85
+    },
+    {
+      "tag": "soft",
+      "count": 12,
+      "high": 12,
+      "mean": 0.8
+    },
+    {
+      "tag": "elegant",
+      "count": 12,
+      "high": 12,
+      "mean": 0.8
+    },
+    {
+      "tag": "distinct",
+      "count": 12,
+      "high": 12,
+      "mean": 0.85
+    },
+    {
+      "tag": "petite",
+      "count": 12,
+      "high": 12,
+      "mean": 0.85
+    },
+    {
+      "tag": "sharp",
+      "count": 12,
+      "high": 12,
+      "mean": 0.8
+    },
+    {
+      "tag": "personalcostume",
+      "count": 12,
+      "high": 6,
+      "mean": 0.8
+    },
+    {
+      "tag": "sunny",
+      "count": 11,
+      "high": 11,
+      "mean": 0.845
+    },
+    {
+      "tag": "bold",
+      "count": 11,
+      "high": 11,
+      "mean": 0.8
+    },
+    {
+      "tag": "bookish",
+      "count": 10,
+      "high": 10,
+      "mean": 0.85
+    },
+    {
+      "tag": "mature",
+      "count": 10,
+      "high": 4,
+      "mean": 0.745
+    },
+    {
+      "tag": "playful",
+      "count": 10,
+      "high": 9,
+      "mean": 0.82
+    },
+    {
+      "tag": "understated",
+      "count": 9,
+      "high": 9,
+      "mean": 0.85
+    },
+    {
+      "tag": "classic",
+      "count": 9,
+      "high": 9,
+      "mean": 0.85
+    },
+    {
+      "tag": "boyish",
+      "count": 9,
+      "high": 9,
+      "mean": 0.85
+    },
+    {
+      "tag": "fresh",
+      "count": 8,
+      "high": 8,
+      "mean": 0.85
+    },
+    {
+      "tag": "command",
+      "count": 8,
+      "high": 8,
+      "mean": 0.85
+    },
+    {
+      "tag": "heroine",
+      "count": 5,
+      "high": 5,
+      "mean": 0.85
+    },
+    {
+      "tag": "relaxed",
+      "count": 5,
+      "high": 5,
+      "mean": 0.85
+    },
+    {
+      "tag": "delicate",
+      "count": 5,
+      "high": 5,
+      "mean": 0.85
+    },
+    {
+      "tag": "icy",
+      "count": 5,
+      "high": 5,
+      "mean": 0.85
+    },
+    {
+      "tag": "ornate",
+      "count": 4,
+      "high": 4,
+      "mean": 0.85
+    },
+    {
+      "tag": "maternal",
+      "count": 3,
+      "high": 3,
+      "mean": 0.85
+    }
+  ],
+  "notes": "Counts of explicit nonmissing tags; missing is not zero. No calibration or source verification implied."
+}
