@@ -1,0 +1,88 @@
+{
+  "base": "0.13.12",
+  "status": "user-informed semantic decisions; pending data migration and testing",
+  "decisions": [
+    {
+      "tags": [
+        "fair",
+        "fairplay"
+      ],
+      "action": "merge into fairplay",
+      "definition": "公平競技：在競賽中尊重規則與對手，不利用不正當優勢",
+      "examples": [
+        "凱伊"
+      ],
+      "review": [
+        "大吉嶺",
+        "西絹代"
+      ],
+      "future": [
+        "評審三人娘，須有公平執法證據，不因職務自動給分"
+      ]
+    },
+    {
+      "tags": [
+        "passion",
+        "hobby"
+      ],
+      "action": "review for integration",
+      "definition": "興趣投入：對特定興趣或活動具有持續熱忱",
+      "examples": [
+        "優花里",
+        "歷女組",
+        "汽車部"
+      ]
+    },
+    {
+      "tags": [
+        "focus"
+      ],
+      "action": "clarify",
+      "definition": "專注：執行任務、練習或比賽時集中注意力、持續投入當下行動",
+      "examples": [
+        "直美",
+        "五十鈴華",
+        "諾娜",
+        "排球部"
+      ]
+    },
+    {
+      "tags": [
+        "devoted",
+        "loyal"
+      ],
+      "action": "separate activity engagement from interpersonal loyalty; review legacy labels",
+      "definition": "忠誠重情義：對特定人物或群體的信賴、敬愛、支持與情義",
+      "examples": [
+        "諾娜",
+        "優花里",
+        "艾莉卡",
+        "庫拉拉"
+      ],
+      "note": "devoted currently means 忠誠重情義, not activity engagement; do not mechanically migrate to focus. Erika currently absent from both tags; review evidence."
+    },
+    {
+      "tags": [
+        "witty",
+        "humor"
+      ],
+      "action": "retain pending observation",
+      "definition": "暫不合併；俏皮與幽默的行為差異待核對"
+    },
+    {
+      "tags": [
+        "technical",
+        "skill"
+      ],
+      "action": "review independently",
+      "definition": "能力與專注分離；熟練不等於專注，專注不等於熟練"
+    }
+  ],
+  "constraints": [
+    "same granularity across dimensions",
+    "examples are candidates not verified membership",
+    "no new score weights",
+    "no automatic membership from occupation or team",
+    "review novelty decay mappings during migration"
+  ]
+}
