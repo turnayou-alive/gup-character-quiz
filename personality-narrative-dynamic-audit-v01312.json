@@ -1,0 +1,2452 @@
+{
+  "seed": 13712,
+  "base": "0.13.12-focus-alpha",
+  "method": "Same seeded 280 synthetic sessions as appearance audit; original pick/rank/shouldStop; 7 profiles x40, half random half target-biased, 8% skips, 1–3 selections within cap",
+  "total": {
+    "p": {
+      "n": 280,
+      "meanQ": 3.175,
+      "questions": {
+        "0": 0,
+        "3": 2,
+        "6": 4,
+        "9": 0,
+        "12": 0,
+        "15": 256,
+        "16": 15,
+        "19": 161,
+        "22": 170,
+        "24": 1,
+        "26": 0,
+        "27": 0,
+        "30": 280,
+        "31": 0
+      },
+      "tags": {
+        "resourceful": {
+          "exposed": 280,
+          "chosen": 34
+        },
+        "leader": {
+          "exposed": 280,
+          "chosen": 31
+        },
+        "kind": {
+          "exposed": 280,
+          "chosen": 26
+        },
+        "dependable": {
+          "exposed": 280,
+          "chosen": 28
+        },
+        "care": {
+          "exposed": 274,
+          "chosen": 122
+        },
+        "wit": {
+          "exposed": 274,
+          "chosen": 118
+        },
+        "lead": {
+          "exposed": 256,
+          "chosen": 74
+        },
+        "bond": {
+          "exposed": 161,
+          "chosen": 62
+        },
+        "calm": {
+          "exposed": 173,
+          "chosen": 78
+        },
+        "lively": {
+          "exposed": 280,
+          "chosen": 21
+        },
+        "witty": {
+          "exposed": 280,
+          "chosen": 29
+        },
+        "friendly": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "energy": {
+          "exposed": 166,
+          "chosen": 55
+        },
+        "humor": {
+          "exposed": 19,
+          "chosen": 7
+        },
+        "enthusiasm": {
+          "exposed": 280,
+          "chosen": 29
+        },
+        "reserved": {
+          "exposed": 280,
+          "chosen": 25
+        },
+        "technical": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "skill": {
+          "exposed": 256,
+          "chosen": 105
+        },
+        "focus": {
+          "exposed": 280,
+          "chosen": 37
+        },
+        "passion": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "devoted": {
+          "exposed": 280,
+          "chosen": 50
+        },
+        "hobby": {
+          "exposed": 252,
+          "chosen": 103
+        },
+        "loyal": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "composed": {
+          "exposed": 280,
+          "chosen": 17
+        },
+        "easygoing": {
+          "exposed": 280,
+          "chosen": 30
+        },
+        "quiet": {
+          "exposed": 161,
+          "chosen": 51
+        },
+        "eccentric": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "serious": {
+          "exposed": 280,
+          "chosen": 40
+        },
+        "competitive": {
+          "exposed": 280,
+          "chosen": 34
+        },
+        "strict": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "pride": {
+          "exposed": 15,
+          "chosen": 6
+        },
+        "direct": {
+          "exposed": 280,
+          "chosen": 29
+        },
+        "individual": {
+          "exposed": 280,
+          "chosen": 33
+        },
+        "mystery": {
+          "exposed": 280,
+          "chosen": 18
+        },
+        "odd": {
+          "exposed": 5,
+          "chosen": 2
+        },
+        "free": {
+          "exposed": 20,
+          "chosen": 9
+        },
+        "fairplay": {
+          "exposed": 0,
+          "chosen": 0
+        },
+        "fair": {
+          "exposed": 18,
+          "chosen": 6
+        }
+      }
+    },
+    "a": {
+      "n": 280,
+      "meanQ": 2.2464285714285714,
+      "questions": {
+        "2": 146,
+        "5": 66,
+        "8": 4,
+        "11": 21,
+        "14": 8,
+        "17": 22,
+        "20": 70,
+        "23": 12,
+        "25": 280
+      },
+      "tags": {
+        "belong": {
+          "exposed": 191,
+          "chosen": 95
+        },
+        "own": {
+          "exposed": 222,
+          "chosen": 80
+        },
+        "duty": {
+          "exposed": 137,
+          "chosen": 43
+        },
+        "path": {
+          "exposed": 280,
+          "chosen": 45
+        },
+        "teamwork": {
+          "exposed": 280,
+          "chosen": 101
+        },
+        "respect": {
+          "exposed": 280,
+          "chosen": 62
+        },
+        "acceptance": {
+          "exposed": 280,
+          "chosen": 48
+        },
+        "recognition": {
+          "exposed": 150,
+          "chosen": 46
+        },
+        "effort": {
+          "exposed": 280,
+          "chosen": 64
+        },
+        "showcase": {
+          "exposed": 280,
+          "chosen": 85
+        },
+        "reveal": {
+          "exposed": 280,
+          "chosen": 50
+        },
+        "resilience": {
+          "exposed": 280,
+          "chosen": 61
+        },
+        "change": {
+          "exposed": 128,
+          "chosen": 56
+        },
+        "persist": {
+          "exposed": 216,
+          "chosen": 85
+        },
+        "rival": {
+          "exposed": 176,
+          "chosen": 47
+        },
+        "tradition": {
+          "exposed": 38,
+          "chosen": 8
+        }
+      }
+    }
+  },
+  "byGroup": {
+    "0": {
+      "p": {
+        "n": 40,
+        "meanQ": 3.675,
+        "questions": {
+          "0": 0,
+          "3": 0,
+          "6": 3,
+          "9": 0,
+          "12": 0,
+          "15": 40,
+          "16": 7,
+          "19": 25,
+          "22": 31,
+          "24": 1,
+          "26": 0,
+          "27": 0,
+          "30": 40,
+          "31": 0
+        },
+        "tags": {
+          "resourceful": {
+            "exposed": 40,
+            "chosen": 9
+          },
+          "leader": {
+            "exposed": 40,
+            "chosen": 6
+          },
+          "kind": {
+            "exposed": 40,
+            "chosen": 4
+          },
+          "dependable": {
+            "exposed": 40,
+            "chosen": 0
+          },
+          "care": {
+            "exposed": 40,
+            "chosen": 22
+          },
+          "wit": {
+            "exposed": 40,
+            "chosen": 21
+          },
+          "lead": {
+            "exposed": 40,
+            "chosen": 12
+          },
+          "bond": {
+            "exposed": 25,
+            "chosen": 10
+          },
+          "calm": {
+            "exposed": 32,
+            "chosen": 16
+          },
+          "lively": {
+            "exposed": 40,
+            "chosen": 1
+          },
+          "witty": {
+            "exposed": 40,
+            "chosen": 3
+          },
+          "friendly": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "energy": {
+            "exposed": 27,
+            "chosen": 12
+          },
+          "humor": {
+            "exposed": 10,
+            "chosen": 2
+          },
+          "enthusiasm": {
+            "exposed": 40,
+            "chosen": 4
+          },
+          "reserved": {
+            "exposed": 40,
+            "chosen": 3
+          },
+          "technical": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "skill": {
+            "exposed": 40,
+            "chosen": 15
+          },
+          "focus": {
+            "exposed": 40,
+            "chosen": 2
+          },
+          "passion": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "devoted": {
+            "exposed": 40,
+            "chosen": 7
+          },
+          "hobby": {
+            "exposed": 39,
+            "chosen": 18
+          },
+          "loyal": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "composed": {
+            "exposed": 40,
+            "chosen": 2
+          },
+          "easygoing": {
+            "exposed": 40,
+            "chosen": 6
+          },
+          "quiet": {
+            "exposed": 25,
+            "chosen": 5
+          },
+          "eccentric": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "serious": {
+            "exposed": 40,
+            "chosen": 7
+          },
+          "competitive": {
+            "exposed": 40,
+            "chosen": 9
+          },
+          "strict": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "pride": {
+            "exposed": 7,
+            "chosen": 3
+          },
+          "direct": {
+            "exposed": 40,
+            "chosen": 1
+          },
+          "individual": {
+            "exposed": 40,
+            "chosen": 3
+          },
+          "mystery": {
+            "exposed": 40,
+            "chosen": 4
+          },
+          "odd": {
+            "exposed": 4,
+            "chosen": 1
+          },
+          "free": {
+            "exposed": 11,
+            "chosen": 4
+          },
+          "fairplay": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "fair": {
+            "exposed": 8,
+            "chosen": 4
+          }
+        }
+      },
+      "a": {
+        "n": 40,
+        "meanQ": 2.025,
+        "questions": {
+          "2": 20,
+          "5": 7,
+          "8": 1,
+          "11": 2,
+          "14": 0,
+          "17": 1,
+          "20": 9,
+          "23": 1,
+          "25": 40
+        },
+        "tags": {
+          "belong": {
+            "exposed": 23,
+            "chosen": 8
+          },
+          "own": {
+            "exposed": 32,
+            "chosen": 9
+          },
+          "duty": {
+            "exposed": 17,
+            "chosen": 5
+          },
+          "path": {
+            "exposed": 40,
+            "chosen": 5
+          },
+          "teamwork": {
+            "exposed": 40,
+            "chosen": 14
+          },
+          "respect": {
+            "exposed": 40,
+            "chosen": 7
+          },
+          "acceptance": {
+            "exposed": 40,
+            "chosen": 9
+          },
+          "recognition": {
+            "exposed": 19,
+            "chosen": 10
+          },
+          "effort": {
+            "exposed": 40,
+            "chosen": 7
+          },
+          "showcase": {
+            "exposed": 40,
+            "chosen": 10
+          },
+          "reveal": {
+            "exposed": 40,
+            "chosen": 10
+          },
+          "resilience": {
+            "exposed": 40,
+            "chosen": 6
+          },
+          "change": {
+            "exposed": 16,
+            "chosen": 9
+          },
+          "persist": {
+            "exposed": 26,
+            "chosen": 10
+          },
+          "rival": {
+            "exposed": 22,
+            "chosen": 8
+          },
+          "tradition": {
+            "exposed": 3,
+            "chosen": 1
+          }
+        }
+      }
+    },
+    "1": {
+      "p": {
+        "n": 40,
+        "meanQ": 3.05,
+        "questions": {
+          "0": 0,
+          "3": 1,
+          "6": 0,
+          "9": 0,
+          "12": 0,
+          "15": 37,
+          "16": 0,
+          "19": 19,
+          "22": 25,
+          "24": 0,
+          "26": 0,
+          "27": 0,
+          "30": 40,
+          "31": 0
+        },
+        "tags": {
+          "resourceful": {
+            "exposed": 40,
+            "chosen": 2
+          },
+          "leader": {
+            "exposed": 40,
+            "chosen": 9
+          },
+          "kind": {
+            "exposed": 40,
+            "chosen": 2
+          },
+          "dependable": {
+            "exposed": 40,
+            "chosen": 5
+          },
+          "care": {
+            "exposed": 40,
+            "chosen": 13
+          },
+          "wit": {
+            "exposed": 40,
+            "chosen": 14
+          },
+          "lead": {
+            "exposed": 37,
+            "chosen": 10
+          },
+          "bond": {
+            "exposed": 19,
+            "chosen": 8
+          },
+          "calm": {
+            "exposed": 26,
+            "chosen": 10
+          },
+          "lively": {
+            "exposed": 40,
+            "chosen": 5
+          },
+          "witty": {
+            "exposed": 40,
+            "chosen": 3
+          },
+          "friendly": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "energy": {
+            "exposed": 20,
+            "chosen": 6
+          },
+          "humor": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "enthusiasm": {
+            "exposed": 40,
+            "chosen": 4
+          },
+          "reserved": {
+            "exposed": 40,
+            "chosen": 4
+          },
+          "technical": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "skill": {
+            "exposed": 37,
+            "chosen": 19
+          },
+          "focus": {
+            "exposed": 40,
+            "chosen": 7
+          },
+          "passion": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "devoted": {
+            "exposed": 40,
+            "chosen": 7
+          },
+          "hobby": {
+            "exposed": 37,
+            "chosen": 20
+          },
+          "loyal": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "composed": {
+            "exposed": 40,
+            "chosen": 2
+          },
+          "easygoing": {
+            "exposed": 40,
+            "chosen": 6
+          },
+          "quiet": {
+            "exposed": 19,
+            "chosen": 4
+          },
+          "eccentric": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "serious": {
+            "exposed": 40,
+            "chosen": 3
+          },
+          "competitive": {
+            "exposed": 40,
+            "chosen": 5
+          },
+          "strict": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "pride": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "direct": {
+            "exposed": 40,
+            "chosen": 1
+          },
+          "individual": {
+            "exposed": 40,
+            "chosen": 2
+          },
+          "mystery": {
+            "exposed": 40,
+            "chosen": 2
+          },
+          "odd": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "free": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "fairplay": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "fair": {
+            "exposed": 1,
+            "chosen": 0
+          }
+        }
+      },
+      "a": {
+        "n": 40,
+        "meanQ": 1.9,
+        "questions": {
+          "2": 17,
+          "5": 2,
+          "8": 0,
+          "11": 4,
+          "14": 2,
+          "17": 4,
+          "20": 7,
+          "23": 0,
+          "25": 40
+        },
+        "tags": {
+          "belong": {
+            "exposed": 25,
+            "chosen": 15
+          },
+          "own": {
+            "exposed": 31,
+            "chosen": 8
+          },
+          "duty": {
+            "exposed": 11,
+            "chosen": 1
+          },
+          "path": {
+            "exposed": 40,
+            "chosen": 8
+          },
+          "teamwork": {
+            "exposed": 40,
+            "chosen": 15
+          },
+          "respect": {
+            "exposed": 40,
+            "chosen": 9
+          },
+          "acceptance": {
+            "exposed": 40,
+            "chosen": 7
+          },
+          "recognition": {
+            "exposed": 15,
+            "chosen": 4
+          },
+          "effort": {
+            "exposed": 40,
+            "chosen": 11
+          },
+          "showcase": {
+            "exposed": 40,
+            "chosen": 10
+          },
+          "reveal": {
+            "exposed": 40,
+            "chosen": 9
+          },
+          "resilience": {
+            "exposed": 40,
+            "chosen": 7
+          },
+          "change": {
+            "exposed": 9,
+            "chosen": 7
+          },
+          "persist": {
+            "exposed": 25,
+            "chosen": 9
+          },
+          "rival": {
+            "exposed": 23,
+            "chosen": 5
+          },
+          "tradition": {
+            "exposed": 4,
+            "chosen": 0
+          }
+        }
+      }
+    },
+    "2": {
+      "p": {
+        "n": 40,
+        "meanQ": 2.75,
+        "questions": {
+          "0": 0,
+          "3": 1,
+          "6": 0,
+          "9": 0,
+          "12": 0,
+          "15": 33,
+          "16": 0,
+          "19": 15,
+          "22": 21,
+          "24": 0,
+          "26": 0,
+          "27": 0,
+          "30": 40,
+          "31": 0
+        },
+        "tags": {
+          "resourceful": {
+            "exposed": 40,
+            "chosen": 5
+          },
+          "leader": {
+            "exposed": 40,
+            "chosen": 3
+          },
+          "kind": {
+            "exposed": 40,
+            "chosen": 6
+          },
+          "dependable": {
+            "exposed": 40,
+            "chosen": 6
+          },
+          "care": {
+            "exposed": 38,
+            "chosen": 16
+          },
+          "wit": {
+            "exposed": 38,
+            "chosen": 15
+          },
+          "lead": {
+            "exposed": 33,
+            "chosen": 11
+          },
+          "bond": {
+            "exposed": 15,
+            "chosen": 3
+          },
+          "calm": {
+            "exposed": 22,
+            "chosen": 7
+          },
+          "lively": {
+            "exposed": 40,
+            "chosen": 5
+          },
+          "witty": {
+            "exposed": 40,
+            "chosen": 2
+          },
+          "friendly": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "energy": {
+            "exposed": 16,
+            "chosen": 6
+          },
+          "humor": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "enthusiasm": {
+            "exposed": 40,
+            "chosen": 5
+          },
+          "reserved": {
+            "exposed": 40,
+            "chosen": 4
+          },
+          "technical": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "skill": {
+            "exposed": 33,
+            "chosen": 14
+          },
+          "focus": {
+            "exposed": 40,
+            "chosen": 6
+          },
+          "passion": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "devoted": {
+            "exposed": 40,
+            "chosen": 9
+          },
+          "hobby": {
+            "exposed": 30,
+            "chosen": 7
+          },
+          "loyal": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "composed": {
+            "exposed": 40,
+            "chosen": 2
+          },
+          "easygoing": {
+            "exposed": 40,
+            "chosen": 3
+          },
+          "quiet": {
+            "exposed": 15,
+            "chosen": 6
+          },
+          "eccentric": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "serious": {
+            "exposed": 40,
+            "chosen": 5
+          },
+          "competitive": {
+            "exposed": 40,
+            "chosen": 3
+          },
+          "strict": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "pride": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "direct": {
+            "exposed": 40,
+            "chosen": 7
+          },
+          "individual": {
+            "exposed": 40,
+            "chosen": 3
+          },
+          "mystery": {
+            "exposed": 40,
+            "chosen": 3
+          },
+          "odd": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "free": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "fairplay": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "fair": {
+            "exposed": 1,
+            "chosen": 1
+          }
+        }
+      },
+      "a": {
+        "n": 40,
+        "meanQ": 2.825,
+        "questions": {
+          "2": 28,
+          "5": 12,
+          "8": 2,
+          "11": 3,
+          "14": 3,
+          "17": 3,
+          "20": 18,
+          "23": 4,
+          "25": 40
+        },
+        "tags": {
+          "belong": {
+            "exposed": 34,
+            "chosen": 16
+          },
+          "own": {
+            "exposed": 37,
+            "chosen": 16
+          },
+          "duty": {
+            "exposed": 31,
+            "chosen": 15
+          },
+          "path": {
+            "exposed": 40,
+            "chosen": 8
+          },
+          "teamwork": {
+            "exposed": 40,
+            "chosen": 13
+          },
+          "respect": {
+            "exposed": 40,
+            "chosen": 6
+          },
+          "acceptance": {
+            "exposed": 40,
+            "chosen": 4
+          },
+          "recognition": {
+            "exposed": 33,
+            "chosen": 7
+          },
+          "effort": {
+            "exposed": 40,
+            "chosen": 5
+          },
+          "showcase": {
+            "exposed": 40,
+            "chosen": 15
+          },
+          "reveal": {
+            "exposed": 40,
+            "chosen": 7
+          },
+          "resilience": {
+            "exposed": 40,
+            "chosen": 8
+          },
+          "change": {
+            "exposed": 28,
+            "chosen": 10
+          },
+          "persist": {
+            "exposed": 37,
+            "chosen": 16
+          },
+          "rival": {
+            "exposed": 33,
+            "chosen": 9
+          },
+          "tradition": {
+            "exposed": 9,
+            "chosen": 3
+          }
+        }
+      }
+    },
+    "0,1": {
+      "p": {
+        "n": 40,
+        "meanQ": 3.45,
+        "questions": {
+          "0": 0,
+          "3": 0,
+          "6": 0,
+          "9": 0,
+          "12": 0,
+          "15": 38,
+          "16": 4,
+          "19": 28,
+          "22": 28,
+          "24": 0,
+          "26": 0,
+          "27": 0,
+          "30": 40,
+          "31": 0
+        },
+        "tags": {
+          "resourceful": {
+            "exposed": 40,
+            "chosen": 2
+          },
+          "leader": {
+            "exposed": 40,
+            "chosen": 4
+          },
+          "kind": {
+            "exposed": 40,
+            "chosen": 2
+          },
+          "dependable": {
+            "exposed": 40,
+            "chosen": 5
+          },
+          "care": {
+            "exposed": 39,
+            "chosen": 19
+          },
+          "wit": {
+            "exposed": 39,
+            "chosen": 18
+          },
+          "lead": {
+            "exposed": 38,
+            "chosen": 10
+          },
+          "bond": {
+            "exposed": 28,
+            "chosen": 17
+          },
+          "calm": {
+            "exposed": 28,
+            "chosen": 14
+          },
+          "lively": {
+            "exposed": 40,
+            "chosen": 5
+          },
+          "witty": {
+            "exposed": 40,
+            "chosen": 5
+          },
+          "friendly": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "energy": {
+            "exposed": 28,
+            "chosen": 8
+          },
+          "humor": {
+            "exposed": 4,
+            "chosen": 3
+          },
+          "enthusiasm": {
+            "exposed": 40,
+            "chosen": 3
+          },
+          "reserved": {
+            "exposed": 40,
+            "chosen": 3
+          },
+          "technical": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "skill": {
+            "exposed": 38,
+            "chosen": 14
+          },
+          "focus": {
+            "exposed": 40,
+            "chosen": 5
+          },
+          "passion": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "devoted": {
+            "exposed": 40,
+            "chosen": 4
+          },
+          "hobby": {
+            "exposed": 37,
+            "chosen": 14
+          },
+          "loyal": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "composed": {
+            "exposed": 40,
+            "chosen": 2
+          },
+          "easygoing": {
+            "exposed": 40,
+            "chosen": 4
+          },
+          "quiet": {
+            "exposed": 28,
+            "chosen": 8
+          },
+          "eccentric": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "serious": {
+            "exposed": 40,
+            "chosen": 9
+          },
+          "competitive": {
+            "exposed": 40,
+            "chosen": 6
+          },
+          "strict": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "pride": {
+            "exposed": 4,
+            "chosen": 1
+          },
+          "direct": {
+            "exposed": 40,
+            "chosen": 7
+          },
+          "individual": {
+            "exposed": 40,
+            "chosen": 8
+          },
+          "mystery": {
+            "exposed": 40,
+            "chosen": 1
+          },
+          "odd": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "free": {
+            "exposed": 4,
+            "chosen": 2
+          },
+          "fairplay": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "fair": {
+            "exposed": 4,
+            "chosen": 0
+          }
+        }
+      },
+      "a": {
+        "n": 40,
+        "meanQ": 1.9,
+        "questions": {
+          "2": 16,
+          "5": 9,
+          "8": 0,
+          "11": 2,
+          "14": 0,
+          "17": 4,
+          "20": 5,
+          "23": 0,
+          "25": 40
+        },
+        "tags": {
+          "belong": {
+            "exposed": 22,
+            "chosen": 15
+          },
+          "own": {
+            "exposed": 25,
+            "chosen": 6
+          },
+          "duty": {
+            "exposed": 14,
+            "chosen": 2
+          },
+          "path": {
+            "exposed": 40,
+            "chosen": 7
+          },
+          "teamwork": {
+            "exposed": 40,
+            "chosen": 12
+          },
+          "respect": {
+            "exposed": 40,
+            "chosen": 7
+          },
+          "acceptance": {
+            "exposed": 40,
+            "chosen": 9
+          },
+          "recognition": {
+            "exposed": 15,
+            "chosen": 6
+          },
+          "effort": {
+            "exposed": 40,
+            "chosen": 8
+          },
+          "showcase": {
+            "exposed": 40,
+            "chosen": 11
+          },
+          "reveal": {
+            "exposed": 40,
+            "chosen": 8
+          },
+          "resilience": {
+            "exposed": 40,
+            "chosen": 11
+          },
+          "change": {
+            "exposed": 14,
+            "chosen": 3
+          },
+          "persist": {
+            "exposed": 27,
+            "chosen": 14
+          },
+          "rival": {
+            "exposed": 18,
+            "chosen": 3
+          },
+          "tradition": {
+            "exposed": 4,
+            "chosen": 0
+          }
+        }
+      }
+    },
+    "0,2": {
+      "p": {
+        "n": 40,
+        "meanQ": 3.3,
+        "questions": {
+          "0": 0,
+          "3": 0,
+          "6": 1,
+          "9": 0,
+          "12": 0,
+          "15": 39,
+          "16": 4,
+          "19": 24,
+          "22": 24,
+          "24": 0,
+          "26": 0,
+          "27": 0,
+          "30": 40,
+          "31": 0
+        },
+        "tags": {
+          "resourceful": {
+            "exposed": 40,
+            "chosen": 4
+          },
+          "leader": {
+            "exposed": 40,
+            "chosen": 3
+          },
+          "kind": {
+            "exposed": 40,
+            "chosen": 3
+          },
+          "dependable": {
+            "exposed": 40,
+            "chosen": 6
+          },
+          "care": {
+            "exposed": 40,
+            "chosen": 19
+          },
+          "wit": {
+            "exposed": 40,
+            "chosen": 18
+          },
+          "lead": {
+            "exposed": 39,
+            "chosen": 17
+          },
+          "bond": {
+            "exposed": 24,
+            "chosen": 6
+          },
+          "calm": {
+            "exposed": 24,
+            "chosen": 12
+          },
+          "lively": {
+            "exposed": 40,
+            "chosen": 0
+          },
+          "witty": {
+            "exposed": 40,
+            "chosen": 3
+          },
+          "friendly": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "energy": {
+            "exposed": 25,
+            "chosen": 7
+          },
+          "humor": {
+            "exposed": 5,
+            "chosen": 2
+          },
+          "enthusiasm": {
+            "exposed": 40,
+            "chosen": 1
+          },
+          "reserved": {
+            "exposed": 40,
+            "chosen": 3
+          },
+          "technical": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "skill": {
+            "exposed": 39,
+            "chosen": 20
+          },
+          "focus": {
+            "exposed": 40,
+            "chosen": 5
+          },
+          "passion": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "devoted": {
+            "exposed": 40,
+            "chosen": 7
+          },
+          "hobby": {
+            "exposed": 36,
+            "chosen": 15
+          },
+          "loyal": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "composed": {
+            "exposed": 40,
+            "chosen": 2
+          },
+          "easygoing": {
+            "exposed": 40,
+            "chosen": 2
+          },
+          "quiet": {
+            "exposed": 24,
+            "chosen": 9
+          },
+          "eccentric": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "serious": {
+            "exposed": 40,
+            "chosen": 8
+          },
+          "competitive": {
+            "exposed": 40,
+            "chosen": 4
+          },
+          "strict": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "pride": {
+            "exposed": 4,
+            "chosen": 2
+          },
+          "direct": {
+            "exposed": 40,
+            "chosen": 3
+          },
+          "individual": {
+            "exposed": 40,
+            "chosen": 6
+          },
+          "mystery": {
+            "exposed": 40,
+            "chosen": 3
+          },
+          "odd": {
+            "exposed": 1,
+            "chosen": 1
+          },
+          "free": {
+            "exposed": 5,
+            "chosen": 3
+          },
+          "fairplay": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "fair": {
+            "exposed": 4,
+            "chosen": 1
+          }
+        }
+      },
+      "a": {
+        "n": 40,
+        "meanQ": 2.5,
+        "questions": {
+          "2": 24,
+          "5": 10,
+          "8": 0,
+          "11": 6,
+          "14": 2,
+          "17": 3,
+          "20": 14,
+          "23": 1,
+          "25": 40
+        },
+        "tags": {
+          "belong": {
+            "exposed": 33,
+            "chosen": 13
+          },
+          "own": {
+            "exposed": 36,
+            "chosen": 14
+          },
+          "duty": {
+            "exposed": 23,
+            "chosen": 9
+          },
+          "path": {
+            "exposed": 40,
+            "chosen": 8
+          },
+          "teamwork": {
+            "exposed": 40,
+            "chosen": 16
+          },
+          "respect": {
+            "exposed": 40,
+            "chosen": 9
+          },
+          "acceptance": {
+            "exposed": 40,
+            "chosen": 7
+          },
+          "recognition": {
+            "exposed": 26,
+            "chosen": 9
+          },
+          "effort": {
+            "exposed": 40,
+            "chosen": 12
+          },
+          "showcase": {
+            "exposed": 40,
+            "chosen": 11
+          },
+          "reveal": {
+            "exposed": 40,
+            "chosen": 5
+          },
+          "resilience": {
+            "exposed": 40,
+            "chosen": 12
+          },
+          "change": {
+            "exposed": 21,
+            "chosen": 4
+          },
+          "persist": {
+            "exposed": 35,
+            "chosen": 14
+          },
+          "rival": {
+            "exposed": 31,
+            "chosen": 10
+          },
+          "tradition": {
+            "exposed": 4,
+            "chosen": 0
+          }
+        }
+      }
+    },
+    "1,2": {
+      "p": {
+        "n": 40,
+        "meanQ": 2.875,
+        "questions": {
+          "0": 0,
+          "3": 0,
+          "6": 0,
+          "9": 0,
+          "12": 0,
+          "15": 33,
+          "16": 0,
+          "19": 25,
+          "22": 17,
+          "24": 0,
+          "26": 0,
+          "27": 0,
+          "30": 40,
+          "31": 0
+        },
+        "tags": {
+          "resourceful": {
+            "exposed": 40,
+            "chosen": 6
+          },
+          "leader": {
+            "exposed": 40,
+            "chosen": 3
+          },
+          "kind": {
+            "exposed": 40,
+            "chosen": 5
+          },
+          "dependable": {
+            "exposed": 40,
+            "chosen": 4
+          },
+          "care": {
+            "exposed": 37,
+            "chosen": 14
+          },
+          "wit": {
+            "exposed": 37,
+            "chosen": 17
+          },
+          "lead": {
+            "exposed": 33,
+            "chosen": 7
+          },
+          "bond": {
+            "exposed": 25,
+            "chosen": 9
+          },
+          "calm": {
+            "exposed": 17,
+            "chosen": 9
+          },
+          "lively": {
+            "exposed": 40,
+            "chosen": 3
+          },
+          "witty": {
+            "exposed": 40,
+            "chosen": 8
+          },
+          "friendly": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "energy": {
+            "exposed": 25,
+            "chosen": 10
+          },
+          "humor": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "enthusiasm": {
+            "exposed": 40,
+            "chosen": 5
+          },
+          "reserved": {
+            "exposed": 40,
+            "chosen": 3
+          },
+          "technical": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "skill": {
+            "exposed": 33,
+            "chosen": 14
+          },
+          "focus": {
+            "exposed": 40,
+            "chosen": 6
+          },
+          "passion": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "devoted": {
+            "exposed": 40,
+            "chosen": 8
+          },
+          "hobby": {
+            "exposed": 36,
+            "chosen": 11
+          },
+          "loyal": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "composed": {
+            "exposed": 40,
+            "chosen": 3
+          },
+          "easygoing": {
+            "exposed": 40,
+            "chosen": 7
+          },
+          "quiet": {
+            "exposed": 25,
+            "chosen": 6
+          },
+          "eccentric": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "serious": {
+            "exposed": 40,
+            "chosen": 5
+          },
+          "competitive": {
+            "exposed": 40,
+            "chosen": 3
+          },
+          "strict": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "pride": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "direct": {
+            "exposed": 40,
+            "chosen": 5
+          },
+          "individual": {
+            "exposed": 40,
+            "chosen": 4
+          },
+          "mystery": {
+            "exposed": 40,
+            "chosen": 2
+          },
+          "odd": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "free": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "fairplay": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "fair": {
+            "exposed": 0,
+            "chosen": 0
+          }
+        }
+      },
+      "a": {
+        "n": 40,
+        "meanQ": 2.425,
+        "questions": {
+          "2": 22,
+          "5": 13,
+          "8": 0,
+          "11": 3,
+          "14": 1,
+          "17": 4,
+          "20": 8,
+          "23": 6,
+          "25": 40
+        },
+        "tags": {
+          "belong": {
+            "exposed": 32,
+            "chosen": 17
+          },
+          "own": {
+            "exposed": 33,
+            "chosen": 15
+          },
+          "duty": {
+            "exposed": 21,
+            "chosen": 5
+          },
+          "path": {
+            "exposed": 40,
+            "chosen": 5
+          },
+          "teamwork": {
+            "exposed": 40,
+            "chosen": 17
+          },
+          "respect": {
+            "exposed": 40,
+            "chosen": 17
+          },
+          "acceptance": {
+            "exposed": 40,
+            "chosen": 6
+          },
+          "recognition": {
+            "exposed": 21,
+            "chosen": 4
+          },
+          "effort": {
+            "exposed": 40,
+            "chosen": 9
+          },
+          "showcase": {
+            "exposed": 40,
+            "chosen": 12
+          },
+          "reveal": {
+            "exposed": 40,
+            "chosen": 6
+          },
+          "resilience": {
+            "exposed": 40,
+            "chosen": 9
+          },
+          "change": {
+            "exposed": 20,
+            "chosen": 10
+          },
+          "persist": {
+            "exposed": 36,
+            "chosen": 9
+          },
+          "rival": {
+            "exposed": 29,
+            "chosen": 6
+          },
+          "tradition": {
+            "exposed": 10,
+            "chosen": 3
+          }
+        }
+      }
+    },
+    "equal": {
+      "p": {
+        "n": 40,
+        "meanQ": 3.125,
+        "questions": {
+          "0": 0,
+          "3": 0,
+          "6": 0,
+          "9": 0,
+          "12": 0,
+          "15": 36,
+          "16": 0,
+          "19": 25,
+          "22": 24,
+          "24": 0,
+          "26": 0,
+          "27": 0,
+          "30": 40,
+          "31": 0
+        },
+        "tags": {
+          "resourceful": {
+            "exposed": 40,
+            "chosen": 6
+          },
+          "leader": {
+            "exposed": 40,
+            "chosen": 3
+          },
+          "kind": {
+            "exposed": 40,
+            "chosen": 4
+          },
+          "dependable": {
+            "exposed": 40,
+            "chosen": 2
+          },
+          "care": {
+            "exposed": 40,
+            "chosen": 19
+          },
+          "wit": {
+            "exposed": 40,
+            "chosen": 15
+          },
+          "lead": {
+            "exposed": 36,
+            "chosen": 7
+          },
+          "bond": {
+            "exposed": 25,
+            "chosen": 9
+          },
+          "calm": {
+            "exposed": 24,
+            "chosen": 10
+          },
+          "lively": {
+            "exposed": 40,
+            "chosen": 2
+          },
+          "witty": {
+            "exposed": 40,
+            "chosen": 5
+          },
+          "friendly": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "energy": {
+            "exposed": 25,
+            "chosen": 6
+          },
+          "humor": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "enthusiasm": {
+            "exposed": 40,
+            "chosen": 7
+          },
+          "reserved": {
+            "exposed": 40,
+            "chosen": 5
+          },
+          "technical": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "skill": {
+            "exposed": 36,
+            "chosen": 9
+          },
+          "focus": {
+            "exposed": 40,
+            "chosen": 6
+          },
+          "passion": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "devoted": {
+            "exposed": 40,
+            "chosen": 8
+          },
+          "hobby": {
+            "exposed": 37,
+            "chosen": 18
+          },
+          "loyal": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "composed": {
+            "exposed": 40,
+            "chosen": 4
+          },
+          "easygoing": {
+            "exposed": 40,
+            "chosen": 2
+          },
+          "quiet": {
+            "exposed": 25,
+            "chosen": 13
+          },
+          "eccentric": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "serious": {
+            "exposed": 40,
+            "chosen": 3
+          },
+          "competitive": {
+            "exposed": 40,
+            "chosen": 4
+          },
+          "strict": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "pride": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "direct": {
+            "exposed": 40,
+            "chosen": 5
+          },
+          "individual": {
+            "exposed": 40,
+            "chosen": 7
+          },
+          "mystery": {
+            "exposed": 40,
+            "chosen": 3
+          },
+          "odd": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "free": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "fairplay": {
+            "exposed": 0,
+            "chosen": 0
+          },
+          "fair": {
+            "exposed": 0,
+            "chosen": 0
+          }
+        }
+      },
+      "a": {
+        "n": 40,
+        "meanQ": 2.15,
+        "questions": {
+          "2": 19,
+          "5": 13,
+          "8": 1,
+          "11": 1,
+          "14": 0,
+          "17": 3,
+          "20": 9,
+          "23": 0,
+          "25": 40
+        },
+        "tags": {
+          "belong": {
+            "exposed": 22,
+            "chosen": 11
+          },
+          "own": {
+            "exposed": 28,
+            "chosen": 12
+          },
+          "duty": {
+            "exposed": 20,
+            "chosen": 6
+          },
+          "path": {
+            "exposed": 40,
+            "chosen": 4
+          },
+          "teamwork": {
+            "exposed": 40,
+            "chosen": 14
+          },
+          "respect": {
+            "exposed": 40,
+            "chosen": 7
+          },
+          "acceptance": {
+            "exposed": 40,
+            "chosen": 6
+          },
+          "recognition": {
+            "exposed": 21,
+            "chosen": 6
+          },
+          "effort": {
+            "exposed": 40,
+            "chosen": 12
+          },
+          "showcase": {
+            "exposed": 40,
+            "chosen": 16
+          },
+          "reveal": {
+            "exposed": 40,
+            "chosen": 5
+          },
+          "resilience": {
+            "exposed": 40,
+            "chosen": 8
+          },
+          "change": {
+            "exposed": 20,
+            "chosen": 13
+          },
+          "persist": {
+            "exposed": 30,
+            "chosen": 13
+          },
+          "rival": {
+            "exposed": 20,
+            "chosen": 6
+          },
+          "tradition": {
+            "exposed": 4,
+            "chosen": 1
+          }
+        }
+      }
+    }
+  },
+  "sensitivity": {
+    "p": {
+      "resourceful": {
+        "cases": 14,
+        "changedScore": 2,
+        "changedRank": 1,
+        "meanAbsDelta": 0.002660301744460162,
+        "maxAbsDelta": 0.02833333333333335
+      },
+      "leader": {
+        "cases": 14,
+        "changedScore": 1,
+        "changedRank": 1,
+        "meanAbsDelta": 0.0020238095238095228,
+        "maxAbsDelta": 0.02833333333333332
+      },
+      "kind": {
+        "cases": 14,
+        "changedScore": 2,
+        "changedRank": 1,
+        "meanAbsDelta": 0.001298701298701303,
+        "maxAbsDelta": 0.010000000000000009
+      },
+      "dependable": {
+        "cases": 14,
+        "changedScore": 1,
+        "changedRank": 0,
+        "meanAbsDelta": 0.0005844155844155882,
+        "maxAbsDelta": 0.008181818181818235
+      },
+      "care": {
+        "cases": 14,
+        "changedScore": 6,
+        "changedRank": 5,
+        "meanAbsDelta": 0.022421327847070422,
+        "maxAbsDelta": 0.08500000000000002
+      },
+      "wit": {
+        "cases": 14,
+        "changedScore": 9,
+        "changedRank": 8,
+        "meanAbsDelta": 0.020560623919534813,
+        "maxAbsDelta": 0.07083333333333336
+      },
+      "lead": {
+        "cases": 14,
+        "changedScore": 3,
+        "changedRank": 3,
+        "meanAbsDelta": 0.005166666666666668,
+        "maxAbsDelta": 0.03400000000000003
+      },
+      "bond": {
+        "cases": 14,
+        "changedScore": 2,
+        "changedRank": 0,
+        "meanAbsDelta": 0.0014999999999999933,
+        "maxAbsDelta": 0.016000000000000014
+      },
+      "calm": {
+        "cases": 14,
+        "changedScore": 3,
+        "changedRank": 3,
+        "meanAbsDelta": 0.004845238095238095,
+        "maxAbsDelta": 0.04250000000000001
+      },
+      "lively": {
+        "cases": 14,
+        "changedScore": 2,
+        "changedRank": 0,
+        "meanAbsDelta": 0.0010952380952381016,
+        "maxAbsDelta": 0.01200000000000001
+      },
+      "witty": {
+        "cases": 14,
+        "changedScore": 0,
+        "changedRank": 0,
+        "meanAbsDelta": 0,
+        "maxAbsDelta": 0
+      },
+      "friendly": {
+        "cases": 14,
+        "changedScore": 0,
+        "changedRank": 0,
+        "meanAbsDelta": 0,
+        "maxAbsDelta": 0
+      },
+      "energy": {
+        "cases": 14,
+        "changedScore": 1,
+        "changedRank": 0,
+        "meanAbsDelta": 0.003373015873015869,
+        "maxAbsDelta": 0.047222222222222165
+      },
+      "humor": {
+        "cases": 14,
+        "changedScore": 0,
+        "changedRank": 0,
+        "meanAbsDelta": 0,
+        "maxAbsDelta": 0
+      },
+      "enthusiasm": {
+        "cases": 14,
+        "changedScore": 2,
+        "changedRank": 0,
+        "meanAbsDelta": 0.0037301587301587303,
+        "maxAbsDelta": 0.030000000000000027
+      },
+      "reserved": {
+        "cases": 14,
+        "changedScore": 0,
+        "changedRank": 0,
+        "meanAbsDelta": 0,
+        "maxAbsDelta": 0
+      },
+      "technical": {
+        "cases": 14,
+        "changedScore": 0,
+        "changedRank": 0,
+        "meanAbsDelta": 0,
+        "maxAbsDelta": 0
+      },
+      "skill": {
+        "cases": 14,
+        "changedScore": 7,
+        "changedRank": 4,
+        "meanAbsDelta": 0.01728174603174602,
+        "maxAbsDelta": 0.08499999999999999
+      },
+      "focus": {
+        "cases": 14,
+        "changedScore": 0,
+        "changedRank": 0,
+        "meanAbsDelta": 0,
+        "maxAbsDelta": 0
+      },
+      "passion": {
+        "cases": 14,
+        "changedScore": 0,
+        "changedRank": 0,
+        "meanAbsDelta": 0,
+        "maxAbsDelta": 0
+      },
+      "devoted": {
+        "cases": 14,
+        "changedScore": 2,
+        "changedRank": 1,
+        "meanAbsDelta": 0.0022619047619047684,
+        "maxAbsDelta": 0.02833333333333335
+      },
+      "hobby": {
+        "cases": 14,
+        "changedScore": 6,
+        "changedRank": 4,
+        "meanAbsDelta": 0.025234487734487727,
+        "maxAbsDelta": 0.17000000000000004
+      },
+      "loyal": {
+        "cases": 14,
+        "changedScore": 0,
+        "changedRank": 0,
+        "meanAbsDelta": 0,
+        "maxAbsDelta": 0
+      },
+      "composed": {
+        "cases": 14,
+        "changedScore": 1,
+        "changedRank": 1,
+        "meanAbsDelta": 0.0030357142857142883,
+        "maxAbsDelta": 0.04250000000000004
+      },
+      "easygoing": {
+        "cases": 14,
+        "changedScore": 1,
+        "changedRank": 1,
+        "meanAbsDelta": 0.0020238095238095228,
+        "maxAbsDelta": 0.02833333333333332
+      },
+      "quiet": {
+        "cases": 14,
+        "changedScore": 0,
+        "changedRank": 0,
+        "meanAbsDelta": 0,
+        "maxAbsDelta": 0
+      },
+      "eccentric": {
+        "cases": 14,
+        "changedScore": 0,
+        "changedRank": 0,
+        "meanAbsDelta": 0,
+        "maxAbsDelta": 0
+      },
+      "serious": {
+        "cases": 14,
+        "changedScore": 2,
+        "changedRank": 2,
+        "meanAbsDelta": 0.0023809523809523825,
+        "maxAbsDelta": 0.02833333333333335
+      },
+      "competitive": {
+        "cases": 14,
+        "changedScore": 2,
+        "changedRank": 0,
+        "meanAbsDelta": 0.000922206506364923,
+        "maxAbsDelta": 0.008910891089108919
+      },
+      "strict": {
+        "cases": 14,
+        "changedScore": 0,
+        "changedRank": 0,
+        "meanAbsDelta": 0,
+        "maxAbsDelta": 0
+      },
+      "pride": {
+        "cases": 14,
+        "changedScore": 0,
+        "changedRank": 0,
+        "meanAbsDelta": 0,
+        "maxAbsDelta": 0
+      },
+      "direct": {
+        "cases": 14,
+        "changedScore": 1,
+        "changedRank": 0,
+        "meanAbsDelta": 0.00028571428571428595,
+        "maxAbsDelta": 0.0040000000000000036
+      },
+      "individual": {
+        "cases": 14,
+        "changedScore": 1,
+        "changedRank": 1,
+        "meanAbsDelta": 0.003606789250353606,
+        "maxAbsDelta": 0.050495049504950484
+      },
+      "mystery": {
+        "cases": 14,
+        "changedScore": 1,
+        "changedRank": 1,
+        "meanAbsDelta": 0.0050595238095238115,
+        "maxAbsDelta": 0.07083333333333336
+      },
+      "odd": {
+        "cases": 14,
+        "changedScore": 0,
+        "changedRank": 0,
+        "meanAbsDelta": 0,
+        "maxAbsDelta": 0
+      },
+      "free": {
+        "cases": 14,
+        "changedScore": 0,
+        "changedRank": 0,
+        "meanAbsDelta": 0,
+        "maxAbsDelta": 0
+      },
+      "fairplay": {
+        "cases": 14,
+        "changedScore": 0,
+        "changedRank": 0,
+        "meanAbsDelta": 0,
+        "maxAbsDelta": 0
+      },
+      "fair": {
+        "cases": 14,
+        "changedScore": 0,
+        "changedRank": 0,
+        "meanAbsDelta": 0,
+        "maxAbsDelta": 0
+      }
+    },
+    "a": {
+      "belong": {
+        "cases": 14,
+        "changedScore": 3,
+        "changedRank": 2,
+        "meanAbsDelta": 0.006022727272727271,
+        "maxAbsDelta": 0.04250000000000004
+      },
+      "own": {
+        "cases": 14,
+        "changedScore": 5,
+        "changedRank": 5,
+        "meanAbsDelta": 0.02173809523809524,
+        "maxAbsDelta": 0.13600000000000004
+      },
+      "duty": {
+        "cases": 14,
+        "changedScore": 3,
+        "changedRank": 2,
+        "meanAbsDelta": 0.018363636363636367,
+        "maxAbsDelta": 0.13909090909090915
+      },
+      "path": {
+        "cases": 14,
+        "changedScore": 2,
+        "changedRank": 2,
+        "meanAbsDelta": 0.005803571428571436,
+        "maxAbsDelta": 0.06000000000000005
+      },
+      "teamwork": {
+        "cases": 14,
+        "changedScore": 6,
+        "changedRank": 5,
+        "meanAbsDelta": 0.014045815295815294,
+        "maxAbsDelta": 0.09999999999999998
+      },
+      "respect": {
+        "cases": 14,
+        "changedScore": 2,
+        "changedRank": 2,
+        "meanAbsDelta": 0.00455357142857143,
+        "maxAbsDelta": 0.04249999999999998
+      },
+      "acceptance": {
+        "cases": 14,
+        "changedScore": 3,
+        "changedRank": 2,
+        "meanAbsDelta": 0.006763167388167394,
+        "maxAbsDelta": 0.054545454545454564
+      },
+      "recognition": {
+        "cases": 14,
+        "changedScore": 2,
+        "changedRank": 2,
+        "meanAbsDelta": 0.005833333333333337,
+        "maxAbsDelta": 0.0566666666666667
+      },
+      "effort": {
+        "cases": 14,
+        "changedScore": 3,
+        "changedRank": 3,
+        "meanAbsDelta": 0.013677248677248677,
+        "maxAbsDelta": 0.09999999999999998
+      },
+      "showcase": {
+        "cases": 14,
+        "changedScore": 3,
+        "changedRank": 2,
+        "meanAbsDelta": 0.008536556036556033,
+        "maxAbsDelta": 0.046363636363636385
+      },
+      "reveal": {
+        "cases": 14,
+        "changedScore": 4,
+        "changedRank": 4,
+        "meanAbsDelta": 0.01787698412698413,
+        "maxAbsDelta": 0.1275
+      },
+      "resilience": {
+        "cases": 14,
+        "changedScore": 4,
+        "changedRank": 3,
+        "meanAbsDelta": 0.007876984126984137,
+        "maxAbsDelta": 0.06000000000000005
+      },
+      "change": {
+        "cases": 14,
+        "changedScore": 1,
+        "changedRank": 0,
+        "meanAbsDelta": 0.0014285714285714299,
+        "maxAbsDelta": 0.020000000000000018
+      },
+      "persist": {
+        "cases": 14,
+        "changedScore": 4,
+        "changedRank": 2,
+        "meanAbsDelta": 0.012688492063492065,
+        "maxAbsDelta": 0.06374999999999997
+      },
+      "rival": {
+        "cases": 14,
+        "changedScore": 4,
+        "changedRank": 4,
+        "meanAbsDelta": 0.016021825396825395,
+        "maxAbsDelta": 0.08500000000000008
+      },
+      "tradition": {
+        "cases": 14,
+        "changedScore": 0,
+        "changedRank": 0,
+        "meanAbsDelta": 0,
+        "maxAbsDelta": 0
+      }
+    }
+  },
+  "limitations": [
+    "Synthetic choices not real preferences",
+    "14 fixed-answer sensitivity sessions, extreme perturbation of one membership; no adaptive replay",
+    "No browser QA"
+  ]
+}
