@@ -1,0 +1,59 @@
+{
+  "source": "feature-v0140-04-voice-draft-01.html",
+  "sha": "644509638e04d9f05f607a48540703a4a1f2c026",
+  "cases": [
+    {
+      "id": 4,
+      "selected": [],
+      "next": 15,
+      "mutualExclusion": true,
+      "rankUnchanged": true
+    },
+    {
+      "id": 4,
+      "selected": [
+        0
+      ],
+      "next": 15,
+      "mutualExclusion": true,
+      "rankUnchanged": true
+    },
+    {
+      "id": 4,
+      "selected": [
+        1,
+        2
+      ],
+      "next": 15,
+      "mutualExclusion": true,
+      "rankUnchanged": true
+    },
+    {
+      "id": 21,
+      "selected": [],
+      "next": 15,
+      "mutualExclusion": true,
+      "rankUnchanged": true
+    },
+    {
+      "id": 21,
+      "selected": [
+        0
+      ],
+      "next": 15,
+      "mutualExclusion": true,
+      "rankUnchanged": true
+    },
+    {
+      "id": 21,
+      "selected": [
+        1,
+        2
+      ],
+      "next": 15,
+      "mutualExclusion": true,
+      "rankUnchanged": true
+    }
+  ],
+  "limitations": "Fixed prefix tests only; no browser or player validation. Skipping either voice question also excludes the other. Existing tie-break favors Q4 when utilities equal."
+}
