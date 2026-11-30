@@ -1,0 +1,53 @@
+{
+  "version": "0.14.0-checkpoint-01",
+  "date": "2026-11-30",
+  "status": "development candidate; not released",
+  "base": {"path":"focus-v01312.html","version":"0.13.12-focus-alpha","blobSha":"ccac3af99d3b68c48b83e27ae23f2e5dced6ad2f","characters":65,"questions":32},
+  "product": {"goal":"協助玩家辨認心中的本命角色","flow":"先廣泛探索，再深入鑑別與收斂","discovery":"延伸推薦獨立於本命排名；使用玩家已選偏好、共同魅力、單維度突出及中途排名證據","noPopularityBoost":true,"questionCount":[8,10],"runtimeAI":false},
+  "broadExploration": {
+    "candidate":"D","appearanceQuestion":29,"personalityQuestion":30,"storyQuestion":25,
+    "appearanceAdd":["cute","maternal","fresh","command"],"personalityAdd":["hobby","fair"],
+    "appearanceCount":16,"personalityCount":19,"storyCount":8,
+    "simulation":{"sessionsPerArm":280,"targetSessionsPerArm":140,"seed":13712,"method":"獨立重建計分及選題邏輯，配對種子，未執行儲存庫程式碼","A":{"top1":72,"top5":118,"top10":127,"rankSum":485,"meanRank":3.4642857142857144,"lengths":{"8":19,"9":2,"10":259}},"D":{"top1":72,"top5":118,"top10":129,"rankSum":473,"meanRank":3.3785714285714286,"lengths":{"8":16,"9":5,"10":259}},"DSelections":{"cute":57,"fresh":36,"command":27,"fair":22,"maternal":15},"limitations":"模擬偏好由既有隸屬度產生，非真實玩家；重建程式與舊版曝光數略有差異；未做瀏覽器測試"}
+  },
+  "personality":{
+    "aliases":{"fair":"fairplay","passion":"hobby","technical":"skill","devoted":"loyal"},
+    "definitions":{"fairplay":"主動維護競賽公平，而非一般禮貌或尊敬對手","hobby":"對喜愛事物的持續熱忱或鮮明偏愛","focus":"執行當下行動時的精神集中","talent":"出眾的天賦或學習理解能力","skill":"實際熟練技術","loyal":"對特定人物或群體的深厚敬愛與支持","dependable":"承擔自身職責與託付","bond":"重視夥伴連結","friendly":"享受與同伴相處","innocent":"自然流露的青澀純真或羞澀"},
+    "pendingTraits":{"innocent":{"enabled":false,"examples":[1,16,22],"dedicatedRomanceQuestion":false},"targeted_affection":{"enabled":false,"examples":[44,45,47,57,58,59],"note":"優先由loyal及情感對象metadata承載"},"humorPlayfulness":"暫不合併","friendly":"尚無直接題庫映射","eccentric":"尚無直接題庫映射"},
+    "migration":{"provisionalAliasAggregation":"max","removeOldAliasDecay":true,"reviewFocusSkillDecay":true,"removeFairplayPending":[33,48],"missingValueIsNotZero":true,"originalUnknownEffectiveValue":0.15},
+    "candidatePatch":{
+      "0":{"hobby":0.95,"bond":1,"dependable":0.9},
+      "2":{"focus":0.9,"skill":0.85},
+      "3":{"hobby":1,"loyal":0.9,"bond":0.95},
+      "4":{"talent":1,"skill":0.95,"focus":0.65},
+      "6":{"dependable":0.9},"7":{"dependable":1},"8":{"hobby":0.95},
+      "14":{"hobby":0.95},"16":{"dependable":0.85},"19":{"hobby":0.85},
+      "21":{"hobby":0.75},"24":{"hobby":0.75},"37":{"fairplay":1},
+      "38":{"focus":1,"skill":0.95},"39":{"hobby":0.8},
+      "44":{"loyal":1,"focus":0.95,"skill":0.95,"dependable":0.9},
+      "45":{"loyal":0.9},"47":{"loyal":0.95,"dependable":0.8},
+      "54":{"talent":1,"skill":0.95,"focus":0.7},"55":{"focus":1,"skill":0.95},
+      "56":{"hobby":1,"talent":1,"skill":0.95,"focus":0.8},"60":{"hobby":0.9}
+    },
+    "questionChanges":[
+      {"id":16,"index":0,"tags":["care"],"text":"願意聽取夥伴的想法。"},
+      {"id":27,"index":5,"tags":["direct"],"text":"坦率欣賞競爭對手的優點。"},
+      {"id":22,"index":1,"tags":["hobby"],"text":"談起自己喜愛的事物時特別有精神。"},
+      {"id":19,"index":0,"tags":["hobby"],"text":"對自己喜愛的事物充滿熱忱。"},
+      {"id":24,"index":1,"tags":["fairplay"],"text":"即使有機會取得額外優勢，仍選擇公平競爭。"},
+      {"id":30,"replaceLabel":{"focus":"做事專注"},"add":[{"tags":["hobby"],"text":"對喜愛的事物充滿熱忱"},{"tags":["fairplay"],"text":"重視公平競技"},{"tags":["skill"],"text":"專業能幹"},{"tags":["talent"],"text":"天賦出眾"}]}
+    ],
+    "offlineStructuralAudit":{"oldTags":38,"newTags":35,"oldEntries":521,"newEntries":464,"patchedCharacters":22,"unmapped":["friendly","eccentric"],"dangling":0,"invalid":0,"broadOptions":21,"rankingRegressionCompleted":false}
+  },
+  "appearance":{"separate":[["maternal","warmlook"],["cute","fresh"],["petite","cute"]],"labels":{"cute":"可愛","fresh":"清新自然（清楚系）","maternal":"母性氣質","warmlook":"柔和親切","command":"威風凜凜"},"defer":["heroine","delicate"],"principle":"外型、個性、敘事分別取得證據；不由制服推定人格，不由嬌小推定可愛"},
+  "narrative":{"candidatePatch":{"7":{"duty":1,"recognition":0.95,"reveal":0.9}},"note":"桃的最終章第5話責任與升學困境，使用者觀察支持；候選數值待場景核對及重複計分檢查"},
+  "metadata":{
+    "fields":["interests","preferences","sharedActivities","affectionTargets","talentDomains","evidence","source"],"scoring":false,
+    "principle":"資料量與戲份不直接加分；證據可信度與隸屬度分開",
+    "examples":[{"id":0,"interests":["欠揍熊"]},{"id":56,"interests":["欠揍熊"],"talentDomains":["指揮"]},{"id":3,"interests":["戰車","軍事知識"],"affectionTargets":["美穗","夥伴"]},{"id":8,"interests":["排球"]},{"id":12,"interests":["羅馬史"]},{"id":13,"interests":["歐洲史","德國軍事史"]},{"id":14,"interests":["日本戰國史"]},{"id":15,"interests":["幕末史"],"preferences":["坂本龍馬"]},{"id":19,"interests":["動畫"]},{"id":21,"interests":["趣味吊飾收藏"]},{"id":24,"interests":["電影"]},{"id":29,"sharedActivities":["線上戰車遊戲"]},{"id":30,"sharedActivities":["線上戰車遊戲"]},{"id":31,"sharedActivities":["線上戰車遊戲"]},{"id":39,"interests":["情報蒐集","監聽"],"status":"興趣動機待核實"},{"id":44,"affectionTargets":["卡秋沙"]},{"id":45,"affectionTargets":["卡秋沙"]},{"id":47,"affectionTargets":["真穗"]},{"id":52,"interests":["康特勒琴"]},{"id":60,"preferences":["甜食","泡澡"]}],
+    "evidenceStatus":"以上為對話累積之候選資料；本次存檔未獨立重新驗證原作來源，不視為正式考據完成"
+  },
+  "scope":{"primary":["TV","OVA","劇場版","最終章"],"supplementary":["相親相愛作戰動畫"],"exclude":["未動畫化漫畫","遊戲衍生設定"],"translation":{"Boko":"欠揍熊","priority":"台灣正式動畫電影譯名優先"},"evidenceNote":"先前對話中的外部來源引述須重新核實；不將未核實引文當成已驗證來源"},
+  "workflow":{"checkpoint":"每個獨立里程碑，約每日1至3次視工作量","readOnlyAnalysis":true,"isolatedSimulation":true,"reviewBeforeSeparateWrite":true,"verifyAfterWrite":true,"publicRepoNoPrivateData":true,"stopOnWarning":true,"releaseUnchanged":true},
+  "remaining":["外型隸屬度全面校準","敘事隸屬度全面校準","青澀純真候選證據","個別興趣及情感Metadata驗證","計分與題庫遷移回歸測試","延伸推薦","瀏覽器與真實玩家QA","圖片授權與來源核對"]
+}
