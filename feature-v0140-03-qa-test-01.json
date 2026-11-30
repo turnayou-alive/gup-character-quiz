@@ -1,0 +1,149 @@
+{
+  "sources": [
+    {
+      "path": "feature-v0140-03-result-prototype-01.html",
+      "sha": "c450e03f71d923fcf0d448c2a62993e42cfb4c91"
+    },
+    {
+      "path": "feature-v0140-03-result-prototype-02.html",
+      "sha": "f741f84c439ee032db2682f0778462c5e409d1af"
+    },
+    {
+      "path": "feature-v0140-02-discovery-test-01.json",
+      "sha": "33647f654df5a122474427c7dbaeac5bbcf340bb"
+    }
+  ],
+  "method": "Exact JS, minimal simulated DOM, fixed fixtures; not browser",
+  "results": [
+    {
+      "id": "empty",
+      "status": "invalid",
+      "count": 0,
+      "dimensions": [],
+      "checks": {
+        "previewClean": true,
+        "ranking": true,
+        "discovery": true,
+        "grounded": true,
+        "invalidClean": true,
+        "serializable": true,
+        "feedbackFields": true,
+        "infoVisible": true
+      }
+    },
+    {
+      "id": "erwin_illustrative",
+      "status": "valid",
+      "count": 4,
+      "dimensions": [
+        "p",
+        "v",
+        "a"
+      ],
+      "checks": {
+        "previewClean": true,
+        "ranking": true,
+        "discovery": true,
+        "grounded": true,
+        "invalidClean": true,
+        "serializable": true,
+        "feedbackFields": true,
+        "infoVisible": true
+      }
+    },
+    {
+      "id": "broad_over_three",
+      "status": "valid",
+      "count": 3,
+      "dimensions": [
+        "p",
+        "v",
+        "a"
+      ],
+      "checks": {
+        "previewClean": true,
+        "ranking": true,
+        "discovery": true,
+        "grounded": true,
+        "invalidClean": true,
+        "serializable": true,
+        "feedbackFields": true,
+        "infoVisible": true
+      }
+    },
+    {
+      "id": "skip_and_repeat",
+      "status": "limited",
+      "count": 2,
+      "dimensions": [
+        "p"
+      ],
+      "checks": {
+        "previewClean": true,
+        "ranking": true,
+        "discovery": true,
+        "grounded": true,
+        "invalidClean": true,
+        "serializable": true,
+        "feedbackFields": true,
+        "infoVisible": true
+      }
+    },
+    {
+      "id": "relationship_only",
+      "status": "invalid",
+      "count": 0,
+      "dimensions": [],
+      "checks": {
+        "previewClean": true,
+        "ranking": true,
+        "discovery": true,
+        "grounded": true,
+        "invalidClean": true,
+        "serializable": true,
+        "feedbackFields": true,
+        "infoVisible": true
+      }
+    },
+    {
+      "id": "single_dimension",
+      "status": "limited",
+      "count": 1,
+      "dimensions": [
+        "v"
+      ],
+      "checks": {
+        "previewClean": true,
+        "ranking": true,
+        "discovery": true,
+        "grounded": true,
+        "invalidClean": true,
+        "serializable": true,
+        "feedbackFields": true,
+        "infoVisible": true
+      }
+    },
+    {
+      "id": "all_skipped",
+      "status": "invalid",
+      "count": 0,
+      "dimensions": [],
+      "checks": {
+        "previewClean": true,
+        "ranking": true,
+        "discovery": true,
+        "grounded": true,
+        "invalidClean": true,
+        "serializable": true,
+        "feedbackFields": true,
+        "infoVisible": true
+      }
+    }
+  ],
+  "coreUnchanged": true,
+  "limitations": [
+    "No actual browser rendering/download",
+    "Thresholds provisional",
+    "Snapshot captures final result only; internal snapshots retained for diagnostics"
+  ]
+}
