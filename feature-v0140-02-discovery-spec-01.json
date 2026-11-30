@@ -1,0 +1,65 @@
+{
+  "version": "0.14.0-feature-02-discovery-spec-01",
+  "status": "draft recovered after interrupted tool call; tests pending; not integrated",
+  "sources": [
+    {
+      "path": "feature-v0140-02-product-direction-01.json",
+      "blobSha": "1ab35c7a3cf6dbbaf36c5f1185efe4794be749d2"
+    },
+    {
+      "path": "feature-v0140-01-explanation-spec.json",
+      "blobSha": "d98f3823b8261c429c7ecf8041a7228064424f5c"
+    },
+    {
+      "path": "focus-v01312.html",
+      "blobSha": "ccac3af99d3b68c48b83e27ae23f2e5dced6ad2f"
+    }
+  ],
+  "userDecision": {
+    "goal": "幫助使用者找出最推",
+    "discoveryPosition": "非本命但有推",
+    "retainSections": [
+      "最推",
+      "2~5",
+      "6~10",
+      "其他你可能會喜歡的角色"
+    ],
+    "note": "User explicitly likes existing presentation and wants to preserve it."
+  },
+  "requirements": {
+    "ranking": "TOP1, TOP2–5 and TOP6–10 remain the single official ranking; discovery must not alter it",
+    "discovery": "Separate supplementary recommendations; no official rank; exclude top10; do not claim user likes a character as fact",
+    "explanation": "Use Feature 01 traceable reasons; no unsupported attraction claims",
+    "noPopularityBoost": true,
+    "runtimeAI": false
+  },
+  "algorithm": {
+    "eligibility": "Exclude official top10 by position; require selected option affinity >= .65, at least one known supporting membership >= .65, positive weighted lift over .15. No ranked-dimension answer => no discovery. Require at least one signal.",
+    "signals": {
+      "dimension": "Competition rank <=10 in answered dimension with eligible evidence in that dimension",
+      "shared": "Same dimension/tag with known >=.65 on selected option in candidate and top5",
+      "history": "Competition rank <=10 in prefix with >=2 nonempty scored answers and eligible evidence at prefix; final evidence required",
+      "specific": "Eligible option affinity >=.85"
+    },
+    "selection": "Up to 3. Prefer distinct question/option/dimension reason, then positive lift, number of signals, official total, stable ID. No eligible candidate => omit section. No popularity or rarity boost. Diversity is a draft presentation heuristic; validate that it does not select weak reasons.",
+    "partial": "Multi-tag options display only supported subtraits; disclose partial match; unknown .15 not evidence.",
+    "separation": "Read-only official ranking and exact score trace. Production uses validated snapshots; diagnostic may recompute prefix using baseline. No extra questions."
+  },
+  "acceptance": [
+    "official ranking unchanged",
+    "no top10 overlap",
+    "unique IDs",
+    "cap 3",
+    "reason traceable to selected answer and known membership",
+    "no recommendation if all skipped or relationship only"
+  ],
+  "next": "Independent diagnostic in separate file, then Feature 03 prototype; final B compatibility pending",
+  "workflow": {
+    "microCheckpoint": "每次有值得保存的獨立進展即新增歸檔：一批考據、一組設計決策、一次實驗或整合結果；未完成也可標記draft保存",
+    "verify": "提交後立即讀回比對；回報commit及路徑",
+    "conflict": "停止覆蓋或刪除，保留本地候選與遠端版本，讀取最新版本後比對，必要時另存新檔；禁止強制推送",
+    "release": "草稿歸檔與正式版本發布分離；不修改現行測驗",
+    "handoff": "每個小存檔記錄基準、成果、未決項目及下一步；對話累積時提前交接，無法精確監測剩餘容量",
+    "privacy": "僅保存專案必要資料，不公開原始私人對話或PDF"
+  }
+}
