@@ -1,0 +1,26 @@
+{
+  "version": "0.14.0-feature03-qa-direction-01",
+  "status": "user-approved direction; numerical thresholds provisional",
+  "source": {
+    "path": "feature-v0140-03-flow-test-01.json",
+    "sha": "9d98edf69dc2bb5355efffc5a741e1107101b6c5"
+  },
+  "decisions": {
+    "snapshot": "Save actual displayed ranking, primary reasons, discovery IDs and reasons, question and option IDs, supported memberships, lift and version. Do not reconstruct historical display from later database.",
+    "feedback": "Optional explanationFit and discoveryFit, distinguish existing liking from interest in rediscovery.",
+    "validity": "Progressive feedback proportional to usable answer information; skipping is legitimate. No scored answers means no personalized ranking or discovery; retain behavior logs. Limited information still permits provisional results. Separate information sufficiency from calibrated statistical confidence.",
+    "candidateThresholds": {
+      "invalid": "0 nonempty scored answers",
+      "limited": "1–2 nonempty scored answers or only one scored dimension",
+      "valid": "at least 3 nonempty scored answers across at least 2 dimensions",
+      "exclude": [
+        "opening weight question",
+        "relationship questions"
+      ],
+      "status": "provisional, not validated with real players"
+    },
+    "analysis": "Keep all sessions for UX analysis; separate limited and invalid from main ranking hit-rate cohort; retain counts and dimension coverage. Do not label internal prior ordering as personalized.",
+    "implementation": "Result and QA output only; preserve core rank/pick and question count; freeze final display snapshot; no public release or form submission."
+  },
+  "next": "Implement separate prototype 02 and regression tests; actual browser verification pending."
+}
