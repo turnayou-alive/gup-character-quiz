@@ -1,0 +1,79 @@
+{
+  "version": "0.14.0-feature03-flow-test-01",
+  "source": {
+    "path": "feature-v0140-03-result-prototype-01.html",
+    "sha": "c450e03f71d923fcf0d448c2a62993e42cfb4c91"
+  },
+  "method": "Exact inline JS with minimal simulated DOM; no actual browser, CSS, images or download validation.",
+  "results": [
+    {
+      "mode": "select",
+      "checks": {
+        "firstQuestion": true,
+        "backRestores": true,
+        "backTrims": true,
+        "previewNoMutation": true,
+        "previewNoQA": true,
+        "previewReturn": true,
+        "finished": true,
+        "length": true,
+        "result": true,
+        "qaSerializable": true,
+        "qaRelease": true
+      },
+      "length": 10,
+      "qaKeys": [
+        "dataAudit",
+        "version",
+        "release",
+        "sessionId",
+        "opening",
+        "weights",
+        "answers",
+        "logs",
+        "snapshots",
+        "previewed",
+        "ranking",
+        "feedback"
+      ],
+      "previewed": true
+    },
+    {
+      "mode": "skip",
+      "checks": {
+        "firstQuestion": true,
+        "backRestores": true,
+        "backTrims": true,
+        "previewNoMutation": true,
+        "previewNoQA": true,
+        "previewReturn": true,
+        "finished": true,
+        "length": true,
+        "result": true,
+        "qaSerializable": true,
+        "qaRelease": true
+      },
+      "length": 10,
+      "qaKeys": [
+        "dataAudit",
+        "version",
+        "release",
+        "sessionId",
+        "opening",
+        "weights",
+        "answers",
+        "logs",
+        "snapshots",
+        "previewed",
+        "ranking",
+        "feedback"
+      ],
+      "previewed": true
+    }
+  ],
+  "limitations": [
+    "QA data currently omits discovery IDs and reasons; empty result still exports baseline ranking, which must be labeled as nonpersonalized.",
+    "No visual validation or actual browser events."
+  ],
+  "next": "Fix QA payload before developer trial; real browser smoke test pending."
+}
