@@ -1,0 +1,2158 @@
+{
+  "version": "0.14.0-checkpoint-03-recovery-02",
+  "date": "2026-11-30",
+  "status": "read-only inventory and isolated partial reconstruction; not released",
+  "sources": [
+    {
+      "path": "focus-v01312.html",
+      "blobSha": "ccac3af99d3b68c48b83e27ae23f2e5dced6ad2f"
+    },
+    {
+      "path": "checkpoint-v0140-01.json",
+      "blobSha": "4d20c1c28ff17b28fd0d5fef647c51492481b42a"
+    },
+    {
+      "path": "checkpoint-v0140-02.json",
+      "blobSha": "227010583938b07bf9abe7df7723ebab07e95ff3"
+    },
+    {
+      "path": "checkpoint-v0140-03-recovery-01.json",
+      "blobSha": "93f7eedf67ddbcf902b8c6d5a44e0003b81e142e"
+    },
+    {
+      "path": "broad-exploration-abc-v01312.json",
+      "blobSha": "133c930d55e446420e47affb9debef271eb7bdf5"
+    }
+  ],
+  "baseline": {
+    "characters": 65,
+    "questions": 32,
+    "dimensions": {
+      "p": {
+        "entries": 521,
+        "sets": 38,
+        "referenced": 35,
+        "tags": [
+          {
+            "id": "bond",
+            "label": "友情",
+            "characters": 20,
+            "questions": [
+              19
+            ]
+          },
+          {
+            "id": "calm",
+            "label": "從容",
+            "characters": 19,
+            "questions": [
+              3,
+              12,
+              22,
+              24,
+              26
+            ]
+          },
+          {
+            "id": "care",
+            "label": "體貼",
+            "characters": 15,
+            "questions": [
+              0,
+              6,
+              9,
+              12,
+              15,
+              22,
+              26,
+              27
+            ]
+          },
+          {
+            "id": "competitive",
+            "label": "好勝不服輸",
+            "characters": 11,
+            "questions": [
+              30,
+              31
+            ]
+          },
+          {
+            "id": "composed",
+            "label": "冷靜沉著",
+            "characters": 10,
+            "questions": [
+              30
+            ]
+          },
+          {
+            "id": "dependable",
+            "label": "可靠有責任感",
+            "characters": 15,
+            "questions": [
+              30
+            ]
+          },
+          {
+            "id": "devoted",
+            "label": "忠誠重情義",
+            "characters": 27,
+            "questions": [
+              30,
+              31
+            ]
+          },
+          {
+            "id": "direct",
+            "label": "率直坦誠",
+            "characters": 11,
+            "questions": [
+              30
+            ]
+          },
+          {
+            "id": "easygoing",
+            "label": "悠然自在",
+            "characters": 8,
+            "questions": [
+              30,
+              31
+            ]
+          },
+          {
+            "id": "eccentric",
+            "label": "古靈精怪",
+            "characters": 5,
+            "questions": []
+          },
+          {
+            "id": "energy",
+            "label": "活力",
+            "characters": 20,
+            "questions": [
+              0,
+              3,
+              6,
+              9,
+              12,
+              19,
+              24,
+              26,
+              27
+            ]
+          },
+          {
+            "id": "enthusiasm",
+            "label": "熱情洋溢",
+            "characters": 26,
+            "questions": [
+              30
+            ]
+          },
+          {
+            "id": "fair",
+            "label": "公平",
+            "characters": 3,
+            "questions": [
+              3,
+              16,
+              24,
+              27
+            ]
+          },
+          {
+            "id": "fairplay",
+            "label": "重視公平",
+            "characters": 3,
+            "questions": []
+          },
+          {
+            "id": "focus",
+            "label": "專注投入",
+            "characters": 31,
+            "questions": [
+              30
+            ]
+          },
+          {
+            "id": "free",
+            "label": "隨性",
+            "characters": 7,
+            "questions": [
+              6,
+              12,
+              16,
+              24,
+              26,
+              27
+            ]
+          },
+          {
+            "id": "friendly",
+            "label": "喜歡與夥伴相處",
+            "characters": 19,
+            "questions": []
+          },
+          {
+            "id": "hobby",
+            "label": "興趣熱忱",
+            "characters": 13,
+            "questions": [
+              0,
+              6,
+              19,
+              22,
+              26,
+              27
+            ]
+          },
+          {
+            "id": "humor",
+            "label": "幽默",
+            "characters": 6,
+            "questions": [
+              0,
+              6,
+              16,
+              27
+            ]
+          },
+          {
+            "id": "individual",
+            "label": "堅持自我風格",
+            "characters": 10,
+            "questions": [
+              30,
+              31
+            ]
+          },
+          {
+            "id": "kind",
+            "label": "溫柔體貼",
+            "characters": 10,
+            "questions": [
+              30,
+              31
+            ]
+          },
+          {
+            "id": "lead",
+            "label": "領導",
+            "characters": 18,
+            "questions": [
+              3,
+              15,
+              24,
+              27
+            ]
+          },
+          {
+            "id": "leader",
+            "label": "領導氣質",
+            "characters": 20,
+            "questions": [
+              30
+            ]
+          },
+          {
+            "id": "lively",
+            "label": "活潑開朗",
+            "characters": 12,
+            "questions": [
+              30,
+              31
+            ]
+          },
+          {
+            "id": "loyal",
+            "label": "忠誠",
+            "characters": 36,
+            "questions": [
+              9
+            ]
+          },
+          {
+            "id": "mystery",
+            "label": "神秘難以捉摸",
+            "characters": 3,
+            "questions": [
+              30
+            ]
+          },
+          {
+            "id": "odd",
+            "label": "獨特",
+            "characters": 3,
+            "questions": [
+              0,
+              6,
+              12,
+              24
+            ]
+          },
+          {
+            "id": "passion",
+            "label": "興趣執著",
+            "characters": 13,
+            "questions": [
+              31
+            ]
+          },
+          {
+            "id": "pride",
+            "label": "自尊競爭",
+            "characters": 10,
+            "questions": [
+              9,
+              12,
+              16,
+              26,
+              27
+            ]
+          },
+          {
+            "id": "quiet",
+            "label": "內斂",
+            "characters": 11,
+            "questions": [
+              0,
+              9,
+              19,
+              26
+            ]
+          },
+          {
+            "id": "reserved",
+            "label": "內斂細膩",
+            "characters": 12,
+            "questions": [
+              30,
+              31
+            ]
+          },
+          {
+            "id": "resourceful",
+            "label": "足智多謀",
+            "characters": 9,
+            "questions": [
+              30,
+              31
+            ]
+          },
+          {
+            "id": "serious",
+            "label": "認真努力",
+            "characters": 13,
+            "questions": [
+              30,
+              31
+            ]
+          },
+          {
+            "id": "skill",
+            "label": "專業能力",
+            "characters": 25,
+            "questions": [
+              0,
+              3,
+              9,
+              12,
+              15,
+              24,
+              26,
+              27
+            ]
+          },
+          {
+            "id": "strict",
+            "label": "紀律",
+            "characters": 8,
+            "questions": [
+              12,
+              26,
+              27
+            ]
+          },
+          {
+            "id": "technical",
+            "label": "專業能幹",
+            "characters": 23,
+            "questions": [
+              31
+            ]
+          },
+          {
+            "id": "wit",
+            "label": "靈活機智",
+            "characters": 10,
+            "questions": [
+              3,
+              15,
+              22,
+              24,
+              26
+            ]
+          },
+          {
+            "id": "witty",
+            "label": "幽默俏皮",
+            "characters": 6,
+            "questions": [
+              30,
+              31
+            ]
+          }
+        ]
+      },
+      "v": {
+        "entries": 387,
+        "sets": 33,
+        "referenced": 28,
+        "tags": [
+          {
+            "id": "athletic",
+            "label": "運動健美",
+            "characters": 14,
+            "questions": [
+              7,
+              29
+            ]
+          },
+          {
+            "id": "bold",
+            "label": "鮮明強勢",
+            "characters": 11,
+            "questions": [
+              10,
+              13,
+              18
+            ]
+          },
+          {
+            "id": "bookish",
+            "label": "清秀文靜",
+            "characters": 11,
+            "questions": [
+              29
+            ]
+          },
+          {
+            "id": "boyish",
+            "label": "中性英氣",
+            "characters": 9,
+            "questions": [
+              7,
+              29
+            ]
+          },
+          {
+            "id": "bright",
+            "label": "明快聲線",
+            "characters": 22,
+            "questions": [
+              1,
+              4,
+              13,
+              21
+            ]
+          },
+          {
+            "id": "classic",
+            "label": "端莊優雅",
+            "characters": 9,
+            "questions": [
+              7,
+              29
+            ]
+          },
+          {
+            "id": "command",
+            "label": "威風凜凜",
+            "characters": 8,
+            "questions": []
+          },
+          {
+            "id": "cool",
+            "label": "英氣俐落",
+            "characters": 18,
+            "questions": [
+              1,
+              10,
+              13
+            ]
+          },
+          {
+            "id": "cute",
+            "label": "嬌小可愛感",
+            "characters": 19,
+            "questions": [
+              10
+            ]
+          },
+          {
+            "id": "delicate",
+            "label": "柔弱纖細",
+            "characters": 5,
+            "questions": []
+          },
+          {
+            "id": "distinct",
+            "label": "獨特個人風格",
+            "characters": 12,
+            "questions": [
+              7
+            ]
+          },
+          {
+            "id": "elegant",
+            "label": "優雅",
+            "characters": 12,
+            "questions": [
+              1,
+              10
+            ]
+          },
+          {
+            "id": "fresh",
+            "label": "清純自然",
+            "characters": 8,
+            "questions": []
+          },
+          {
+            "id": "gentle",
+            "label": "柔和聲線",
+            "characters": 15,
+            "questions": [
+              4,
+              13,
+              21
+            ]
+          },
+          {
+            "id": "heroine",
+            "label": "女主角氣場",
+            "characters": 5,
+            "questions": []
+          },
+          {
+            "id": "icy",
+            "label": "冷艷凜然",
+            "characters": 5,
+            "questions": [
+              29
+            ]
+          },
+          {
+            "id": "low",
+            "label": "沉穩聲線",
+            "characters": 14,
+            "questions": [
+              4,
+              21
+            ]
+          },
+          {
+            "id": "maternal",
+            "label": "母性柔和",
+            "characters": 3,
+            "questions": []
+          },
+          {
+            "id": "mature",
+            "label": "豐滿成熟",
+            "characters": 10,
+            "questions": [
+              29
+            ]
+          },
+          {
+            "id": "military",
+            "label": "軍裝制服感",
+            "characters": 24,
+            "questions": [
+              7
+            ]
+          },
+          {
+            "id": "ornate",
+            "label": "華麗鮮明",
+            "characters": 4,
+            "questions": [
+              7,
+              29
+            ]
+          },
+          {
+            "id": "personalcostume",
+            "label": "個人化裝扮",
+            "characters": 12,
+            "questions": [
+              7
+            ]
+          },
+          {
+            "id": "petite",
+            "label": "嬌小玲瓏",
+            "characters": 12,
+            "questions": [
+              29
+            ]
+          },
+          {
+            "id": "plain",
+            "label": "自然",
+            "characters": 14,
+            "questions": [
+              1,
+              18
+            ]
+          },
+          {
+            "id": "playful",
+            "label": "活潑俏麗",
+            "characters": 10,
+            "questions": [
+              29
+            ]
+          },
+          {
+            "id": "relaxed",
+            "label": "慵懶隨性",
+            "characters": 5,
+            "questions": [
+              29
+            ]
+          },
+          {
+            "id": "sharp",
+            "label": "有力聲線",
+            "characters": 12,
+            "questions": [
+              4,
+              21
+            ]
+          },
+          {
+            "id": "soft",
+            "label": "柔和",
+            "characters": 12,
+            "questions": [
+              1,
+              10,
+              18
+            ]
+          },
+          {
+            "id": "sport",
+            "label": "運動感",
+            "characters": 20,
+            "questions": [
+              1
+            ]
+          },
+          {
+            "id": "sunny",
+            "label": "爽朗大方",
+            "characters": 11,
+            "questions": [
+              29
+            ]
+          },
+          {
+            "id": "understated",
+            "label": "樸素耐看",
+            "characters": 9,
+            "questions": [
+              7
+            ]
+          },
+          {
+            "id": "unique",
+            "label": "獨特造型",
+            "characters": 17,
+            "questions": [
+              1,
+              18
+            ]
+          },
+          {
+            "id": "warmlook",
+            "label": "柔和親切",
+            "characters": 15,
+            "questions": [
+              29
+            ]
+          }
+        ]
+      },
+      "a": {
+        "entries": 195,
+        "sets": 16,
+        "referenced": 16,
+        "tags": [
+          {
+            "id": "acceptance",
+            "label": "找到能夠理解自己、接納自己的夥伴",
+            "characters": 11,
+            "questions": [
+              25
+            ]
+          },
+          {
+            "id": "belong",
+            "label": "找到歸屬",
+            "characters": 21,
+            "questions": [
+              2,
+              11,
+              17,
+              23
+            ]
+          },
+          {
+            "id": "change",
+            "label": "改變觀念",
+            "characters": 12,
+            "questions": [
+              5,
+              20
+            ]
+          },
+          {
+            "id": "duty",
+            "label": "承擔責任",
+            "characters": 8,
+            "questions": [
+              5,
+              8,
+              14,
+              20
+            ]
+          },
+          {
+            "id": "effort",
+            "label": "默默累積努力，在關鍵時刻開花結果",
+            "characters": 15,
+            "questions": [
+              25
+            ]
+          },
+          {
+            "id": "own",
+            "label": "找到自己的道路",
+            "characters": 5,
+            "questions": [
+              2,
+              8,
+              11,
+              17,
+              20
+            ]
+          },
+          {
+            "id": "path",
+            "label": "突破既有框架，走出自己的道路",
+            "characters": 9,
+            "questions": [
+              25
+            ]
+          },
+          {
+            "id": "persist",
+            "label": "堅持自我",
+            "characters": 4,
+            "questions": [
+              2,
+              5,
+              14,
+              17,
+              23
+            ]
+          },
+          {
+            "id": "recognition",
+            "label": "獲得認可",
+            "characters": 2,
+            "questions": [
+              5,
+              8,
+              11,
+              14,
+              20
+            ]
+          },
+          {
+            "id": "resilience",
+            "label": "即使遭遇挫折，依然保有自己的風格",
+            "characters": 13,
+            "questions": [
+              25
+            ]
+          },
+          {
+            "id": "respect",
+            "label": "即使立場不同，仍展現值得敬佩的風度",
+            "characters": 9,
+            "questions": [
+              25
+            ]
+          },
+          {
+            "id": "reveal",
+            "label": "平常不為人知的一面，在某個瞬間流露出來",
+            "characters": 9,
+            "questions": [
+              25
+            ]
+          },
+          {
+            "id": "rival",
+            "label": "理解對手",
+            "characters": 3,
+            "questions": [
+              2,
+              11,
+              14,
+              23
+            ]
+          },
+          {
+            "id": "showcase",
+            "label": "發揮專長，展現令人拍案叫絕的表現",
+            "characters": 31,
+            "questions": [
+              25
+            ]
+          },
+          {
+            "id": "teamwork",
+            "label": "夥伴之間培養出令人感動的默契",
+            "characters": 41,
+            "questions": [
+              25
+            ]
+          },
+          {
+            "id": "tradition",
+            "label": "突破慣例",
+            "characters": 2,
+            "questions": [
+              8,
+              17,
+              23
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "isolatedPartial": {
+    "method": "Apply documented max aliases, CP01/02 candidate patches and CP02 height curves/explicit unknown assumptions. No question edits beyond alias remapping; no removal rules, no PDF patches, no evidence changes; not original CP03.",
+    "dimensions": {
+      "p": {
+        "entries": 466,
+        "sets": 35,
+        "referenced": 32
+      },
+      "v": {
+        "entries": 499,
+        "sets": 32,
+        "referenced": 26
+      },
+      "a": {
+        "entries": 196,
+        "sets": 16,
+        "referenced": 16
+      }
+    },
+    "historicalTarget": {
+      "personality": [
+        521,
+        488
+      ],
+      "appearance": [
+        387,
+        517
+      ],
+      "narrative": [
+        195,
+        292
+      ],
+      "total": [
+        1103,
+        1297
+      ]
+    }
+  },
+  "narrative": {
+    "baselineIds": [
+      "acceptance",
+      "belong",
+      "change",
+      "duty",
+      "effort",
+      "own",
+      "path",
+      "persist",
+      "recognition",
+      "resilience",
+      "respect",
+      "reveal",
+      "rival",
+      "showcase",
+      "teamwork",
+      "tradition"
+    ],
+    "baselineCount": 16,
+    "targetCount": 21,
+    "missingNetSets": 5,
+    "warning": "Net difference does not establish five specific new IDs; possible renames or merges. PDF labels not official IDs."
+  },
+  "recovery01Mapping": {
+    "status": "proposed only; not applied",
+    "mapped": [
+      {
+        "id": 36,
+        "d": "p",
+        "t": "lively",
+        "label": "活潑開朗",
+        "value": 1,
+        "prior": 0.85,
+        "pages": [
+          4,
+          5
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 36,
+        "d": "p",
+        "t": "enthusiasm",
+        "label": "熱情洋溢",
+        "value": 1,
+        "prior": 1,
+        "pages": [
+          4,
+          5
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 36,
+        "d": "p",
+        "t": "direct",
+        "label": "率真坦誠",
+        "value": 0.95,
+        "prior": null,
+        "pages": [
+          4,
+          5
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 36,
+        "d": "p",
+        "t": "loyal",
+        "label": "忠誠重情義",
+        "value": 0.8,
+        "prior": null,
+        "pages": [
+          4,
+          5
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 36,
+        "d": "p",
+        "t": "individual",
+        "label": "堅持自我風格",
+        "value": 0.95,
+        "prior": 0.85,
+        "pages": [
+          4,
+          5
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 32,
+        "d": "v",
+        "t": "boyish",
+        "label": "中性英氣",
+        "value": 0.95,
+        "prior": 0.85,
+        "pages": [
+          5
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 32,
+        "d": "v",
+        "t": "command",
+        "label": "威風凜凜",
+        "value": 0.95,
+        "prior": 0.85,
+        "pages": [
+          5
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 32,
+        "d": "p",
+        "t": "individual",
+        "label": "堅持自我風格",
+        "value": 1,
+        "prior": 0.85,
+        "pages": [
+          5
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 32,
+        "d": "p",
+        "t": "loyal",
+        "label": "忠誠重情義",
+        "value": 1,
+        "prior": 0.8,
+        "pages": [
+          5
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 32,
+        "d": "p",
+        "t": "leader",
+        "label": "領導氣質",
+        "value": 0.95,
+        "prior": 0.85,
+        "pages": [
+          5
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 32,
+        "d": "a",
+        "t": "showcase",
+        "label": "專長展現",
+        "value": 0.85,
+        "prior": null,
+        "pages": [
+          5
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 32,
+        "d": "a",
+        "t": "persist",
+        "label": "堅持自我（敘事）",
+        "value": 1,
+        "prior": null,
+        "pages": [
+          5
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 34,
+        "d": "v",
+        "t": "petite",
+        "label": "嬌小玲瓏",
+        "value": 0.88,
+        "prior": 0.88,
+        "pages": [
+          6
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 34,
+        "d": "v",
+        "t": "elegant",
+        "label": "端莊優雅",
+        "value": 0.9,
+        "prior": 0.85,
+        "pages": [
+          6
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 34,
+        "d": "v",
+        "t": "command",
+        "label": "威風凜凜",
+        "value": 0.7,
+        "prior": null,
+        "pages": [
+          6
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 34,
+        "d": "p",
+        "t": "dependable",
+        "label": "可靠負責",
+        "value": 0.95,
+        "prior": 0.85,
+        "pages": [
+          6
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 34,
+        "d": "p",
+        "t": "leader",
+        "label": "領導氣質",
+        "value": 0.8,
+        "prior": null,
+        "pages": [
+          6
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 34,
+        "d": "p",
+        "t": "composed",
+        "label": "冷靜沉著",
+        "value": 0.85,
+        "prior": null,
+        "pages": [
+          6
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 34,
+        "d": "a",
+        "t": "duty",
+        "label": "承擔責任",
+        "value": 0.9,
+        "prior": null,
+        "pages": [
+          6
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 34,
+        "d": "a",
+        "t": "recognition",
+        "label": "獲得認可",
+        "value": 0.95,
+        "prior": null,
+        "pages": [
+          6
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 39,
+        "d": "p",
+        "t": "direct",
+        "label": "率真坦誠",
+        "value": 0.85,
+        "prior": null,
+        "pages": [
+          6,
+          7
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 39,
+        "d": "p",
+        "t": "resourceful",
+        "label": "足智多謀",
+        "value": 0.95,
+        "prior": 0.85,
+        "pages": [
+          6,
+          7
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 39,
+        "d": "p",
+        "t": "skill",
+        "label": "專業能幹",
+        "value": 0.9,
+        "prior": null,
+        "pages": [
+          6,
+          7
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 39,
+        "d": "p",
+        "t": "hobby",
+        "label": "興趣投入（情報蒐集）",
+        "value": 0.8,
+        "prior": 0.8,
+        "pages": [
+          6,
+          7
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 39,
+        "d": "p",
+        "t": "dependable",
+        "label": "可靠負責",
+        "value": 0.85,
+        "prior": null,
+        "pages": [
+          6,
+          7
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 39,
+        "d": "a",
+        "t": "showcase",
+        "label": "專長展現",
+        "value": 0.9,
+        "prior": null,
+        "pages": [
+          6,
+          7
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 50,
+        "d": "p",
+        "t": "direct",
+        "label": "率真坦誠",
+        "value": 0.9,
+        "prior": 0.85,
+        "pages": [
+          9,
+          10
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 50,
+        "d": "p",
+        "t": "competitive",
+        "label": "好勝不服輸",
+        "value": 0.9,
+        "prior": 0.85,
+        "pages": [
+          9,
+          10
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 50,
+        "d": "p",
+        "t": "individual",
+        "label": "堅持自我風格",
+        "value": 0.8,
+        "prior": null,
+        "pages": [
+          9,
+          10
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 50,
+        "d": "v",
+        "t": "cool",
+        "label": "英氣俐落",
+        "value": 0.85,
+        "prior": null,
+        "pages": [
+          9,
+          10
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 51,
+        "d": "v",
+        "t": "elegant",
+        "label": "端莊優雅",
+        "value": 0.95,
+        "prior": 0.85,
+        "pages": [
+          10
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 51,
+        "d": "v",
+        "t": "bookish",
+        "label": "清秀文靜（外型）",
+        "value": 0.85,
+        "prior": null,
+        "pages": [
+          10
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 45,
+        "d": "v",
+        "t": "elegant",
+        "label": "端莊優雅",
+        "value": 0.95,
+        "prior": 0.85,
+        "pages": [
+          10,
+          11
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 45,
+        "d": "v",
+        "t": "maternal",
+        "label": "母性氣質",
+        "value": 0.85,
+        "prior": null,
+        "pages": [
+          10,
+          11
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 45,
+        "d": "p",
+        "t": "kind",
+        "label": "溫柔體貼",
+        "value": 0.9,
+        "prior": null,
+        "pages": [
+          10,
+          11
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 45,
+        "d": "p",
+        "t": "loyal",
+        "label": "忠誠重情義",
+        "value": 0.95,
+        "prior": 0.9,
+        "pages": [
+          10,
+          11
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 64,
+        "d": "v",
+        "t": "playful",
+        "label": "活潑俏麗",
+        "value": 0.9,
+        "prior": 0.85,
+        "pages": [
+          10
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 64,
+        "d": "p",
+        "t": "lively",
+        "label": "活潑開朗",
+        "value": 0.85,
+        "prior": null,
+        "pages": [
+          10
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 64,
+        "d": "p",
+        "t": "direct",
+        "label": "率真坦誠",
+        "value": 0.9,
+        "prior": 0.85,
+        "pages": [
+          10
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 20,
+        "d": "p",
+        "t": "easygoing",
+        "label": "悠然自在",
+        "value": 0.95,
+        "prior": null,
+        "pages": [
+          13
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 20,
+        "d": "p",
+        "t": "direct",
+        "label": "率真坦誠",
+        "value": 0.85,
+        "prior": null,
+        "pages": [
+          13
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 20,
+        "d": "p",
+        "t": "witty",
+        "label": "幽默俏皮",
+        "value": 0.85,
+        "prior": 0.85,
+        "pages": [
+          13
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 20,
+        "d": "p",
+        "t": "individual",
+        "label": "堅持自我風格",
+        "value": 0.8,
+        "prior": null,
+        "pages": [
+          13
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 17,
+        "d": "v",
+        "t": "boyish",
+        "label": "中性英氣",
+        "value": 0.9,
+        "prior": 0.8,
+        "pages": [
+          14
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 17,
+        "d": "p",
+        "t": "direct",
+        "label": "率真坦誠",
+        "value": 0.9,
+        "prior": null,
+        "pages": [
+          14
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 17,
+        "d": "p",
+        "t": "lively",
+        "label": "活潑開朗",
+        "value": 0.85,
+        "prior": null,
+        "pages": [
+          14
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 17,
+        "d": "p",
+        "t": "enthusiasm",
+        "label": "熱情洋溢",
+        "value": 0.85,
+        "prior": null,
+        "pages": [
+          14
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 17,
+        "d": "p",
+        "t": "easygoing",
+        "label": "悠然自在",
+        "value": 0.75,
+        "prior": null,
+        "pages": [
+          14
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 25,
+        "d": "p",
+        "t": "composed",
+        "label": "冷靜沉著",
+        "value": 0.95,
+        "prior": 0.85,
+        "pages": [
+          15,
+          16
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 25,
+        "d": "p",
+        "t": "kind",
+        "label": "溫柔體貼",
+        "value": 0.95,
+        "prior": null,
+        "pages": [
+          15,
+          16
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 25,
+        "d": "v",
+        "t": "maternal",
+        "label": "母性氣質",
+        "value": 0.8,
+        "prior": null,
+        "pages": [
+          15,
+          16
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 25,
+        "d": "p",
+        "t": "easygoing",
+        "label": "悠然自在",
+        "value": 0.85,
+        "prior": null,
+        "pages": [
+          15,
+          16
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 25,
+        "d": "p",
+        "t": "leader",
+        "label": "領導氣質",
+        "value": 0.95,
+        "prior": 0.85,
+        "pages": [
+          15,
+          16
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 25,
+        "d": "p",
+        "t": "skill",
+        "label": "專業能幹",
+        "value": 1,
+        "prior": 0.85,
+        "pages": [
+          15,
+          16
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 28,
+        "d": "p",
+        "t": "composed",
+        "label": "冷靜沉著",
+        "value": 0.95,
+        "prior": null,
+        "pages": [
+          15,
+          16
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 28,
+        "d": "p",
+        "t": "kind",
+        "label": "溫柔體貼",
+        "value": 0.65,
+        "prior": null,
+        "pages": [
+          15,
+          16
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 28,
+        "d": "v",
+        "t": "maternal",
+        "label": "母性氣質",
+        "value": 0.3,
+        "prior": null,
+        "pages": [
+          15,
+          16
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 28,
+        "d": "p",
+        "t": "easygoing",
+        "label": "悠然自在",
+        "value": 0.95,
+        "prior": 0.85,
+        "pages": [
+          15,
+          16
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 28,
+        "d": "p",
+        "t": "leader",
+        "label": "領導氣質",
+        "value": 0.6,
+        "prior": null,
+        "pages": [
+          15,
+          16
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 28,
+        "d": "p",
+        "t": "skill",
+        "label": "專業能幹",
+        "value": 1,
+        "prior": 0.85,
+        "pages": [
+          15,
+          16
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 26,
+        "d": "p",
+        "t": "lively",
+        "label": "活潑開朗",
+        "value": 0.85,
+        "prior": null,
+        "pages": [
+          16,
+          17
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 26,
+        "d": "p",
+        "t": "enthusiasm",
+        "label": "熱情洋溢",
+        "value": 0.85,
+        "prior": 0.4,
+        "pages": [
+          16,
+          17
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 26,
+        "d": "p",
+        "t": "skill",
+        "label": "專業能幹",
+        "value": 0.95,
+        "prior": 0.85,
+        "pages": [
+          16,
+          17
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 26,
+        "d": "p",
+        "t": "hobby",
+        "label": "興趣投入",
+        "value": 0.9,
+        "prior": 0.85,
+        "pages": [
+          16,
+          17
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 26,
+        "d": "a",
+        "t": "showcase",
+        "label": "專長展現",
+        "value": 0.85,
+        "prior": 0.7,
+        "pages": [
+          16,
+          17
+        ],
+        "review": "candidate only; verify against full export"
+      }
+    ],
+    "pending": [
+      {
+        "id": 36,
+        "name": "玫瑰果",
+        "label": "日常化學反應",
+        "value": 0.95,
+        "pages": [
+          4,
+          5
+        ],
+        "reason": "new narrative set, ambiguous dimension, or disabled trait; do not infer ID"
+      },
+      {
+        "id": 32,
+        "name": "阿銀",
+        "label": "成全奉獻",
+        "value": 0.9,
+        "pages": [
+          5
+        ],
+        "reason": "new narrative set, ambiguous dimension, or disabled trait; do not infer ID"
+      },
+      {
+        "id": 39,
+        "name": "亞理紗",
+        "label": "爽朗大方",
+        "value": 0.8,
+        "pages": [
+          6,
+          7
+        ],
+        "reason": "new narrative set, ambiguous dimension, or disabled trait; do not infer ID"
+      },
+      {
+        "id": 39,
+        "name": "亞理紗",
+        "label": "青澀純真",
+        "value": 0.75,
+        "pages": [
+          6,
+          7
+        ],
+        "reason": "new narrative set, ambiguous dimension, or disabled trait; do not infer ID"
+      },
+      {
+        "id": 39,
+        "name": "亞理紗",
+        "label": "幕後支援",
+        "value": 0.85,
+        "pages": [
+          6,
+          7
+        ],
+        "reason": "new narrative set, ambiguous dimension, or disabled trait; do not infer ID"
+      },
+      {
+        "id": 39,
+        "name": "亞理紗",
+        "label": "反差魅力",
+        "value": 0.55,
+        "pages": [
+          6,
+          7
+        ],
+        "reason": "new narrative set, ambiguous dimension, or disabled trait; do not infer ID"
+      },
+      {
+        "id": 45,
+        "name": "庫拉拉",
+        "label": "照顧與守護",
+        "value": 0.95,
+        "pages": [
+          10,
+          11
+        ],
+        "reason": "new narrative set, ambiguous dimension, or disabled trait; do not infer ID"
+      },
+      {
+        "id": 45,
+        "name": "庫拉拉",
+        "label": "成全奉獻",
+        "value": 0.95,
+        "pages": [
+          10,
+          11
+        ],
+        "reason": "new narrative set, ambiguous dimension, or disabled trait; do not infer ID"
+      },
+      {
+        "id": 64,
+        "name": "優克莉莉",
+        "label": "爽朗大方",
+        "value": 0.85,
+        "pages": [
+          10
+        ],
+        "reason": "new narrative set, ambiguous dimension, or disabled trait; do not infer ID"
+      },
+      {
+        "id": 20,
+        "name": "宇津木優季",
+        "label": "日常化學反應",
+        "value": 0.9,
+        "pages": [
+          13
+        ],
+        "reason": "new narrative set, ambiguous dimension, or disabled trait; do not infer ID"
+      },
+      {
+        "id": 20,
+        "name": "宇津木優季",
+        "label": "反差魅力",
+        "value": 0.7,
+        "pages": [
+          13
+        ],
+        "reason": "new narrative set, ambiguous dimension, or disabled trait; do not infer ID"
+      },
+      {
+        "id": 25,
+        "name": "中嶋（中嶋麗羅）",
+        "label": "幕後支援",
+        "value": 1,
+        "pages": [
+          15,
+          16
+        ],
+        "reason": "new narrative set, ambiguous dimension, or disabled trait; do not infer ID"
+      },
+      {
+        "id": 28,
+        "name": "土屋（土屋夢屯）",
+        "label": "幕後支援",
+        "value": 1,
+        "pages": [
+          15,
+          16
+        ],
+        "reason": "new narrative set, ambiguous dimension, or disabled trait; do not infer ID"
+      },
+      {
+        "id": 26,
+        "name": "鈴木（鈴木真莉阿）",
+        "label": "爽朗大方",
+        "value": 0.85,
+        "pages": [
+          16,
+          17
+        ],
+        "reason": "new narrative set, ambiguous dimension, or disabled trait; do not infer ID"
+      },
+      {
+        "id": 26,
+        "name": "鈴木（鈴木真莉阿）",
+        "label": "幕後支援",
+        "value": 1,
+        "pages": [
+          16,
+          17
+        ],
+        "reason": "new narrative set, ambiguous dimension, or disabled trait; do not infer ID"
+      }
+    ],
+    "warning": "Mapping uses baseline labels and documented aliases; maternal dimension and persist semantics need confirmation; height candidate conflicts must be reviewed; no automatic overwrites."
+  },
+  "historicalB": {
+    "path": "broad-exploration-abc-v01312.json",
+    "method": "840 sessions, 280 per variant; paired seed, same synthetic strategy as prior experiment; unchanged engine and memberships",
+    "changes": {
+      "appearance": {
+        "id": 29,
+        "d": "v",
+        "title": "單純從外型與氣質來看，哪些類型容易吸引你的目光？",
+        "options": [
+          {
+            "tags": [
+              "petite"
+            ],
+            "text": "嬌小玲瓏"
+          },
+          {
+            "tags": [
+              "playful"
+            ],
+            "text": "活潑俏麗"
+          },
+          {
+            "tags": [
+              "mature"
+            ],
+            "text": "豐滿成熟"
+          },
+          {
+            "tags": [
+              "warmlook",
+              "maternal"
+            ],
+            "text": "柔和親切、令人安心"
+          },
+          {
+            "tags": [
+              "athletic"
+            ],
+            "text": "運動健美"
+          },
+          {
+            "tags": [
+              "boyish"
+            ],
+            "text": "中性英氣"
+          },
+          {
+            "tags": [
+              "bookish",
+              "delicate"
+            ],
+            "text": "清秀文靜"
+          },
+          {
+            "tags": [
+              "classic"
+            ],
+            "text": "端莊優雅"
+          },
+          {
+            "tags": [
+              "icy"
+            ],
+            "text": "冷艷凜然"
+          },
+          {
+            "tags": [
+              "relaxed"
+            ],
+            "text": "慵懶隨性"
+          },
+          {
+            "tags": [
+              "sunny",
+              "heroine"
+            ],
+            "text": "爽朗大方、明亮耀眼"
+          },
+          {
+            "tags": [
+              "ornate"
+            ],
+            "text": "華麗鮮明"
+          },
+          {
+            "tags": [
+              "cute",
+              "fresh"
+            ],
+            "text": "清新可愛"
+          },
+          {
+            "tags": [
+              "command"
+            ],
+            "text": "威風凜凜"
+          }
+        ],
+        "broad": true,
+        "group": "broad-v",
+        "late": false
+      },
+      "personality": {
+        "id": 30,
+        "d": "p",
+        "title": "哪些個性或行事風格容易讓你喜歡上一位角色？",
+        "options": [
+          {
+            "tags": [
+              "serious"
+            ],
+            "text": "認真努力"
+          },
+          {
+            "tags": [
+              "composed"
+            ],
+            "text": "冷靜沉著"
+          },
+          {
+            "tags": [
+              "lively"
+            ],
+            "text": "活潑開朗"
+          },
+          {
+            "tags": [
+              "mystery"
+            ],
+            "text": "神秘難以捉摸"
+          },
+          {
+            "tags": [
+              "resourceful"
+            ],
+            "text": "足智多謀"
+          },
+          {
+            "tags": [
+              "leader"
+            ],
+            "text": "領導氣質"
+          },
+          {
+            "tags": [
+              "kind"
+            ],
+            "text": "溫柔體貼"
+          },
+          {
+            "tags": [
+              "direct"
+            ],
+            "text": "率直坦誠"
+          },
+          {
+            "tags": [
+              "enthusiasm"
+            ],
+            "text": "熱情洋溢"
+          },
+          {
+            "tags": [
+              "focus"
+            ],
+            "text": "做事專注"
+          },
+          {
+            "tags": [
+              "easygoing"
+            ],
+            "text": "悠然自在"
+          },
+          {
+            "tags": [
+              "competitive"
+            ],
+            "text": "好勝不服輸"
+          },
+          {
+            "tags": [
+              "witty"
+            ],
+            "text": "幽默俏皮"
+          },
+          {
+            "tags": [
+              "dependable"
+            ],
+            "text": "可靠有責任感"
+          },
+          {
+            "tags": [
+              "individual"
+            ],
+            "text": "堅持自我風格"
+          },
+          {
+            "tags": [
+              "devoted"
+            ],
+            "text": "忠誠重情義"
+          },
+          {
+            "tags": [
+              "reserved"
+            ],
+            "text": "內斂細膩"
+          },
+          {
+            "tags": [
+              "hobby"
+            ],
+            "text": "熱愛自己的興趣"
+          },
+          {
+            "tags": [
+              "fair"
+            ],
+            "text": "重視公平競技"
+          }
+        ],
+        "broad": true,
+        "group": "broad-p",
+        "late": false
+      }
+    },
+    "limitations": [
+      "C combines tags by existing arithmetic mean, not fuzzy union; weak membership may dilute strong membership.",
+      "Heroine/sunny and cute/fresh are not synonyms; mappings are deliberately tentative and need semantic review.",
+      "Synthetic target affinity is circular proxy, not actual preferences.",
+      "No reading-time or browser test."
+    ],
+    "resultKeys": [
+      "n",
+      "exposed",
+      "chosen",
+      "lengths",
+      "targetN",
+      "top1",
+      "top5",
+      "top10",
+      "meanRank",
+      "meanMargin",
+      "targetRanks"
+    ],
+    "warning": "Existing v0.13.12 ABC experiment is not proof of final CP03 B configuration."
+  },
+  "next": [
+    "Recover original narrative definitions and membership from export; reconcile pending labels",
+    "Compare all documented question changes and dormant sets before integrated audit",
+    "Recover final B algorithm and experiments; keep historical ABC separate",
+    "Do not force historical totals or modify release"
+  ],
+  "workflow": {
+    "microCheckpoint": "每次有值得保存的獨立進展即新增歸檔：一批考據、一組設計決策、一次實驗或整合結果；未完成也可標記draft保存",
+    "verify": "提交後立即讀回比對；回報commit及路徑",
+    "conflict": "停止覆蓋或刪除，保留本地候選與遠端版本，讀取最新版本後比對，必要時另存新檔；禁止強制推送",
+    "release": "草稿歸檔與正式版本發布分離；不修改現行測驗",
+    "handoff": "每個小存檔記錄基準、成果、未決項目及下一步；對話累積時提前交接，無法精確監測剩餘容量",
+    "privacy": "僅保存專案必要資料，不公開原始私人對話或PDF"
+  }
+}
