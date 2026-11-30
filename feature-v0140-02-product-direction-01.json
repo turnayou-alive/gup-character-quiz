@@ -1,0 +1,79 @@
+{
+  "version": "0.14.0-feature-02-product-direction-01",
+  "status": "user-confirmed presentation direction; discovery algorithm pending",
+  "sources": [
+    {
+      "path": "feature-v0140-01-explanation-spec.json",
+      "blobSha": "d98f3823b8261c429c7ecf8041a7228064424f5c"
+    },
+    {
+      "path": "checkpoint-v0140-01.json",
+      "blobSha": "4d20c1c28ff17b28fd0d5fef647c51492481b42a"
+    },
+    {
+      "path": "checkpoint-v0140-03-recovery-04.json",
+      "blobSha": "1dce159fc669a28fbff9621510c66007747c33ad"
+    },
+    {
+      "path": "focus-v01312.html",
+      "blobSha": "ccac3af99d3b68c48b83e27ae23f2e5dced6ad2f"
+    }
+  ],
+  "userDecision": {
+    "goal": "幫助使用者找出最推",
+    "discoveryPosition": "非本命但有推",
+    "retainSections": [
+      "最推",
+      "2~5",
+      "6~10",
+      "其他你可能會喜歡的角色"
+    ],
+    "note": "User explicitly likes existing presentation and wants to preserve it."
+  },
+  "requirements": {
+    "ranking": "TOP1, TOP2–5 and TOP6–10 remain the single official ranking; discovery must not alter it",
+    "discovery": "Separate supplementary recommendations; no official rank; exclude top10; do not claim user likes a character as fact",
+    "explanation": "Use Feature 01 traceable reasons; no unsupported attraction claims",
+    "noPopularityBoost": true,
+    "runtimeAI": false
+  },
+  "proposals": {
+    "display": [
+      "TOP1 full explanation",
+      "TOP2–5 concise main reasons",
+      "TOP6–10 compact with optional detail",
+      "Discovery up to 3, may show fewer if insufficient evidence"
+    ],
+    "ties": "Preserve existing near-tie and tied-first handling; do not manufacture unique winner",
+    "discoverySignals": [
+      "selected preference with known membership",
+      "single-dimension standout supported by answers",
+      "shared supported appeal with top candidates",
+      "intermediate rank evidence when available"
+    ],
+    "note": "Signals and display count are new candidate design suggestions; no weights or thresholds approved yet."
+  },
+  "baseline": {
+    "discoveryImplementation": "let discovery=r.slice(10).sort((a,b)=>Math.max(...b.scores)-Math.max(...a.scores)||b.total-a.total).slice(0,3);",
+    "product": {
+      "goal": "協助玩家辨認心中的本命角色",
+      "flow": "先廣泛探索，再深入鑑別與收斂",
+      "discovery": "延伸推薦獨立於本命排名；使用玩家已選偏好、共同魅力、單維度突出及中途排名證據",
+      "noPopularityBoost": true,
+      "questionCount": [
+        8,
+        10
+      ],
+      "runtimeAI": false
+    }
+  },
+  "next": "Feature 02 algorithm specification and isolated tests; preserve layout; then Feature 03 prototype",
+  "workflow": {
+    "microCheckpoint": "每次有值得保存的獨立進展即新增歸檔：一批考據、一組設計決策、一次實驗或整合結果；未完成也可標記draft保存",
+    "verify": "提交後立即讀回比對；回報commit及路徑",
+    "conflict": "停止覆蓋或刪除，保留本地候選與遠端版本，讀取最新版本後比對，必要時另存新檔；禁止強制推送",
+    "release": "草稿歸檔與正式版本發布分離；不修改現行測驗",
+    "handoff": "每個小存檔記錄基準、成果、未決項目及下一步；對話累積時提前交接，無法精確監測剩餘容量",
+    "privacy": "僅保存專案必要資料，不公開原始私人對話或PDF"
+  }
+}
