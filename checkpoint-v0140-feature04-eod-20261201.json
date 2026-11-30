@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-01",
+  "timezone": "Asia/Taipei",
+  "status": "end-of-day checkpoint; development paused",
+  "vision": "不只找出你的最推，也讓你重新發現自己為什麼喜歡《少女與戰車》。",
+  "principles": [
+    "原作連結性",
+    "情感共鳴",
+    "鑑別能力",
+    "資訊獨立性",
+    "作答負擔",
+    "鑑別能力相當時優先採用能喚起原作記憶與情感共鳴的題目"
+  ],
+  "latestDraft": {
+    "path": "feature-v0140-04-voice-draft-01.html",
+    "commit": "96aa111fcff2b40075051be31cbddd5dd7956f63"
+  },
+  "test": {
+    "path": "feature-v0140-04-voice-test-01.json",
+    "commit": "0c9401f5158ea4ab58a17982efc6dda3dc22e284",
+    "checks": 12,
+    "passed": 12,
+    "scope": "six fixed prefixes, next-question exclusion and identical rankings; not full browser regression"
+  },
+  "completed": [
+    "32-question audit",
+    "nine wording edits",
+    "Q4/Q21 mutual exclusion"
+  ],
+  "next": [
+    "Optional post-result relationship exploration, independent of ranking and core question budget",
+    "Limited-information and tied-first result presentation",
+    "Deeper scene-based option refinement",
+    "Integrate Prototype 03 and regression/playtest"
+  ],
+  "openIssues": [
+    "Voice question actual information gain and wording comparison unvalidated; tie-break favors Q4",
+    "Full CP03 recovery and final B integration pending",
+    "Browser regression and focus group pending"
+  ],
+  "safety": {
+    "productionChanged": false,
+    "overwrite": false,
+    "personalQAStored": false
+  }
+}
