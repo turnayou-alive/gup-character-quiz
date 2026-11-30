@@ -1,0 +1,299 @@
+{
+  "version": "0.14.0-feature03-runtime-test-01",
+  "date": "2026-12-01",
+  "status": "actual JS runtime checks, not browser validation",
+  "sources": [
+    {
+      "path": "focus-v01312.html",
+      "blobSha": "ccac3af99d3b68c48b83e27ae23f2e5dced6ad2f"
+    },
+    {
+      "path": "feature-v0140-03-result-prototype-01.html",
+      "blobSha": "c450e03f71d923fcf0d448c2a62993e42cfb4c91"
+    },
+    {
+      "path": "feature-v0140-02-discovery-test-01.json",
+      "blobSha": "33647f654df5a122474427c7dbaeac5bbcf340bb"
+    }
+  ],
+  "method": "Execute exact inline scripts from GitHub in isolated JavaScript runtime without DOM, seven saved fixtures. Compare full ordered 65-character IDs and scores, invoke prototype discovery, primaryReasons and card functions. Snapshot generation follows baseline function. No full UI event or browser testing.",
+  "results": [
+    {
+      "id": "empty",
+      "checks": {
+        "rankExact": true,
+        "readOnly": true,
+        "unique": true,
+        "noOverlap": true,
+        "grounded": true,
+        "heroGrounded": true,
+        "cap": true,
+        "emptySuppressed": true,
+        "cardMarkup": true,
+        "noUnrankedLabel": true
+      },
+      "rec": [],
+      "hero": []
+    },
+    {
+      "id": "erwin_illustrative",
+      "checks": {
+        "rankExact": true,
+        "readOnly": true,
+        "unique": true,
+        "noOverlap": true,
+        "grounded": true,
+        "heroGrounded": true,
+        "cap": true,
+        "emptySuppressed": true,
+        "cardMarkup": true,
+        "noUnrankedLabel": true
+      },
+      "rec": [
+        {
+          "id": 17,
+          "name": "山鄉步",
+          "reason": "夥伴之間培養出令人感動的默契",
+          "qid": 25,
+          "index": 3,
+          "known": 1
+        },
+        {
+          "id": 55,
+          "name": "洋子",
+          "reason": "發揮專長，展現令人拍案叫絕的表現",
+          "qid": 25,
+          "index": 2,
+          "known": 1
+        },
+        {
+          "id": 40,
+          "name": "安丘比（安齋千代美）",
+          "reason": "夥伴之間培養出令人感動的默契",
+          "qid": 25,
+          "index": 3,
+          "known": 1
+        }
+      ],
+      "hero": [
+        {
+          "qid": 25,
+          "index": 2,
+          "d": "a",
+          "text": "發揮專長，展現令人拍案叫絕的表現"
+        },
+        {
+          "qid": 31,
+          "index": 0,
+          "d": "p",
+          "text": "平時悠閒，關鍵時刻卻可靠"
+        },
+        {
+          "qid": 29,
+          "index": 5,
+          "d": "v",
+          "text": "中性英氣"
+        }
+      ]
+    },
+    {
+      "id": "broad_over_three",
+      "checks": {
+        "rankExact": true,
+        "readOnly": true,
+        "unique": true,
+        "noOverlap": true,
+        "grounded": true,
+        "heroGrounded": true,
+        "cap": true,
+        "emptySuppressed": true,
+        "cardMarkup": true,
+        "noUnrankedLabel": true
+      },
+      "rec": [
+        {
+          "id": 6,
+          "name": "小山柚子",
+          "reason": "豐滿成熟",
+          "qid": 29,
+          "index": 2,
+          "known": 1
+        },
+        {
+          "id": 31,
+          "name": "噗喲炭（日吉葵）",
+          "reason": "柔和親切",
+          "qid": 29,
+          "index": 3,
+          "known": 1
+        },
+        {
+          "id": 44,
+          "name": "諾娜",
+          "reason": "豐滿成熟",
+          "qid": 29,
+          "index": 2,
+          "known": 1
+        }
+      ],
+      "hero": [
+        {
+          "qid": 29,
+          "index": 1,
+          "d": "v",
+          "text": "活潑俏麗"
+        },
+        {
+          "qid": 25,
+          "index": 2,
+          "d": "a",
+          "text": "發揮專長，展現令人拍案叫絕的表現"
+        }
+      ]
+    },
+    {
+      "id": "skip_and_repeat",
+      "checks": {
+        "rankExact": true,
+        "readOnly": true,
+        "unique": true,
+        "noOverlap": true,
+        "grounded": true,
+        "heroGrounded": true,
+        "cap": true,
+        "emptySuppressed": true,
+        "cardMarkup": true,
+        "noUnrankedLabel": true
+      },
+      "rec": [
+        {
+          "id": 32,
+          "name": "阿銀",
+          "reason": "堅持自我風格",
+          "qid": 30,
+          "index": 14,
+          "known": 1
+        },
+        {
+          "id": 36,
+          "name": "玫瑰果",
+          "reason": "堅持自我風格",
+          "qid": 30,
+          "index": 14,
+          "known": 1
+        },
+        {
+          "id": 40,
+          "name": "安丘比（安齋千代美）",
+          "reason": "堅持自我風格",
+          "qid": 30,
+          "index": 14,
+          "known": 1
+        }
+      ],
+      "hero": [
+        {
+          "qid": 30,
+          "index": 10,
+          "d": "p",
+          "text": "悠然自在"
+        }
+      ]
+    },
+    {
+      "id": "relationship_only",
+      "checks": {
+        "rankExact": true,
+        "readOnly": true,
+        "unique": true,
+        "noOverlap": true,
+        "grounded": true,
+        "heroGrounded": true,
+        "cap": true,
+        "emptySuppressed": true,
+        "cardMarkup": true,
+        "noUnrankedLabel": true
+      },
+      "rec": [],
+      "hero": []
+    },
+    {
+      "id": "single_dimension",
+      "checks": {
+        "rankExact": true,
+        "readOnly": true,
+        "unique": true,
+        "noOverlap": true,
+        "grounded": true,
+        "heroGrounded": true,
+        "cap": true,
+        "emptySuppressed": true,
+        "cardMarkup": true,
+        "noUnrankedLabel": true
+      },
+      "rec": [
+        {
+          "id": 32,
+          "name": "阿銀",
+          "reason": "中性英氣",
+          "qid": 29,
+          "index": 5,
+          "known": 1
+        },
+        {
+          "id": 52,
+          "name": "米卡",
+          "reason": "慵懶隨性",
+          "qid": 29,
+          "index": 9,
+          "known": 1
+        },
+        {
+          "id": 38,
+          "name": "直美",
+          "reason": "中性英氣",
+          "qid": 29,
+          "index": 5,
+          "known": 1
+        }
+      ],
+      "hero": [
+        {
+          "qid": 29,
+          "index": 5,
+          "d": "v",
+          "text": "中性英氣"
+        }
+      ]
+    },
+    {
+      "id": "all_skipped",
+      "checks": {
+        "rankExact": true,
+        "readOnly": true,
+        "unique": true,
+        "noOverlap": true,
+        "grounded": true,
+        "heroGrounded": true,
+        "cap": true,
+        "emptySuppressed": true,
+        "cardMarkup": true,
+        "noUnrankedLabel": true
+      },
+      "rec": [],
+      "hero": []
+    }
+  ],
+  "summary": {
+    "fixtures": 7,
+    "checks": 70,
+    "passed": 70
+  },
+  "limitations": [
+    "No actual browser or DOM event tests; back and preview only verified unchanged in prior static diff, not executed here.",
+    "No final CP03/B data or engine compatibility validation.",
+    "The 90% alternative reason rule in prototype can reduce candidate selection lift relative to the best reason; verify in real user testing; repeated reasons allowed.",
+    "Raw card HTML tested for markup presence, not visual accessibility or actual rendering."
+  ],
+  "next": "Browser smoke test and QA before user trial; keep production unchanged"
+}
