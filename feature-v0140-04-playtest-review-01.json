@@ -1,0 +1,38 @@
+{
+  "status": "proposal pending approval",
+  "source": "feature-v0140-03-result-prototype-02.html",
+  "findings": [
+    {
+      "id": "voice",
+      "question": 21,
+      "proposal": "exclude standalone voice question and audit other voice-tag questions; retain data"
+    },
+    {
+      "id": "relationship",
+      "question": 28,
+      "verified": "fixed utility .3; excluded late; unconditional empty result heading",
+      "proposal": "optional post-result exploration, no ranking effect, no core question cost"
+    },
+    {
+      "id": "limited",
+      "proposal": "equal prominence for tied first candidates, limited evidence heading, hide technical threshold from player UI"
+    },
+    {
+      "id": "recall",
+      "proposal": "scene-memory elicitation across all dimensions; compare in focus group, not infer universal preference from one tester"
+    }
+  ],
+  "qa": {
+    "anonymizedAppearanceFirst": {
+      "counts": {
+        "v": 4,
+        "p": 3,
+        "a": 2,
+        "r": 0
+      },
+      "coreQuestions": 9
+    },
+    "limitations": "one exported appearance-first session; story-first experience qualitative; no raw QA or personal preferences stored"
+  },
+  "next": "review proposals, then separate prototype and regression tests; no production changes"
+}
