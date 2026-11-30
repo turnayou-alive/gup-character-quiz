@@ -1,0 +1,29 @@
+{
+  "status": "design proposal; not implemented",
+  "supersedes": "voice removal proposal in feature-v0140-04-playtest-review-01.json",
+  "userDirection": "retain voice question if presentation can connect to animation performance and yield useful discrimination",
+  "proposal": {
+    "retainQuestion21": true,
+    "conditionalSelection": true,
+    "construct": "affective preference for vocal performance rather than recognition or voice actor knowledge",
+    "options": [
+      "relaxed delivery",
+      "expressive delivery",
+      "quiet presence",
+      "confident delivery",
+      "gentle delivery",
+      "distinct speech rhythm",
+      "vocal contrast"
+    ],
+    "maxSelections": 3,
+    "avoidDoubleCounting": true,
+    "characterExamples": "illustrative only; require evidence review before membership edits"
+  },
+  "validation": [
+    "audit all voice-related questions and tags",
+    "compare candidate discrimination and redundancy with personality/story",
+    "compare original and revised wording in playtests",
+    "record skip rate, recall, perceived relevance and ranking changes"
+  ],
+  "productionChanged": false
+}
