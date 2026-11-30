@@ -1,0 +1,448 @@
+{
+  "version": "0.14.0-feature-01-spec-01",
+  "date": "2026-11-30",
+  "status": "draft specification and isolated mathematical diagnostic; not implemented or released",
+  "sources": [
+    {
+      "path": "focus-v01312.html",
+      "blobSha": "ccac3af99d3b68c48b83e27ae23f2e5dced6ad2f"
+    },
+    {
+      "path": "checkpoint-v0140-03-recovery-04.json",
+      "blobSha": "1dce159fc669a28fbff9621510c66007747c33ad"
+    },
+    {
+      "path": "checkpoint-v0140-03-recovery-01.json",
+      "blobSha": "93f7eedf67ddbcf902b8c6d5a44e0003b81e142e"
+    },
+    {
+      "path": "checkpoint-v0140-01.json",
+      "blobSha": "4d20c1c28ff17b28fd0d5fef647c51492481b42a"
+    }
+  ],
+  "problem": "Existing matched() checks tag presence only; card() lists all traits and generic evidence, not weighted answer-specific explanation.",
+  "principles": [
+    "No rank changes, no new weights, no runtime AI",
+    "Only selected options may support preference explanations; unselected is not disliked",
+    "Unknown .15 is computational fallback, not observed trait; explicit zero is distinct",
+    "Generic character evidence cannot be promoted to exact scene evidence without verified linkage",
+    "Composite appeal is non-scoring and displayed only when all supporting tags are selected and supported"
+  ],
+  "contract": {
+    "input": [
+      "databaseVersion",
+      "characterId",
+      "answers with question/option IDs",
+      "dimensionWeights",
+      "rank-engine version",
+      "rank trace with per-question novelty and actual aggregation coefficients"
+    ],
+    "output": [
+      "dimension",
+      "questionId",
+      "optionIndex",
+      "optionText",
+      "tag IDs with membership, known status and confidence",
+      "weighted contribution",
+      "lift over unknown baseline",
+      "evidence reference or null",
+      "display reason",
+      "data limitation flags"
+    ],
+    "decomposition": "For baseline only: score prior = w_d * .25/(1+sum novelty). Each option contribution = w_d * novelty * coefficient * affinity/(1+sum novelty). Broad coefficient = .5/k plus .5/min(3,k) for top three; ordinary = 1/k. Sum prior and contributions reconstructs total. For tie at third, equal affinities permit equal sharing of top-three coefficient in final display; diagnostic uses stable index. Final B must expose own exact trace; do not assume baseline formula.",
+    "selection": "Draft display threshold: affinity >= .65, at least one known supporting membership >= .65, no unknown-only explanation. For multi-tag options do not assert all tags unless independently supported; show only supported subtraits, disclose partial match. Sort by positive lift, deduplicate canonical tag within dimension, max 3 primary reasons and max 1 per dimension when feasible; allow fewer. Thresholds are display-only candidates.",
+    "comparison": "Compare actual total difference by dimension and selected option contribution; include prior differences if applicable, label near-ties using existing .01 and .06 display boundaries, no confidence percentage. If tie, do not manufacture superiority. If no answers, no personalized rank explanation.",
+    "evidence": "Show actual selected option wording alongside trait label. Scene link only if tag-level source exists and scope matches. Otherwise use provisional character description separately, explicitly marked; confidence not score.",
+    "ui": "TOP1 up to three reasons, TOP2–5 compact strongest reason, TOP6–10 optional expansion, disclose unanswered dimension and evidence limits. No discovery scoring in Feature 01."
+  },
+  "fixtures": [
+    {
+      "id": "empty",
+      "answers": [],
+      "weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ]
+    },
+    {
+      "id": "erwin_illustrative",
+      "answers": [
+        {
+          "id": 29,
+          "d": "v",
+          "selected": [
+            5,
+            9
+          ]
+        },
+        {
+          "id": 30,
+          "d": "p",
+          "selected": [
+            10,
+            14
+          ]
+        },
+        {
+          "id": 25,
+          "d": "a",
+          "selected": [
+            2,
+            3
+          ]
+        },
+        {
+          "id": 31,
+          "d": "p",
+          "selected": [
+            0
+          ]
+        }
+      ],
+      "weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ]
+    },
+    {
+      "id": "broad_over_three",
+      "answers": [
+        {
+          "id": 29,
+          "d": "v",
+          "selected": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "id": 30,
+          "d": "p",
+          "selected": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "id": 25,
+          "d": "a",
+          "selected": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "weights": [
+        0.2,
+        0.6,
+        0.2
+      ]
+    },
+    {
+      "id": "skip_and_repeat",
+      "answers": [
+        {
+          "id": 29,
+          "d": "v",
+          "selected": []
+        },
+        {
+          "id": 30,
+          "d": "p",
+          "selected": [
+            10,
+            14
+          ]
+        },
+        {
+          "id": 31,
+          "d": "p",
+          "selected": [
+            0,
+            5
+          ]
+        },
+        {
+          "id": 25,
+          "d": "a",
+          "selected": []
+        }
+      ],
+      "weights": [
+        0.4,
+        0.4,
+        0.2
+      ]
+    }
+  ],
+  "diagnostic": {
+    "method": "Independent baseline formula reconstruction and per-option decomposition across four fixed synthetic fixtures; 65 characters each. Not browser test; does not run final B or production JS; no real player preference claim.",
+    "results": [
+      {
+        "id": "empty",
+        "characters": 65,
+        "maxAbsoluteError": 0,
+        "top": [
+          {
+            "id": 0,
+            "name": "西住美穗",
+            "total": 0.25,
+            "original": 0.25
+          },
+          {
+            "id": 1,
+            "name": "武部沙織",
+            "total": 0.25,
+            "original": 0.25
+          },
+          {
+            "id": 2,
+            "name": "五十鈴華",
+            "total": 0.25,
+            "original": 0.25
+          }
+        ]
+      },
+      {
+        "id": "erwin_illustrative",
+        "characters": 65,
+        "maxAbsoluteError": 1.1102230246251565e-16,
+        "top": [
+          {
+            "id": 13,
+            "name": "艾爾文（松本里子）",
+            "total": 0.5772727272727272,
+            "original": 0.5772727272727273
+          },
+          {
+            "id": 14,
+            "name": "左衛門佐（杉山清美）",
+            "total": 0.5189393939393939,
+            "original": 0.5189393939393939
+          },
+          {
+            "id": 52,
+            "name": "米卡",
+            "total": 0.5189393939393939,
+            "original": 0.5189393939393939
+          }
+        ],
+        "erwin": {
+          "prior": 0.11363636363636362,
+          "trace": [
+            {
+              "d": "p",
+              "qid": 30,
+              "index": 10,
+              "text": "悠然自在",
+              "terms": [
+                {
+                  "tag": "easygoing",
+                  "known": true,
+                  "value": 0.85
+                }
+              ],
+              "value": 0.85,
+              "novelty": 1,
+              "share": 0.5,
+              "contribution": 0.051515151515151514,
+              "lift": 0.04242424242424242
+            },
+            {
+              "d": "p",
+              "qid": 30,
+              "index": 14,
+              "text": "堅持自我風格",
+              "terms": [
+                {
+                  "tag": "individual",
+                  "known": true,
+                  "value": 0.85
+                }
+              ],
+              "value": 0.85,
+              "novelty": 1,
+              "share": 0.5,
+              "contribution": 0.051515151515151514,
+              "lift": 0.04242424242424242
+            },
+            {
+              "d": "p",
+              "qid": 31,
+              "index": 0,
+              "text": "平時悠閒，關鍵時刻卻可靠",
+              "terms": [
+                {
+                  "tag": "easygoing",
+                  "known": true,
+                  "value": 0.85
+                },
+                {
+                  "tag": "technical",
+                  "known": true,
+                  "value": 0.85
+                }
+              ],
+              "value": 0.85,
+              "novelty": 0.75,
+              "share": 1,
+              "contribution": 0.07727272727272727,
+              "lift": 0.06363636363636363
+            },
+            {
+              "d": "v",
+              "qid": 29,
+              "index": 5,
+              "text": "中性英氣",
+              "terms": [
+                {
+                  "tag": "boyish",
+                  "known": true,
+                  "value": 0.85
+                }
+              ],
+              "value": 0.85,
+              "novelty": 1,
+              "share": 0.5,
+              "contribution": 0.07083333333333333,
+              "lift": 0.05833333333333333
+            },
+            {
+              "d": "v",
+              "qid": 29,
+              "index": 9,
+              "text": "慵懶隨性",
+              "terms": [
+                {
+                  "tag": "relaxed",
+                  "known": true,
+                  "value": 0.85
+                }
+              ],
+              "value": 0.85,
+              "novelty": 1,
+              "share": 0.5,
+              "contribution": 0.07083333333333333,
+              "lift": 0.05833333333333333
+            },
+            {
+              "d": "a",
+              "qid": 25,
+              "index": 2,
+              "text": "發揮專長，展現令人拍案叫絕的表現",
+              "terms": [
+                {
+                  "tag": "showcase",
+                  "known": true,
+                  "value": 1
+                }
+              ],
+              "value": 1,
+              "novelty": 1,
+              "share": 0.5,
+              "contribution": 0.08333333333333333,
+              "lift": 0.07083333333333333
+            },
+            {
+              "d": "a",
+              "qid": 25,
+              "index": 3,
+              "text": "夥伴之間培養出令人感動的默契",
+              "terms": [
+                {
+                  "tag": "teamwork",
+                  "known": true,
+                  "value": 0.7
+                }
+              ],
+              "value": 0.7,
+              "novelty": 1,
+              "share": 0.5,
+              "contribution": 0.05833333333333333,
+              "lift": 0.04583333333333332
+            }
+          ],
+          "total": 0.5772727272727272
+        }
+      },
+      {
+        "id": "broad_over_three",
+        "characters": 65,
+        "maxAbsoluteError": 1.1102230246251565e-16,
+        "top": [
+          {
+            "id": 28,
+            "name": "土屋（土屋夢屯）",
+            "total": 0.3983333333333334,
+            "original": 0.3983333333333333
+          },
+          {
+            "id": 19,
+            "name": "阪口桂利奈",
+            "total": 0.3852083333333334,
+            "original": 0.3852083333333333
+          },
+          {
+            "id": 8,
+            "name": "磯邊典子",
+            "total": 0.38083333333333336,
+            "original": 0.38083333333333336
+          }
+        ]
+      },
+      {
+        "id": "skip_and_repeat",
+        "characters": 65,
+        "maxAbsoluteError": 1.1102230246251565e-16,
+        "top": [
+          {
+            "id": 13,
+            "name": "艾爾文（松本里子）",
+            "total": 0.40272727272727277,
+            "original": 0.40272727272727266
+          },
+          {
+            "id": 14,
+            "name": "左衛門佐（杉山清美）",
+            "total": 0.38363636363636366,
+            "original": 0.38363636363636366
+          },
+          {
+            "id": 52,
+            "name": "米卡",
+            "total": 0.38363636363636366,
+            "original": 0.38363636363636366
+          }
+        ]
+      }
+    ]
+  },
+  "next": [
+    "Review explanation wording and thresholds",
+    "Feature 02 discovery spec",
+    "Feature 03 isolated result-page implementation with engine trace adapter",
+    "Run exact parity on final integrated B and browser QA"
+  ],
+  "workflow": {
+    "microCheckpoint": "每次有值得保存的獨立進展即新增歸檔：一批考據、一組設計決策、一次實驗或整合結果；未完成也可標記draft保存",
+    "verify": "提交後立即讀回比對；回報commit及路徑",
+    "conflict": "停止覆蓋或刪除，保留本地候選與遠端版本，讀取最新版本後比對，必要時另存新檔；禁止強制推送",
+    "release": "草稿歸檔與正式版本發布分離；不修改現行測驗",
+    "handoff": "每個小存檔記錄基準、成果、未決項目及下一步；對話累積時提前交接，無法精確監測剩餘容量",
+    "privacy": "僅保存專案必要資料，不公開原始私人對話或PDF"
+  }
+}
