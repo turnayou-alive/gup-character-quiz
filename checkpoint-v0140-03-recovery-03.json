@@ -1,0 +1,412 @@
+{
+  "version": "0.14.0-checkpoint-03-recovery-03",
+  "date": "2026-11-30",
+  "status": "provisional narrative reconstruction; not original CP03; no production changes",
+  "sources": [
+    {
+      "path": "checkpoint-v0140-03-recovery-02.json",
+      "blobSha": "9f5db57c81bc926b74bfb3315c7b2be30774f336"
+    },
+    {
+      "path": "checkpoint-v0140-03-recovery-01.json",
+      "blobSha": "93f7eedf67ddbcf902b8c6d5a44e0003b81e142e"
+    },
+    {
+      "path": "checkpoint-v0140-01.json",
+      "blobSha": "4d20c1c28ff17b28fd0d5fef647c51492481b42a"
+    }
+  ],
+  "baseline": {
+    "sets": 16,
+    "entries": 195,
+    "ids": [
+      "acceptance",
+      "belong",
+      "change",
+      "duty",
+      "effort",
+      "own",
+      "path",
+      "persist",
+      "recognition",
+      "resilience",
+      "respect",
+      "reveal",
+      "rival",
+      "showcase",
+      "teamwork",
+      "tradition"
+    ]
+  },
+  "provisionalDefinitions": [
+    {
+      "id": "recovery_daily_chemistry",
+      "label": "日常化學反應",
+      "definition": "非必須依賴比賽結果或重大成長的日常互動魅力，例如對話節奏、鬥嘴與自然默契。",
+      "distinguish": "teamwork 是合作默契，belong 是歸屬關係的形成；不因同隊自動賦值。",
+      "questionDraft": {
+        "id": 17,
+        "text": "即使沒有比賽，角色之間的日常互動也讓你想一看再看。"
+      },
+      "status": "newly drafted recovery hypothesis, original ID and wording unknown; question text newly authored, not original",
+      "members": [
+        36,
+        20
+      ]
+    },
+    {
+      "id": "recovery_selfless_support",
+      "label": "成全奉獻",
+      "definition": "為他人的目標、機會或福祉作出具體選擇或付出。",
+      "distinguish": "duty 著重自身責任；不得只因忠誠或服從推定奉獻。",
+      "questionDraft": {
+        "id": 23,
+        "text": "願意為了成全他人，作出實際的付出。"
+      },
+      "status": "newly drafted recovery hypothesis, original ID and wording unknown; question text newly authored, not original",
+      "members": [
+        32,
+        45
+      ]
+    },
+    {
+      "id": "recovery_backstage_support",
+      "label": "幕後支援",
+      "definition": "透過非焦點位置的技術、情報、協調或其他具體支援，使他人或團隊得以行動。",
+      "distinguish": "showcase 著重專長的出色展現，teamwork 著重協作；不能只因職務給分。",
+      "questionDraft": {
+        "id": 14,
+        "text": "在不顯眼的位置提供關鍵支援，讓夥伴得以發揮。"
+      },
+      "status": "newly drafted recovery hypothesis, original ID and wording unknown; question text newly authored, not original",
+      "members": [
+        39,
+        25,
+        28,
+        26
+      ]
+    },
+    {
+      "id": "recovery_contrast",
+      "label": "反差魅力",
+      "definition": "原作中可觀察到兩種不同面向並存所形成的吸引力，不要求角色經歷永久改變。",
+      "distinguish": "reveal 著重原先不為人知的一面被揭示；change 著重觀念改變。",
+      "questionDraft": {
+        "id": 17,
+        "text": "看見角色平時的形象與另一面形成令人喜愛的反差。"
+      },
+      "status": "newly drafted recovery hypothesis, original ID and wording unknown; question text newly authored, not original",
+      "members": [
+        39,
+        20
+      ]
+    },
+    {
+      "id": "recovery_caretaking",
+      "label": "照顧與守護",
+      "definition": "原作中具體照顧、保護或支持特定他人的行為及互動。",
+      "distinguish": "個性 care/kind 是行事傾向，母性外型是視覺氣質；成全奉獻強調付出或讓渡。",
+      "questionDraft": {
+        "id": 11,
+        "text": "角色在他人需要時以實際行動照顧或守護對方。"
+      },
+      "status": "newly drafted recovery hypothesis, original ID and wording unknown; question text newly authored, not original",
+      "members": [
+        45
+      ]
+    }
+  ],
+  "candidatePatch": {
+    "existing": [
+      {
+        "id": 32,
+        "d": "a",
+        "t": "showcase",
+        "label": "專長展現",
+        "value": 0.85,
+        "prior": null,
+        "pages": [
+          5
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 32,
+        "d": "a",
+        "t": "persist",
+        "label": "堅持自我（敘事）",
+        "value": 1,
+        "prior": null,
+        "pages": [
+          5
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 34,
+        "d": "a",
+        "t": "duty",
+        "label": "承擔責任",
+        "value": 0.9,
+        "prior": null,
+        "pages": [
+          6
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 34,
+        "d": "a",
+        "t": "recognition",
+        "label": "獲得認可",
+        "value": 0.95,
+        "prior": null,
+        "pages": [
+          6
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 39,
+        "d": "a",
+        "t": "showcase",
+        "label": "專長展現",
+        "value": 0.9,
+        "prior": null,
+        "pages": [
+          6,
+          7
+        ],
+        "review": "candidate only; verify against full export"
+      },
+      {
+        "id": 26,
+        "d": "a",
+        "t": "showcase",
+        "label": "專長展現",
+        "value": 0.85,
+        "prior": 0.7,
+        "pages": [
+          16,
+          17
+        ],
+        "review": "candidate only; verify against full export"
+      }
+    ],
+    "provisionalNew": [
+      {
+        "id": 36,
+        "name": "玫瑰果",
+        "tag": "recovery_daily_chemistry",
+        "value": 0.95,
+        "pages": [
+          4,
+          5
+        ],
+        "source": "Recovery 01 PDF transcription; candidate values, not independently verified"
+      },
+      {
+        "id": 32,
+        "name": "阿銀",
+        "tag": "recovery_selfless_support",
+        "value": 0.9,
+        "pages": [
+          5
+        ],
+        "source": "Recovery 01 PDF transcription; candidate values, not independently verified"
+      },
+      {
+        "id": 39,
+        "name": "亞理紗",
+        "tag": "recovery_backstage_support",
+        "value": 0.85,
+        "pages": [
+          6,
+          7
+        ],
+        "source": "Recovery 01 PDF transcription; candidate values, not independently verified"
+      },
+      {
+        "id": 39,
+        "name": "亞理紗",
+        "tag": "recovery_contrast",
+        "value": 0.55,
+        "pages": [
+          6,
+          7
+        ],
+        "source": "Recovery 01 PDF transcription; candidate values, not independently verified"
+      },
+      {
+        "id": 45,
+        "name": "庫拉拉",
+        "tag": "recovery_caretaking",
+        "value": 0.95,
+        "pages": [
+          10,
+          11
+        ],
+        "source": "Recovery 01 PDF transcription; candidate values, not independently verified"
+      },
+      {
+        "id": 45,
+        "name": "庫拉拉",
+        "tag": "recovery_selfless_support",
+        "value": 0.95,
+        "pages": [
+          10,
+          11
+        ],
+        "source": "Recovery 01 PDF transcription; candidate values, not independently verified"
+      },
+      {
+        "id": 20,
+        "name": "宇津木優季",
+        "tag": "recovery_daily_chemistry",
+        "value": 0.9,
+        "pages": [
+          13
+        ],
+        "source": "Recovery 01 PDF transcription; candidate values, not independently verified"
+      },
+      {
+        "id": 20,
+        "name": "宇津木優季",
+        "tag": "recovery_contrast",
+        "value": 0.7,
+        "pages": [
+          13
+        ],
+        "source": "Recovery 01 PDF transcription; candidate values, not independently verified"
+      },
+      {
+        "id": 25,
+        "name": "中嶋（中嶋麗羅）",
+        "tag": "recovery_backstage_support",
+        "value": 1,
+        "pages": [
+          15,
+          16
+        ],
+        "source": "Recovery 01 PDF transcription; candidate values, not independently verified"
+      },
+      {
+        "id": 28,
+        "name": "土屋（土屋夢屯）",
+        "tag": "recovery_backstage_support",
+        "value": 1,
+        "pages": [
+          15,
+          16
+        ],
+        "source": "Recovery 01 PDF transcription; candidate values, not independently verified"
+      },
+      {
+        "id": 26,
+        "name": "鈴木（鈴木真莉阿）",
+        "tag": "recovery_backstage_support",
+        "value": 1,
+        "pages": [
+          16,
+          17
+        ],
+        "source": "Recovery 01 PDF transcription; candidate values, not independently verified"
+      }
+    ],
+    "priorCheckpoint01": [
+      {
+        "id": 7,
+        "tag": "duty",
+        "value": 1
+      },
+      {
+        "id": 7,
+        "tag": "recognition",
+        "value": 0.95
+      },
+      {
+        "id": 7,
+        "tag": "reveal",
+        "value": 0.9
+      }
+    ],
+    "deferredNonNarrative": [
+      {
+        "id": 39,
+        "name": "亞理紗",
+        "label": "爽朗大方",
+        "value": 0.8,
+        "pages": [
+          6,
+          7
+        ],
+        "reason": "new narrative set, ambiguous dimension, or disabled trait; do not infer ID"
+      },
+      {
+        "id": 39,
+        "name": "亞理紗",
+        "label": "青澀純真",
+        "value": 0.75,
+        "pages": [
+          6,
+          7
+        ],
+        "reason": "new narrative set, ambiguous dimension, or disabled trait; do not infer ID"
+      },
+      {
+        "id": 64,
+        "name": "優克莉莉",
+        "label": "爽朗大方",
+        "value": 0.85,
+        "pages": [
+          10
+        ],
+        "reason": "new narrative set, ambiguous dimension, or disabled trait; do not infer ID"
+      },
+      {
+        "id": 26,
+        "name": "鈴木（鈴木真莉阿）",
+        "label": "爽朗大方",
+        "value": 0.85,
+        "pages": [
+          16,
+          17
+        ],
+        "reason": "new narrative set, ambiguous dimension, or disabled trait; do not infer ID"
+      }
+    ]
+  },
+  "diagnostic": {
+    "baselineEntries": 195,
+    "afterCP01": 196,
+    "afterRecoveredNarrative": 212,
+    "historicalTarget": 292,
+    "provisionalSets": 21,
+    "knownNewEntries": 11,
+    "existingUpdates": 1,
+    "existingAdds": 5,
+    "warning": "Count match of sets does not establish original taxonomy; historical membership deficit is not a quota."
+  },
+  "questionPolicy": {
+    "status": "draft alternatives only, not applied",
+    "broadQuestion25": "keep 8 options, cap 4; original final text unknown",
+    "drafts": "append or revise only after review of overlap and adaptive exposure; do not change engine or live HTML",
+    "unknown": 0.15,
+    "compositeExtraScore": false
+  },
+  "remaining": [
+    "Original definitions and IDs from full export",
+    "Reconcile narrative evidence and complete matrix",
+    "Verify question mappings and duplicate scoring",
+    "Review draft question wording and cap effects",
+    "B algorithm recovery"
+  ],
+  "workflow": {
+    "microCheckpoint": "每次有值得保存的獨立進展即新增歸檔：一批考據、一組設計決策、一次實驗或整合結果；未完成也可標記draft保存",
+    "verify": "提交後立即讀回比對；回報commit及路徑",
+    "conflict": "停止覆蓋或刪除，保留本地候選與遠端版本，讀取最新版本後比對，必要時另存新檔；禁止強制推送",
+    "release": "草稿歸檔與正式版本發布分離；不修改現行測驗",
+    "handoff": "每個小存檔記錄基準、成果、未決項目及下一步；對話累積時提前交接，無法精確監測剩餘容量",
+    "privacy": "僅保存專案必要資料，不公開原始私人對話或PDF"
+  }
+}
