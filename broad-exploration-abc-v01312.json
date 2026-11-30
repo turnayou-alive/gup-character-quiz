@@ -1,0 +1,2912 @@
+{
+  "base": "0.13.12-focus-alpha",
+  "status": "offline candidate; not released",
+  "method": "840 sessions, 280 per variant; paired seed, same synthetic strategy as prior experiment; unchanged engine and memberships",
+  "changes": {
+    "appearance": {
+      "id": 29,
+      "d": "v",
+      "title": "單純從外型與氣質來看，哪些類型容易吸引你的目光？",
+      "options": [
+        {
+          "tags": [
+            "petite"
+          ],
+          "text": "嬌小玲瓏"
+        },
+        {
+          "tags": [
+            "playful"
+          ],
+          "text": "活潑俏麗"
+        },
+        {
+          "tags": [
+            "mature"
+          ],
+          "text": "豐滿成熟"
+        },
+        {
+          "tags": [
+            "warmlook",
+            "maternal"
+          ],
+          "text": "柔和親切、令人安心"
+        },
+        {
+          "tags": [
+            "athletic"
+          ],
+          "text": "運動健美"
+        },
+        {
+          "tags": [
+            "boyish"
+          ],
+          "text": "中性英氣"
+        },
+        {
+          "tags": [
+            "bookish",
+            "delicate"
+          ],
+          "text": "清秀文靜"
+        },
+        {
+          "tags": [
+            "classic"
+          ],
+          "text": "端莊優雅"
+        },
+        {
+          "tags": [
+            "icy"
+          ],
+          "text": "冷艷凜然"
+        },
+        {
+          "tags": [
+            "relaxed"
+          ],
+          "text": "慵懶隨性"
+        },
+        {
+          "tags": [
+            "sunny",
+            "heroine"
+          ],
+          "text": "爽朗大方、明亮耀眼"
+        },
+        {
+          "tags": [
+            "ornate"
+          ],
+          "text": "華麗鮮明"
+        },
+        {
+          "tags": [
+            "cute",
+            "fresh"
+          ],
+          "text": "清新可愛"
+        },
+        {
+          "tags": [
+            "command"
+          ],
+          "text": "威風凜凜"
+        }
+      ],
+      "broad": true,
+      "group": "broad-v",
+      "late": false
+    },
+    "personality": {
+      "id": 30,
+      "d": "p",
+      "title": "哪些個性或行事風格容易讓你喜歡上一位角色？",
+      "options": [
+        {
+          "tags": [
+            "serious"
+          ],
+          "text": "認真努力"
+        },
+        {
+          "tags": [
+            "composed"
+          ],
+          "text": "冷靜沉著"
+        },
+        {
+          "tags": [
+            "lively"
+          ],
+          "text": "活潑開朗"
+        },
+        {
+          "tags": [
+            "mystery"
+          ],
+          "text": "神秘難以捉摸"
+        },
+        {
+          "tags": [
+            "resourceful"
+          ],
+          "text": "足智多謀"
+        },
+        {
+          "tags": [
+            "leader"
+          ],
+          "text": "領導氣質"
+        },
+        {
+          "tags": [
+            "kind"
+          ],
+          "text": "溫柔體貼"
+        },
+        {
+          "tags": [
+            "direct"
+          ],
+          "text": "率直坦誠"
+        },
+        {
+          "tags": [
+            "enthusiasm"
+          ],
+          "text": "熱情洋溢"
+        },
+        {
+          "tags": [
+            "focus"
+          ],
+          "text": "做事專注"
+        },
+        {
+          "tags": [
+            "easygoing"
+          ],
+          "text": "悠然自在"
+        },
+        {
+          "tags": [
+            "competitive"
+          ],
+          "text": "好勝不服輸"
+        },
+        {
+          "tags": [
+            "witty"
+          ],
+          "text": "幽默俏皮"
+        },
+        {
+          "tags": [
+            "dependable"
+          ],
+          "text": "可靠有責任感"
+        },
+        {
+          "tags": [
+            "individual"
+          ],
+          "text": "堅持自我風格"
+        },
+        {
+          "tags": [
+            "devoted"
+          ],
+          "text": "忠誠重情義"
+        },
+        {
+          "tags": [
+            "reserved"
+          ],
+          "text": "內斂細膩"
+        },
+        {
+          "tags": [
+            "hobby"
+          ],
+          "text": "熱愛自己的興趣"
+        },
+        {
+          "tags": [
+            "fair"
+          ],
+          "text": "重視公平競技"
+        }
+      ],
+      "broad": true,
+      "group": "broad-p",
+      "late": false
+    }
+  },
+  "results": {
+    "A": {
+      "n": 280,
+      "exposed": {
+        "p": {
+          "serious": 280,
+          "composed": 280,
+          "lively": 280,
+          "mystery": 280,
+          "resourceful": 280,
+          "leader": 280,
+          "kind": 280,
+          "direct": 280,
+          "enthusiasm": 280,
+          "focus": 280,
+          "easygoing": 280,
+          "competitive": 280,
+          "witty": 280,
+          "dependable": 280,
+          "individual": 280,
+          "devoted": 280,
+          "reserved": 280,
+          "hobby": 257,
+          "bond": 189,
+          "quiet": 189,
+          "energy": 196,
+          "lead": 243,
+          "skill": 243,
+          "care": 277,
+          "wit": 277,
+          "calm": 181,
+          "odd": 6,
+          "fair": 23,
+          "free": 20,
+          "pride": 15,
+          "loyal": 1,
+          "humor": 18
+        },
+        "v": {
+          "petite": 280,
+          "playful": 280,
+          "mature": 280,
+          "warmlook": 280,
+          "athletic": 280,
+          "boyish": 280,
+          "bookish": 280,
+          "classic": 280,
+          "icy": 280,
+          "relaxed": 280,
+          "sunny": 280,
+          "ornate": 280,
+          "military": 140,
+          "distinct": 140,
+          "understated": 140,
+          "personalcostume": 140,
+          "bright": 261,
+          "cool": 229,
+          "gentle": 234,
+          "bold": 246,
+          "unique": 186,
+          "soft": 225,
+          "plain": 186,
+          "elegant": 119,
+          "sport": 67,
+          "cute": 61,
+          "low": 119,
+          "sharp": 119
+        },
+        "a": {
+          "path": 280,
+          "effort": 280,
+          "showcase": 280,
+          "teamwork": 280,
+          "reveal": 280,
+          "respect": 280,
+          "resilience": 280,
+          "acceptance": 280,
+          "own": 206,
+          "belong": 165,
+          "persist": 206,
+          "rival": 153,
+          "recognition": 155,
+          "change": 135,
+          "duty": 145,
+          "tradition": 32
+        }
+      },
+      "chosen": {
+        "p": {
+          "quiet": 72,
+          "hobby": 118,
+          "wit": 124,
+          "competitive": 29,
+          "kind": 31,
+          "serious": 24,
+          "skill": 84,
+          "care": 123,
+          "easygoing": 25,
+          "focus": 36,
+          "composed": 33,
+          "lively": 35,
+          "energy": 63,
+          "calm": 82,
+          "mystery": 26,
+          "odd": 3,
+          "lead": 92,
+          "pride": 6,
+          "loyal": 1,
+          "dependable": 26,
+          "resourceful": 26,
+          "free": 5,
+          "fair": 4,
+          "witty": 23,
+          "individual": 26,
+          "bond": 71,
+          "devoted": 51,
+          "enthusiasm": 44,
+          "direct": 24,
+          "reserved": 28,
+          "leader": 38,
+          "humor": 8
+        },
+        "v": {
+          "playful": 47,
+          "understated": 25,
+          "athletic": 73,
+          "cool": 83,
+          "bold": 106,
+          "gentle": 96,
+          "soft": 66,
+          "unique": 57,
+          "ornate": 52,
+          "military": 42,
+          "mature": 42,
+          "sunny": 53,
+          "boyish": 66,
+          "sport": 21,
+          "bright": 114,
+          "plain": 62,
+          "petite": 42,
+          "relaxed": 32,
+          "distinct": 31,
+          "personalcostume": 40,
+          "classic": 75,
+          "icy": 34,
+          "warmlook": 50,
+          "bookish": 32,
+          "elegant": 37,
+          "cute": 26,
+          "sharp": 41,
+          "low": 45
+        },
+        "a": {
+          "acceptance": 41,
+          "persist": 76,
+          "belong": 68,
+          "resilience": 60,
+          "teamwork": 108,
+          "path": 56,
+          "own": 81,
+          "recognition": 66,
+          "respect": 58,
+          "reveal": 50,
+          "effort": 65,
+          "rival": 49,
+          "showcase": 85,
+          "duty": 58,
+          "change": 58,
+          "tradition": 8
+        }
+      },
+      "lengths": {
+        "8": 19,
+        "9": 2,
+        "10": 259
+      },
+      "targetN": 140,
+      "top1": 72,
+      "top5": 118,
+      "top10": 127,
+      "meanRank": 3.4714285714285715,
+      "meanMargin": 0.03790489404852677,
+      "targetRanks": [
+        {
+          "session": 20,
+          "target": 19,
+          "rank": 3
+        },
+        {
+          "session": 21,
+          "target": 22,
+          "rank": 3
+        },
+        {
+          "session": 22,
+          "target": 24,
+          "rank": 17
+        },
+        {
+          "session": 23,
+          "target": 26,
+          "rank": 4
+        },
+        {
+          "session": 24,
+          "target": 29,
+          "rank": 3
+        },
+        {
+          "session": 25,
+          "target": 31,
+          "rank": 1
+        },
+        {
+          "session": 26,
+          "target": 34,
+          "rank": 1
+        },
+        {
+          "session": 27,
+          "target": 36,
+          "rank": 1
+        },
+        {
+          "session": 28,
+          "target": 39,
+          "rank": 1
+        },
+        {
+          "session": 29,
+          "target": 41,
+          "rank": 1
+        },
+        {
+          "session": 30,
+          "target": 44,
+          "rank": 1
+        },
+        {
+          "session": 31,
+          "target": 46,
+          "rank": 1
+        },
+        {
+          "session": 32,
+          "target": 48,
+          "rank": 1
+        },
+        {
+          "session": 33,
+          "target": 51,
+          "rank": 20
+        },
+        {
+          "session": 34,
+          "target": 53,
+          "rank": 1
+        },
+        {
+          "session": 35,
+          "target": 56,
+          "rank": 1
+        },
+        {
+          "session": 36,
+          "target": 58,
+          "rank": 4
+        },
+        {
+          "session": 37,
+          "target": 61,
+          "rank": 3
+        },
+        {
+          "session": 38,
+          "target": 63,
+          "rank": 16
+        },
+        {
+          "session": 39,
+          "target": 1,
+          "rank": 1
+        },
+        {
+          "session": 60,
+          "target": 11,
+          "rank": 2
+        },
+        {
+          "session": 61,
+          "target": 14,
+          "rank": 1
+        },
+        {
+          "session": 62,
+          "target": 16,
+          "rank": 1
+        },
+        {
+          "session": 63,
+          "target": 19,
+          "rank": 11
+        },
+        {
+          "session": 64,
+          "target": 21,
+          "rank": 2
+        },
+        {
+          "session": 65,
+          "target": 23,
+          "rank": 2
+        },
+        {
+          "session": 66,
+          "target": 26,
+          "rank": 1
+        },
+        {
+          "session": 67,
+          "target": 28,
+          "rank": 1
+        },
+        {
+          "session": 68,
+          "target": 31,
+          "rank": 11
+        },
+        {
+          "session": 69,
+          "target": 33,
+          "rank": 1
+        },
+        {
+          "session": 70,
+          "target": 36,
+          "rank": 1
+        },
+        {
+          "session": 71,
+          "target": 38,
+          "rank": 1
+        },
+        {
+          "session": 72,
+          "target": 41,
+          "rank": 1
+        },
+        {
+          "session": 73,
+          "target": 43,
+          "rank": 2
+        },
+        {
+          "session": 74,
+          "target": 45,
+          "rank": 2
+        },
+        {
+          "session": 75,
+          "target": 48,
+          "rank": 1
+        },
+        {
+          "session": 76,
+          "target": 50,
+          "rank": 1
+        },
+        {
+          "session": 77,
+          "target": 53,
+          "rank": 2
+        },
+        {
+          "session": 78,
+          "target": 55,
+          "rank": 4
+        },
+        {
+          "session": 79,
+          "target": 58,
+          "rank": 1
+        },
+        {
+          "session": 100,
+          "target": 3,
+          "rank": 1
+        },
+        {
+          "session": 101,
+          "target": 6,
+          "rank": 6
+        },
+        {
+          "session": 102,
+          "target": 8,
+          "rank": 2
+        },
+        {
+          "session": 103,
+          "target": 11,
+          "rank": 12
+        },
+        {
+          "session": 104,
+          "target": 13,
+          "rank": 2
+        },
+        {
+          "session": 105,
+          "target": 16,
+          "rank": 2
+        },
+        {
+          "session": 106,
+          "target": 18,
+          "rank": 3
+        },
+        {
+          "session": 107,
+          "target": 20,
+          "rank": 8
+        },
+        {
+          "session": 108,
+          "target": 23,
+          "rank": 5
+        },
+        {
+          "session": 109,
+          "target": 25,
+          "rank": 3
+        },
+        {
+          "session": 110,
+          "target": 28,
+          "rank": 2
+        },
+        {
+          "session": 111,
+          "target": 30,
+          "rank": 2
+        },
+        {
+          "session": 112,
+          "target": 33,
+          "rank": 2
+        },
+        {
+          "session": 113,
+          "target": 35,
+          "rank": 3
+        },
+        {
+          "session": 114,
+          "target": 38,
+          "rank": 3
+        },
+        {
+          "session": 115,
+          "target": 40,
+          "rank": 1
+        },
+        {
+          "session": 116,
+          "target": 42,
+          "rank": 2
+        },
+        {
+          "session": 117,
+          "target": 45,
+          "rank": 8
+        },
+        {
+          "session": 118,
+          "target": 47,
+          "rank": 1
+        },
+        {
+          "session": 119,
+          "target": 50,
+          "rank": 4
+        },
+        {
+          "session": 140,
+          "target": 60,
+          "rank": 1
+        },
+        {
+          "session": 141,
+          "target": 63,
+          "rank": 51
+        },
+        {
+          "session": 142,
+          "target": 0,
+          "rank": 1
+        },
+        {
+          "session": 143,
+          "target": 3,
+          "rank": 1
+        },
+        {
+          "session": 144,
+          "target": 5,
+          "rank": 1
+        },
+        {
+          "session": 145,
+          "target": 8,
+          "rank": 1
+        },
+        {
+          "session": 146,
+          "target": 10,
+          "rank": 1
+        },
+        {
+          "session": 147,
+          "target": 12,
+          "rank": 1
+        },
+        {
+          "session": 148,
+          "target": 15,
+          "rank": 1
+        },
+        {
+          "session": 149,
+          "target": 17,
+          "rank": 1
+        },
+        {
+          "session": 150,
+          "target": 20,
+          "rank": 2
+        },
+        {
+          "session": 151,
+          "target": 22,
+          "rank": 2
+        },
+        {
+          "session": 152,
+          "target": 25,
+          "rank": 1
+        },
+        {
+          "session": 153,
+          "target": 27,
+          "rank": 1
+        },
+        {
+          "session": 154,
+          "target": 30,
+          "rank": 1
+        },
+        {
+          "session": 155,
+          "target": 32,
+          "rank": 1
+        },
+        {
+          "session": 156,
+          "target": 34,
+          "rank": 1
+        },
+        {
+          "session": 157,
+          "target": 37,
+          "rank": 1
+        },
+        {
+          "session": 158,
+          "target": 39,
+          "rank": 6
+        },
+        {
+          "session": 159,
+          "target": 42,
+          "rank": 1
+        },
+        {
+          "session": 180,
+          "target": 52,
+          "rank": 1
+        },
+        {
+          "session": 181,
+          "target": 55,
+          "rank": 6
+        },
+        {
+          "session": 182,
+          "target": 57,
+          "rank": 2
+        },
+        {
+          "session": 183,
+          "target": 60,
+          "rank": 2
+        },
+        {
+          "session": 184,
+          "target": 62,
+          "rank": 26
+        },
+        {
+          "session": 185,
+          "target": 0,
+          "rank": 1
+        },
+        {
+          "session": 186,
+          "target": 2,
+          "rank": 1
+        },
+        {
+          "session": 187,
+          "target": 5,
+          "rank": 1
+        },
+        {
+          "session": 188,
+          "target": 7,
+          "rank": 1
+        },
+        {
+          "session": 189,
+          "target": 9,
+          "rank": 13
+        },
+        {
+          "session": 190,
+          "target": 12,
+          "rank": 1
+        },
+        {
+          "session": 191,
+          "target": 14,
+          "rank": 1
+        },
+        {
+          "session": 192,
+          "target": 17,
+          "rank": 3
+        },
+        {
+          "session": 193,
+          "target": 19,
+          "rank": 3
+        },
+        {
+          "session": 194,
+          "target": 22,
+          "rank": 11
+        },
+        {
+          "session": 195,
+          "target": 24,
+          "rank": 8
+        },
+        {
+          "session": 196,
+          "target": 27,
+          "rank": 1
+        },
+        {
+          "session": 197,
+          "target": 29,
+          "rank": 1
+        },
+        {
+          "session": 198,
+          "target": 31,
+          "rank": 1
+        },
+        {
+          "session": 199,
+          "target": 34,
+          "rank": 5
+        },
+        {
+          "session": 220,
+          "target": 45,
+          "rank": 2
+        },
+        {
+          "session": 221,
+          "target": 47,
+          "rank": 1
+        },
+        {
+          "session": 222,
+          "target": 49,
+          "rank": 1
+        },
+        {
+          "session": 223,
+          "target": 52,
+          "rank": 1
+        },
+        {
+          "session": 224,
+          "target": 54,
+          "rank": 1
+        },
+        {
+          "session": 225,
+          "target": 57,
+          "rank": 3
+        },
+        {
+          "session": 226,
+          "target": 59,
+          "rank": 6
+        },
+        {
+          "session": 227,
+          "target": 62,
+          "rank": 2
+        },
+        {
+          "session": 228,
+          "target": 64,
+          "rank": 11
+        },
+        {
+          "session": 229,
+          "target": 2,
+          "rank": 1
+        },
+        {
+          "session": 230,
+          "target": 4,
+          "rank": 1
+        },
+        {
+          "session": 231,
+          "target": 6,
+          "rank": 3
+        },
+        {
+          "session": 232,
+          "target": 9,
+          "rank": 2
+        },
+        {
+          "session": 233,
+          "target": 11,
+          "rank": 4
+        },
+        {
+          "session": 234,
+          "target": 14,
+          "rank": 1
+        },
+        {
+          "session": 235,
+          "target": 16,
+          "rank": 1
+        },
+        {
+          "session": 236,
+          "target": 19,
+          "rank": 1
+        },
+        {
+          "session": 237,
+          "target": 21,
+          "rank": 3
+        },
+        {
+          "session": 238,
+          "target": 24,
+          "rank": 12
+        },
+        {
+          "session": 239,
+          "target": 26,
+          "rank": 3
+        },
+        {
+          "session": 260,
+          "target": 37,
+          "rank": 1
+        },
+        {
+          "session": 261,
+          "target": 39,
+          "rank": 2
+        },
+        {
+          "session": 262,
+          "target": 42,
+          "rank": 1
+        },
+        {
+          "session": 263,
+          "target": 44,
+          "rank": 1
+        },
+        {
+          "session": 264,
+          "target": 46,
+          "rank": 1
+        },
+        {
+          "session": 265,
+          "target": 49,
+          "rank": 1
+        },
+        {
+          "session": 266,
+          "target": 51,
+          "rank": 3
+        },
+        {
+          "session": 267,
+          "target": 54,
+          "rank": 1
+        },
+        {
+          "session": 268,
+          "target": 56,
+          "rank": 1
+        },
+        {
+          "session": 269,
+          "target": 59,
+          "rank": 9
+        },
+        {
+          "session": 270,
+          "target": 61,
+          "rank": 8
+        },
+        {
+          "session": 271,
+          "target": 64,
+          "rank": 14
+        },
+        {
+          "session": 272,
+          "target": 1,
+          "rank": 1
+        },
+        {
+          "session": 273,
+          "target": 3,
+          "rank": 1
+        },
+        {
+          "session": 274,
+          "target": 6,
+          "rank": 3
+        },
+        {
+          "session": 275,
+          "target": 8,
+          "rank": 2
+        },
+        {
+          "session": 276,
+          "target": 11,
+          "rank": 2
+        },
+        {
+          "session": 277,
+          "target": 13,
+          "rank": 1
+        },
+        {
+          "session": 278,
+          "target": 16,
+          "rank": 1
+        },
+        {
+          "session": 279,
+          "target": 18,
+          "rank": 1
+        }
+      ]
+    },
+    "B": {
+      "n": 280,
+      "exposed": {
+        "p": {
+          "serious": 280,
+          "composed": 280,
+          "lively": 280,
+          "mystery": 280,
+          "resourceful": 280,
+          "leader": 280,
+          "kind": 280,
+          "direct": 280,
+          "enthusiasm": 280,
+          "focus": 280,
+          "easygoing": 280,
+          "competitive": 280,
+          "witty": 280,
+          "dependable": 280,
+          "individual": 280,
+          "devoted": 280,
+          "reserved": 280,
+          "hobby": 280,
+          "fair": 280,
+          "skill": 280,
+          "bond": 189,
+          "quiet": 189,
+          "energy": 194,
+          "lead": 235,
+          "care": 277,
+          "wit": 277,
+          "calm": 181,
+          "odd": 2,
+          "free": 16,
+          "pride": 15,
+          "loyal": 1,
+          "humor": 15,
+          "technical": 2,
+          "passion": 2
+        },
+        "v": {
+          "petite": 280,
+          "playful": 280,
+          "mature": 280,
+          "warmlook": 280,
+          "athletic": 280,
+          "boyish": 280,
+          "bookish": 280,
+          "classic": 280,
+          "icy": 280,
+          "relaxed": 280,
+          "sunny": 280,
+          "ornate": 280,
+          "cute": 280,
+          "maternal": 280,
+          "heroine": 280,
+          "command": 280,
+          "fresh": 280,
+          "delicate": 280,
+          "military": 152,
+          "distinct": 152,
+          "understated": 152,
+          "personalcostume": 152,
+          "bright": 253,
+          "cool": 210,
+          "gentle": 227,
+          "bold": 239,
+          "unique": 194,
+          "soft": 226,
+          "plain": 194,
+          "elegant": 104,
+          "sport": 62,
+          "low": 120,
+          "sharp": 120
+        },
+        "a": {
+          "path": 280,
+          "effort": 280,
+          "showcase": 280,
+          "teamwork": 280,
+          "reveal": 280,
+          "respect": 280,
+          "resilience": 280,
+          "acceptance": 280,
+          "own": 214,
+          "belong": 178,
+          "persist": 213,
+          "rival": 165,
+          "recognition": 154,
+          "change": 137,
+          "duty": 147,
+          "tradition": 31
+        }
+      },
+      "chosen": {
+        "p": {
+          "quiet": 72,
+          "hobby": 120,
+          "wit": 121,
+          "competitive": 26,
+          "kind": 24,
+          "serious": 22,
+          "skill": 105,
+          "care": 118,
+          "easygoing": 21,
+          "focus": 29,
+          "composed": 29,
+          "fair": 22,
+          "lively": 30,
+          "energy": 60,
+          "mystery": 20,
+          "calm": 89,
+          "odd": 2,
+          "lead": 96,
+          "pride": 8,
+          "loyal": 1,
+          "bond": 76,
+          "resourceful": 22,
+          "individual": 20,
+          "dependable": 20,
+          "witty": 19,
+          "devoted": 49,
+          "enthusiasm": 38,
+          "direct": 23,
+          "reserved": 26,
+          "passion": 1,
+          "leader": 37,
+          "free": 3,
+          "humor": 5
+        },
+        "v": {
+          "playful": 31,
+          "understated": 31,
+          "athletic": 74,
+          "cool": 79,
+          "bold": 101,
+          "gentle": 96,
+          "soft": 70,
+          "unique": 63,
+          "ornate": 44,
+          "military": 46,
+          "mature": 23,
+          "sunny": 41,
+          "boyish": 60,
+          "sport": 22,
+          "bright": 115,
+          "plain": 71,
+          "petite": 29,
+          "relaxed": 25,
+          "command": 22,
+          "classic": 59,
+          "icy": 21,
+          "warmlook": 38,
+          "cute": 57,
+          "low": 36,
+          "personalcostume": 38,
+          "heroine": 25,
+          "distinct": 36,
+          "bookish": 23,
+          "delicate": 17,
+          "fresh": 29,
+          "sharp": 41,
+          "maternal": 14,
+          "elegant": 31
+        },
+        "a": {
+          "acceptance": 41,
+          "persist": 81,
+          "belong": 70,
+          "resilience": 60,
+          "teamwork": 108,
+          "path": 56,
+          "own": 73,
+          "recognition": 57,
+          "respect": 58,
+          "reveal": 50,
+          "tradition": 11,
+          "effort": 65,
+          "rival": 59,
+          "change": 57,
+          "showcase": 85,
+          "duty": 66
+        }
+      },
+      "lengths": {
+        "8": 17,
+        "9": 5,
+        "10": 258
+      },
+      "targetN": 140,
+      "top1": 74,
+      "top5": 118,
+      "top10": 128,
+      "meanRank": 3.592857142857143,
+      "meanMargin": 0.03871846048942236,
+      "targetRanks": [
+        {
+          "session": 20,
+          "target": 19,
+          "rank": 3
+        },
+        {
+          "session": 21,
+          "target": 22,
+          "rank": 3
+        },
+        {
+          "session": 22,
+          "target": 24,
+          "rank": 4
+        },
+        {
+          "session": 23,
+          "target": 26,
+          "rank": 2
+        },
+        {
+          "session": 24,
+          "target": 29,
+          "rank": 1
+        },
+        {
+          "session": 25,
+          "target": 31,
+          "rank": 1
+        },
+        {
+          "session": 26,
+          "target": 34,
+          "rank": 2
+        },
+        {
+          "session": 27,
+          "target": 36,
+          "rank": 1
+        },
+        {
+          "session": 28,
+          "target": 39,
+          "rank": 1
+        },
+        {
+          "session": 29,
+          "target": 41,
+          "rank": 1
+        },
+        {
+          "session": 30,
+          "target": 44,
+          "rank": 1
+        },
+        {
+          "session": 31,
+          "target": 46,
+          "rank": 1
+        },
+        {
+          "session": 32,
+          "target": 48,
+          "rank": 1
+        },
+        {
+          "session": 33,
+          "target": 51,
+          "rank": 20
+        },
+        {
+          "session": 34,
+          "target": 53,
+          "rank": 1
+        },
+        {
+          "session": 35,
+          "target": 56,
+          "rank": 1
+        },
+        {
+          "session": 36,
+          "target": 58,
+          "rank": 4
+        },
+        {
+          "session": 37,
+          "target": 61,
+          "rank": 2
+        },
+        {
+          "session": 38,
+          "target": 63,
+          "rank": 17
+        },
+        {
+          "session": 39,
+          "target": 1,
+          "rank": 1
+        },
+        {
+          "session": 60,
+          "target": 11,
+          "rank": 2
+        },
+        {
+          "session": 61,
+          "target": 14,
+          "rank": 1
+        },
+        {
+          "session": 62,
+          "target": 16,
+          "rank": 1
+        },
+        {
+          "session": 63,
+          "target": 19,
+          "rank": 11
+        },
+        {
+          "session": 64,
+          "target": 21,
+          "rank": 2
+        },
+        {
+          "session": 65,
+          "target": 23,
+          "rank": 1
+        },
+        {
+          "session": 66,
+          "target": 26,
+          "rank": 1
+        },
+        {
+          "session": 67,
+          "target": 28,
+          "rank": 1
+        },
+        {
+          "session": 68,
+          "target": 31,
+          "rank": 11
+        },
+        {
+          "session": 69,
+          "target": 33,
+          "rank": 1
+        },
+        {
+          "session": 70,
+          "target": 36,
+          "rank": 1
+        },
+        {
+          "session": 71,
+          "target": 38,
+          "rank": 1
+        },
+        {
+          "session": 72,
+          "target": 41,
+          "rank": 1
+        },
+        {
+          "session": 73,
+          "target": 43,
+          "rank": 2
+        },
+        {
+          "session": 74,
+          "target": 45,
+          "rank": 1
+        },
+        {
+          "session": 75,
+          "target": 48,
+          "rank": 1
+        },
+        {
+          "session": 76,
+          "target": 50,
+          "rank": 1
+        },
+        {
+          "session": 77,
+          "target": 53,
+          "rank": 2
+        },
+        {
+          "session": 78,
+          "target": 55,
+          "rank": 4
+        },
+        {
+          "session": 79,
+          "target": 58,
+          "rank": 5
+        },
+        {
+          "session": 100,
+          "target": 3,
+          "rank": 1
+        },
+        {
+          "session": 101,
+          "target": 6,
+          "rank": 8
+        },
+        {
+          "session": 102,
+          "target": 8,
+          "rank": 2
+        },
+        {
+          "session": 103,
+          "target": 11,
+          "rank": 15
+        },
+        {
+          "session": 104,
+          "target": 13,
+          "rank": 2
+        },
+        {
+          "session": 105,
+          "target": 16,
+          "rank": 2
+        },
+        {
+          "session": 106,
+          "target": 18,
+          "rank": 3
+        },
+        {
+          "session": 107,
+          "target": 20,
+          "rank": 8
+        },
+        {
+          "session": 108,
+          "target": 23,
+          "rank": 6
+        },
+        {
+          "session": 109,
+          "target": 25,
+          "rank": 3
+        },
+        {
+          "session": 110,
+          "target": 28,
+          "rank": 3
+        },
+        {
+          "session": 111,
+          "target": 30,
+          "rank": 1
+        },
+        {
+          "session": 112,
+          "target": 33,
+          "rank": 1
+        },
+        {
+          "session": 113,
+          "target": 35,
+          "rank": 3
+        },
+        {
+          "session": 114,
+          "target": 38,
+          "rank": 3
+        },
+        {
+          "session": 115,
+          "target": 40,
+          "rank": 1
+        },
+        {
+          "session": 116,
+          "target": 42,
+          "rank": 2
+        },
+        {
+          "session": 117,
+          "target": 45,
+          "rank": 8
+        },
+        {
+          "session": 118,
+          "target": 47,
+          "rank": 1
+        },
+        {
+          "session": 119,
+          "target": 50,
+          "rank": 4
+        },
+        {
+          "session": 140,
+          "target": 60,
+          "rank": 1
+        },
+        {
+          "session": 141,
+          "target": 63,
+          "rank": 49
+        },
+        {
+          "session": 142,
+          "target": 0,
+          "rank": 1
+        },
+        {
+          "session": 143,
+          "target": 3,
+          "rank": 1
+        },
+        {
+          "session": 144,
+          "target": 5,
+          "rank": 1
+        },
+        {
+          "session": 145,
+          "target": 8,
+          "rank": 1
+        },
+        {
+          "session": 146,
+          "target": 10,
+          "rank": 1
+        },
+        {
+          "session": 147,
+          "target": 12,
+          "rank": 1
+        },
+        {
+          "session": 148,
+          "target": 15,
+          "rank": 1
+        },
+        {
+          "session": 149,
+          "target": 17,
+          "rank": 1
+        },
+        {
+          "session": 150,
+          "target": 20,
+          "rank": 2
+        },
+        {
+          "session": 151,
+          "target": 22,
+          "rank": 2
+        },
+        {
+          "session": 152,
+          "target": 25,
+          "rank": 1
+        },
+        {
+          "session": 153,
+          "target": 27,
+          "rank": 1
+        },
+        {
+          "session": 154,
+          "target": 30,
+          "rank": 1
+        },
+        {
+          "session": 155,
+          "target": 32,
+          "rank": 1
+        },
+        {
+          "session": 156,
+          "target": 34,
+          "rank": 1
+        },
+        {
+          "session": 157,
+          "target": 37,
+          "rank": 1
+        },
+        {
+          "session": 158,
+          "target": 39,
+          "rank": 5
+        },
+        {
+          "session": 159,
+          "target": 42,
+          "rank": 1
+        },
+        {
+          "session": 180,
+          "target": 52,
+          "rank": 1
+        },
+        {
+          "session": 181,
+          "target": 55,
+          "rank": 6
+        },
+        {
+          "session": 182,
+          "target": 57,
+          "rank": 2
+        },
+        {
+          "session": 183,
+          "target": 60,
+          "rank": 2
+        },
+        {
+          "session": 184,
+          "target": 62,
+          "rank": 27
+        },
+        {
+          "session": 185,
+          "target": 0,
+          "rank": 1
+        },
+        {
+          "session": 186,
+          "target": 2,
+          "rank": 1
+        },
+        {
+          "session": 187,
+          "target": 5,
+          "rank": 1
+        },
+        {
+          "session": 188,
+          "target": 7,
+          "rank": 1
+        },
+        {
+          "session": 189,
+          "target": 9,
+          "rank": 8
+        },
+        {
+          "session": 190,
+          "target": 12,
+          "rank": 2
+        },
+        {
+          "session": 191,
+          "target": 14,
+          "rank": 1
+        },
+        {
+          "session": 192,
+          "target": 17,
+          "rank": 3
+        },
+        {
+          "session": 193,
+          "target": 19,
+          "rank": 7
+        },
+        {
+          "session": 194,
+          "target": 22,
+          "rank": 15
+        },
+        {
+          "session": 195,
+          "target": 24,
+          "rank": 2
+        },
+        {
+          "session": 196,
+          "target": 27,
+          "rank": 1
+        },
+        {
+          "session": 197,
+          "target": 29,
+          "rank": 1
+        },
+        {
+          "session": 198,
+          "target": 31,
+          "rank": 1
+        },
+        {
+          "session": 199,
+          "target": 34,
+          "rank": 4
+        },
+        {
+          "session": 220,
+          "target": 45,
+          "rank": 2
+        },
+        {
+          "session": 221,
+          "target": 47,
+          "rank": 1
+        },
+        {
+          "session": 222,
+          "target": 49,
+          "rank": 1
+        },
+        {
+          "session": 223,
+          "target": 52,
+          "rank": 1
+        },
+        {
+          "session": 224,
+          "target": 54,
+          "rank": 3
+        },
+        {
+          "session": 225,
+          "target": 57,
+          "rank": 5
+        },
+        {
+          "session": 226,
+          "target": 59,
+          "rank": 7
+        },
+        {
+          "session": 227,
+          "target": 62,
+          "rank": 2
+        },
+        {
+          "session": 228,
+          "target": 64,
+          "rank": 16
+        },
+        {
+          "session": 229,
+          "target": 2,
+          "rank": 1
+        },
+        {
+          "session": 230,
+          "target": 4,
+          "rank": 1
+        },
+        {
+          "session": 231,
+          "target": 6,
+          "rank": 3
+        },
+        {
+          "session": 232,
+          "target": 9,
+          "rank": 1
+        },
+        {
+          "session": 233,
+          "target": 11,
+          "rank": 7
+        },
+        {
+          "session": 234,
+          "target": 14,
+          "rank": 1
+        },
+        {
+          "session": 235,
+          "target": 16,
+          "rank": 1
+        },
+        {
+          "session": 236,
+          "target": 19,
+          "rank": 1
+        },
+        {
+          "session": 237,
+          "target": 21,
+          "rank": 3
+        },
+        {
+          "session": 238,
+          "target": 24,
+          "rank": 12
+        },
+        {
+          "session": 239,
+          "target": 26,
+          "rank": 3
+        },
+        {
+          "session": 260,
+          "target": 37,
+          "rank": 1
+        },
+        {
+          "session": 261,
+          "target": 39,
+          "rank": 2
+        },
+        {
+          "session": 262,
+          "target": 42,
+          "rank": 1
+        },
+        {
+          "session": 263,
+          "target": 44,
+          "rank": 1
+        },
+        {
+          "session": 264,
+          "target": 46,
+          "rank": 1
+        },
+        {
+          "session": 265,
+          "target": 49,
+          "rank": 1
+        },
+        {
+          "session": 266,
+          "target": 51,
+          "rank": 3
+        },
+        {
+          "session": 267,
+          "target": 54,
+          "rank": 1
+        },
+        {
+          "session": 268,
+          "target": 56,
+          "rank": 1
+        },
+        {
+          "session": 269,
+          "target": 59,
+          "rank": 29
+        },
+        {
+          "session": 270,
+          "target": 61,
+          "rank": 8
+        },
+        {
+          "session": 271,
+          "target": 64,
+          "rank": 14
+        },
+        {
+          "session": 272,
+          "target": 1,
+          "rank": 1
+        },
+        {
+          "session": 273,
+          "target": 3,
+          "rank": 1
+        },
+        {
+          "session": 274,
+          "target": 6,
+          "rank": 2
+        },
+        {
+          "session": 275,
+          "target": 8,
+          "rank": 2
+        },
+        {
+          "session": 276,
+          "target": 11,
+          "rank": 2
+        },
+        {
+          "session": 277,
+          "target": 13,
+          "rank": 1
+        },
+        {
+          "session": 278,
+          "target": 16,
+          "rank": 1
+        },
+        {
+          "session": 279,
+          "target": 18,
+          "rank": 1
+        }
+      ]
+    },
+    "C": {
+      "n": 280,
+      "exposed": {
+        "p": {
+          "serious": 280,
+          "composed": 280,
+          "lively": 280,
+          "mystery": 280,
+          "resourceful": 280,
+          "leader": 280,
+          "kind": 280,
+          "direct": 280,
+          "enthusiasm": 280,
+          "focus": 280,
+          "easygoing": 280,
+          "competitive": 280,
+          "witty": 280,
+          "dependable": 280,
+          "individual": 280,
+          "devoted": 280,
+          "reserved": 280,
+          "hobby": 280,
+          "fair": 280,
+          "bond": 188,
+          "quiet": 188,
+          "energy": 192,
+          "lead": 246,
+          "skill": 246,
+          "care": 279,
+          "wit": 279,
+          "calm": 173,
+          "odd": 3,
+          "free": 20,
+          "pride": 18,
+          "loyal": 1,
+          "humor": 18
+        },
+        "v": {
+          "petite": 280,
+          "playful": 280,
+          "mature": 280,
+          "warmlook": 280,
+          "maternal": 280,
+          "athletic": 280,
+          "boyish": 280,
+          "bookish": 280,
+          "delicate": 280,
+          "classic": 280,
+          "icy": 280,
+          "relaxed": 280,
+          "sunny": 280,
+          "heroine": 280,
+          "ornate": 280,
+          "cute": 280,
+          "fresh": 280,
+          "command": 280,
+          "military": 148,
+          "distinct": 148,
+          "understated": 148,
+          "personalcostume": 148,
+          "bright": 258,
+          "cool": 220,
+          "gentle": 236,
+          "bold": 241,
+          "unique": 190,
+          "soft": 221,
+          "plain": 190,
+          "elegant": 103,
+          "sport": 63,
+          "low": 122,
+          "sharp": 122
+        },
+        "a": {
+          "path": 280,
+          "effort": 280,
+          "showcase": 280,
+          "teamwork": 280,
+          "reveal": 280,
+          "respect": 280,
+          "resilience": 280,
+          "acceptance": 280,
+          "own": 217,
+          "belong": 181,
+          "persist": 223,
+          "rival": 172,
+          "recognition": 149,
+          "change": 136,
+          "duty": 142,
+          "tradition": 27
+        }
+      },
+      "chosen": {
+        "p": {
+          "quiet": 68,
+          "hobby": 126,
+          "wit": 130,
+          "competitive": 27,
+          "kind": 28,
+          "serious": 23,
+          "skill": 83,
+          "care": 118,
+          "easygoing": 21,
+          "focus": 32,
+          "composed": 32,
+          "fair": 21,
+          "lively": 32,
+          "energy": 58,
+          "mystery": 21,
+          "calm": 79,
+          "odd": 2,
+          "lead": 95,
+          "pride": 7,
+          "loyal": 1,
+          "bond": 76,
+          "resourceful": 22,
+          "humor": 10,
+          "individual": 24,
+          "dependable": 23,
+          "witty": 18,
+          "devoted": 50,
+          "enthusiasm": 40,
+          "direct": 24,
+          "reserved": 25,
+          "leader": 38,
+          "free": 3
+        },
+        "v": {
+          "playful": 42,
+          "understated": 27,
+          "athletic": 76,
+          "cool": 79,
+          "bold": 106,
+          "gentle": 99,
+          "soft": 63,
+          "unique": 55,
+          "ornate": 46,
+          "military": 50,
+          "mature": 33,
+          "sunny": 46,
+          "heroine": 46,
+          "boyish": 59,
+          "sport": 19,
+          "bright": 118,
+          "plain": 72,
+          "petite": 39,
+          "relaxed": 33,
+          "classic": 67,
+          "icy": 29,
+          "warmlook": 37,
+          "maternal": 37,
+          "cute": 62,
+          "fresh": 47,
+          "bookish": 22,
+          "delicate": 22,
+          "distinct": 29,
+          "elegant": 31,
+          "personalcostume": 28,
+          "sharp": 47,
+          "command": 28,
+          "low": 42
+        },
+        "a": {
+          "acceptance": 41,
+          "persist": 82,
+          "belong": 78,
+          "resilience": 60,
+          "teamwork": 108,
+          "path": 56,
+          "own": 78,
+          "recognition": 63,
+          "respect": 58,
+          "reveal": 50,
+          "tradition": 7,
+          "effort": 65,
+          "rival": 60,
+          "showcase": 85,
+          "duty": 59,
+          "change": 55
+        }
+      },
+      "lengths": {
+        "8": 16,
+        "9": 5,
+        "10": 259
+      },
+      "targetN": 140,
+      "top1": 68,
+      "top5": 116,
+      "top10": 128,
+      "meanRank": 3.7,
+      "meanMargin": 0.03919904276367118,
+      "targetRanks": [
+        {
+          "session": 20,
+          "target": 19,
+          "rank": 3
+        },
+        {
+          "session": 21,
+          "target": 22,
+          "rank": 3
+        },
+        {
+          "session": 22,
+          "target": 24,
+          "rank": 4
+        },
+        {
+          "session": 23,
+          "target": 26,
+          "rank": 4
+        },
+        {
+          "session": 24,
+          "target": 29,
+          "rank": 2
+        },
+        {
+          "session": 25,
+          "target": 31,
+          "rank": 1
+        },
+        {
+          "session": 26,
+          "target": 34,
+          "rank": 1
+        },
+        {
+          "session": 27,
+          "target": 36,
+          "rank": 1
+        },
+        {
+          "session": 28,
+          "target": 39,
+          "rank": 1
+        },
+        {
+          "session": 29,
+          "target": 41,
+          "rank": 1
+        },
+        {
+          "session": 30,
+          "target": 44,
+          "rank": 1
+        },
+        {
+          "session": 31,
+          "target": 46,
+          "rank": 1
+        },
+        {
+          "session": 32,
+          "target": 48,
+          "rank": 1
+        },
+        {
+          "session": 33,
+          "target": 51,
+          "rank": 20
+        },
+        {
+          "session": 34,
+          "target": 53,
+          "rank": 1
+        },
+        {
+          "session": 35,
+          "target": 56,
+          "rank": 1
+        },
+        {
+          "session": 36,
+          "target": 58,
+          "rank": 4
+        },
+        {
+          "session": 37,
+          "target": 61,
+          "rank": 3
+        },
+        {
+          "session": 38,
+          "target": 63,
+          "rank": 34
+        },
+        {
+          "session": 39,
+          "target": 1,
+          "rank": 2
+        },
+        {
+          "session": 60,
+          "target": 11,
+          "rank": 2
+        },
+        {
+          "session": 61,
+          "target": 14,
+          "rank": 1
+        },
+        {
+          "session": 62,
+          "target": 16,
+          "rank": 5
+        },
+        {
+          "session": 63,
+          "target": 19,
+          "rank": 11
+        },
+        {
+          "session": 64,
+          "target": 21,
+          "rank": 3
+        },
+        {
+          "session": 65,
+          "target": 23,
+          "rank": 3
+        },
+        {
+          "session": 66,
+          "target": 26,
+          "rank": 1
+        },
+        {
+          "session": 67,
+          "target": 28,
+          "rank": 1
+        },
+        {
+          "session": 68,
+          "target": 31,
+          "rank": 11
+        },
+        {
+          "session": 69,
+          "target": 33,
+          "rank": 1
+        },
+        {
+          "session": 70,
+          "target": 36,
+          "rank": 1
+        },
+        {
+          "session": 71,
+          "target": 38,
+          "rank": 1
+        },
+        {
+          "session": 72,
+          "target": 41,
+          "rank": 1
+        },
+        {
+          "session": 73,
+          "target": 43,
+          "rank": 2
+        },
+        {
+          "session": 74,
+          "target": 45,
+          "rank": 2
+        },
+        {
+          "session": 75,
+          "target": 48,
+          "rank": 1
+        },
+        {
+          "session": 76,
+          "target": 50,
+          "rank": 1
+        },
+        {
+          "session": 77,
+          "target": 53,
+          "rank": 2
+        },
+        {
+          "session": 78,
+          "target": 55,
+          "rank": 4
+        },
+        {
+          "session": 79,
+          "target": 58,
+          "rank": 10
+        },
+        {
+          "session": 100,
+          "target": 3,
+          "rank": 1
+        },
+        {
+          "session": 101,
+          "target": 6,
+          "rank": 6
+        },
+        {
+          "session": 102,
+          "target": 8,
+          "rank": 2
+        },
+        {
+          "session": 103,
+          "target": 11,
+          "rank": 12
+        },
+        {
+          "session": 104,
+          "target": 13,
+          "rank": 2
+        },
+        {
+          "session": 105,
+          "target": 16,
+          "rank": 2
+        },
+        {
+          "session": 106,
+          "target": 18,
+          "rank": 3
+        },
+        {
+          "session": 107,
+          "target": 20,
+          "rank": 8
+        },
+        {
+          "session": 108,
+          "target": 23,
+          "rank": 10
+        },
+        {
+          "session": 109,
+          "target": 25,
+          "rank": 3
+        },
+        {
+          "session": 110,
+          "target": 28,
+          "rank": 2
+        },
+        {
+          "session": 111,
+          "target": 30,
+          "rank": 1
+        },
+        {
+          "session": 112,
+          "target": 33,
+          "rank": 1
+        },
+        {
+          "session": 113,
+          "target": 35,
+          "rank": 3
+        },
+        {
+          "session": 114,
+          "target": 38,
+          "rank": 3
+        },
+        {
+          "session": 115,
+          "target": 40,
+          "rank": 1
+        },
+        {
+          "session": 116,
+          "target": 42,
+          "rank": 2
+        },
+        {
+          "session": 117,
+          "target": 45,
+          "rank": 8
+        },
+        {
+          "session": 118,
+          "target": 47,
+          "rank": 1
+        },
+        {
+          "session": 119,
+          "target": 50,
+          "rank": 4
+        },
+        {
+          "session": 140,
+          "target": 60,
+          "rank": 1
+        },
+        {
+          "session": 141,
+          "target": 63,
+          "rank": 57
+        },
+        {
+          "session": 142,
+          "target": 0,
+          "rank": 1
+        },
+        {
+          "session": 143,
+          "target": 3,
+          "rank": 1
+        },
+        {
+          "session": 144,
+          "target": 5,
+          "rank": 1
+        },
+        {
+          "session": 145,
+          "target": 8,
+          "rank": 1
+        },
+        {
+          "session": 146,
+          "target": 10,
+          "rank": 1
+        },
+        {
+          "session": 147,
+          "target": 12,
+          "rank": 1
+        },
+        {
+          "session": 148,
+          "target": 15,
+          "rank": 2
+        },
+        {
+          "session": 149,
+          "target": 17,
+          "rank": 1
+        },
+        {
+          "session": 150,
+          "target": 20,
+          "rank": 2
+        },
+        {
+          "session": 151,
+          "target": 22,
+          "rank": 2
+        },
+        {
+          "session": 152,
+          "target": 25,
+          "rank": 1
+        },
+        {
+          "session": 153,
+          "target": 27,
+          "rank": 1
+        },
+        {
+          "session": 154,
+          "target": 30,
+          "rank": 2
+        },
+        {
+          "session": 155,
+          "target": 32,
+          "rank": 1
+        },
+        {
+          "session": 156,
+          "target": 34,
+          "rank": 1
+        },
+        {
+          "session": 157,
+          "target": 37,
+          "rank": 1
+        },
+        {
+          "session": 158,
+          "target": 39,
+          "rank": 6
+        },
+        {
+          "session": 159,
+          "target": 42,
+          "rank": 1
+        },
+        {
+          "session": 180,
+          "target": 52,
+          "rank": 1
+        },
+        {
+          "session": 181,
+          "target": 55,
+          "rank": 8
+        },
+        {
+          "session": 182,
+          "target": 57,
+          "rank": 2
+        },
+        {
+          "session": 183,
+          "target": 60,
+          "rank": 2
+        },
+        {
+          "session": 184,
+          "target": 62,
+          "rank": 12
+        },
+        {
+          "session": 185,
+          "target": 0,
+          "rank": 1
+        },
+        {
+          "session": 186,
+          "target": 2,
+          "rank": 1
+        },
+        {
+          "session": 187,
+          "target": 5,
+          "rank": 1
+        },
+        {
+          "session": 188,
+          "target": 7,
+          "rank": 1
+        },
+        {
+          "session": 189,
+          "target": 9,
+          "rank": 11
+        },
+        {
+          "session": 190,
+          "target": 12,
+          "rank": 2
+        },
+        {
+          "session": 191,
+          "target": 14,
+          "rank": 1
+        },
+        {
+          "session": 192,
+          "target": 17,
+          "rank": 3
+        },
+        {
+          "session": 193,
+          "target": 19,
+          "rank": 2
+        },
+        {
+          "session": 194,
+          "target": 22,
+          "rank": 17
+        },
+        {
+          "session": 195,
+          "target": 24,
+          "rank": 8
+        },
+        {
+          "session": 196,
+          "target": 27,
+          "rank": 1
+        },
+        {
+          "session": 197,
+          "target": 29,
+          "rank": 1
+        },
+        {
+          "session": 198,
+          "target": 31,
+          "rank": 1
+        },
+        {
+          "session": 199,
+          "target": 34,
+          "rank": 5
+        },
+        {
+          "session": 220,
+          "target": 45,
+          "rank": 2
+        },
+        {
+          "session": 221,
+          "target": 47,
+          "rank": 1
+        },
+        {
+          "session": 222,
+          "target": 49,
+          "rank": 1
+        },
+        {
+          "session": 223,
+          "target": 52,
+          "rank": 1
+        },
+        {
+          "session": 224,
+          "target": 54,
+          "rank": 1
+        },
+        {
+          "session": 225,
+          "target": 57,
+          "rank": 3
+        },
+        {
+          "session": 226,
+          "target": 59,
+          "rank": 7
+        },
+        {
+          "session": 227,
+          "target": 62,
+          "rank": 2
+        },
+        {
+          "session": 228,
+          "target": 64,
+          "rank": 13
+        },
+        {
+          "session": 229,
+          "target": 2,
+          "rank": 1
+        },
+        {
+          "session": 230,
+          "target": 4,
+          "rank": 1
+        },
+        {
+          "session": 231,
+          "target": 6,
+          "rank": 3
+        },
+        {
+          "session": 232,
+          "target": 9,
+          "rank": 2
+        },
+        {
+          "session": 233,
+          "target": 11,
+          "rank": 9
+        },
+        {
+          "session": 234,
+          "target": 14,
+          "rank": 1
+        },
+        {
+          "session": 235,
+          "target": 16,
+          "rank": 1
+        },
+        {
+          "session": 236,
+          "target": 19,
+          "rank": 1
+        },
+        {
+          "session": 237,
+          "target": 21,
+          "rank": 4
+        },
+        {
+          "session": 238,
+          "target": 24,
+          "rank": 12
+        },
+        {
+          "session": 239,
+          "target": 26,
+          "rank": 3
+        },
+        {
+          "session": 260,
+          "target": 37,
+          "rank": 1
+        },
+        {
+          "session": 261,
+          "target": 39,
+          "rank": 2
+        },
+        {
+          "session": 262,
+          "target": 42,
+          "rank": 1
+        },
+        {
+          "session": 263,
+          "target": 44,
+          "rank": 1
+        },
+        {
+          "session": 264,
+          "target": 46,
+          "rank": 1
+        },
+        {
+          "session": 265,
+          "target": 49,
+          "rank": 1
+        },
+        {
+          "session": 266,
+          "target": 51,
+          "rank": 3
+        },
+        {
+          "session": 267,
+          "target": 54,
+          "rank": 1
+        },
+        {
+          "session": 268,
+          "target": 56,
+          "rank": 1
+        },
+        {
+          "session": 269,
+          "target": 59,
+          "rank": 10
+        },
+        {
+          "session": 270,
+          "target": 61,
+          "rank": 8
+        },
+        {
+          "session": 271,
+          "target": 64,
+          "rank": 14
+        },
+        {
+          "session": 272,
+          "target": 1,
+          "rank": 2
+        },
+        {
+          "session": 273,
+          "target": 3,
+          "rank": 1
+        },
+        {
+          "session": 274,
+          "target": 6,
+          "rank": 1
+        },
+        {
+          "session": 275,
+          "target": 8,
+          "rank": 2
+        },
+        {
+          "session": 276,
+          "target": 11,
+          "rank": 2
+        },
+        {
+          "session": 277,
+          "target": 13,
+          "rank": 1
+        },
+        {
+          "session": 278,
+          "target": 16,
+          "rank": 1
+        },
+        {
+          "session": 279,
+          "target": 18,
+          "rank": 1
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "C combines tags by existing arithmetic mean, not fuzzy union; weak membership may dilute strong membership.",
+    "Heroine/sunny and cute/fresh are not synonyms; mappings are deliberately tentative and need semantic review.",
+    "Synthetic target affinity is circular proxy, not actual preferences.",
+    "No reading-time or browser test."
+  ]
+}
