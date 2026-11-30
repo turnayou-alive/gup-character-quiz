@@ -1,0 +1,359 @@
+{
+  "version": "0.14.0-checkpoint-03-recovery-01",
+  "status": "partial recovery, not original checkpoint, not released",
+  "date": "2026-11-30",
+  "base": {
+    "html": "focus-v01312.html",
+    "checkpoints": [
+      "checkpoint-v0140-01.json",
+      "checkpoint-v0140-02.json"
+    ]
+  },
+  "source": {
+    "description": "User-provided 23-page PDF of final portion of prior development conversation; manually transcribed; historical assistant claims not independently verified",
+    "pages": "1–23"
+  },
+  "historicalIntegration": {
+    "pages": [
+      19,
+      20
+    ],
+    "characters": 65,
+    "questions": 32,
+    "membership": {
+      "personality": [
+        521,
+        488
+      ],
+      "appearance": [
+        387,
+        517
+      ],
+      "narrative": [
+        195,
+        292
+      ],
+      "total": [
+        1103,
+        1297
+      ]
+    },
+    "sets": {
+      "personality": [
+        35,
+        33
+      ],
+      "appearance": [
+        32,
+        29
+      ],
+      "narrative": [
+        21,
+        21
+      ],
+      "total": [
+        88,
+        83
+      ]
+    },
+    "reportedAudit": {
+      "completeCharacters": 65,
+      "outOfRange": 0,
+      "danglingQuestionTags": 0,
+      "duplicateOptions": 0,
+      "missingLabels": 0,
+      "heightKnown": 62,
+      "heightUnknown": 3
+    },
+    "note": "Historical reported counts only; not independently reproduced; full ranking regression not run."
+  },
+  "design": {
+    "pages": [
+      1,
+      20,
+      21,
+      22,
+      23
+    ],
+    "algorithmCandidate": "B",
+    "unknownMembership": 0.15,
+    "broadOptions": {
+      "appearance": {
+        "count": 17,
+        "maxSelect": 8
+      },
+      "personality": {
+        "count": 21,
+        "maxSelect": 10
+      },
+      "narrative": {
+        "count": 8,
+        "maxSelect": 4
+      }
+    },
+    "discoveryDoesNotAffectRanking": true,
+    "explanationsTraceableToAnswers": true,
+    "compositeAppealNoExtraScore": true,
+    "focusGroupBeforeFurtherLargeScaleCalibration": true,
+    "focusGroupMetrics": [
+      "TOP1 recognition",
+      "TOP5 contains genuine favorites",
+      "understanding reasons for preferences",
+      "reasonable similar-character ordering",
+      "reasonable unexpected discovery"
+    ],
+    "dormantLabels": [
+      "喜歡與夥伴相處",
+      "古靈精怪",
+      "女主角氣場",
+      "運動感",
+      "柔弱纖細"
+    ]
+  },
+  "characterCandidates": [
+    {
+      "name": "玫瑰果",
+      "pages": [
+        4,
+        5
+      ],
+      "values": {
+        "活潑開朗": 1,
+        "熱情洋溢": 1,
+        "率真坦誠": 0.95,
+        "忠誠重情義": 0.8,
+        "堅持自我風格": 0.95,
+        "日常化學反應": 0.95
+      },
+      "metadata": [
+        "puppy_like_charm"
+      ]
+    },
+    {
+      "name": "阿銀",
+      "pages": [
+        5
+      ],
+      "values": {
+        "中性英氣": 0.95,
+        "威風凜凜": 0.95,
+        "堅持自我風格": 1,
+        "忠誠重情義": 1,
+        "領導氣質": 0.95,
+        "專長展現": 0.85,
+        "成全奉獻": 0.9,
+        "堅持自我（敘事）": 1
+      },
+      "metadata": [
+        "chivalrous_grace",
+        "gallant_spirit"
+      ]
+    },
+    {
+      "name": "橙黃白毫",
+      "pages": [
+        6
+      ],
+      "values": {
+        "嬌小玲瓏": 0.88,
+        "端莊優雅": 0.9,
+        "威風凜凜": 0.7,
+        "可靠負責": 0.95,
+        "領導氣質": 0.8,
+        "冷靜沉著": 0.85,
+        "承擔責任": 0.9,
+        "獲得認可": 0.95
+      },
+      "metadata": [
+        "growing_reliability"
+      ],
+      "note": "嬌小隸屬度先依候選身高144cm曲線計算；不可預先將未展現的隊長實績計入。"
+    },
+    {
+      "name": "亞理沙",
+      "pages": [
+        6,
+        7
+      ],
+      "values": {
+        "爽朗大方": 0.8,
+        "率真坦誠": 0.85,
+        "足智多謀": 0.95,
+        "專業能幹": 0.9,
+        "興趣投入（情報蒐集）": 0.8,
+        "可靠負責": 0.85,
+        "青澀純真": 0.75,
+        "專長展現": 0.9,
+        "幕後支援": 0.85,
+        "反差魅力": 0.55
+      },
+      "note": "情報蒐集動機及劇場版個別貢獻待核驗"
+    },
+    {
+      "name": "玉田",
+      "pages": [
+        9,
+        10
+      ],
+      "values": {
+        "率真坦誠": 0.9,
+        "好勝不服輸": 0.9,
+        "堅持自我風格": 0.8,
+        "英氣俐落": 0.85
+      },
+      "note": "容易急躁只作描述，家庭關係metadata，未發生發展不計分"
+    },
+    {
+      "name": "細見",
+      "pages": [
+        10
+      ],
+      "values": {
+        "端莊優雅": 0.95,
+        "清秀文靜（外型）": 0.85
+      },
+      "note": "率真坦誠暫維持原值；古典日式風格metadata"
+    },
+    {
+      "name": "庫拉拉",
+      "pages": [
+        10,
+        11
+      ],
+      "values": {
+        "端莊優雅": 0.95,
+        "母性氣質": 0.85,
+        "溫柔體貼": 0.9,
+        "忠誠重情義": 0.95,
+        "照顧與守護": 0.95,
+        "成全奉獻": 0.95
+      },
+      "note": "對卡秋沙直接真誠，與諾娜的幽默及反差區分"
+    },
+    {
+      "name": "優克莉莉",
+      "pages": [
+        10
+      ],
+      "values": {
+        "活潑俏麗": 0.9,
+        "爽朗大方": 0.85,
+        "活潑開朗": 0.85,
+        "率真坦誠": 0.9
+      },
+      "metadata": [
+        "平易近人"
+      ]
+    },
+    {
+      "name": "宇津木優季",
+      "pages": [
+        13
+      ],
+      "values": {
+        "悠然自在": 0.95,
+        "率真坦誠": 0.85,
+        "幽默俏皮": 0.85,
+        "堅持自我風格": 0.8,
+        "日常化學反應": 0.9,
+        "反差魅力": 0.7
+      },
+      "metadata": [
+        "natural_tease"
+      ],
+      "note": "不經意說出對方在意之事，非刻意捉弄"
+    },
+    {
+      "name": "山鄉步",
+      "pages": [
+        14
+      ],
+      "values": {
+        "中性英氣": 0.9,
+        "率真坦誠": 0.9,
+        "活潑開朗": 0.85,
+        "熱情洋溢": 0.85,
+        "悠然自在": 0.75
+      },
+      "metadata": [
+        "curiosity"
+      ],
+      "note": "女性化特質證據不足，不新增反差魅力"
+    },
+    {
+      "name": "中嶋",
+      "pages": [
+        15,
+        16
+      ],
+      "values": {
+        "冷靜沉著": 0.95,
+        "溫柔體貼": 0.95,
+        "母性氣質": 0.8,
+        "悠然自在": 0.85,
+        "領導氣質": 0.95,
+        "專業能幹": 1,
+        "幕後支援": 1
+      },
+      "metadata": [
+        "gentle_leadership"
+      ]
+    },
+    {
+      "name": "土屋",
+      "pages": [
+        15,
+        16
+      ],
+      "values": {
+        "冷靜沉著": 0.95,
+        "溫柔體貼": 0.65,
+        "母性氣質": 0.3,
+        "悠然自在": 0.95,
+        "領導氣質": 0.6,
+        "專業能幹": 1,
+        "幕後支援": 1
+      },
+      "metadata": [
+        "confident_adventurer"
+      ],
+      "note": "低母性數值缺乏充分證據，勿直接定案"
+    },
+    {
+      "name": "鈴木",
+      "pages": [
+        16,
+        17
+      ],
+      "values": {
+        "活潑開朗": 0.85,
+        "熱情洋溢": 0.85,
+        "專業能幹": 0.95,
+        "興趣投入": 0.9,
+        "爽朗大方": 0.85,
+        "幕後支援": 1,
+        "專長展現": 0.85
+      },
+      "metadata": [
+        "aspirations"
+      ],
+      "note": "職業戰車道經營者夢想不計為既有敘事成就"
+    }
+  ],
+  "remaining": [
+    "完整21敘事集合及ID",
+    "完整角色隸屬度矩陣",
+    "B組實驗詳細結果與實作",
+    "原始來源重新驗證",
+    "中文標籤與正式ID映射核對",
+    "完整排名回歸"
+  ],
+  "workflow": {
+    "microCheckpoint": "每次有值得保存的獨立進展即新增歸檔：一批考據、一組設計決策、一次實驗或整合結果；未完成也可標記draft保存",
+    "verify": "提交後立即讀回比對；回報commit及路徑",
+    "conflict": "停止覆蓋或刪除，保留本地候選與遠端版本，讀取最新版本後比對，必要時另存新檔；禁止強制推送",
+    "release": "草稿歸檔與正式版本發布分離；不修改現行測驗",
+    "handoff": "每個小存檔記錄基準、成果、未決項目及下一步；對話累積時提前交接，無法精確監測剩餘容量",
+    "privacy": "僅保存專案必要資料，不公開原始私人對話或PDF"
+  }
+}
