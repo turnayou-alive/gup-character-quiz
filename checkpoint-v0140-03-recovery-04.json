@@ -1,0 +1,453 @@
+{
+  "version": "0.14.0-checkpoint-03-recovery-04",
+  "date": "2026-11-30",
+  "status": "historical algorithm inventory; not final CP03 implementation; no release changes",
+  "sources": [
+    {
+      "path": "broad-exploration-abc-v01312.json",
+      "blobSha": "133c930d55e446420e47affb9debef271eb7bdf5"
+    },
+    {
+      "path": "broad-exploration-pilot-v01312.json",
+      "blobSha": "695c1cef149730b47fb9ce83d4f02562e718e2f3"
+    },
+    {
+      "path": "checkpoint-v0140-01.json",
+      "blobSha": "4d20c1c28ff17b28fd0d5fef647c51492481b42a"
+    },
+    {
+      "path": "checkpoint-v0140-03-recovery-01.json",
+      "blobSha": "93f7eedf67ddbcf902b8c6d5a44e0003b81e142e"
+    },
+    {
+      "path": "focus-v01312.html",
+      "blobSha": "ccac3af99d3b68c48b83e27ae23f2e5dced6ad2f"
+    }
+  ],
+  "baselineEngine": {
+    "functions": {
+      "affinity": "function affinity(c,q,o){return o.tags.length?mean(o.tags.map(t=>c.fuzzy?.[q.d]?.[t]??.15)):0}",
+      "rank": "function rank(){return DB.characters.map(c=>{let coverage=[],scores=D.map(d=>{let seen={},sum=0,n=0;for(const a of answers.filter(a=>a.d===d&&a.selected.length)){let q=DB.questions[a.id];let opts=a.selected.map(i=>q.options[i]);let tags=[...new Set(opts.flatMap(o=>o.tags))];let novelty=mean(tags.map(t=>1/(1+(seen[t]||0)+.5*([[\"serious\",\"dependable\"],[\"focus\",\"technical\",\"skill\"],[\"enthusiasm\",\"lively\",\"energy\"],[\"passion\",\"hobby\"],[\"leader\",\"lead\"],[\"resourceful\",\"wit\"],[\"kind\",\"care\"],[\"devoted\",\"loyal\"],[\"witty\",\"humor\"],[\"classic\",\"elegant\"],[\"athletic\",\"sport\"],[\"teamwork\",\"bond\"],[\"path\",\"own\",\"change\"],[\"acceptance\",\"belong\"],[\"resilience\",\"persist\"]]).filter(g=>g.includes(t)).flat().filter(x=>x!==t).reduce((s,x)=>s+(seen[x]||0),0))));tags.forEach(t=>seen[t]=(seen[t]||0)+1);let vals=opts.map(o=>affinity(c,q,o)).sort((a,b)=>b-a);sum+=(q.broad?(.5*mean(vals.slice(0,3))+.5*mean(vals)):mean(vals))*novelty;n+=novelty}coverage.push(n);return (sum+.25)/(n+1)});return {...c,scores,coverage,total:mean([])+scores.reduce((s,x,i)=>s+x*w[i],0)}}).sort((a,b)=>b.total-a.total||a.id-b.id)}",
+      "pick": "function pick(){let n=answers.length,r=rank(),top=r.slice(0,n<2?r.length:15),count=D.map(d=>answers.filter(a=>a.d===d&&a.selected.length).length),used=new Set(answers.flatMap(a=>a.selected.flatMap(i=>DB.questions[a.id].options[i].tags)));let broad=DB.questions.filter(q=>q.broad&&!answers.some(a=>a.id===q.id));if(broad.length){let q=broad.sort((a,b)=>w[D.indexOf(b.d)]-w[D.indexOf(a.d)]||a.id-b.id)[0];return {q,s:1,reason:'廣域偏好探索'}}let left=DB.questions.filter(q=>!answers.some(a=>a.id===q.id)&&(!q.late||n>=7));if(n===0&&opening.length&&opening.length<3)left=left.filter(q=>opening.includes(D.indexOf(q.d)));if(n>=7)left=left.filter(q=>q.d!=='r');let missing=D.filter((d,i)=>!count[i]);if(n>=4&&missing.length){let x=left.filter(q=>missing.includes(q.d));if(x.length)left=x}return left.map(q=>{let i=D.indexOf(q.d);if(i<0)return {q,s:.3,reason:'獨立關係探索'};let v=mean(q.options.map(o=>{let a=top.map(c=>affinity(c,q,o)),m=mean(a);return mean(a.map(x=>(x-m)**2))*4}));let novelty=mean(q.options.flatMap(o=>o.tags).map(t=>used.has(t)?0:1));let s=(n>=7?.6:.4)*v+.22/(1+count[i])+(n<2?.4:.12)*w[i]+.16*novelty-(answers.at(-1)?.d===q.d?.04:0);return {q,s,reason:`鑑別 ${v.toFixed(2)}；新穎 ${novelty.toFixed(2)}；維度覆蓋 ${count[i]}`}}).sort((a,b)=>b.s-a.s||a.q.id-b.q.id)[0]}",
+      "shouldStop": "function shouldStop(p){let n=answers.length+1,r=rank();return n>=10||!p||(n>=8&&D.every(d=>answers.some(a=>a.d===d&&a.selected.length))&&(r[0].total-r[1].total>.10||p.s<.20))}",
+      "begin": "function begin(skip){opening=skip?[]:[...app.querySelectorAll('input:checked')].map(x=>+x.value);w=opening.length&&opening.length<3?D.map((_,i)=>.2+(opening.includes(i)?.4/opening.length:0)):[1/3,1/3,1/3];next()}"
+    },
+    "notes": [
+      "Baseline broad questions precede adaptive discrimination, ordered by opening weights then question ID.",
+      "Unknown membership uses .15; explicit zero retained by nullish coalescing.",
+      "Opening weights equal thirds or base .2 plus .4 distributed among selected dimensions.",
+      "Affinity averages tags; broad scoring averages top three and all selected options equally.",
+      "Score prior .25 and novelty discount; ranking stable by ID; historical alias decay requires migration review.",
+      "Adaptive variance uses all characters for n<2, otherwise top 15; late question and stopping conditions are baseline only."
+    ]
+  },
+  "historicalABC": {
+    "method": "840 sessions, 280 per variant; paired seed, same synthetic strategy as prior experiment; unchanged engine and memberships",
+    "limitations": [
+      "C combines tags by existing arithmetic mean, not fuzzy union; weak membership may dilute strong membership.",
+      "Heroine/sunny and cute/fresh are not synonyms; mappings are deliberately tentative and need semantic review.",
+      "Synthetic target affinity is circular proxy, not actual preferences.",
+      "No reading-time or browser test."
+    ],
+    "results": {
+      "A": {
+        "n": 280,
+        "targetN": 140,
+        "top1": 72,
+        "top5": 118,
+        "top10": 127,
+        "meanRank": 3.4714285714285715,
+        "meanMargin": 0.03790489404852677,
+        "lengths": {
+          "8": 19,
+          "9": 2,
+          "10": 259
+        }
+      },
+      "B": {
+        "n": 280,
+        "targetN": 140,
+        "top1": 74,
+        "top5": 118,
+        "top10": 128,
+        "meanRank": 3.592857142857143,
+        "meanMargin": 0.03871846048942236,
+        "lengths": {
+          "8": 17,
+          "9": 5,
+          "10": 258
+        }
+      },
+      "C": {
+        "n": 280,
+        "targetN": 140,
+        "top1": 68,
+        "top5": 116,
+        "top10": 128,
+        "meanRank": 3.7,
+        "meanMargin": 0.03919904276367118,
+        "lengths": {
+          "8": 16,
+          "9": 5,
+          "10": 259
+        }
+      }
+    },
+    "pairedAversusB": {
+      "better": 15,
+      "worse": 17,
+      "tie": 108,
+      "invalid": 0
+    },
+    "changes": {
+      "appearance": {
+        "id": 29,
+        "d": "v",
+        "title": "單純從外型與氣質來看，哪些類型容易吸引你的目光？",
+        "options": [
+          {
+            "tags": [
+              "petite"
+            ],
+            "text": "嬌小玲瓏"
+          },
+          {
+            "tags": [
+              "playful"
+            ],
+            "text": "活潑俏麗"
+          },
+          {
+            "tags": [
+              "mature"
+            ],
+            "text": "豐滿成熟"
+          },
+          {
+            "tags": [
+              "warmlook",
+              "maternal"
+            ],
+            "text": "柔和親切、令人安心"
+          },
+          {
+            "tags": [
+              "athletic"
+            ],
+            "text": "運動健美"
+          },
+          {
+            "tags": [
+              "boyish"
+            ],
+            "text": "中性英氣"
+          },
+          {
+            "tags": [
+              "bookish",
+              "delicate"
+            ],
+            "text": "清秀文靜"
+          },
+          {
+            "tags": [
+              "classic"
+            ],
+            "text": "端莊優雅"
+          },
+          {
+            "tags": [
+              "icy"
+            ],
+            "text": "冷艷凜然"
+          },
+          {
+            "tags": [
+              "relaxed"
+            ],
+            "text": "慵懶隨性"
+          },
+          {
+            "tags": [
+              "sunny",
+              "heroine"
+            ],
+            "text": "爽朗大方、明亮耀眼"
+          },
+          {
+            "tags": [
+              "ornate"
+            ],
+            "text": "華麗鮮明"
+          },
+          {
+            "tags": [
+              "cute",
+              "fresh"
+            ],
+            "text": "清新可愛"
+          },
+          {
+            "tags": [
+              "command"
+            ],
+            "text": "威風凜凜"
+          }
+        ],
+        "broad": true,
+        "group": "broad-v",
+        "late": false
+      },
+      "personality": {
+        "id": 30,
+        "d": "p",
+        "title": "哪些個性或行事風格容易讓你喜歡上一位角色？",
+        "options": [
+          {
+            "tags": [
+              "serious"
+            ],
+            "text": "認真努力"
+          },
+          {
+            "tags": [
+              "composed"
+            ],
+            "text": "冷靜沉著"
+          },
+          {
+            "tags": [
+              "lively"
+            ],
+            "text": "活潑開朗"
+          },
+          {
+            "tags": [
+              "mystery"
+            ],
+            "text": "神秘難以捉摸"
+          },
+          {
+            "tags": [
+              "resourceful"
+            ],
+            "text": "足智多謀"
+          },
+          {
+            "tags": [
+              "leader"
+            ],
+            "text": "領導氣質"
+          },
+          {
+            "tags": [
+              "kind"
+            ],
+            "text": "溫柔體貼"
+          },
+          {
+            "tags": [
+              "direct"
+            ],
+            "text": "率直坦誠"
+          },
+          {
+            "tags": [
+              "enthusiasm"
+            ],
+            "text": "熱情洋溢"
+          },
+          {
+            "tags": [
+              "focus"
+            ],
+            "text": "做事專注"
+          },
+          {
+            "tags": [
+              "easygoing"
+            ],
+            "text": "悠然自在"
+          },
+          {
+            "tags": [
+              "competitive"
+            ],
+            "text": "好勝不服輸"
+          },
+          {
+            "tags": [
+              "witty"
+            ],
+            "text": "幽默俏皮"
+          },
+          {
+            "tags": [
+              "dependable"
+            ],
+            "text": "可靠有責任感"
+          },
+          {
+            "tags": [
+              "individual"
+            ],
+            "text": "堅持自我風格"
+          },
+          {
+            "tags": [
+              "devoted"
+            ],
+            "text": "忠誠重情義"
+          },
+          {
+            "tags": [
+              "reserved"
+            ],
+            "text": "內斂細膩"
+          },
+          {
+            "tags": [
+              "hobby"
+            ],
+            "text": "熱愛自己的興趣"
+          },
+          {
+            "tags": [
+              "fair"
+            ],
+            "text": "重視公平競技"
+          }
+        ],
+        "broad": true,
+        "group": "broad-p",
+        "late": false
+      }
+    },
+    "warning": "ABC experiment uses unchanged baseline engine and memberships; recorded shared changes not sufficient to infer final CP03 B."
+  },
+  "historicalD": {
+    "candidate": "D",
+    "appearanceQuestion": 29,
+    "personalityQuestion": 30,
+    "storyQuestion": 25,
+    "appearanceAdd": [
+      "cute",
+      "maternal",
+      "fresh",
+      "command"
+    ],
+    "personalityAdd": [
+      "hobby",
+      "fair"
+    ],
+    "appearanceCount": 16,
+    "personalityCount": 19,
+    "storyCount": 8,
+    "simulation": {
+      "sessionsPerArm": 280,
+      "targetSessionsPerArm": 140,
+      "seed": 13712,
+      "method": "獨立重建計分及選題邏輯，配對種子，未執行儲存庫程式碼",
+      "A": {
+        "top1": 72,
+        "top5": 118,
+        "top10": 127,
+        "rankSum": 485,
+        "meanRank": 3.4642857142857144,
+        "lengths": {
+          "8": 19,
+          "9": 2,
+          "10": 259
+        }
+      },
+      "D": {
+        "top1": 72,
+        "top5": 118,
+        "top10": 129,
+        "rankSum": 473,
+        "meanRank": 3.3785714285714286,
+        "lengths": {
+          "8": 16,
+          "9": 5,
+          "10": 259
+        }
+      },
+      "DSelections": {
+        "cute": 57,
+        "fresh": 36,
+        "command": 27,
+        "fair": 22,
+        "maternal": 15
+      },
+      "limitations": "模擬偏好由既有隸屬度產生，非真實玩家；重建程式與舊版曝光數略有差異；未做瀏覽器測試"
+    }
+  },
+  "pilot": {
+    "method": "280 sessions per variant, seven profiles, paired per-session seed and fixed random draws per question step, 140 target-biased and 140 random, max 3 choices, 8% skip. No engine or membership changes.",
+    "limitations": [
+      "Synthetic target affinity is circular proxy, not actual favorites.",
+      "More options compete for a fixed synthetic choice budget; no human reading burden measured.",
+      "fair still legacy tag pending migration; no semantic data edits."
+    ]
+  },
+  "recoveredFinalPolicy": {
+    "pages": [
+      1,
+      20,
+      21,
+      22,
+      23
+    ],
+    "algorithmCandidate": "B",
+    "unknownMembership": 0.15,
+    "broadOptions": {
+      "appearance": {
+        "count": 17,
+        "maxSelect": 8
+      },
+      "personality": {
+        "count": 21,
+        "maxSelect": 10
+      },
+      "narrative": {
+        "count": 8,
+        "maxSelect": 4
+      }
+    },
+    "discoveryDoesNotAffectRanking": true,
+    "explanationsTraceableToAnswers": true,
+    "compositeAppealNoExtraScore": true,
+    "focusGroupBeforeFurtherLargeScaleCalibration": true,
+    "focusGroupMetrics": [
+      "TOP1 recognition",
+      "TOP5 contains genuine favorites",
+      "understanding reasons for preferences",
+      "reasonable similar-character ordering",
+      "reasonable unexpected discovery"
+    ],
+    "dormantLabels": [
+      "喜歡與夥伴相處",
+      "古靈精怪",
+      "女主角氣場",
+      "運動感",
+      "柔弱纖細"
+    ]
+  },
+  "unresolved": [
+    "Exact final B variant mapping and experiment seed/configuration/results",
+    "Final novelty/alias decay and adaptive selection changes",
+    "Final broad question wording and IDs after taxonomy migration",
+    "Final CP03 membership matrix",
+    "Browser and real-player QA"
+  ],
+  "decision": "Preserve B designation as recovered historical decision, not a proof of superiority. Do not tune against synthetic target affinity or implement unverified final B. Feature specifications can proceed independently.",
+  "next": "Feature 01: evidence-traceable result explanation, isolated from ranking; then Feature 02 discovery recommendations.",
+  "workflow": {
+    "microCheckpoint": "每次有值得保存的獨立進展即新增歸檔：一批考據、一組設計決策、一次實驗或整合結果；未完成也可標記draft保存",
+    "verify": "提交後立即讀回比對；回報commit及路徑",
+    "conflict": "停止覆蓋或刪除，保留本地候選與遠端版本，讀取最新版本後比對，必要時另存新檔；禁止強制推送",
+    "release": "草稿歸檔與正式版本發布分離；不修改現行測驗",
+    "handoff": "每個小存檔記錄基準、成果、未決項目及下一步；對話累積時提前交接，無法精確監測剩餘容量",
+    "privacy": "僅保存專案必要資料，不公開原始私人對話或PDF"
+  }
+}
