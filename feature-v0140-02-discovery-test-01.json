@@ -1,0 +1,830 @@
+{
+  "version": "0.14.0-feature-02-discovery-test-01",
+  "status": "isolated baseline diagnostic; not integrated",
+  "sources": [
+    {
+      "path": "focus-v01312.html",
+      "blobSha": "ccac3af99d3b68c48b83e27ae23f2e5dced6ad2f"
+    },
+    {
+      "path": "feature-v0140-01-explanation-spec.json",
+      "blobSha": "d98f3823b8261c429c7ecf8041a7228064424f5c"
+    },
+    {
+      "path": "feature-v0140-02-discovery-spec-01.json",
+      "blobSha": "f8ac5e6b0ef8ff9eda3e677d7815aeb9c3a4b367"
+    }
+  ],
+  "method": "Independent V0.13.12 formula reconstruction, seven fixed synthetic fixtures, 65 characters each; prefix ranks recomputed for diagnostic only. Checks on read-only ranking and evidence; not browser or final B validation.",
+  "fixtures": [
+    {
+      "id": "empty",
+      "answers": [],
+      "weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ]
+    },
+    {
+      "id": "erwin_illustrative",
+      "answers": [
+        {
+          "id": 29,
+          "d": "v",
+          "selected": [
+            5,
+            9
+          ]
+        },
+        {
+          "id": 30,
+          "d": "p",
+          "selected": [
+            10,
+            14
+          ]
+        },
+        {
+          "id": 25,
+          "d": "a",
+          "selected": [
+            2,
+            3
+          ]
+        },
+        {
+          "id": 31,
+          "d": "p",
+          "selected": [
+            0
+          ]
+        }
+      ],
+      "weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ]
+    },
+    {
+      "id": "broad_over_three",
+      "answers": [
+        {
+          "id": 29,
+          "d": "v",
+          "selected": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "id": 30,
+          "d": "p",
+          "selected": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "id": 25,
+          "d": "a",
+          "selected": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "weights": [
+        0.2,
+        0.6,
+        0.2
+      ]
+    },
+    {
+      "id": "skip_and_repeat",
+      "answers": [
+        {
+          "id": 29,
+          "d": "v",
+          "selected": []
+        },
+        {
+          "id": 30,
+          "d": "p",
+          "selected": [
+            10,
+            14
+          ]
+        },
+        {
+          "id": 31,
+          "d": "p",
+          "selected": [
+            0,
+            5
+          ]
+        },
+        {
+          "id": 25,
+          "d": "a",
+          "selected": []
+        }
+      ],
+      "weights": [
+        0.4,
+        0.4,
+        0.2
+      ]
+    },
+    {
+      "id": "relationship_only",
+      "answers": [
+        {
+          "id": 28,
+          "d": "r",
+          "selected": [
+            0,
+            1
+          ]
+        }
+      ],
+      "weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ]
+    },
+    {
+      "id": "single_dimension",
+      "answers": [
+        {
+          "id": 29,
+          "d": "v",
+          "selected": [
+            5,
+            9
+          ]
+        }
+      ],
+      "weights": [
+        0.2,
+        0.6,
+        0.2
+      ]
+    },
+    {
+      "id": "all_skipped",
+      "answers": [
+        {
+          "id": 29,
+          "d": "v",
+          "selected": []
+        },
+        {
+          "id": 30,
+          "d": "p",
+          "selected": []
+        },
+        {
+          "id": 25,
+          "d": "a",
+          "selected": []
+        }
+      ],
+      "weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "empty",
+      "top10": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "old": [
+        {
+          "id": 10,
+          "name": "河西忍",
+          "eligible": 0
+        },
+        {
+          "id": 11,
+          "name": "佐佐木木通",
+          "eligible": 0
+        },
+        {
+          "id": 12,
+          "name": "凱薩（鈴木貴子）",
+          "eligible": 0
+        }
+      ],
+      "new": [],
+      "checks": {
+        "rankingUnchanged": true,
+        "noTop10Overlap": true,
+        "unique": true,
+        "cap": true,
+        "grounded": true,
+        "emptySuppressed": true
+      }
+    },
+    {
+      "id": "erwin_illustrative",
+      "top10": [
+        13,
+        14,
+        52,
+        4,
+        28,
+        25,
+        27,
+        26,
+        60,
+        38
+      ],
+      "old": [
+        {
+          "id": 33,
+          "name": "大吉嶺",
+          "eligible": 2
+        },
+        {
+          "id": 57,
+          "name": "惠",
+          "eligible": 2
+        },
+        {
+          "id": 58,
+          "name": "安曇（アズミ）",
+          "eligible": 2
+        }
+      ],
+      "new": [
+        {
+          "id": 17,
+          "name": "山鄉步",
+          "formalRank": 12,
+          "channels": [
+            "dimension",
+            "shared",
+            "history",
+            "specific"
+          ],
+          "reason": {
+            "qid": 25,
+            "index": 3,
+            "d": "a",
+            "text": "夥伴之間培養出令人感動的默契",
+            "affinity": 1,
+            "lift": 0.07083333333333333,
+            "supported": [
+              {
+                "tag": "teamwork",
+                "known": true,
+                "value": 1
+              }
+            ],
+            "partial": false
+          }
+        },
+        {
+          "id": 55,
+          "name": "洋子",
+          "formalRank": 22,
+          "channels": [
+            "shared",
+            "specific"
+          ],
+          "reason": {
+            "qid": 25,
+            "index": 2,
+            "d": "a",
+            "text": "發揮專長，展現令人拍案叫絕的表現",
+            "affinity": 1,
+            "lift": 0.07083333333333333,
+            "supported": [
+              {
+                "tag": "showcase",
+                "known": true,
+                "value": 1
+              }
+            ],
+            "partial": false
+          }
+        },
+        {
+          "id": 5,
+          "name": "角谷杏",
+          "formalRank": 11,
+          "channels": [
+            "dimension",
+            "shared",
+            "history",
+            "specific"
+          ],
+          "reason": {
+            "qid": 29,
+            "index": 9,
+            "d": "v",
+            "text": "慵懶隨性",
+            "affinity": 0.85,
+            "lift": 0.05833333333333333,
+            "supported": [
+              {
+                "tag": "relaxed",
+                "known": true,
+                "value": 0.85
+              }
+            ],
+            "partial": false
+          }
+        }
+      ],
+      "checks": {
+        "rankingUnchanged": true,
+        "noTop10Overlap": true,
+        "unique": true,
+        "cap": true,
+        "grounded": true,
+        "emptySuppressed": true
+      }
+    },
+    {
+      "id": "broad_over_three",
+      "top10": [
+        28,
+        19,
+        8,
+        25,
+        16,
+        27,
+        42,
+        3,
+        17,
+        0
+      ],
+      "old": [
+        {
+          "id": 20,
+          "name": "宇津木優季",
+          "eligible": 4
+        },
+        {
+          "id": 18,
+          "name": "丸山紗希",
+          "eligible": 4
+        },
+        {
+          "id": 21,
+          "name": "大野綾",
+          "eligible": 4
+        }
+      ],
+      "new": [
+        {
+          "id": 6,
+          "name": "小山柚子",
+          "formalRank": 11,
+          "channels": [
+            "dimension",
+            "shared",
+            "history",
+            "specific"
+          ],
+          "reason": {
+            "qid": 29,
+            "index": 2,
+            "d": "v",
+            "text": "豐滿成熟",
+            "affinity": 1,
+            "lift": 0.06375,
+            "supported": [
+              {
+                "tag": "mature",
+                "known": true,
+                "value": 1
+              }
+            ],
+            "partial": false
+          }
+        },
+        {
+          "id": 31,
+          "name": "噗喲炭（日吉葵）",
+          "formalRank": 13,
+          "channels": [
+            "dimension",
+            "shared",
+            "specific"
+          ],
+          "reason": {
+            "qid": 29,
+            "index": 3,
+            "d": "v",
+            "text": "柔和親切",
+            "affinity": 1,
+            "lift": 0.06375,
+            "supported": [
+              {
+                "tag": "warmlook",
+                "known": true,
+                "value": 1
+              }
+            ],
+            "partial": false
+          }
+        },
+        {
+          "id": 38,
+          "name": "直美",
+          "formalRank": 14,
+          "channels": [
+            "dimension",
+            "shared",
+            "history",
+            "specific"
+          ],
+          "reason": {
+            "qid": 29,
+            "index": 4,
+            "d": "v",
+            "text": "運動健美",
+            "affinity": 0.85,
+            "lift": 0.0525,
+            "supported": [
+              {
+                "tag": "athletic",
+                "known": true,
+                "value": 0.85
+              }
+            ],
+            "partial": false
+          }
+        }
+      ],
+      "checks": {
+        "rankingUnchanged": true,
+        "noTop10Overlap": true,
+        "unique": true,
+        "cap": true,
+        "grounded": true,
+        "emptySuppressed": true
+      }
+    },
+    {
+      "id": "skip_and_repeat",
+      "top10": [
+        13,
+        14,
+        52,
+        33,
+        60,
+        4,
+        15,
+        28,
+        5,
+        12
+      ],
+      "old": [
+        {
+          "id": 32,
+          "name": "阿銀",
+          "eligible": 1
+        },
+        {
+          "id": 36,
+          "name": "玫瑰果",
+          "eligible": 1
+        },
+        {
+          "id": 40,
+          "name": "安丘比（安齋千代美）",
+          "eligible": 1
+        }
+      ],
+      "new": [
+        {
+          "id": 32,
+          "name": "阿銀",
+          "formalRank": 11,
+          "channels": [
+            "dimension",
+            "shared",
+            "history",
+            "specific"
+          ],
+          "reason": {
+            "qid": 30,
+            "index": 14,
+            "d": "p",
+            "text": "堅持自我風格",
+            "affinity": 0.85,
+            "lift": 0.050909090909090904,
+            "supported": [
+              {
+                "tag": "individual",
+                "known": true,
+                "value": 0.85
+              }
+            ],
+            "partial": false
+          }
+        },
+        {
+          "id": 36,
+          "name": "玫瑰果",
+          "formalRank": 12,
+          "channels": [
+            "dimension",
+            "shared",
+            "history",
+            "specific"
+          ],
+          "reason": {
+            "qid": 30,
+            "index": 14,
+            "d": "p",
+            "text": "堅持自我風格",
+            "affinity": 0.85,
+            "lift": 0.050909090909090904,
+            "supported": [
+              {
+                "tag": "individual",
+                "known": true,
+                "value": 0.85
+              }
+            ],
+            "partial": false
+          }
+        },
+        {
+          "id": 40,
+          "name": "安丘比（安齋千代美）",
+          "formalRank": 13,
+          "channels": [
+            "dimension",
+            "shared",
+            "history",
+            "specific"
+          ],
+          "reason": {
+            "qid": 30,
+            "index": 14,
+            "d": "p",
+            "text": "堅持自我風格",
+            "affinity": 0.85,
+            "lift": 0.050909090909090904,
+            "supported": [
+              {
+                "tag": "individual",
+                "known": true,
+                "value": 0.85
+              }
+            ],
+            "partial": false
+          }
+        }
+      ],
+      "checks": {
+        "rankingUnchanged": true,
+        "noTop10Overlap": true,
+        "unique": true,
+        "cap": true,
+        "grounded": true,
+        "emptySuppressed": true
+      }
+    },
+    {
+      "id": "relationship_only",
+      "top10": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "old": [
+        {
+          "id": 10,
+          "name": "河西忍",
+          "eligible": 0
+        },
+        {
+          "id": 11,
+          "name": "佐佐木木通",
+          "eligible": 0
+        },
+        {
+          "id": 12,
+          "name": "凱薩（鈴木貴子）",
+          "eligible": 0
+        }
+      ],
+      "new": [],
+      "checks": {
+        "rankingUnchanged": true,
+        "noTop10Overlap": true,
+        "unique": true,
+        "cap": true,
+        "grounded": true,
+        "emptySuppressed": true
+      }
+    },
+    {
+      "id": "single_dimension",
+      "top10": [
+        13,
+        4,
+        5,
+        8,
+        14,
+        17,
+        25,
+        26,
+        27,
+        28
+      ],
+      "old": [
+        {
+          "id": 32,
+          "name": "阿銀",
+          "eligible": 1
+        },
+        {
+          "id": 38,
+          "name": "直美",
+          "eligible": 1
+        },
+        {
+          "id": 52,
+          "name": "米卡",
+          "eligible": 1
+        }
+      ],
+      "new": [
+        {
+          "id": 32,
+          "name": "阿銀",
+          "formalRank": 11,
+          "channels": [
+            "dimension",
+            "shared",
+            "specific"
+          ],
+          "reason": {
+            "qid": 29,
+            "index": 5,
+            "d": "v",
+            "text": "中性英氣",
+            "affinity": 0.85,
+            "lift": 0.105,
+            "supported": [
+              {
+                "tag": "boyish",
+                "known": true,
+                "value": 0.85
+              }
+            ],
+            "partial": false
+          }
+        },
+        {
+          "id": 52,
+          "name": "米卡",
+          "formalRank": 13,
+          "channels": [
+            "dimension",
+            "shared",
+            "specific"
+          ],
+          "reason": {
+            "qid": 29,
+            "index": 9,
+            "d": "v",
+            "text": "慵懶隨性",
+            "affinity": 0.85,
+            "lift": 0.105,
+            "supported": [
+              {
+                "tag": "relaxed",
+                "known": true,
+                "value": 0.85
+              }
+            ],
+            "partial": false
+          }
+        },
+        {
+          "id": 38,
+          "name": "直美",
+          "formalRank": 12,
+          "channels": [
+            "dimension",
+            "shared",
+            "specific"
+          ],
+          "reason": {
+            "qid": 29,
+            "index": 5,
+            "d": "v",
+            "text": "中性英氣",
+            "affinity": 0.85,
+            "lift": 0.105,
+            "supported": [
+              {
+                "tag": "boyish",
+                "known": true,
+                "value": 0.85
+              }
+            ],
+            "partial": false
+          }
+        }
+      ],
+      "checks": {
+        "rankingUnchanged": true,
+        "noTop10Overlap": true,
+        "unique": true,
+        "cap": true,
+        "grounded": true,
+        "emptySuppressed": true
+      }
+    },
+    {
+      "id": "all_skipped",
+      "top10": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "old": [
+        {
+          "id": 10,
+          "name": "河西忍",
+          "eligible": 0
+        },
+        {
+          "id": 11,
+          "name": "佐佐木木通",
+          "eligible": 0
+        },
+        {
+          "id": 12,
+          "name": "凱薩（鈴木貴子）",
+          "eligible": 0
+        }
+      ],
+      "new": [],
+      "checks": {
+        "rankingUnchanged": true,
+        "noTop10Overlap": true,
+        "unique": true,
+        "cap": true,
+        "grounded": true,
+        "emptySuppressed": true
+      }
+    }
+  ],
+  "limitations": [
+    "No real user preferences, no adaptive full sessions",
+    "Thresholds and diversity heuristic provisional; distinct reason priority may select weaker reasons",
+    "No production modifications; old algorithm comparisons for empty input are raw function behavior, not displayed result page"
+  ]
+}
