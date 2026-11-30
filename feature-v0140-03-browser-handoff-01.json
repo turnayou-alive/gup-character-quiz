@@ -1,0 +1,50 @@
+{
+  "version": "0.14.0-feature03-browser-handoff-01",
+  "source": {
+    "path": "feature-v0140-03-result-prototype-02.html",
+    "sha": "f741f84c439ee032db2682f0778462c5e409d1af"
+  },
+  "status": "browser test blocked by network isolation; ready for manual smoke test, not release",
+  "checks": [
+    {
+      "id": "mobile",
+      "action": "Open at phone width; check no horizontal overflow, readable text and controls."
+    },
+    {
+      "id": "flow",
+      "action": "Complete 8–10 questions; test selection cap, back, preview and return."
+    },
+    {
+      "id": "result",
+      "action": "Check TOP1, 2–5, 6–10, discovery, close ties and reason labels."
+    },
+    {
+      "id": "limited",
+      "action": "Answer only one scored question; check limited message and ranking."
+    },
+    {
+      "id": "invalid",
+      "action": "Skip all; verify no personalized ranking or discovery; export QA and check empty arrays."
+    },
+    {
+      "id": "qa",
+      "action": "Select optional feedback and export JSON; verify displayed discovery and reasons match snapshot."
+    },
+    {
+      "id": "portraits",
+      "action": "Verify approved manifest and local portrait fallback; no unapproved images."
+    }
+  ],
+  "static": {
+    "viewport": true,
+    "qaLocalOnly": true,
+    "hasInfo": true
+  },
+  "limitations": [
+    "Chromium exists but container cannot resolve raw.githubusercontent.com; connector can read source but no verified transfer into browser runtime.",
+    "No actual browser or visual pass claimed.",
+    "Final B and CP03 pending."
+  ],
+  "trialUrl": "https://turnayou-alive.github.io/gup-character-quiz/feature-v0140-03-result-prototype-02.html",
+  "trialUrlStatus": "inferred from repository naming; deployment not verified"
+}
