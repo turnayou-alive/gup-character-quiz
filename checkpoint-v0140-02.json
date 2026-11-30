@@ -1,0 +1,510 @@
+{
+  "version": "0.14.0-checkpoint-02",
+  "date": "2026-11-30",
+  "status": "development candidate; not released",
+  "base": {
+    "path": "focus-v01312.html",
+    "blobSha": "ccac3af99d3b68c48b83e27ae23f2e5dced6ad2f",
+    "priorCheckpoint": "checkpoint-v0140-01.json"
+  },
+  "appearance": {
+    "aliases": {
+      "classic": "elegant",
+      "unique": "distinct"
+    },
+    "aliasAggregation": "max provisional",
+    "labels": {
+      "cute": "可愛",
+      "fresh": "清新自然",
+      "maternal": "母性氣質",
+      "elegant": "端莊優雅",
+      "tall": "高挑",
+      "command": "威風凜凜"
+    },
+    "heightCm": {
+      "0": 158,
+      "1": 157,
+      "2": 163,
+      "3": 157,
+      "4": 145,
+      "5": 142,
+      "6": 157,
+      "7": 164,
+      "8": 143,
+      "9": 167,
+      "10": 170,
+      "11": 165,
+      "12": 165,
+      "13": 158,
+      "14": 156,
+      "15": 149,
+      "16": 151,
+      "17": 160,
+      "18": 150,
+      "19": 145,
+      "20": 145,
+      "21": 150,
+      "22": 145,
+      "23": 145,
+      "24": 145,
+      "25": 146,
+      "26": 168,
+      "27": 160,
+      "28": 150,
+      "29": 168,
+      "30": 155,
+      "31": 168,
+      "32": 167,
+      "33": 158,
+      "34": 144,
+      "35": 150,
+      "36": 154,
+      "37": 158,
+      "38": 165,
+      "39": 148,
+      "40": 156,
+      "41": 162,
+      "42": 160,
+      "43": 127,
+      "44": 176,
+      "45": 174,
+      "46": 163,
+      "47": 159,
+      "48": 158,
+      "49": 135,
+      "50": 154,
+      "51": 157,
+      "52": 161,
+      "53": 142,
+      "54": 143,
+      "56": 139,
+      "57": 163,
+      "58": 165,
+      "59": 157,
+      "60": 150,
+      "61": 161,
+      "62": 161
+    },
+    "heightSource": {
+      "url": "https://garmaquve3.doorblog.jp/archives/45581233.html",
+      "status": "conversation-derived secondary candidates; provenance pending",
+      "supplementary": [
+        "https://girls-und-panzer.jp/chara/katyusha/",
+        "https://anibase.net/ja/anime-characters/10kBm/ガルパン"
+      ]
+    },
+    "heightUnknownIds": [
+      55,
+      63,
+      64
+    ],
+    "heightAssumptions": {
+      "55": {
+        "petite": 0.2,
+        "tall": 0.2,
+        "heightCm": null
+      },
+      "63": {
+        "petite": 0.2,
+        "tall": 0.2,
+        "heightCm": null
+      },
+      "64": {
+        "petite": 0.2,
+        "tall": 0.2,
+        "heightCm": null
+      }
+    },
+    "heightPolicy": {
+      "versionPriority": [
+        "最終章",
+        "劇場版",
+        "TV版"
+      ],
+      "unknownVersionCannotOverrideVerifiedVersion": true,
+      "excludeMerchandiseImages": true,
+      "conflicts": {
+        "44": {
+          "previous": 172,
+          "candidate": 176,
+          "reportedVersion": "劇場版"
+        },
+        "47": {
+          "previous": 153,
+          "candidate": 159,
+          "reportedVersion": null
+        }
+      },
+      "provenance": "All numeric heights are provisional conversation-derived secondary-source candidates; not independently reverified in this checkpoint. Prior source claims require verification."
+    },
+    "heightCurves": {
+      "petite": [
+        [
+          127,
+          1
+        ],
+        [
+          135,
+          0.99
+        ],
+        [
+          139,
+          0.97
+        ],
+        [
+          142,
+          0.95
+        ],
+        [
+          145,
+          0.85
+        ],
+        [
+          150,
+          0.55
+        ],
+        [
+          155,
+          0.25
+        ],
+        [
+          160,
+          0.05
+        ],
+        [
+          165,
+          0
+        ]
+      ],
+      "tall": [
+        [
+          145,
+          0
+        ],
+        [
+          150,
+          0.05
+        ],
+        [
+          155,
+          0.15
+        ],
+        [
+          160,
+          0.4
+        ],
+        [
+          163,
+          0.65
+        ],
+        [
+          165,
+          0.8
+        ],
+        [
+          168,
+          0.95
+        ],
+        [
+          172,
+          1
+        ]
+      ],
+      "interpolation": "linear, clamp endpoints, round 2 decimals; apply candidate heights; use explicit assumptions only for IDs 55,63,64"
+    },
+    "candidatePatch": {
+      "1": {
+        "maternal": 0.75
+      },
+      "2": {
+        "elegant": 0.9
+      },
+      "3": {
+        "cute": 0.85,
+        "playful": 0.75,
+        "sunny": 0.65,
+        "distinct": 0.85
+      },
+      "4": {
+        "relaxed": 0.95
+      },
+      "5": {
+        "cute": 0.8,
+        "relaxed": 0.8
+      },
+      "6": {
+        "maternal": 0.95
+      },
+      "12": {
+        "military": 0.6,
+        "personalcostume": 0.95,
+        "distinct": 0.9
+      },
+      "13": {
+        "boyish": 0.9,
+        "relaxed": 0.85,
+        "military": 1,
+        "personalcostume": 1,
+        "distinct": 0.95
+      },
+      "14": {
+        "military": 0.65,
+        "personalcostume": 0.95,
+        "distinct": 0.9
+      },
+      "15": {
+        "military": 0.4,
+        "personalcostume": 0.95,
+        "distinct": 0.9
+      },
+      "17": {
+        "boyish": 0.8
+      },
+      "21": {
+        "cute": 0.85,
+        "playful": 0.9
+      },
+      "22": {
+        "cute": 0.45
+      },
+      "27": {
+        "boyish": 0.9,
+        "sunny": 0.85
+      },
+      "31": {
+        "relaxed": 0.9,
+        "maternal": 0.65
+      },
+      "32": {
+        "personalcostume": 1,
+        "distinct": 0.95
+      },
+      "33": {
+        "elegant": 0.95,
+        "icy": 0.25,
+        "command": 0.65
+      },
+      "37": {
+        "sunny": 0.95
+      },
+      "38": {
+        "boyish": 0.95
+      },
+      "40": {
+        "sunny": 0.75,
+        "military": 0.7,
+        "personalcostume": 0.85,
+        "distinct": 1
+      },
+      "41": {
+        "elegant": 0.95,
+        "icy": 0.15,
+        "command": 0.25
+      },
+      "42": {
+        "sunny": 0.9
+      },
+      "43": {
+        "cute": 0.75,
+        "elegant": 0.35,
+        "icy": 0.2,
+        "command": 0.9
+      },
+      "44": {
+        "maternal": 0.75,
+        "elegant": 0.9,
+        "icy": 0.9,
+        "command": 0.7
+      },
+      "46": {
+        "elegant": 0.85,
+        "icy": 0.9,
+        "command": 0.95
+      },
+      "47": {
+        "elegant": 0.55,
+        "icy": 0.95,
+        "command": 0.85
+      },
+      "48": {
+        "sunny": 0.85
+      },
+      "51": {
+        "elegant": 0.85
+      },
+      "52": {
+        "relaxed": 0.95,
+        "personalcostume": 0.95,
+        "distinct": 0.95
+      },
+      "64": {
+        "sunny": 0.8
+      }
+    },
+    "candidateStatus": "not fully visually verified; user judgments and prior discussion, not official facts",
+    "dormant": {
+      "heroine": {
+        "preserveOriginal": true,
+        "scoring": false,
+        "questionMapping": false,
+        "recommendation": false
+      }
+    },
+    "questions": [
+      {
+        "id": 1,
+        "index": 3,
+        "tags": [
+          "playful"
+        ]
+      },
+      {
+        "id": 10,
+        "index": 0,
+        "text": "可愛的造型與神情。"
+      },
+      {
+        "id": 10,
+        "index": 1,
+        "tags": [
+          "warmlook"
+        ]
+      },
+      {
+        "id": 13,
+        "index": 0,
+        "tags": [
+          "sunny"
+        ]
+      },
+      {
+        "id": 13,
+        "index": 2,
+        "text": "放鬆而隨性的表情。",
+        "tags": [
+          "relaxed"
+        ]
+      },
+      {
+        "id": 18,
+        "index": 1,
+        "tags": [
+          "warmlook"
+        ]
+      },
+      {
+        "id": 29,
+        "add": [
+          {
+            "tags": [
+              "cute"
+            ],
+            "text": "可愛"
+          },
+          {
+            "tags": [
+              "fresh"
+            ],
+            "text": "清新自然"
+          },
+          {
+            "tags": [
+              "maternal"
+            ],
+            "text": "母性氣質"
+          },
+          {
+            "tags": [
+              "command"
+            ],
+            "text": "威風凜凜"
+          },
+          {
+            "tags": [
+              "tall"
+            ],
+            "text": "高挑"
+          }
+        ]
+      }
+    ],
+    "visualReview": [
+      {
+        "id": 13,
+        "status": "user accepted visual reference",
+        "originalSource": "pending",
+        "publicRights": "unconfirmed"
+      },
+      {
+        "id": 52,
+        "status": "user accepted visual reference",
+        "originalSource": "pending",
+        "publicRights": "unconfirmed"
+      }
+    ],
+    "userConfirmedAnchors": {
+      "petite": [
+        5,
+        8,
+        43
+      ],
+      "elegant": {
+        "2": 0.9,
+        "33": 0.95,
+        "41": 0.95
+      },
+      "personalStyle": [
+        52,
+        32
+      ]
+    },
+    "principles": [
+      "school affiliation is not trait evidence; shared clothing evidence allowed",
+      "height does not determine other appearance traits",
+      "separate visual expression from voice and personality",
+      "equal trait strengths may share equal membership",
+      "do not infer unlisted body measurements"
+    ],
+    "composite": {
+      "maternal_appeal": {
+        "scoring": false,
+        "appearance": "maternal",
+        "personality": [
+          "care",
+          "kind"
+        ],
+        "narrativeCandidate": "caretaking",
+        "metadata": "careTargets",
+        "note": "independent evidence; no additional ranking weight"
+      }
+    },
+    "audit": {
+      "baseCharacters": 65,
+      "oldTags": 33,
+      "newTags": 32,
+      "oldEntries": 387,
+      "newEntries": 458,
+      "heightCount": 43,
+      "patchedCharacters": 30,
+      "broadOptions": 17,
+      "unmapped": [
+        "heroine",
+        "sport",
+        "delicate"
+      ],
+      "dangling": 0,
+      "invalid": 0,
+      "heroinePreserved": 5,
+      "rankingRegressionCompleted": false,
+      "status": "historical 43-height structural audit; not rerun against expanded data",
+      "currentHeightCount": 62
+    }
+  },
+  "remaining": [
+    "verify all secondary height sources and version conflicts",
+    "verify official images and candidate membership",
+    "audit unknown handling and alias decay",
+    "full structural and ranking regression on expanded dataset",
+    "public image permissions"
+  ]
+}
