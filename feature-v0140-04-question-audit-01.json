@@ -1,0 +1,951 @@
+{
+  "status": "draft wording-only patch; not applied",
+  "source": {
+    "path": "feature-v0140-03-result-prototype-02.html",
+    "sha": "f741f84c439ee032db2682f0778462c5e409d1af"
+  },
+  "vision": "不只找出你的最推，也讓你重新發現自己為什麼喜歡《少女與戰車》。",
+  "criteria": [
+    "原作連結性",
+    "情感共鳴",
+    "鑑別能力",
+    "資訊獨立性",
+    "作答負擔"
+  ],
+  "audit": {
+    "total": 32,
+    "byDimension": {
+      "p": 14,
+      "v": 8,
+      "a": 9,
+      "r": 1
+    },
+    "voice": [
+      {
+        "id": 4,
+        "tags": [
+          [
+            "low"
+          ],
+          [
+            "gentle"
+          ],
+          [
+            "bright"
+          ],
+          [
+            "sharp"
+          ]
+        ]
+      },
+      {
+        "id": 21,
+        "tags": [
+          [
+            "bright"
+          ],
+          [
+            "low"
+          ],
+          [
+            "sharp"
+          ],
+          [
+            "gentle"
+          ]
+        ]
+      }
+    ],
+    "relationship": 28,
+    "retainSceneAnchors": [
+      0,
+      3,
+      24,
+      25,
+      27,
+      31
+    ]
+  },
+  "patches": [
+    {
+      "id": 1,
+      "d": "v",
+      "before": {
+        "title": "哪些角色的第一印象比較吸引你？",
+        "options": [
+          {
+            "tags": [
+              "elegant"
+            ],
+            "text": "端莊而優雅。"
+          },
+          {
+            "tags": [
+              "cool"
+            ],
+            "text": "英氣十足，姿態俐落。"
+          },
+          {
+            "tags": [
+              "soft",
+              "plain"
+            ],
+            "text": "柔和而自然。"
+          },
+          {
+            "tags": [
+              "sport",
+              "bright"
+            ],
+            "text": "活潑而俏皮。"
+          },
+          {
+            "tags": [
+              "unique"
+            ],
+            "text": "有令人想多看一眼的獨特造型。"
+          }
+        ]
+      },
+      "after": {
+        "title": "回想動畫中角色初登場、或第一次讓你注意到她的畫面，哪些氣質最吸引你？",
+        "options": [
+          {
+            "tags": [
+              "elegant"
+            ],
+            "text": "端莊而優雅。"
+          },
+          {
+            "tags": [
+              "cool"
+            ],
+            "text": "英氣十足，姿態俐落。"
+          },
+          {
+            "tags": [
+              "soft",
+              "plain"
+            ],
+            "text": "柔和而自然。"
+          },
+          {
+            "tags": [
+              "sport",
+              "bright"
+            ],
+            "text": "活潑而俏皮。"
+          },
+          {
+            "tags": [
+              "unique"
+            ],
+            "text": "有令人想多看一眼的獨特造型。"
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "d": "v",
+      "before": {
+        "title": "哪些說話方式會讓你想多聽一會兒？",
+        "options": [
+          {
+            "tags": [
+              "low"
+            ],
+            "text": "沉穩而簡潔。"
+          },
+          {
+            "tags": [
+              "gentle"
+            ],
+            "text": "柔和而從容。"
+          },
+          {
+            "tags": [
+              "bright"
+            ],
+            "text": "清脆而有精神。"
+          },
+          {
+            "tags": [
+              "sharp"
+            ],
+            "text": "認真而有力。"
+          }
+        ]
+      },
+      "after": {
+        "title": "回想動畫中的對話，哪些說話方式會讓你想多聽她說幾句？",
+        "options": [
+          {
+            "tags": [
+              "low"
+            ],
+            "text": "簡短而沉穩的語氣，讓人想認真聽她說完。"
+          },
+          {
+            "tags": [
+              "gentle"
+            ],
+            "text": "柔和而從容的語調，讓日常對話也很舒服。"
+          },
+          {
+            "tags": [
+              "bright"
+            ],
+            "text": "清脆而有精神的聲音，讓場面活了起來。"
+          },
+          {
+            "tags": [
+              "sharp"
+            ],
+            "text": "認真而有力的語氣，讓人感受到她的決心。"
+          }
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "d": "v",
+      "before": {
+        "title": "哪些造型風格會讓你特別留意？",
+        "options": [
+          {
+            "tags": [
+              "military"
+            ],
+            "text": "軍裝與制服感"
+          },
+          {
+            "tags": [
+              "classic"
+            ],
+            "text": "古典精緻"
+          },
+          {
+            "tags": [
+              "athletic"
+            ],
+            "text": "運動休閒"
+          },
+          {
+            "tags": [
+              "boyish"
+            ],
+            "text": "中性帥氣"
+          },
+          {
+            "tags": [
+              "distinct"
+            ],
+            "text": "鮮明且具有辨識度"
+          },
+          {
+            "tags": [
+              "understated"
+            ],
+            "text": "自然樸素"
+          },
+          {
+            "tags": [
+              "ornate"
+            ],
+            "text": "華麗裝飾性"
+          },
+          {
+            "tags": [
+              "personalcostume"
+            ],
+            "text": "具有個人文化或興趣特色"
+          }
+        ]
+      },
+      "after": {
+        "title": "回想角色穿著制服、隊服或便服登場的畫面，哪些造型最讓你想多看一眼？",
+        "options": [
+          {
+            "tags": [
+              "military"
+            ],
+            "text": "軍裝與制服感"
+          },
+          {
+            "tags": [
+              "classic"
+            ],
+            "text": "古典精緻"
+          },
+          {
+            "tags": [
+              "athletic"
+            ],
+            "text": "運動休閒"
+          },
+          {
+            "tags": [
+              "boyish"
+            ],
+            "text": "中性帥氣"
+          },
+          {
+            "tags": [
+              "distinct"
+            ],
+            "text": "鮮明且具有辨識度"
+          },
+          {
+            "tags": [
+              "understated"
+            ],
+            "text": "自然樸素"
+          },
+          {
+            "tags": [
+              "ornate"
+            ],
+            "text": "華麗裝飾性"
+          },
+          {
+            "tags": [
+              "personalcostume"
+            ],
+            "text": "具有個人文化或興趣特色"
+          }
+        ]
+      }
+    },
+    {
+      "id": 13,
+      "d": "v",
+      "before": {
+        "title": "你喜歡角色展現哪些神情？",
+        "options": [
+          {
+            "tags": [
+              "bright"
+            ],
+            "text": "自然開朗的笑容。"
+          },
+          {
+            "tags": [
+              "cool"
+            ],
+            "text": "專注而俐落的眼神。"
+          },
+          {
+            "tags": [
+              "gentle"
+            ],
+            "text": "柔和放鬆的表情。"
+          },
+          {
+            "tags": [
+              "bold"
+            ],
+            "text": "充滿自信的神情。"
+          }
+        ]
+      },
+      "after": {
+        "title": "回想比賽或日常篇的特寫，哪些神情最容易讓你心動？",
+        "options": [
+          {
+            "tags": [
+              "bright"
+            ],
+            "text": "自然開朗的笑容。"
+          },
+          {
+            "tags": [
+              "cool"
+            ],
+            "text": "專注而俐落的眼神。"
+          },
+          {
+            "tags": [
+              "gentle"
+            ],
+            "text": "柔和放鬆的表情。"
+          },
+          {
+            "tags": [
+              "bold"
+            ],
+            "text": "充滿自信的神情。"
+          }
+        ]
+      }
+    },
+    {
+      "id": 15,
+      "d": "p",
+      "before": {
+        "title": "在隊伍中，你特別欣賞哪些人？",
+        "options": [
+          {
+            "tags": [
+              "lead"
+            ],
+            "text": "能凝聚大家的人。"
+          },
+          {
+            "tags": [
+              "skill"
+            ],
+            "text": "默默把專業工作做到最好的人。"
+          },
+          {
+            "tags": [
+              "care"
+            ],
+            "text": "照顧同伴的人。"
+          },
+          {
+            "tags": [
+              "wit"
+            ],
+            "text": "總能想到不同方法的人。"
+          }
+        ]
+      },
+      "after": {
+        "title": "回想隊伍遇到難關時，哪些人的表現會讓你特別欣賞她？",
+        "options": [
+          {
+            "tags": [
+              "lead"
+            ],
+            "text": "能凝聚大家的人。"
+          },
+          {
+            "tags": [
+              "skill"
+            ],
+            "text": "默默把專業工作做到最好的人。"
+          },
+          {
+            "tags": [
+              "care"
+            ],
+            "text": "照顧同伴的人。"
+          },
+          {
+            "tags": [
+              "wit"
+            ],
+            "text": "總能想到不同方法的人。"
+          }
+        ]
+      }
+    },
+    {
+      "id": 19,
+      "d": "p",
+      "before": {
+        "title": "休息時間，你喜歡看到哪些日常？",
+        "options": [
+          {
+            "tags": [
+              "hobby"
+            ],
+            "text": "專注於自己的興趣。"
+          },
+          {
+            "tags": [
+              "bond"
+            ],
+            "text": "與朋友分享生活。"
+          },
+          {
+            "tags": [
+              "quiet"
+            ],
+            "text": "安靜享受自己的時間。"
+          },
+          {
+            "tags": [
+              "energy"
+            ],
+            "text": "主動帶動大家的氣氛。"
+          }
+        ]
+      },
+      "after": {
+        "title": "回想動畫中沒有比賽的日常片段，哪些畫面會讓你想再多看一些？",
+        "options": [
+          {
+            "tags": [
+              "hobby"
+            ],
+            "text": "專注於自己的興趣。"
+          },
+          {
+            "tags": [
+              "bond"
+            ],
+            "text": "與朋友分享生活。"
+          },
+          {
+            "tags": [
+              "quiet"
+            ],
+            "text": "安靜享受自己的時間。"
+          },
+          {
+            "tags": [
+              "energy"
+            ],
+            "text": "主動帶動大家的氣氛。"
+          }
+        ]
+      }
+    },
+    {
+      "id": 21,
+      "d": "v",
+      "before": {
+        "title": "哪些聲音印象最容易讓你記住角色？",
+        "options": [
+          {
+            "tags": [
+              "bright"
+            ],
+            "text": "富有情緒變化的明快語氣。"
+          },
+          {
+            "tags": [
+              "low"
+            ],
+            "text": "低調沉穩的語氣。"
+          },
+          {
+            "tags": [
+              "sharp"
+            ],
+            "text": "鮮明有力的語氣。"
+          },
+          {
+            "tags": [
+              "gentle"
+            ],
+            "text": "柔和自然的語氣。"
+          }
+        ]
+      },
+      "after": {
+        "title": "回想動畫裡的對話或比賽通訊，哪些聲音演出會讓你特別喜歡她？",
+        "options": [
+          {
+            "tags": [
+              "bright"
+            ],
+            "text": "情緒起伏鮮明、明快的語氣，讓人也跟著投入。"
+          },
+          {
+            "tags": [
+              "low"
+            ],
+            "text": "低調沉穩的語氣，即使場面緊張也很有存在感。"
+          },
+          {
+            "tags": [
+              "sharp"
+            ],
+            "text": "鮮明有力的語氣，讓一句話也令人印象深刻。"
+          },
+          {
+            "tags": [
+              "gentle"
+            ],
+            "text": "柔和自然的語氣，讓平凡的對話也很有魅力。"
+          }
+        ]
+      }
+    },
+    {
+      "id": 29,
+      "d": "v",
+      "before": {
+        "title": "單純從外型與氣質來看，哪些類型容易吸引你的目光？",
+        "options": [
+          {
+            "tags": [
+              "petite"
+            ],
+            "text": "嬌小玲瓏"
+          },
+          {
+            "tags": [
+              "playful"
+            ],
+            "text": "活潑俏麗"
+          },
+          {
+            "tags": [
+              "mature"
+            ],
+            "text": "豐滿成熟"
+          },
+          {
+            "tags": [
+              "warmlook"
+            ],
+            "text": "柔和親切"
+          },
+          {
+            "tags": [
+              "athletic"
+            ],
+            "text": "運動健美"
+          },
+          {
+            "tags": [
+              "boyish"
+            ],
+            "text": "中性英氣"
+          },
+          {
+            "tags": [
+              "bookish"
+            ],
+            "text": "清秀文靜"
+          },
+          {
+            "tags": [
+              "classic"
+            ],
+            "text": "端莊優雅"
+          },
+          {
+            "tags": [
+              "icy"
+            ],
+            "text": "冷艷凜然"
+          },
+          {
+            "tags": [
+              "relaxed"
+            ],
+            "text": "慵懶隨性"
+          },
+          {
+            "tags": [
+              "sunny"
+            ],
+            "text": "爽朗大方"
+          },
+          {
+            "tags": [
+              "ornate"
+            ],
+            "text": "華麗鮮明"
+          }
+        ]
+      },
+      "after": {
+        "title": "回想動畫中讓你忍不住多看一眼的角色，單純從外型與氣質來看，你容易被哪些類型吸引？",
+        "options": [
+          {
+            "tags": [
+              "petite"
+            ],
+            "text": "嬌小玲瓏"
+          },
+          {
+            "tags": [
+              "playful"
+            ],
+            "text": "活潑俏麗"
+          },
+          {
+            "tags": [
+              "mature"
+            ],
+            "text": "豐滿成熟"
+          },
+          {
+            "tags": [
+              "warmlook"
+            ],
+            "text": "柔和親切"
+          },
+          {
+            "tags": [
+              "athletic"
+            ],
+            "text": "運動健美"
+          },
+          {
+            "tags": [
+              "boyish"
+            ],
+            "text": "中性英氣"
+          },
+          {
+            "tags": [
+              "bookish"
+            ],
+            "text": "清秀文靜"
+          },
+          {
+            "tags": [
+              "classic"
+            ],
+            "text": "端莊優雅"
+          },
+          {
+            "tags": [
+              "icy"
+            ],
+            "text": "冷艷凜然"
+          },
+          {
+            "tags": [
+              "relaxed"
+            ],
+            "text": "慵懶隨性"
+          },
+          {
+            "tags": [
+              "sunny"
+            ],
+            "text": "爽朗大方"
+          },
+          {
+            "tags": [
+              "ornate"
+            ],
+            "text": "華麗鮮明"
+          }
+        ]
+      }
+    },
+    {
+      "id": 30,
+      "d": "p",
+      "before": {
+        "title": "哪些個性或行事風格容易讓你喜歡上一位角色？",
+        "options": [
+          {
+            "tags": [
+              "serious"
+            ],
+            "text": "認真努力"
+          },
+          {
+            "tags": [
+              "composed"
+            ],
+            "text": "冷靜沉著"
+          },
+          {
+            "tags": [
+              "lively"
+            ],
+            "text": "活潑開朗"
+          },
+          {
+            "tags": [
+              "mystery"
+            ],
+            "text": "神秘難以捉摸"
+          },
+          {
+            "tags": [
+              "resourceful"
+            ],
+            "text": "足智多謀"
+          },
+          {
+            "tags": [
+              "leader"
+            ],
+            "text": "領導氣質"
+          },
+          {
+            "tags": [
+              "kind"
+            ],
+            "text": "溫柔體貼"
+          },
+          {
+            "tags": [
+              "direct"
+            ],
+            "text": "率直坦誠"
+          },
+          {
+            "tags": [
+              "enthusiasm"
+            ],
+            "text": "熱情洋溢"
+          },
+          {
+            "tags": [
+              "focus"
+            ],
+            "text": "專注投入"
+          },
+          {
+            "tags": [
+              "easygoing"
+            ],
+            "text": "悠然自在"
+          },
+          {
+            "tags": [
+              "competitive"
+            ],
+            "text": "好勝不服輸"
+          },
+          {
+            "tags": [
+              "witty"
+            ],
+            "text": "幽默俏皮"
+          },
+          {
+            "tags": [
+              "dependable"
+            ],
+            "text": "可靠有責任感"
+          },
+          {
+            "tags": [
+              "individual"
+            ],
+            "text": "堅持自我風格"
+          },
+          {
+            "tags": [
+              "devoted"
+            ],
+            "text": "忠誠重情義"
+          },
+          {
+            "tags": [
+              "reserved"
+            ],
+            "text": "內斂細膩"
+          }
+        ]
+      },
+      "after": {
+        "title": "回想動畫中讓你漸漸喜歡上一位角色的片段，哪些個性或行事風格最容易打動你？",
+        "options": [
+          {
+            "tags": [
+              "serious"
+            ],
+            "text": "認真努力"
+          },
+          {
+            "tags": [
+              "composed"
+            ],
+            "text": "冷靜沉著"
+          },
+          {
+            "tags": [
+              "lively"
+            ],
+            "text": "活潑開朗"
+          },
+          {
+            "tags": [
+              "mystery"
+            ],
+            "text": "神秘難以捉摸"
+          },
+          {
+            "tags": [
+              "resourceful"
+            ],
+            "text": "足智多謀"
+          },
+          {
+            "tags": [
+              "leader"
+            ],
+            "text": "領導氣質"
+          },
+          {
+            "tags": [
+              "kind"
+            ],
+            "text": "溫柔體貼"
+          },
+          {
+            "tags": [
+              "direct"
+            ],
+            "text": "率直坦誠"
+          },
+          {
+            "tags": [
+              "enthusiasm"
+            ],
+            "text": "熱情洋溢"
+          },
+          {
+            "tags": [
+              "focus"
+            ],
+            "text": "專注投入"
+          },
+          {
+            "tags": [
+              "easygoing"
+            ],
+            "text": "悠然自在"
+          },
+          {
+            "tags": [
+              "competitive"
+            ],
+            "text": "好勝不服輸"
+          },
+          {
+            "tags": [
+              "witty"
+            ],
+            "text": "幽默俏皮"
+          },
+          {
+            "tags": [
+              "dependable"
+            ],
+            "text": "可靠有責任感"
+          },
+          {
+            "tags": [
+              "individual"
+            ],
+            "text": "堅持自我風格"
+          },
+          {
+            "tags": [
+              "devoted"
+            ],
+            "text": "忠誠重情義"
+          },
+          {
+            "tags": [
+              "reserved"
+            ],
+            "text": "內斂細膩"
+          }
+        ]
+      }
+    }
+  ],
+  "limitations": [
+    "Q4 and Q21 may duplicate tags; do not add seven new options without evidence audit.",
+    "Wording changes preserve tags but may change player selections; no behavioral equivalence claimed.",
+    "No character memberships or production HTML changed."
+  ],
+  "next": "Implement result UX fixes separately; test voice redundancy and question wording with players."
+}
