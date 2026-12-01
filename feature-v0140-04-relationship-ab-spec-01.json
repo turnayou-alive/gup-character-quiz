@@ -1,0 +1,48 @@
+{
+  "status": "proposed experiment; not implemented or run",
+  "hypotheses": {
+    "halo": "relationship affinity may extend to one or multiple members",
+    "comfort": "displaying selected relationships may improve result satisfaction without improving rank accuracy"
+  },
+  "design": {
+    "unit": "participant",
+    "allocation": "random 1:1, persist assignment per session",
+    "A": "same late optional relationship question, omit relationship result",
+    "B": "same late optional relationship question, show selected relationship result after ranking",
+    "invariants": [
+      "core question pool and stopping",
+      "ranking and scores",
+      "character data",
+      "QA wording",
+      "relationship question placement"
+    ],
+    "caveat": "A participants may expect relationship feedback; contrast includes fulfillment of that expectation. Does not isolate question presence."
+  },
+  "metrics": {
+    "primary": [
+      "overall result satisfaction"
+    ],
+    "secondary": [
+      "top1 agreement",
+      "top5 agreement",
+      "perceived explanation fit",
+      "comfort/familiarity",
+      "desire to rediscover characters",
+      "completion and skip rates"
+    ],
+    "research": [
+      "prior liked members",
+      "single versus multiple member affinity gain",
+      "relationship-only preference",
+      "counterfactual self-report"
+    ],
+    "analysis": "Report arm sizes, missing responses, effect sizes and uncertainty; exploratory small focus group; no causal inference from self-reported member affinity. Analyze all assigned participants and separately relationship responders descriptively."
+  },
+  "next": "Implement late optional question, verify member IDs, add assignment and QA schema, then run regression before recruiting focus group.",
+  "limitations": [
+    "No actual player data yet",
+    "Sample size and decision thresholds pending",
+    "No ranking changes",
+    "No raw personal QA in public repo"
+  ]
+}
