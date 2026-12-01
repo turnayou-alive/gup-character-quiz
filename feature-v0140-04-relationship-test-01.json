@@ -1,0 +1,191 @@
+{
+  "source": "feature-v0140-04-relationship-draft-01.html",
+  "sha": "24afaeb4731e7a0f0c88b297dbf6dbaa99d69551",
+  "cases": [
+    {
+      "n": 0,
+      "sel": [],
+      "excluded": true,
+      "rankStable": true,
+      "qaCorrect": true,
+      "cardsCorrect": true
+    },
+    {
+      "n": 0,
+      "sel": [
+        0,
+        2,
+        6
+      ],
+      "excluded": true,
+      "rankStable": true,
+      "qaCorrect": true,
+      "cardsCorrect": true
+    },
+    {
+      "n": 1,
+      "sel": [],
+      "excluded": true,
+      "rankStable": true,
+      "qaCorrect": true,
+      "cardsCorrect": true
+    },
+    {
+      "n": 1,
+      "sel": [
+        0,
+        2,
+        6
+      ],
+      "excluded": true,
+      "rankStable": true,
+      "qaCorrect": true,
+      "cardsCorrect": true
+    },
+    {
+      "n": 2,
+      "sel": [],
+      "excluded": true,
+      "rankStable": true,
+      "qaCorrect": true,
+      "cardsCorrect": true
+    },
+    {
+      "n": 2,
+      "sel": [
+        0,
+        2,
+        6
+      ],
+      "excluded": true,
+      "rankStable": true,
+      "qaCorrect": true,
+      "cardsCorrect": true
+    },
+    {
+      "n": 3,
+      "sel": [],
+      "excluded": true,
+      "rankStable": true,
+      "qaCorrect": true,
+      "cardsCorrect": true
+    },
+    {
+      "n": 3,
+      "sel": [
+        0,
+        2,
+        6
+      ],
+      "excluded": true,
+      "rankStable": true,
+      "qaCorrect": true,
+      "cardsCorrect": true
+    },
+    {
+      "n": 4,
+      "sel": [],
+      "excluded": true,
+      "rankStable": true,
+      "qaCorrect": true,
+      "cardsCorrect": true
+    },
+    {
+      "n": 4,
+      "sel": [
+        0,
+        2,
+        6
+      ],
+      "excluded": true,
+      "rankStable": true,
+      "qaCorrect": true,
+      "cardsCorrect": true
+    },
+    {
+      "n": 5,
+      "sel": [],
+      "excluded": true,
+      "rankStable": true,
+      "qaCorrect": true,
+      "cardsCorrect": true
+    },
+    {
+      "n": 5,
+      "sel": [
+        0,
+        2,
+        6
+      ],
+      "excluded": true,
+      "rankStable": true,
+      "qaCorrect": true,
+      "cardsCorrect": true
+    },
+    {
+      "n": 6,
+      "sel": [],
+      "excluded": true,
+      "rankStable": true,
+      "qaCorrect": true,
+      "cardsCorrect": true
+    },
+    {
+      "n": 6,
+      "sel": [
+        0,
+        2,
+        6
+      ],
+      "excluded": true,
+      "rankStable": true,
+      "qaCorrect": true,
+      "cardsCorrect": true
+    },
+    {
+      "n": 7,
+      "sel": [],
+      "excluded": true,
+      "rankStable": true,
+      "qaCorrect": true,
+      "cardsCorrect": true
+    },
+    {
+      "n": 7,
+      "sel": [
+        0,
+        2,
+        6
+      ],
+      "excluded": true,
+      "rankStable": true,
+      "qaCorrect": true,
+      "cardsCorrect": true
+    },
+    {
+      "n": 8,
+      "sel": [],
+      "excluded": true,
+      "rankStable": true,
+      "qaCorrect": true,
+      "cardsCorrect": true
+    },
+    {
+      "n": 8,
+      "sel": [
+        0,
+        2,
+        6
+      ],
+      "excluded": true,
+      "rankStable": true,
+      "qaCorrect": true,
+      "cardsCorrect": true
+    }
+  ],
+  "limitations": [
+    "Simulated DOM and fixed prefixes only; not full browser flow.",
+    "Seven existing relationship entries retained; no new canon claims.",
+    "Unanswered includes unopened and cleared selection; no explicit negative preference."
+  ]
+}
