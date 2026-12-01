@@ -1,0 +1,54 @@
+{
+  "status": "user direction confirmed; implementation pending",
+  "supersedes": "post-result-only placement in feature-v0140-04-relationship-draft-01.html",
+  "placement": "late question before result, after core discrimination; optional skip; target Q9 or Q10 when feasible",
+  "ranking": "no direct score, no effect on adaptive core selection or stopping",
+  "budget": "provisional preserve core budget; may reach 11 total; validate with focus group before reducing core",
+  "research": {
+    "unit": "each selected relationship",
+    "questions": [
+      {
+        "id": "memberPreference",
+        "text": "不考慮這段互動本身，你原本就喜歡其中哪些角色？",
+        "type": "member multiselect plus none and unsure"
+      },
+      {
+        "id": "relationshipEffect",
+        "text": "這段關係如何影響你對其中角色的喜愛？",
+        "options": [
+          "讓我更喜歡其中一位角色",
+          "讓我更喜歡其中數位或全部角色",
+          "主要喜歡互動本身，對個別角色喜好沒有明顯改變",
+          "原本就喜歡這些角色，關係並非主要原因",
+          "不確定或其他"
+        ]
+      },
+      {
+        "id": "affectedMembers",
+        "text": "哪些角色因這段關係而更受你喜愛？",
+        "type": "conditional member multiselect"
+      },
+      {
+        "id": "counterfactual",
+        "text": "如果沒有這段關係，你仍會喜歡這些角色嗎？",
+        "options": [
+          "大致不變",
+          "仍喜歡但程度降低",
+          "可能不會特別喜歡",
+          "不確定"
+        ]
+      }
+    ],
+    "analysis": [
+      "separate relationship-only enjoyment from individual and multiple-member preference",
+      "compare with pre-existing favorite and ranking without modifying scores",
+      "self-report association not causal proof",
+      "sample one selected group initially to reduce burden; sampling policy provisional"
+    ]
+  },
+  "limitations": [
+    "Existing relationship member IDs must be verified against DB before implementing member-level QA.",
+    "No code changed in this checkpoint.",
+    "No raw participant data in public repository."
+  ]
+}
