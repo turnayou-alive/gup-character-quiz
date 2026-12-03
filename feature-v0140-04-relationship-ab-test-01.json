@@ -1,0 +1,77 @@
+{
+  "source": "feature-v0140-04-relationship-ab-draft-01.html",
+  "sourceSha": "475e38ce5d43ce03ac87cfcf005cde1d3b07407c",
+  "method": "actual inline JS with injected A/B arm, simulated DOM and startup omitted; fixed nine-answer prefixes",
+  "cases": [
+    {
+      "mode": "selected",
+      "arm": "A",
+      "late": true,
+      "all65RankAndScoreStable": true,
+      "visible": false,
+      "qaStatus": "selected",
+      "qaSelected": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "selected",
+      "arm": "B",
+      "late": true,
+      "all65RankAndScoreStable": true,
+      "visible": true,
+      "qaStatus": "selected",
+      "qaSelected": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "skip",
+      "arm": "A",
+      "late": true,
+      "all65RankAndScoreStable": true,
+      "visible": false,
+      "qaStatus": "skipped",
+      "qaSelected": []
+    },
+    {
+      "mode": "skip",
+      "arm": "B",
+      "late": true,
+      "all65RankAndScoreStable": true,
+      "visible": false,
+      "qaStatus": "skipped",
+      "qaSelected": []
+    },
+    {
+      "mode": "empty",
+      "arm": "A",
+      "late": true,
+      "all65RankAndScoreStable": true,
+      "visible": false,
+      "qaStatus": "empty",
+      "qaSelected": []
+    },
+    {
+      "mode": "empty",
+      "arm": "B",
+      "late": true,
+      "all65RankAndScoreStable": true,
+      "visible": false,
+      "qaStatus": "empty",
+      "qaSelected": []
+    }
+  ],
+  "pairedTop10Equality": [
+    true,
+    true,
+    true
+  ],
+  "limitations": [
+    "Not browser test",
+    "Preview/back, full adaptive flow, input consistency and random allocation not tested",
+    "Empty mode used all skipped core answers"
+  ]
+}
