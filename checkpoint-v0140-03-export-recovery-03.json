@@ -1,0 +1,373 @@
+{
+  "status": "historical candidate evidence, not applied",
+  "source": "GUP_original_history(1).md",
+  "ranges": [
+    [
+      27705,
+      27892
+    ],
+    [
+      27893,
+      27989
+    ],
+    [
+      28002,
+      28134
+    ],
+    [
+      28147,
+      28316
+    ]
+  ],
+  "diagnosis482": {
+    "missingTop10": [
+      "押田",
+      "赤星小梅"
+    ],
+    "targetRanks": {
+      "押田": [
+        21,
+        12
+      ],
+      "赤星小梅": [
+        12,
+        20
+      ]
+    },
+    "koumeTrace": [
+      [
+        1,
+        9,
+        12
+      ],
+      [
+        1,
+        9,
+        20
+      ]
+    ],
+    "assam": {
+      "top10": 10,
+      "top5": 4,
+      "top1": 0
+    },
+    "experiment": {
+      "perArm": 195,
+      "target": 130,
+      "random": 65,
+      "arms": [
+        "old data old questions",
+        "new data new questions",
+        "new data old questions",
+        "new data new questions reduced novelty"
+      ],
+      "top1": [
+        57,
+        66,
+        42,
+        55
+      ],
+      "top5Pct": [
+        78.5,
+        76.9,
+        68.5,
+        72.3
+      ],
+      "top10": [
+        116,
+        110,
+        110,
+        111
+      ],
+      "meanRank": [
+        4.18,
+        4.79,
+        5.31,
+        5.11
+      ],
+      "coverage": [
+        65,
+        63,
+        63,
+        64
+      ],
+      "q17": [
+        24,
+        166,
+        135,
+        76
+      ],
+      "q23B": 91,
+      "q23D": 28
+    },
+    "historicalReproduction": 195
+  },
+  "appearance484": {
+    "names": [
+      "安藤",
+      "押田"
+    ],
+    "labels": [
+      "中性英氣",
+      "運動健美",
+      "英氣俐落",
+      "端莊優雅",
+      "爽朗大方",
+      "威風凜凜"
+    ],
+    "values": [
+      [
+        0.95,
+        0.95
+      ],
+      [
+        0.85,
+        0.85
+      ],
+      [
+        0.9,
+        0.95
+      ],
+      [
+        0.5,
+        0.9
+      ],
+      [
+        0.85,
+        0.6
+      ],
+      [
+        0.85,
+        0.9
+      ]
+    ],
+    "status": "candidate pending official art verification",
+    "metadata": {
+      "id": "princely_charm",
+      "scene": "admired_by_peers",
+      "extraScore": false
+    }
+  },
+  "experiment487": {
+    "total": 4680,
+    "perCharacter": 12,
+    "depths": 3,
+    "versions": 2,
+    "broadRanks": {
+      "安藤": [
+        62.67,
+        2
+      ],
+      "押田": [
+        41.17,
+        2.5
+      ]
+    },
+    "broadTop10Both": [
+      0,
+      12
+    ],
+    "fiveQuestionRanks": [
+      [
+        "安藤",
+        34.83,
+        1.08
+      ],
+      [
+        "押田",
+        7.92,
+        1
+      ],
+      [
+        "艾爾文",
+        1,
+        1
+      ],
+      [
+        "山鄉步",
+        1.83,
+        2
+      ],
+      [
+        "星野",
+        1.17,
+        2.17
+      ],
+      [
+        "直美",
+        1.42,
+        2.33
+      ],
+      [
+        "西絹代",
+        2.67,
+        2.67
+      ],
+      [
+        "赤星小梅",
+        6.58,
+        6.58
+      ]
+    ],
+    "top10Pct": [
+      [
+        71.5,
+        74.2
+      ],
+      [
+        93.3,
+        94.6
+      ],
+      [
+        95.8,
+        96.4
+      ]
+    ],
+    "meanRank": [
+      [
+        9.7,
+        8.4
+      ],
+      [
+        3.57,
+        3.2
+      ],
+      [
+        2.99,
+        2.92
+      ]
+    ],
+    "fiveTop1Pct": [
+      49.1,
+      47.1
+    ],
+    "limitation": "fixed appearance questions, corrected candidate preference model, not full adaptive flow"
+  },
+  "experiment490": {
+    "perArm": 260,
+    "target": 195,
+    "random": 65,
+    "arms": [
+      "baseline",
+      "preference-guided selection",
+      "unknown .25",
+      "both"
+    ],
+    "top1": [
+      101,
+      104,
+      94,
+      99
+    ],
+    "top5Pct": [
+      81.5,
+      82.1,
+      80.5,
+      80
+    ],
+    "top10": [
+      172,
+      178,
+      170,
+      175
+    ],
+    "meanRank": [
+      4.24,
+      4.25,
+      4.63,
+      4.49
+    ],
+    "coverage": [
+      64,
+      65,
+      64,
+      65
+    ],
+    "q17": [
+      218,
+      212,
+      210,
+      202
+    ],
+    "targetRanks": [
+      [
+        "柚子",
+        [
+          6,
+          2,
+          1
+        ],
+        [
+          4,
+          1,
+          2
+        ]
+      ],
+      [
+        "阿薩姆",
+        [
+          12,
+          1,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ],
+      [
+        "安藤",
+        [
+          7,
+          1,
+          1
+        ],
+        [
+          6,
+          1,
+          2
+        ]
+      ],
+      [
+        "押田",
+        [
+          16,
+          5,
+          4
+        ],
+        [
+          4,
+          6,
+          5
+        ]
+      ],
+      [
+        "赤星小梅",
+        [
+          20,
+          18,
+          39
+        ],
+        [
+          28,
+          4,
+          39
+        ]
+      ]
+    ],
+    "B": {
+      "broad": "Q25",
+      "groups": [
+        "角色弧光",
+        "代表場景",
+        "人物互動"
+      ],
+      "effect": "increase related deep question utility only, no direct scoring or exclusion",
+      "exactCoefficients": null
+    },
+    "decision": "retain B candidate, unknown .15; confidence metadata independent; do not overfit synthetic",
+    "limitation": "historical report, no original executable or seeds recovered"
+  },
+  "next": "messages 491–501; manual calibration and final integration; resolve IDs and audit"
+}
