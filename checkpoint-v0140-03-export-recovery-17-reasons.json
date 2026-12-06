@@ -1,0 +1,8 @@
+{
+  "sourceSha": "1ccc8672e153988e70fe029af45ae48341f57dc5",
+  "cases": 65,
+  "reasonCount": 17807,
+  "discoveryCount": 195,
+  "errors": [],
+  "method": "65 deterministic target sessions, all characters' eligible reasons checked against selected options and known memberships; discovery read-only and outside top10; snapshots empty, historical signal not exercised"
+}
