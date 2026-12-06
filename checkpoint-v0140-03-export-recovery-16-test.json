@@ -1,0 +1,39 @@
+{
+  "sourceSha": "1ccc8672e153988e70fe029af45ae48341f57dc5",
+  "method": "synthetic forced rank ties using original character records and valid answer fixture; minimal DOM",
+  "checks": [
+    {
+      "n": 2,
+      "hero": 2,
+      "unique": true,
+      "qaMatch": true,
+      "tied": 2
+    },
+    {
+      "n": 5,
+      "hero": 5,
+      "unique": true,
+      "qaMatch": true,
+      "tied": 5
+    },
+    {
+      "n": 11,
+      "hero": 11,
+      "unique": true,
+      "qaMatch": true,
+      "tied": 11
+    },
+    {
+      "n": 65,
+      "hero": 65,
+      "unique": true,
+      "qaMatch": true,
+      "tied": 65
+    }
+  ],
+  "limitations": [
+    "No browser test",
+    "Only first-place and limited cutoff ties handled; other rank boundary ties pending",
+    "CSS copied from prototype02; visual verification pending"
+  ]
+}
