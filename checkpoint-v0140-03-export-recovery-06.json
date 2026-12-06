@@ -1,0 +1,4675 @@
+{
+  "status": "reconstructed mapping ledger, not applied",
+  "sources": [
+    "checkpoint-v0140-03-export-recovery-01.json",
+    "checkpoint-v0140-03-export-recovery-02.json",
+    "checkpoint-v0140-03-export-recovery-03.json",
+    "checkpoint-v0140-03-export-recovery-05.json"
+  ],
+  "rows": [
+    {
+      "id": 0,
+      "name": "美穗",
+      "target": "a:own",
+      "value": 1,
+      "message": 443,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 0,
+      "name": "美穗",
+      "target": "a:tradition",
+      "value": 0.95,
+      "message": 443,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 0,
+      "name": "美穗",
+      "target": "a:change",
+      "value": 0.65,
+      "message": 443,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 47,
+      "name": "艾莉卡",
+      "target": "a:own",
+      "value": 1,
+      "message": 443,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 47,
+      "name": "艾莉卡",
+      "target": "a:tradition",
+      "value": 0.9,
+      "message": 443,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 47,
+      "name": "艾莉卡",
+      "target": "a:change",
+      "value": 0.95,
+      "message": 443,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "target": "a:own",
+      "value": 0.9,
+      "message": 443,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "target": "a:tradition",
+      "value": 1,
+      "message": 443,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "target": "a:change",
+      "value": 1,
+      "message": 443,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 49,
+      "name": "福田",
+      "target": "a:own",
+      "value": 0.75,
+      "message": 443,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 49,
+      "name": "福田",
+      "target": "a:tradition",
+      "value": 0.95,
+      "message": 443,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 49,
+      "name": "福田",
+      "target": "a:change",
+      "value": 0.7,
+      "message": 443,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 2,
+      "name": "華",
+      "target": "a:own",
+      "value": 0.95,
+      "message": 443,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 2,
+      "name": "華",
+      "target": "a:tradition",
+      "value": 0.85,
+      "message": 443,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 7,
+      "name": "河嶋桃",
+      "target": "a:recognition",
+      "value": 0.95,
+      "message": 447,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 7,
+      "name": "河嶋桃",
+      "target": "a:duty",
+      "value": 1,
+      "message": 447,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 2,
+      "name": "五十鈴華",
+      "target": "a:effort",
+      "value": 0.85,
+      "message": 447,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 2,
+      "name": "五十鈴華",
+      "target": "a:recognition",
+      "value": 0.95,
+      "message": 447,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 3,
+      "name": "秋山優花里",
+      "target": "a:effort",
+      "value": 0.65,
+      "message": 447,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 3,
+      "name": "秋山優花里",
+      "target": "a:recognition",
+      "value": 0.85,
+      "message": 447,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 16,
+      "name": "澤梓",
+      "target": "a:effort",
+      "value": 0.95,
+      "message": 447,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 16,
+      "name": "澤梓",
+      "target": "a:recognition",
+      "value": 0.75,
+      "message": 447,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 16,
+      "name": "澤梓",
+      "target": "a:duty",
+      "value": 0.95,
+      "message": 447,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 8,
+      "name": "磯邊典子",
+      "target": "a:effort",
+      "value": 0.85,
+      "message": 447,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 8,
+      "name": "磯邊典子",
+      "target": "a:duty",
+      "value": 0.75,
+      "message": 447,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 29,
+      "name": "食蟻獸隊三人",
+      "target": "a:effort",
+      "value": 1,
+      "message": 447,
+      "status": "mapped_candidate",
+      "groupExpansion": true
+    },
+    {
+      "id": 30,
+      "name": "食蟻獸隊三人",
+      "target": "a:effort",
+      "value": 1,
+      "message": 447,
+      "status": "mapped_candidate",
+      "groupExpansion": true
+    },
+    {
+      "id": 31,
+      "name": "食蟻獸隊三人",
+      "target": "a:effort",
+      "value": 1,
+      "message": 447,
+      "status": "mapped_candidate",
+      "groupExpansion": true
+    },
+    {
+      "id": 40,
+      "name": "安丘比",
+      "target": "a:showcase",
+      "value": 0.95,
+      "message": 447,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 52,
+      "name": "米卡",
+      "target": "a:showcase",
+      "value": 1,
+      "message": 447,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 54,
+      "name": "米科",
+      "target": "a:showcase",
+      "value": 1,
+      "message": 447,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 55,
+      "name": "洋子",
+      "target": "a:showcase",
+      "value": 1,
+      "message": 447,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 0,
+      "name": "西住美穗",
+      "target": "a:belong",
+      "value": 1,
+      "message": 449,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 0,
+      "name": "西住美穗",
+      "target": "a:acceptance",
+      "value": 0.95,
+      "message": 449,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 0,
+      "name": "西住美穗",
+      "target": "a:teamwork",
+      "value": 0.9,
+      "message": 449,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 3,
+      "name": "秋山優花里",
+      "target": "a:belong",
+      "value": 0.95,
+      "message": 449,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 3,
+      "name": "秋山優花里",
+      "target": "a:acceptance",
+      "value": 1,
+      "message": 449,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 3,
+      "name": "秋山優花里",
+      "target": "a:teamwork",
+      "value": 0.85,
+      "message": 449,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 29,
+      "name": "貓喵",
+      "target": "a:belong",
+      "value": 0.9,
+      "message": 449,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 29,
+      "name": "貓喵",
+      "target": "a:acceptance",
+      "value": 0.65,
+      "message": 449,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 29,
+      "name": "貓喵",
+      "target": "a:teamwork",
+      "value": 0.85,
+      "message": 449,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 30,
+      "name": "桃桃虎",
+      "target": "a:belong",
+      "value": 0.8,
+      "message": 449,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 30,
+      "name": "桃桃虎",
+      "target": "a:acceptance",
+      "value": 0.6,
+      "message": 449,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 30,
+      "name": "桃桃虎",
+      "target": "a:teamwork",
+      "value": 0.85,
+      "message": 449,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 31,
+      "name": "噗喲炭",
+      "target": "a:belong",
+      "value": 0.8,
+      "message": 449,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 31,
+      "name": "噗喲炭",
+      "target": "a:acceptance",
+      "value": 0.6,
+      "message": 449,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 31,
+      "name": "噗喲炭",
+      "target": "a:teamwork",
+      "value": 0.85,
+      "message": 449,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 16,
+      "name": "澤梓",
+      "target": "a:belong",
+      "value": 0.65,
+      "message": 449,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 16,
+      "name": "澤梓",
+      "target": "a:teamwork",
+      "value": 1,
+      "message": 449,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 12,
+      "name": "歷女組四人",
+      "target": "a:teamwork",
+      "value": 0.85,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": true
+    },
+    {
+      "id": 13,
+      "name": "歷女組四人",
+      "target": "a:teamwork",
+      "value": 0.85,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": true
+    },
+    {
+      "id": 14,
+      "name": "歷女組四人",
+      "target": "a:teamwork",
+      "value": 0.85,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": true
+    },
+    {
+      "id": 15,
+      "name": "歷女組四人",
+      "target": "a:teamwork",
+      "value": 0.85,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": true
+    },
+    {
+      "id": 12,
+      "name": "歷女組四人",
+      "target": "a:chemistry",
+      "value": 1,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": true
+    },
+    {
+      "id": 13,
+      "name": "歷女組四人",
+      "target": "a:chemistry",
+      "value": 1,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": true
+    },
+    {
+      "id": 14,
+      "name": "歷女組四人",
+      "target": "a:chemistry",
+      "value": 1,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": true
+    },
+    {
+      "id": 15,
+      "name": "歷女組四人",
+      "target": "a:chemistry",
+      "value": 1,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": true
+    },
+    {
+      "id": 4,
+      "name": "麻子",
+      "target": "a:teamwork",
+      "value": 0.8,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 4,
+      "name": "麻子",
+      "target": "a:chemistry",
+      "value": 0.95,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 1,
+      "name": "沙織",
+      "target": "a:teamwork",
+      "value": 0.8,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 1,
+      "name": "沙織",
+      "target": "a:chemistry",
+      "value": 0.95,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 1,
+      "name": "沙織",
+      "target": "a:caretaking",
+      "value": 0.95,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 22,
+      "name": "そど子",
+      "target": "a:chemistry",
+      "value": 0.95,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 22,
+      "name": "そど子",
+      "target": "a:caretaking",
+      "value": 0.65,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 40,
+      "name": "安丘比",
+      "target": "a:teamwork",
+      "value": 0.9,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 40,
+      "name": "安丘比",
+      "target": "a:chemistry",
+      "value": 1,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 40,
+      "name": "安丘比",
+      "target": "a:caretaking",
+      "value": 0.8,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 42,
+      "name": "佩帕羅尼",
+      "target": "a:teamwork",
+      "value": 0.85,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 42,
+      "name": "佩帕羅尼",
+      "target": "a:chemistry",
+      "value": 1,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 43,
+      "name": "卡秋莎",
+      "target": "a:teamwork",
+      "value": 0.8,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 43,
+      "name": "卡秋莎",
+      "target": "a:chemistry",
+      "value": 0.95,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 44,
+      "name": "諾娜",
+      "target": "a:teamwork",
+      "value": 0.9,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 44,
+      "name": "諾娜",
+      "target": "a:chemistry",
+      "value": 0.95,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 44,
+      "name": "諾娜",
+      "target": "a:caretaking",
+      "value": 1,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 52,
+      "name": "米卡",
+      "target": "a:teamwork",
+      "value": 0.95,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 52,
+      "name": "米卡",
+      "target": "a:chemistry",
+      "value": 0.95,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 53,
+      "name": "亞紀",
+      "target": "a:teamwork",
+      "value": 0.95,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 53,
+      "name": "亞紀",
+      "target": "a:chemistry",
+      "value": 0.95,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 54,
+      "name": "米科",
+      "target": "a:teamwork",
+      "value": 0.95,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 54,
+      "name": "米科",
+      "target": "a:chemistry",
+      "value": 0.75,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 57,
+      "name": "百慕達三姊妹",
+      "target": "a:teamwork",
+      "value": 1,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": true
+    },
+    {
+      "id": 58,
+      "name": "百慕達三姊妹",
+      "target": "a:teamwork",
+      "value": 1,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": true
+    },
+    {
+      "id": 59,
+      "name": "百慕達三姊妹",
+      "target": "a:teamwork",
+      "value": 1,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": true
+    },
+    {
+      "id": 7,
+      "name": "河嶋桃",
+      "target": null,
+      "value": 1,
+      "message": 455,
+      "status": "hold_semantic_mapping",
+      "groupExpansion": false
+    },
+    {
+      "id": 47,
+      "name": "艾莉卡",
+      "target": null,
+      "value": 0.95,
+      "message": 455,
+      "status": "hold_semantic_mapping",
+      "groupExpansion": false
+    },
+    {
+      "id": 29,
+      "name": "貓喵",
+      "target": null,
+      "value": 0.9,
+      "message": 455,
+      "status": "hold_semantic_mapping",
+      "groupExpansion": false
+    },
+    {
+      "id": 44,
+      "name": "諾娜",
+      "target": null,
+      "value": 0.9,
+      "message": 455,
+      "status": "hold_semantic_mapping",
+      "groupExpansion": false
+    },
+    {
+      "id": 40,
+      "name": "安丘比",
+      "target": null,
+      "value": 0.85,
+      "message": 455,
+      "status": "hold_semantic_mapping",
+      "groupExpansion": false
+    },
+    {
+      "id": 46,
+      "name": "真穗",
+      "target": null,
+      "value": 0.85,
+      "message": 455,
+      "status": "hold_semantic_mapping",
+      "groupExpansion": false
+    },
+    {
+      "id": 22,
+      "name": "そど子",
+      "target": null,
+      "value": 0.75,
+      "message": 455,
+      "status": "hold_semantic_mapping",
+      "groupExpansion": false
+    },
+    {
+      "id": 56,
+      "name": "愛里壽",
+      "target": null,
+      "value": 0.65,
+      "message": 455,
+      "status": "hold_semantic_mapping",
+      "groupExpansion": false
+    },
+    {
+      "id": 64,
+      "name": "優克莉莉",
+      "target": null,
+      "value": 0.65,
+      "message": 455,
+      "status": "hold_semantic_mapping",
+      "groupExpansion": false
+    },
+    {
+      "id": 39,
+      "name": "亞理紗",
+      "target": null,
+      "value": 0.55,
+      "message": 455,
+      "status": "hold_semantic_mapping",
+      "groupExpansion": false
+    },
+    {
+      "id": 43,
+      "name": "卡秋莎",
+      "target": null,
+      "value": 0.5,
+      "message": 455,
+      "status": "hold_semantic_mapping",
+      "groupExpansion": false
+    },
+    {
+      "id": 4,
+      "name": "麻子",
+      "target": null,
+      "value": 0.45,
+      "message": 455,
+      "status": "hold_semantic_mapping",
+      "groupExpansion": false
+    },
+    {
+      "id": 5,
+      "name": "杏",
+      "target": null,
+      "value": 0.35,
+      "message": 455,
+      "status": "hold_semantic_mapping",
+      "groupExpansion": false
+    },
+    {
+      "id": 0,
+      "name": "美穗",
+      "target": null,
+      "value": 0.3,
+      "message": 455,
+      "status": "hold_semantic_mapping",
+      "groupExpansion": false
+    },
+    {
+      "id": 18,
+      "name": "紗希",
+      "target": null,
+      "value": 0.3,
+      "message": 455,
+      "status": "hold_semantic_mapping",
+      "groupExpansion": false
+    },
+    {
+      "id": 60,
+      "name": "瑪麗",
+      "target": null,
+      "value": 0.25,
+      "message": 455,
+      "status": "hold_semantic_mapping",
+      "groupExpansion": false
+    },
+    {
+      "id": 37,
+      "name": "凱伊",
+      "target": "a:respect",
+      "value": 1,
+      "message": 457,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 33,
+      "name": "大吉嶺",
+      "target": "a:respect",
+      "value": 0.95,
+      "message": 457,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 33,
+      "name": "大吉嶺",
+      "target": "a:rival",
+      "value": 0.35,
+      "message": 457,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 46,
+      "name": "真穗",
+      "target": "a:respect",
+      "value": 0.95,
+      "message": 457,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 46,
+      "name": "真穗",
+      "target": "a:rival",
+      "value": 0.4,
+      "message": 457,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 47,
+      "name": "艾莉卡",
+      "target": "a:respect",
+      "value": 0.75,
+      "message": 457,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 47,
+      "name": "艾莉卡",
+      "target": "a:rival",
+      "value": 0.95,
+      "message": 457,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 63,
+      "name": "赤星小梅",
+      "target": "a:respect",
+      "value": 0.95,
+      "message": 457,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 60,
+      "name": "瑪麗",
+      "target": "a:respect",
+      "value": 0.9,
+      "message": 457,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 12,
+      "name": "凱薩",
+      "target": "a:respect",
+      "value": 0.9,
+      "message": 457,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 41,
+      "name": "卡爾帕喬",
+      "target": "a:respect",
+      "value": 0.9,
+      "message": 457,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 40,
+      "name": "安丘比",
+      "target": "a:respect",
+      "value": 0.85,
+      "message": 457,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "target": "a:respect",
+      "value": 0.75,
+      "message": 457,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 25,
+      "name": "中嶋",
+      "target": "a:support",
+      "value": 1,
+      "message": 466,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 26,
+      "name": "鈴木",
+      "target": "a:support",
+      "value": 1,
+      "message": 466,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 27,
+      "name": "星野",
+      "target": "a:support",
+      "value": 1,
+      "message": 466,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 28,
+      "name": "土屋",
+      "target": "a:support",
+      "value": 1,
+      "message": 466,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 6,
+      "name": "柚子",
+      "target": "a:support",
+      "value": 0.95,
+      "message": 466,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 7,
+      "name": "桃",
+      "target": "a:support",
+      "value": 0.95,
+      "message": 466,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 40,
+      "name": "安丘比",
+      "target": "a:support",
+      "value": 0.95,
+      "message": 466,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 5,
+      "name": "杏",
+      "target": "a:support",
+      "value": 0.95,
+      "message": 466,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 35,
+      "name": "阿薩姆",
+      "target": "a:support",
+      "value": 0.9,
+      "message": 466,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 52,
+      "name": "米卡",
+      "target": "a:support",
+      "value": 0.9,
+      "message": 466,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 3,
+      "name": "優花里",
+      "target": "a:support",
+      "value": 0.9,
+      "message": 466,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 44,
+      "name": "諾娜",
+      "target": "a:support",
+      "value": 0.9,
+      "message": 466,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 16,
+      "name": "澤梓",
+      "target": "a:support",
+      "value": 0.9,
+      "message": 466,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 1,
+      "name": "沙織",
+      "target": "a:support",
+      "value": 0.8,
+      "message": 466,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 44,
+      "name": "諾娜",
+      "target": "a:sacrifice",
+      "value": 1,
+      "message": 468,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 45,
+      "name": "庫拉拉",
+      "target": "a:sacrifice",
+      "value": 0.95,
+      "message": 468,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 7,
+      "name": "河嶋桃",
+      "target": "a:sacrifice",
+      "value": 0.95,
+      "message": 468,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 0,
+      "name": "美穗",
+      "target": "a:sacrifice",
+      "value": 0.95,
+      "message": 468,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 33,
+      "name": "大吉嶺",
+      "target": "a:sacrifice",
+      "value": 0.9,
+      "message": 468,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 5,
+      "name": "角谷杏",
+      "target": "a:sacrifice",
+      "value": 0.9,
+      "message": 468,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 46,
+      "name": "真穗",
+      "target": "a:sacrifice",
+      "value": 0.85,
+      "message": 468,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 52,
+      "name": "米卡",
+      "target": "a:underdog",
+      "value": 1,
+      "message": 470,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 54,
+      "name": "米科",
+      "target": "a:underdog",
+      "value": 1,
+      "message": 470,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 5,
+      "name": "杏",
+      "target": "a:underdog",
+      "value": 1,
+      "message": 470,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 16,
+      "name": "澤梓",
+      "target": "a:underdog",
+      "value": 0.95,
+      "message": 470,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 53,
+      "name": "亞紀",
+      "target": "a:underdog",
+      "value": 0.85,
+      "message": 470,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "target": "a:underdog",
+      "value": 0.8,
+      "message": 470,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 49,
+      "name": "福田",
+      "target": "a:underdog",
+      "value": 0.8,
+      "message": 470,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 40,
+      "name": "安丘比",
+      "target": "a:underdog",
+      "value": 0.55,
+      "message": 470,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 5,
+      "name": "杏",
+      "target": "a:underdog",
+      "value": 1,
+      "message": 470,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 5,
+      "name": "杏",
+      "target": "a:showcase",
+      "value": 0.95,
+      "message": 470,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 5,
+      "name": "杏",
+      "target": "a:support",
+      "value": 0.95,
+      "message": 470,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 5,
+      "name": "杏",
+      "target": "a:duty",
+      "value": 0.95,
+      "message": 470,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 5,
+      "name": "杏",
+      "target": "a:sacrifice",
+      "value": 0.9,
+      "message": 470,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 5,
+      "name": "杏",
+      "target": "a:reveal",
+      "value": 0.35,
+      "message": 470,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "target": "a:tradition",
+      "value": 0.75,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 49,
+      "name": "福田",
+      "target": "a:tradition",
+      "value": 1,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "target": "a:path",
+      "value": 0.75,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 49,
+      "name": "福田",
+      "target": "a:path",
+      "value": 1,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "target": "a:change",
+      "value": 0.85,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 49,
+      "name": "福田",
+      "target": "a:change",
+      "value": 0.95,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "target": "a:duty",
+      "value": 0.95,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 49,
+      "name": "福田",
+      "target": "a:duty",
+      "value": 0.8,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "target": "a:persist",
+      "value": 0.95,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 49,
+      "name": "福田",
+      "target": "a:persist",
+      "value": 0.8,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "target": "a:caretaking",
+      "value": 0.85,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "target": "a:underdog",
+      "value": 0.8,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 49,
+      "name": "福田",
+      "target": "a:underdog",
+      "value": 0.8,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "target": "v:elegant",
+      "value": 0.9,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "target": "v:sunny",
+      "value": 0.95,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "target": "v:command",
+      "value": 0.85,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "target": "p:direct",
+      "value": 1,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "target": "p:serious",
+      "value": 0.95,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "target": "p:leader",
+      "value": 0.95,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "target": "p:kind",
+      "value": 0.85,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "target": "p:dependable",
+      "value": 0.9,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "target": "p:individual",
+      "value": 0.95,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 61,
+      "name": "安藤",
+      "target": "v:boyish",
+      "value": 0.95,
+      "message": 484,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 62,
+      "name": "押田",
+      "target": "v:boyish",
+      "value": 0.95,
+      "message": 484,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 61,
+      "name": "安藤",
+      "target": "v:athletic",
+      "value": 0.85,
+      "message": 484,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 62,
+      "name": "押田",
+      "target": "v:athletic",
+      "value": 0.85,
+      "message": 484,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 61,
+      "name": "安藤",
+      "target": "v:cool",
+      "value": 0.9,
+      "message": 484,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 62,
+      "name": "押田",
+      "target": "v:cool",
+      "value": 0.95,
+      "message": 484,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 61,
+      "name": "安藤",
+      "target": "v:elegant",
+      "value": 0.5,
+      "message": 484,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 62,
+      "name": "押田",
+      "target": "v:elegant",
+      "value": 0.9,
+      "message": 484,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 61,
+      "name": "安藤",
+      "target": "v:sunny",
+      "value": 0.85,
+      "message": 484,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 62,
+      "name": "押田",
+      "target": "v:sunny",
+      "value": 0.6,
+      "message": 484,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 61,
+      "name": "安藤",
+      "target": "v:command",
+      "value": 0.85,
+      "message": 484,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 62,
+      "name": "押田",
+      "target": "v:command",
+      "value": 0.9,
+      "message": 484,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 36,
+      "name": "玫瑰果",
+      "message": 494,
+      "label": "活潑開朗",
+      "value": 1,
+      "target": "p:lively",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 36,
+      "name": "玫瑰果",
+      "message": 494,
+      "label": "熱情洋溢",
+      "value": 1,
+      "target": "p:enthusiasm",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 36,
+      "name": "玫瑰果",
+      "message": 494,
+      "label": "率直坦誠",
+      "value": 0.95,
+      "target": "p:direct",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 36,
+      "name": "玫瑰果",
+      "message": 494,
+      "label": "忠誠重情義",
+      "value": 0.8,
+      "target": "p:loyal",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 36,
+      "name": "玫瑰果",
+      "message": 494,
+      "label": "堅持自我風格",
+      "value": 0.95,
+      "target": "p:individual",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 36,
+      "name": "玫瑰果",
+      "message": 494,
+      "label": "日常化學反應",
+      "value": 0.95,
+      "target": "a:chemistry",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 32,
+      "name": "阿銀",
+      "message": 494,
+      "label": "中性英氣",
+      "value": 0.95,
+      "target": "v:boyish",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 32,
+      "name": "阿銀",
+      "message": 494,
+      "label": "威風凜凜",
+      "value": 0.95,
+      "target": "v:command",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 32,
+      "name": "阿銀",
+      "message": 494,
+      "label": "堅持自我風格",
+      "value": 1,
+      "target": "p:individual",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 32,
+      "name": "阿銀",
+      "message": 494,
+      "label": "忠誠重情義",
+      "value": 1,
+      "target": "p:loyal",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 32,
+      "name": "阿銀",
+      "message": 494,
+      "label": "領導氣質",
+      "value": 0.95,
+      "target": "p:leader",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 32,
+      "name": "阿銀",
+      "message": 494,
+      "label": "專長展現",
+      "value": 0.85,
+      "target": "a:showcase",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 32,
+      "name": "阿銀",
+      "message": 494,
+      "label": "成全奉獻",
+      "value": 0.9,
+      "target": "a:sacrifice",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 32,
+      "name": "阿銀",
+      "message": 494,
+      "label": "堅持自我（敘事）",
+      "value": 1,
+      "target": "a:persist",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 34,
+      "name": "橙黃白毫",
+      "message": 494,
+      "label": "嬌小玲瓏",
+      "value": 0.88,
+      "target": "v:petite",
+      "status": "hold_height_curve_conflict"
+    },
+    {
+      "id": 34,
+      "name": "橙黃白毫",
+      "message": 494,
+      "label": "端莊優雅",
+      "value": 0.9,
+      "target": "v:elegant",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 34,
+      "name": "橙黃白毫",
+      "message": 494,
+      "label": "威風凜凜",
+      "value": 0.7,
+      "target": "v:command",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 34,
+      "name": "橙黃白毫",
+      "message": 494,
+      "label": "可靠負責",
+      "value": 0.95,
+      "target": "p:dependable",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 34,
+      "name": "橙黃白毫",
+      "message": 494,
+      "label": "領導氣質",
+      "value": 0.8,
+      "target": "p:leader",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 34,
+      "name": "橙黃白毫",
+      "message": 494,
+      "label": "冷靜沉著",
+      "value": 0.85,
+      "target": "p:composed",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 34,
+      "name": "橙黃白毫",
+      "message": 494,
+      "label": "承擔責任",
+      "value": 0.9,
+      "target": "a:duty",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 34,
+      "name": "橙黃白毫",
+      "message": 494,
+      "label": "獲得認可",
+      "value": 0.95,
+      "target": "a:recognition",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 39,
+      "name": "亞理紗",
+      "message": 494,
+      "label": "爽朗大方",
+      "value": 0.8,
+      "target": "v:sunny",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 39,
+      "name": "亞理紗",
+      "message": 494,
+      "label": "率直坦誠",
+      "value": 0.85,
+      "target": "p:direct",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 39,
+      "name": "亞理紗",
+      "message": 494,
+      "label": "足智多謀",
+      "value": 0.95,
+      "target": "p:resourceful",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 39,
+      "name": "亞理紗",
+      "message": 494,
+      "label": "專業能幹",
+      "value": 0.9,
+      "target": "p:skill",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 39,
+      "name": "亞理紗",
+      "message": 494,
+      "label": "興趣投入（情報蒐集）",
+      "value": 0.8,
+      "target": "p:hobby",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 39,
+      "name": "亞理紗",
+      "message": 494,
+      "label": "可靠負責",
+      "value": 0.85,
+      "target": "p:dependable",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 39,
+      "name": "亞理紗",
+      "message": 494,
+      "label": "青澀純真",
+      "value": 0.75,
+      "target": null,
+      "status": "hold_pending_innocent"
+    },
+    {
+      "id": 39,
+      "name": "亞理紗",
+      "message": 494,
+      "label": "專長展現",
+      "value": 0.9,
+      "target": "a:showcase",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 39,
+      "name": "亞理紗",
+      "message": 494,
+      "label": "幕後支援",
+      "value": 0.85,
+      "target": "a:support",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 39,
+      "name": "亞理紗",
+      "message": 494,
+      "label": "反差魅力",
+      "value": 0.55,
+      "target": null,
+      "status": "hold_semantic_mapping"
+    },
+    {
+      "id": 50,
+      "name": "玉田",
+      "message": 496,
+      "label": "率直坦誠",
+      "value": 0.9,
+      "target": "p:direct",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 50,
+      "name": "玉田",
+      "message": 496,
+      "label": "好勝不服輸",
+      "value": 0.9,
+      "target": "p:competitive",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 50,
+      "name": "玉田",
+      "message": 496,
+      "label": "堅持自我風格",
+      "value": 0.8,
+      "target": "p:individual",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 50,
+      "name": "玉田",
+      "message": 496,
+      "label": "英氣俐落",
+      "value": 0.85,
+      "target": "v:cool",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 51,
+      "name": "細見",
+      "message": 496,
+      "label": "端莊優雅",
+      "value": 0.95,
+      "target": "v:elegant",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 51,
+      "name": "細見",
+      "message": 496,
+      "label": "清秀文靜（外型）",
+      "value": 0.85,
+      "target": "v:bookish",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 45,
+      "name": "庫拉拉",
+      "message": 496,
+      "label": "端莊優雅",
+      "value": 0.95,
+      "target": "v:elegant",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 45,
+      "name": "庫拉拉",
+      "message": 496,
+      "label": "母性氣質",
+      "value": 0.85,
+      "target": "v:maternal",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 45,
+      "name": "庫拉拉",
+      "message": 496,
+      "label": "溫柔體貼",
+      "value": 0.9,
+      "target": "p:kind",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 45,
+      "name": "庫拉拉",
+      "message": 496,
+      "label": "忠誠重情義",
+      "value": 0.95,
+      "target": "p:loyal",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 45,
+      "name": "庫拉拉",
+      "message": 496,
+      "label": "照顧與守護",
+      "value": 0.95,
+      "target": "a:caretaking",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 45,
+      "name": "庫拉拉",
+      "message": 496,
+      "label": "成全奉獻",
+      "value": 0.95,
+      "target": "a:sacrifice",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 64,
+      "name": "優克莉莉",
+      "message": 496,
+      "label": "活潑俏麗",
+      "value": 0.9,
+      "target": "v:playful",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 64,
+      "name": "優克莉莉",
+      "message": 496,
+      "label": "爽朗大方",
+      "value": 0.85,
+      "target": "v:sunny",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 64,
+      "name": "優克莉莉",
+      "message": 496,
+      "label": "活潑開朗",
+      "value": 0.85,
+      "target": "p:lively",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 64,
+      "name": "優克莉莉",
+      "message": 496,
+      "label": "率直坦誠",
+      "value": 0.9,
+      "target": "p:direct",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 20,
+      "name": "宇津木優季",
+      "message": 498,
+      "label": "悠然自在",
+      "value": 0.95,
+      "target": "p:easygoing",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 20,
+      "name": "宇津木優季",
+      "message": 498,
+      "label": "率直坦誠",
+      "value": 0.85,
+      "target": "p:direct",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 20,
+      "name": "宇津木優季",
+      "message": 498,
+      "label": "幽默俏皮",
+      "value": 0.85,
+      "target": "p:witty",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 20,
+      "name": "宇津木優季",
+      "message": 498,
+      "label": "堅持自我風格",
+      "value": 0.8,
+      "target": "p:individual",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 20,
+      "name": "宇津木優季",
+      "message": 498,
+      "label": "日常化學反應",
+      "value": 0.9,
+      "target": "a:chemistry",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 20,
+      "name": "宇津木優季",
+      "message": 498,
+      "label": "反差魅力",
+      "value": 0.7,
+      "target": null,
+      "status": "hold_semantic_mapping"
+    },
+    {
+      "id": 17,
+      "name": "山鄉步",
+      "message": 498,
+      "label": "中性英氣",
+      "value": 0.9,
+      "target": "v:boyish",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 17,
+      "name": "山鄉步",
+      "message": 498,
+      "label": "率直坦誠",
+      "value": 0.9,
+      "target": "p:direct",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 17,
+      "name": "山鄉步",
+      "message": 498,
+      "label": "活潑開朗",
+      "value": 0.85,
+      "target": "p:lively",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 17,
+      "name": "山鄉步",
+      "message": 498,
+      "label": "熱情洋溢",
+      "value": 0.85,
+      "target": "p:enthusiasm",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 17,
+      "name": "山鄉步",
+      "message": 498,
+      "label": "悠然自在",
+      "value": 0.75,
+      "target": "p:easygoing",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 25,
+      "name": "中嶋",
+      "message": 498,
+      "label": "冷靜沉著",
+      "value": 0.95,
+      "target": "p:composed",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 25,
+      "name": "中嶋",
+      "message": 498,
+      "label": "溫柔體貼",
+      "value": 0.95,
+      "target": "p:kind",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 25,
+      "name": "中嶋",
+      "message": 498,
+      "label": "母性氣質",
+      "value": 0.8,
+      "target": "v:maternal",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 25,
+      "name": "中嶋",
+      "message": 498,
+      "label": "悠然自在",
+      "value": 0.85,
+      "target": "p:easygoing",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 25,
+      "name": "中嶋",
+      "message": 498,
+      "label": "領導氣質",
+      "value": 0.95,
+      "target": "p:leader",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 25,
+      "name": "中嶋",
+      "message": 498,
+      "label": "專業能幹",
+      "value": 1,
+      "target": "p:skill",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 25,
+      "name": "中嶋",
+      "message": 498,
+      "label": "幕後支援",
+      "value": 1,
+      "target": "a:support",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 28,
+      "name": "土屋",
+      "message": 498,
+      "label": "冷靜沉著",
+      "value": 0.95,
+      "target": "p:composed",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 28,
+      "name": "土屋",
+      "message": 498,
+      "label": "溫柔體貼",
+      "value": 0.65,
+      "target": "p:kind",
+      "status": "hold_weak_evidence"
+    },
+    {
+      "id": 28,
+      "name": "土屋",
+      "message": 498,
+      "label": "母性氣質",
+      "value": 0.3,
+      "target": "v:maternal",
+      "status": "hold_weak_evidence"
+    },
+    {
+      "id": 28,
+      "name": "土屋",
+      "message": 498,
+      "label": "悠然自在",
+      "value": 0.95,
+      "target": "p:easygoing",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 28,
+      "name": "土屋",
+      "message": 498,
+      "label": "領導氣質",
+      "value": 0.6,
+      "target": "p:leader",
+      "status": "hold_weak_evidence"
+    },
+    {
+      "id": 28,
+      "name": "土屋",
+      "message": 498,
+      "label": "專業能幹",
+      "value": 1,
+      "target": "p:skill",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 28,
+      "name": "土屋",
+      "message": 498,
+      "label": "幕後支援",
+      "value": 1,
+      "target": "a:support",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 26,
+      "name": "鈴木",
+      "message": 498,
+      "label": "活潑開朗",
+      "value": 0.85,
+      "target": "p:lively",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 26,
+      "name": "鈴木",
+      "message": 498,
+      "label": "熱情洋溢",
+      "value": 0.85,
+      "target": "p:enthusiasm",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 26,
+      "name": "鈴木",
+      "message": 498,
+      "label": "專業能幹",
+      "value": 0.95,
+      "target": "p:skill",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 26,
+      "name": "鈴木",
+      "message": 498,
+      "label": "興趣投入",
+      "value": 0.9,
+      "target": "p:hobby",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 26,
+      "name": "鈴木",
+      "message": 498,
+      "label": "爽朗大方",
+      "value": 0.85,
+      "target": "v:sunny",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 26,
+      "name": "鈴木",
+      "message": 498,
+      "label": "幕後支援",
+      "value": 1,
+      "target": "a:support",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 26,
+      "name": "鈴木",
+      "message": 498,
+      "label": "專長展現",
+      "value": 0.85,
+      "target": "a:showcase",
+      "status": "mapped_candidate"
+    }
+  ],
+  "latest": [
+    {
+      "id": 0,
+      "name": "美穗",
+      "target": "a:own",
+      "value": 1,
+      "message": 443,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 0,
+      "name": "美穗",
+      "target": "a:tradition",
+      "value": 0.95,
+      "message": 443,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 0,
+      "name": "美穗",
+      "target": "a:change",
+      "value": 0.65,
+      "message": 443,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 47,
+      "name": "艾莉卡",
+      "target": "a:own",
+      "value": 1,
+      "message": 443,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 47,
+      "name": "艾莉卡",
+      "target": "a:tradition",
+      "value": 0.9,
+      "message": 443,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 47,
+      "name": "艾莉卡",
+      "target": "a:change",
+      "value": 0.95,
+      "message": 443,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "target": "a:own",
+      "value": 0.9,
+      "message": 443,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "target": "a:tradition",
+      "value": 0.75,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "target": "a:change",
+      "value": 0.85,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 49,
+      "name": "福田",
+      "target": "a:own",
+      "value": 0.75,
+      "message": 443,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 49,
+      "name": "福田",
+      "target": "a:tradition",
+      "value": 1,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 49,
+      "name": "福田",
+      "target": "a:change",
+      "value": 0.95,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 2,
+      "name": "華",
+      "target": "a:own",
+      "value": 0.95,
+      "message": 443,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 2,
+      "name": "華",
+      "target": "a:tradition",
+      "value": 0.85,
+      "message": 443,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 7,
+      "name": "河嶋桃",
+      "target": "a:recognition",
+      "value": 0.95,
+      "message": 447,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 7,
+      "name": "河嶋桃",
+      "target": "a:duty",
+      "value": 1,
+      "message": 447,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 2,
+      "name": "五十鈴華",
+      "target": "a:effort",
+      "value": 0.85,
+      "message": 447,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 2,
+      "name": "五十鈴華",
+      "target": "a:recognition",
+      "value": 0.95,
+      "message": 447,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 3,
+      "name": "秋山優花里",
+      "target": "a:effort",
+      "value": 0.65,
+      "message": 447,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 3,
+      "name": "秋山優花里",
+      "target": "a:recognition",
+      "value": 0.85,
+      "message": 447,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 16,
+      "name": "澤梓",
+      "target": "a:effort",
+      "value": 0.95,
+      "message": 447,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 16,
+      "name": "澤梓",
+      "target": "a:recognition",
+      "value": 0.75,
+      "message": 447,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 16,
+      "name": "澤梓",
+      "target": "a:duty",
+      "value": 0.95,
+      "message": 447,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 8,
+      "name": "磯邊典子",
+      "target": "a:effort",
+      "value": 0.85,
+      "message": 447,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 8,
+      "name": "磯邊典子",
+      "target": "a:duty",
+      "value": 0.75,
+      "message": 447,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 29,
+      "name": "食蟻獸隊三人",
+      "target": "a:effort",
+      "value": 1,
+      "message": 447,
+      "status": "mapped_candidate",
+      "groupExpansion": true
+    },
+    {
+      "id": 30,
+      "name": "食蟻獸隊三人",
+      "target": "a:effort",
+      "value": 1,
+      "message": 447,
+      "status": "mapped_candidate",
+      "groupExpansion": true
+    },
+    {
+      "id": 31,
+      "name": "食蟻獸隊三人",
+      "target": "a:effort",
+      "value": 1,
+      "message": 447,
+      "status": "mapped_candidate",
+      "groupExpansion": true
+    },
+    {
+      "id": 40,
+      "name": "安丘比",
+      "target": "a:showcase",
+      "value": 0.95,
+      "message": 447,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 52,
+      "name": "米卡",
+      "target": "a:showcase",
+      "value": 1,
+      "message": 447,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 54,
+      "name": "米科",
+      "target": "a:showcase",
+      "value": 1,
+      "message": 447,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 55,
+      "name": "洋子",
+      "target": "a:showcase",
+      "value": 1,
+      "message": 447,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 0,
+      "name": "西住美穗",
+      "target": "a:belong",
+      "value": 1,
+      "message": 449,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 0,
+      "name": "西住美穗",
+      "target": "a:acceptance",
+      "value": 0.95,
+      "message": 449,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 0,
+      "name": "西住美穗",
+      "target": "a:teamwork",
+      "value": 0.9,
+      "message": 449,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 3,
+      "name": "秋山優花里",
+      "target": "a:belong",
+      "value": 0.95,
+      "message": 449,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 3,
+      "name": "秋山優花里",
+      "target": "a:acceptance",
+      "value": 1,
+      "message": 449,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 3,
+      "name": "秋山優花里",
+      "target": "a:teamwork",
+      "value": 0.85,
+      "message": 449,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 29,
+      "name": "貓喵",
+      "target": "a:belong",
+      "value": 0.9,
+      "message": 449,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 29,
+      "name": "貓喵",
+      "target": "a:acceptance",
+      "value": 0.65,
+      "message": 449,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 29,
+      "name": "貓喵",
+      "target": "a:teamwork",
+      "value": 0.85,
+      "message": 449,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 30,
+      "name": "桃桃虎",
+      "target": "a:belong",
+      "value": 0.8,
+      "message": 449,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 30,
+      "name": "桃桃虎",
+      "target": "a:acceptance",
+      "value": 0.6,
+      "message": 449,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 30,
+      "name": "桃桃虎",
+      "target": "a:teamwork",
+      "value": 0.85,
+      "message": 449,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 31,
+      "name": "噗喲炭",
+      "target": "a:belong",
+      "value": 0.8,
+      "message": 449,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 31,
+      "name": "噗喲炭",
+      "target": "a:acceptance",
+      "value": 0.6,
+      "message": 449,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 31,
+      "name": "噗喲炭",
+      "target": "a:teamwork",
+      "value": 0.85,
+      "message": 449,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 16,
+      "name": "澤梓",
+      "target": "a:belong",
+      "value": 0.65,
+      "message": 449,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 16,
+      "name": "澤梓",
+      "target": "a:teamwork",
+      "value": 1,
+      "message": 449,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 12,
+      "name": "歷女組四人",
+      "target": "a:teamwork",
+      "value": 0.85,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": true
+    },
+    {
+      "id": 13,
+      "name": "歷女組四人",
+      "target": "a:teamwork",
+      "value": 0.85,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": true
+    },
+    {
+      "id": 14,
+      "name": "歷女組四人",
+      "target": "a:teamwork",
+      "value": 0.85,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": true
+    },
+    {
+      "id": 15,
+      "name": "歷女組四人",
+      "target": "a:teamwork",
+      "value": 0.85,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": true
+    },
+    {
+      "id": 12,
+      "name": "歷女組四人",
+      "target": "a:chemistry",
+      "value": 1,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": true
+    },
+    {
+      "id": 13,
+      "name": "歷女組四人",
+      "target": "a:chemistry",
+      "value": 1,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": true
+    },
+    {
+      "id": 14,
+      "name": "歷女組四人",
+      "target": "a:chemistry",
+      "value": 1,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": true
+    },
+    {
+      "id": 15,
+      "name": "歷女組四人",
+      "target": "a:chemistry",
+      "value": 1,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": true
+    },
+    {
+      "id": 4,
+      "name": "麻子",
+      "target": "a:teamwork",
+      "value": 0.8,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 4,
+      "name": "麻子",
+      "target": "a:chemistry",
+      "value": 0.95,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 1,
+      "name": "沙織",
+      "target": "a:teamwork",
+      "value": 0.8,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 1,
+      "name": "沙織",
+      "target": "a:chemistry",
+      "value": 0.95,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 1,
+      "name": "沙織",
+      "target": "a:caretaking",
+      "value": 0.95,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 22,
+      "name": "そど子",
+      "target": "a:chemistry",
+      "value": 0.95,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 22,
+      "name": "そど子",
+      "target": "a:caretaking",
+      "value": 0.65,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 40,
+      "name": "安丘比",
+      "target": "a:teamwork",
+      "value": 0.9,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 40,
+      "name": "安丘比",
+      "target": "a:chemistry",
+      "value": 1,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 40,
+      "name": "安丘比",
+      "target": "a:caretaking",
+      "value": 0.8,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 42,
+      "name": "佩帕羅尼",
+      "target": "a:teamwork",
+      "value": 0.85,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 42,
+      "name": "佩帕羅尼",
+      "target": "a:chemistry",
+      "value": 1,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 43,
+      "name": "卡秋莎",
+      "target": "a:teamwork",
+      "value": 0.8,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 43,
+      "name": "卡秋莎",
+      "target": "a:chemistry",
+      "value": 0.95,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 44,
+      "name": "諾娜",
+      "target": "a:teamwork",
+      "value": 0.9,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 44,
+      "name": "諾娜",
+      "target": "a:chemistry",
+      "value": 0.95,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 44,
+      "name": "諾娜",
+      "target": "a:caretaking",
+      "value": 1,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 52,
+      "name": "米卡",
+      "target": "a:teamwork",
+      "value": 0.95,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 52,
+      "name": "米卡",
+      "target": "a:chemistry",
+      "value": 0.95,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 53,
+      "name": "亞紀",
+      "target": "a:teamwork",
+      "value": 0.95,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 53,
+      "name": "亞紀",
+      "target": "a:chemistry",
+      "value": 0.95,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 54,
+      "name": "米科",
+      "target": "a:teamwork",
+      "value": 0.95,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 54,
+      "name": "米科",
+      "target": "a:chemistry",
+      "value": 0.75,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 57,
+      "name": "百慕達三姊妹",
+      "target": "a:teamwork",
+      "value": 1,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": true
+    },
+    {
+      "id": 58,
+      "name": "百慕達三姊妹",
+      "target": "a:teamwork",
+      "value": 1,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": true
+    },
+    {
+      "id": 59,
+      "name": "百慕達三姊妹",
+      "target": "a:teamwork",
+      "value": 1,
+      "message": 451,
+      "status": "mapped_candidate",
+      "groupExpansion": true
+    },
+    {
+      "id": 37,
+      "name": "凱伊",
+      "target": "a:respect",
+      "value": 1,
+      "message": 457,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 33,
+      "name": "大吉嶺",
+      "target": "a:respect",
+      "value": 0.95,
+      "message": 457,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 33,
+      "name": "大吉嶺",
+      "target": "a:rival",
+      "value": 0.35,
+      "message": 457,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 46,
+      "name": "真穗",
+      "target": "a:respect",
+      "value": 0.95,
+      "message": 457,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 46,
+      "name": "真穗",
+      "target": "a:rival",
+      "value": 0.4,
+      "message": 457,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 47,
+      "name": "艾莉卡",
+      "target": "a:respect",
+      "value": 0.75,
+      "message": 457,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 47,
+      "name": "艾莉卡",
+      "target": "a:rival",
+      "value": 0.95,
+      "message": 457,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 63,
+      "name": "赤星小梅",
+      "target": "a:respect",
+      "value": 0.95,
+      "message": 457,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 60,
+      "name": "瑪麗",
+      "target": "a:respect",
+      "value": 0.9,
+      "message": 457,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 12,
+      "name": "凱薩",
+      "target": "a:respect",
+      "value": 0.9,
+      "message": 457,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 41,
+      "name": "卡爾帕喬",
+      "target": "a:respect",
+      "value": 0.9,
+      "message": 457,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 40,
+      "name": "安丘比",
+      "target": "a:respect",
+      "value": 0.85,
+      "message": 457,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "target": "a:respect",
+      "value": 0.75,
+      "message": 457,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 25,
+      "name": "中嶋",
+      "message": 498,
+      "label": "幕後支援",
+      "value": 1,
+      "target": "a:support",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 26,
+      "name": "鈴木",
+      "message": 498,
+      "label": "幕後支援",
+      "value": 1,
+      "target": "a:support",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 27,
+      "name": "星野",
+      "target": "a:support",
+      "value": 1,
+      "message": 466,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 28,
+      "name": "土屋",
+      "message": 498,
+      "label": "幕後支援",
+      "value": 1,
+      "target": "a:support",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 6,
+      "name": "柚子",
+      "target": "a:support",
+      "value": 0.95,
+      "message": 466,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 7,
+      "name": "桃",
+      "target": "a:support",
+      "value": 0.95,
+      "message": 466,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 40,
+      "name": "安丘比",
+      "target": "a:support",
+      "value": 0.95,
+      "message": 466,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 5,
+      "name": "杏",
+      "target": "a:support",
+      "value": 0.95,
+      "message": 470,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 35,
+      "name": "阿薩姆",
+      "target": "a:support",
+      "value": 0.9,
+      "message": 466,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 52,
+      "name": "米卡",
+      "target": "a:support",
+      "value": 0.9,
+      "message": 466,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 3,
+      "name": "優花里",
+      "target": "a:support",
+      "value": 0.9,
+      "message": 466,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 44,
+      "name": "諾娜",
+      "target": "a:support",
+      "value": 0.9,
+      "message": 466,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 16,
+      "name": "澤梓",
+      "target": "a:support",
+      "value": 0.9,
+      "message": 466,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 1,
+      "name": "沙織",
+      "target": "a:support",
+      "value": 0.8,
+      "message": 466,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 44,
+      "name": "諾娜",
+      "target": "a:sacrifice",
+      "value": 1,
+      "message": 468,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 45,
+      "name": "庫拉拉",
+      "message": 496,
+      "label": "成全奉獻",
+      "value": 0.95,
+      "target": "a:sacrifice",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 7,
+      "name": "河嶋桃",
+      "target": "a:sacrifice",
+      "value": 0.95,
+      "message": 468,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 0,
+      "name": "美穗",
+      "target": "a:sacrifice",
+      "value": 0.95,
+      "message": 468,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 33,
+      "name": "大吉嶺",
+      "target": "a:sacrifice",
+      "value": 0.9,
+      "message": 468,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 5,
+      "name": "杏",
+      "target": "a:sacrifice",
+      "value": 0.9,
+      "message": 470,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 46,
+      "name": "真穗",
+      "target": "a:sacrifice",
+      "value": 0.85,
+      "message": 468,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 52,
+      "name": "米卡",
+      "target": "a:underdog",
+      "value": 1,
+      "message": 470,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 54,
+      "name": "米科",
+      "target": "a:underdog",
+      "value": 1,
+      "message": 470,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 5,
+      "name": "杏",
+      "target": "a:underdog",
+      "value": 1,
+      "message": 470,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 16,
+      "name": "澤梓",
+      "target": "a:underdog",
+      "value": 0.95,
+      "message": 470,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 53,
+      "name": "亞紀",
+      "target": "a:underdog",
+      "value": 0.85,
+      "message": 470,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "target": "a:underdog",
+      "value": 0.8,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 49,
+      "name": "福田",
+      "target": "a:underdog",
+      "value": 0.8,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 40,
+      "name": "安丘比",
+      "target": "a:underdog",
+      "value": 0.55,
+      "message": 470,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 5,
+      "name": "杏",
+      "target": "a:showcase",
+      "value": 0.95,
+      "message": 470,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 5,
+      "name": "杏",
+      "target": "a:duty",
+      "value": 0.95,
+      "message": 470,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 5,
+      "name": "杏",
+      "target": "a:reveal",
+      "value": 0.35,
+      "message": 470,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "target": "a:path",
+      "value": 0.75,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 49,
+      "name": "福田",
+      "target": "a:path",
+      "value": 1,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "target": "a:duty",
+      "value": 0.95,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 49,
+      "name": "福田",
+      "target": "a:duty",
+      "value": 0.8,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "target": "a:persist",
+      "value": 0.95,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 49,
+      "name": "福田",
+      "target": "a:persist",
+      "value": 0.8,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "target": "a:caretaking",
+      "value": 0.85,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "target": "v:elegant",
+      "value": 0.9,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "target": "v:sunny",
+      "value": 0.95,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "target": "v:command",
+      "value": 0.85,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "target": "p:direct",
+      "value": 1,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "target": "p:serious",
+      "value": 0.95,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "target": "p:leader",
+      "value": 0.95,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "target": "p:kind",
+      "value": 0.85,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "target": "p:dependable",
+      "value": 0.9,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "target": "p:individual",
+      "value": 0.95,
+      "message": 474,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 61,
+      "name": "安藤",
+      "target": "v:boyish",
+      "value": 0.95,
+      "message": 484,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 62,
+      "name": "押田",
+      "target": "v:boyish",
+      "value": 0.95,
+      "message": 484,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 61,
+      "name": "安藤",
+      "target": "v:athletic",
+      "value": 0.85,
+      "message": 484,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 62,
+      "name": "押田",
+      "target": "v:athletic",
+      "value": 0.85,
+      "message": 484,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 61,
+      "name": "安藤",
+      "target": "v:cool",
+      "value": 0.9,
+      "message": 484,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 62,
+      "name": "押田",
+      "target": "v:cool",
+      "value": 0.95,
+      "message": 484,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 61,
+      "name": "安藤",
+      "target": "v:elegant",
+      "value": 0.5,
+      "message": 484,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 62,
+      "name": "押田",
+      "target": "v:elegant",
+      "value": 0.9,
+      "message": 484,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 61,
+      "name": "安藤",
+      "target": "v:sunny",
+      "value": 0.85,
+      "message": 484,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 62,
+      "name": "押田",
+      "target": "v:sunny",
+      "value": 0.6,
+      "message": 484,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 61,
+      "name": "安藤",
+      "target": "v:command",
+      "value": 0.85,
+      "message": 484,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 62,
+      "name": "押田",
+      "target": "v:command",
+      "value": 0.9,
+      "message": 484,
+      "status": "mapped_candidate",
+      "groupExpansion": false
+    },
+    {
+      "id": 36,
+      "name": "玫瑰果",
+      "message": 494,
+      "label": "活潑開朗",
+      "value": 1,
+      "target": "p:lively",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 36,
+      "name": "玫瑰果",
+      "message": 494,
+      "label": "熱情洋溢",
+      "value": 1,
+      "target": "p:enthusiasm",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 36,
+      "name": "玫瑰果",
+      "message": 494,
+      "label": "率直坦誠",
+      "value": 0.95,
+      "target": "p:direct",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 36,
+      "name": "玫瑰果",
+      "message": 494,
+      "label": "忠誠重情義",
+      "value": 0.8,
+      "target": "p:loyal",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 36,
+      "name": "玫瑰果",
+      "message": 494,
+      "label": "堅持自我風格",
+      "value": 0.95,
+      "target": "p:individual",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 36,
+      "name": "玫瑰果",
+      "message": 494,
+      "label": "日常化學反應",
+      "value": 0.95,
+      "target": "a:chemistry",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 32,
+      "name": "阿銀",
+      "message": 494,
+      "label": "中性英氣",
+      "value": 0.95,
+      "target": "v:boyish",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 32,
+      "name": "阿銀",
+      "message": 494,
+      "label": "威風凜凜",
+      "value": 0.95,
+      "target": "v:command",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 32,
+      "name": "阿銀",
+      "message": 494,
+      "label": "堅持自我風格",
+      "value": 1,
+      "target": "p:individual",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 32,
+      "name": "阿銀",
+      "message": 494,
+      "label": "忠誠重情義",
+      "value": 1,
+      "target": "p:loyal",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 32,
+      "name": "阿銀",
+      "message": 494,
+      "label": "領導氣質",
+      "value": 0.95,
+      "target": "p:leader",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 32,
+      "name": "阿銀",
+      "message": 494,
+      "label": "專長展現",
+      "value": 0.85,
+      "target": "a:showcase",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 32,
+      "name": "阿銀",
+      "message": 494,
+      "label": "成全奉獻",
+      "value": 0.9,
+      "target": "a:sacrifice",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 32,
+      "name": "阿銀",
+      "message": 494,
+      "label": "堅持自我（敘事）",
+      "value": 1,
+      "target": "a:persist",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 34,
+      "name": "橙黃白毫",
+      "message": 494,
+      "label": "端莊優雅",
+      "value": 0.9,
+      "target": "v:elegant",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 34,
+      "name": "橙黃白毫",
+      "message": 494,
+      "label": "威風凜凜",
+      "value": 0.7,
+      "target": "v:command",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 34,
+      "name": "橙黃白毫",
+      "message": 494,
+      "label": "可靠負責",
+      "value": 0.95,
+      "target": "p:dependable",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 34,
+      "name": "橙黃白毫",
+      "message": 494,
+      "label": "領導氣質",
+      "value": 0.8,
+      "target": "p:leader",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 34,
+      "name": "橙黃白毫",
+      "message": 494,
+      "label": "冷靜沉著",
+      "value": 0.85,
+      "target": "p:composed",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 34,
+      "name": "橙黃白毫",
+      "message": 494,
+      "label": "承擔責任",
+      "value": 0.9,
+      "target": "a:duty",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 34,
+      "name": "橙黃白毫",
+      "message": 494,
+      "label": "獲得認可",
+      "value": 0.95,
+      "target": "a:recognition",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 39,
+      "name": "亞理紗",
+      "message": 494,
+      "label": "爽朗大方",
+      "value": 0.8,
+      "target": "v:sunny",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 39,
+      "name": "亞理紗",
+      "message": 494,
+      "label": "率直坦誠",
+      "value": 0.85,
+      "target": "p:direct",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 39,
+      "name": "亞理紗",
+      "message": 494,
+      "label": "足智多謀",
+      "value": 0.95,
+      "target": "p:resourceful",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 39,
+      "name": "亞理紗",
+      "message": 494,
+      "label": "專業能幹",
+      "value": 0.9,
+      "target": "p:skill",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 39,
+      "name": "亞理紗",
+      "message": 494,
+      "label": "興趣投入（情報蒐集）",
+      "value": 0.8,
+      "target": "p:hobby",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 39,
+      "name": "亞理紗",
+      "message": 494,
+      "label": "可靠負責",
+      "value": 0.85,
+      "target": "p:dependable",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 39,
+      "name": "亞理紗",
+      "message": 494,
+      "label": "專長展現",
+      "value": 0.9,
+      "target": "a:showcase",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 39,
+      "name": "亞理紗",
+      "message": 494,
+      "label": "幕後支援",
+      "value": 0.85,
+      "target": "a:support",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 50,
+      "name": "玉田",
+      "message": 496,
+      "label": "率直坦誠",
+      "value": 0.9,
+      "target": "p:direct",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 50,
+      "name": "玉田",
+      "message": 496,
+      "label": "好勝不服輸",
+      "value": 0.9,
+      "target": "p:competitive",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 50,
+      "name": "玉田",
+      "message": 496,
+      "label": "堅持自我風格",
+      "value": 0.8,
+      "target": "p:individual",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 50,
+      "name": "玉田",
+      "message": 496,
+      "label": "英氣俐落",
+      "value": 0.85,
+      "target": "v:cool",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 51,
+      "name": "細見",
+      "message": 496,
+      "label": "端莊優雅",
+      "value": 0.95,
+      "target": "v:elegant",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 51,
+      "name": "細見",
+      "message": 496,
+      "label": "清秀文靜（外型）",
+      "value": 0.85,
+      "target": "v:bookish",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 45,
+      "name": "庫拉拉",
+      "message": 496,
+      "label": "端莊優雅",
+      "value": 0.95,
+      "target": "v:elegant",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 45,
+      "name": "庫拉拉",
+      "message": 496,
+      "label": "母性氣質",
+      "value": 0.85,
+      "target": "v:maternal",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 45,
+      "name": "庫拉拉",
+      "message": 496,
+      "label": "溫柔體貼",
+      "value": 0.9,
+      "target": "p:kind",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 45,
+      "name": "庫拉拉",
+      "message": 496,
+      "label": "忠誠重情義",
+      "value": 0.95,
+      "target": "p:loyal",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 45,
+      "name": "庫拉拉",
+      "message": 496,
+      "label": "照顧與守護",
+      "value": 0.95,
+      "target": "a:caretaking",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 64,
+      "name": "優克莉莉",
+      "message": 496,
+      "label": "活潑俏麗",
+      "value": 0.9,
+      "target": "v:playful",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 64,
+      "name": "優克莉莉",
+      "message": 496,
+      "label": "爽朗大方",
+      "value": 0.85,
+      "target": "v:sunny",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 64,
+      "name": "優克莉莉",
+      "message": 496,
+      "label": "活潑開朗",
+      "value": 0.85,
+      "target": "p:lively",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 64,
+      "name": "優克莉莉",
+      "message": 496,
+      "label": "率直坦誠",
+      "value": 0.9,
+      "target": "p:direct",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 20,
+      "name": "宇津木優季",
+      "message": 498,
+      "label": "悠然自在",
+      "value": 0.95,
+      "target": "p:easygoing",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 20,
+      "name": "宇津木優季",
+      "message": 498,
+      "label": "率直坦誠",
+      "value": 0.85,
+      "target": "p:direct",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 20,
+      "name": "宇津木優季",
+      "message": 498,
+      "label": "幽默俏皮",
+      "value": 0.85,
+      "target": "p:witty",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 20,
+      "name": "宇津木優季",
+      "message": 498,
+      "label": "堅持自我風格",
+      "value": 0.8,
+      "target": "p:individual",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 20,
+      "name": "宇津木優季",
+      "message": 498,
+      "label": "日常化學反應",
+      "value": 0.9,
+      "target": "a:chemistry",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 17,
+      "name": "山鄉步",
+      "message": 498,
+      "label": "中性英氣",
+      "value": 0.9,
+      "target": "v:boyish",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 17,
+      "name": "山鄉步",
+      "message": 498,
+      "label": "率直坦誠",
+      "value": 0.9,
+      "target": "p:direct",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 17,
+      "name": "山鄉步",
+      "message": 498,
+      "label": "活潑開朗",
+      "value": 0.85,
+      "target": "p:lively",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 17,
+      "name": "山鄉步",
+      "message": 498,
+      "label": "熱情洋溢",
+      "value": 0.85,
+      "target": "p:enthusiasm",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 17,
+      "name": "山鄉步",
+      "message": 498,
+      "label": "悠然自在",
+      "value": 0.75,
+      "target": "p:easygoing",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 25,
+      "name": "中嶋",
+      "message": 498,
+      "label": "冷靜沉著",
+      "value": 0.95,
+      "target": "p:composed",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 25,
+      "name": "中嶋",
+      "message": 498,
+      "label": "溫柔體貼",
+      "value": 0.95,
+      "target": "p:kind",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 25,
+      "name": "中嶋",
+      "message": 498,
+      "label": "母性氣質",
+      "value": 0.8,
+      "target": "v:maternal",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 25,
+      "name": "中嶋",
+      "message": 498,
+      "label": "悠然自在",
+      "value": 0.85,
+      "target": "p:easygoing",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 25,
+      "name": "中嶋",
+      "message": 498,
+      "label": "領導氣質",
+      "value": 0.95,
+      "target": "p:leader",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 25,
+      "name": "中嶋",
+      "message": 498,
+      "label": "專業能幹",
+      "value": 1,
+      "target": "p:skill",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 28,
+      "name": "土屋",
+      "message": 498,
+      "label": "冷靜沉著",
+      "value": 0.95,
+      "target": "p:composed",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 28,
+      "name": "土屋",
+      "message": 498,
+      "label": "悠然自在",
+      "value": 0.95,
+      "target": "p:easygoing",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 28,
+      "name": "土屋",
+      "message": 498,
+      "label": "專業能幹",
+      "value": 1,
+      "target": "p:skill",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 26,
+      "name": "鈴木",
+      "message": 498,
+      "label": "活潑開朗",
+      "value": 0.85,
+      "target": "p:lively",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 26,
+      "name": "鈴木",
+      "message": 498,
+      "label": "熱情洋溢",
+      "value": 0.85,
+      "target": "p:enthusiasm",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 26,
+      "name": "鈴木",
+      "message": 498,
+      "label": "專業能幹",
+      "value": 0.95,
+      "target": "p:skill",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 26,
+      "name": "鈴木",
+      "message": 498,
+      "label": "興趣投入",
+      "value": 0.9,
+      "target": "p:hobby",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 26,
+      "name": "鈴木",
+      "message": 498,
+      "label": "爽朗大方",
+      "value": 0.85,
+      "target": "v:sunny",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 26,
+      "name": "鈴木",
+      "message": 498,
+      "label": "專長展現",
+      "value": 0.85,
+      "target": "a:showcase",
+      "status": "mapped_candidate"
+    }
+  ],
+  "superseded": [
+    {
+      "key": "5/a:underdog",
+      "previous": {
+        "id": 5,
+        "name": "杏",
+        "target": "a:underdog",
+        "value": 1,
+        "message": 470,
+        "status": "mapped_candidate",
+        "groupExpansion": false
+      },
+      "next": {
+        "id": 5,
+        "name": "杏",
+        "target": "a:underdog",
+        "value": 1,
+        "message": 470,
+        "status": "mapped_candidate",
+        "groupExpansion": false
+      }
+    },
+    {
+      "key": "5/a:support",
+      "previous": {
+        "id": 5,
+        "name": "杏",
+        "target": "a:support",
+        "value": 0.95,
+        "message": 466,
+        "status": "mapped_candidate",
+        "groupExpansion": false
+      },
+      "next": {
+        "id": 5,
+        "name": "杏",
+        "target": "a:support",
+        "value": 0.95,
+        "message": 470,
+        "status": "mapped_candidate",
+        "groupExpansion": false
+      }
+    },
+    {
+      "key": "5/a:sacrifice",
+      "previous": {
+        "id": 5,
+        "name": "角谷杏",
+        "target": "a:sacrifice",
+        "value": 0.9,
+        "message": 468,
+        "status": "mapped_candidate",
+        "groupExpansion": false
+      },
+      "next": {
+        "id": 5,
+        "name": "杏",
+        "target": "a:sacrifice",
+        "value": 0.9,
+        "message": 470,
+        "status": "mapped_candidate",
+        "groupExpansion": false
+      }
+    },
+    {
+      "key": "48/a:tradition",
+      "previous": {
+        "id": 48,
+        "name": "西絹代",
+        "target": "a:tradition",
+        "value": 1,
+        "message": 443,
+        "status": "mapped_candidate",
+        "groupExpansion": false
+      },
+      "next": {
+        "id": 48,
+        "name": "西絹代",
+        "target": "a:tradition",
+        "value": 0.75,
+        "message": 474,
+        "status": "mapped_candidate",
+        "groupExpansion": false
+      }
+    },
+    {
+      "key": "49/a:tradition",
+      "previous": {
+        "id": 49,
+        "name": "福田",
+        "target": "a:tradition",
+        "value": 0.95,
+        "message": 443,
+        "status": "mapped_candidate",
+        "groupExpansion": false
+      },
+      "next": {
+        "id": 49,
+        "name": "福田",
+        "target": "a:tradition",
+        "value": 1,
+        "message": 474,
+        "status": "mapped_candidate",
+        "groupExpansion": false
+      }
+    },
+    {
+      "key": "48/a:change",
+      "previous": {
+        "id": 48,
+        "name": "西絹代",
+        "target": "a:change",
+        "value": 1,
+        "message": 443,
+        "status": "mapped_candidate",
+        "groupExpansion": false
+      },
+      "next": {
+        "id": 48,
+        "name": "西絹代",
+        "target": "a:change",
+        "value": 0.85,
+        "message": 474,
+        "status": "mapped_candidate",
+        "groupExpansion": false
+      }
+    },
+    {
+      "key": "49/a:change",
+      "previous": {
+        "id": 49,
+        "name": "福田",
+        "target": "a:change",
+        "value": 0.7,
+        "message": 443,
+        "status": "mapped_candidate",
+        "groupExpansion": false
+      },
+      "next": {
+        "id": 49,
+        "name": "福田",
+        "target": "a:change",
+        "value": 0.95,
+        "message": 474,
+        "status": "mapped_candidate",
+        "groupExpansion": false
+      }
+    },
+    {
+      "key": "48/a:underdog",
+      "previous": {
+        "id": 48,
+        "name": "西絹代",
+        "target": "a:underdog",
+        "value": 0.8,
+        "message": 470,
+        "status": "mapped_candidate",
+        "groupExpansion": false
+      },
+      "next": {
+        "id": 48,
+        "name": "西絹代",
+        "target": "a:underdog",
+        "value": 0.8,
+        "message": 474,
+        "status": "mapped_candidate",
+        "groupExpansion": false
+      }
+    },
+    {
+      "key": "49/a:underdog",
+      "previous": {
+        "id": 49,
+        "name": "福田",
+        "target": "a:underdog",
+        "value": 0.8,
+        "message": 470,
+        "status": "mapped_candidate",
+        "groupExpansion": false
+      },
+      "next": {
+        "id": 49,
+        "name": "福田",
+        "target": "a:underdog",
+        "value": 0.8,
+        "message": 474,
+        "status": "mapped_candidate",
+        "groupExpansion": false
+      }
+    },
+    {
+      "key": "45/a:sacrifice",
+      "previous": {
+        "id": 45,
+        "name": "庫拉拉",
+        "target": "a:sacrifice",
+        "value": 0.95,
+        "message": 468,
+        "status": "mapped_candidate",
+        "groupExpansion": false
+      },
+      "next": {
+        "id": 45,
+        "name": "庫拉拉",
+        "message": 496,
+        "label": "成全奉獻",
+        "value": 0.95,
+        "target": "a:sacrifice",
+        "status": "mapped_candidate"
+      }
+    },
+    {
+      "key": "25/a:support",
+      "previous": {
+        "id": 25,
+        "name": "中嶋",
+        "target": "a:support",
+        "value": 1,
+        "message": 466,
+        "status": "mapped_candidate",
+        "groupExpansion": false
+      },
+      "next": {
+        "id": 25,
+        "name": "中嶋",
+        "message": 498,
+        "label": "幕後支援",
+        "value": 1,
+        "target": "a:support",
+        "status": "mapped_candidate"
+      }
+    },
+    {
+      "key": "28/a:support",
+      "previous": {
+        "id": 28,
+        "name": "土屋",
+        "target": "a:support",
+        "value": 1,
+        "message": 466,
+        "status": "mapped_candidate",
+        "groupExpansion": false
+      },
+      "next": {
+        "id": 28,
+        "name": "土屋",
+        "message": 498,
+        "label": "幕後支援",
+        "value": 1,
+        "target": "a:support",
+        "status": "mapped_candidate"
+      }
+    },
+    {
+      "key": "26/a:support",
+      "previous": {
+        "id": 26,
+        "name": "鈴木",
+        "target": "a:support",
+        "value": 1,
+        "message": 466,
+        "status": "mapped_candidate",
+        "groupExpansion": false
+      },
+      "next": {
+        "id": 26,
+        "name": "鈴木",
+        "message": 498,
+        "label": "幕後支援",
+        "value": 1,
+        "target": "a:support",
+        "status": "mapped_candidate"
+      }
+    }
+  ],
+  "counts": {
+    "rows": 261,
+    "latest": 225,
+    "superseded": 13,
+    "held": 23,
+    "groupExpanded": 14
+  },
+  "notes": [
+    "Group expansion is reconstructed using baseline team identities, not original per-character payload.",
+    "Contrast label held pending reveal semantic confirmation; explicit reveal for Anzu retained separately.",
+    "Chronological latest candidate wins only for mapped rows; held later rows do not erase prior values.",
+    "No baseline mutation or question mapping yet."
+  ]
+}
