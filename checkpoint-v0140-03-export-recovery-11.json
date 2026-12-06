@@ -1,0 +1,274 @@
+{
+  "status": "reconstructed B selection specification and executable pure helper source; not integrated",
+  "source": {
+    "message": 490,
+    "questionSha": "e7e8026e19505a6ac0ff809ae9733066802992b2"
+  },
+  "groups": {
+    "arc": [
+      "path",
+      "own",
+      "tradition",
+      "change",
+      "persist",
+      "resilience",
+      "effort",
+      "recognition",
+      "duty"
+    ],
+    "scene": [
+      "showcase",
+      "reveal",
+      "sacrifice",
+      "underdog",
+      "support"
+    ],
+    "interaction": [
+      "belong",
+      "acceptance",
+      "teamwork",
+      "respect",
+      "rival",
+      "chemistry",
+      "caretaking"
+    ]
+  },
+  "coefficient": 0.12,
+  "coefficientStatus": "new provisional parameter, not recovered historical value",
+  "formula": "baseline utility + coefficient * mean(option mean(Q25 normalized group preference for each tag)); only non-broad narrative questions; skipped Q25 yields zero",
+  "unknown": 0.15,
+  "scoreChange": false,
+  "hardExclusion": false,
+  "helperSource": [
+    "t=>Object.keys(groups).find(k=>groups[k].includes(t))",
+    "opts=>{let p={arc:0,scene:0,interaction:0};for(const o of opts)for(const t of o.tags)if(group(t))p[group(t)]+=1/o.tags.length;let n=Object.values(p).reduce((a,b)=>a+b,0);return n?Object.fromEntries(Object.entries(p).map(([k,v])=>[k,v/n])):p}",
+    "(q,selected,coef=.12)=>q.d===\"a\"&&!q.broad?coef*q.options.reduce((n,o)=>n+o.tags.reduce((s,t)=>s+(selected[group(t)]??0),0)/o.tags.length,0)/q.options.length:0"
+  ],
+  "cases": [
+    {
+      "indices": [],
+      "profile": {
+        "arc": 0,
+        "scene": 0,
+        "interaction": 0
+      },
+      "bonuses": [
+        [
+          2,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          14,
+          0
+        ],
+        [
+          17,
+          0
+        ],
+        [
+          20,
+          0
+        ],
+        [
+          23,
+          0
+        ]
+      ]
+    },
+    {
+      "indices": [
+        0
+      ],
+      "profile": {
+        "arc": 1,
+        "scene": 0,
+        "interaction": 0
+      },
+      "bonuses": [
+        [
+          2,
+          0.06
+        ],
+        [
+          5,
+          0.12
+        ],
+        [
+          8,
+          0.12
+        ],
+        [
+          11,
+          0.06
+        ],
+        [
+          14,
+          0.04
+        ],
+        [
+          17,
+          0.02
+        ],
+        [
+          20,
+          0.12
+        ],
+        [
+          23,
+          0
+        ]
+      ]
+    },
+    {
+      "indices": [
+        2
+      ],
+      "profile": {
+        "arc": 0,
+        "scene": 1,
+        "interaction": 0
+      },
+      "bonuses": [
+        [
+          2,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          14,
+          0
+        ],
+        [
+          17,
+          0.08
+        ],
+        [
+          20,
+          0
+        ],
+        [
+          23,
+          0.01
+        ]
+      ]
+    },
+    {
+      "indices": [
+        3
+      ],
+      "profile": {
+        "arc": 0,
+        "scene": 0,
+        "interaction": 1
+      },
+      "bonuses": [
+        [
+          2,
+          0.06
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          11,
+          0.06
+        ],
+        [
+          14,
+          0.08
+        ],
+        [
+          17,
+          0.02
+        ],
+        [
+          20,
+          0
+        ],
+        [
+          23,
+          0.10999999999999999
+        ]
+      ]
+    },
+    {
+      "indices": [
+        0,
+        2,
+        3
+      ],
+      "profile": {
+        "arc": 0.3333333333333333,
+        "scene": 0.3333333333333333,
+        "interaction": 0.3333333333333333
+      },
+      "bonuses": [
+        [
+          2,
+          0.039999999999999994
+        ],
+        [
+          5,
+          0.039999999999999994
+        ],
+        [
+          8,
+          0.039999999999999994
+        ],
+        [
+          11,
+          0.039999999999999994
+        ],
+        [
+          14,
+          0.039999999999999994
+        ],
+        [
+          17,
+          0.039999999999999994
+        ],
+        [
+          20,
+          0.039999999999999994
+        ],
+        [
+          23,
+          0.039999999999999994
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    "No changes to Q25 wording or Q17 wording this round; later strict underdog wording pending.",
+    "13 net membership difference unresolved.",
+    "Baseline utility stop threshold may interact with bonus; test full flow."
+  ]
+}
