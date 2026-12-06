@@ -1,0 +1,755 @@
+{
+  "status": "mapping ledger only, no application",
+  "sourceSha": "fd6edff5eda4f8ee9ba3937080fd46769bb0c48c",
+  "baseSha": "ccac3af99d3b68c48b83e27ae23f2e5dced6ad2f",
+  "ids": {
+    "玫瑰果": 36,
+    "阿銀": 32,
+    "橙黃白毫": 34,
+    "亞理紗": 39,
+    "玉田": 50,
+    "細見": 51,
+    "庫拉拉": 45,
+    "優克莉莉": 64,
+    "宇津木優季": 20,
+    "山鄉步": 17,
+    "中嶋": 25,
+    "土屋": 28,
+    "鈴木": 26
+  },
+  "rows": [
+    {
+      "id": 36,
+      "name": "玫瑰果",
+      "message": 494,
+      "label": "活潑開朗",
+      "value": 1,
+      "target": "p:lively",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 36,
+      "name": "玫瑰果",
+      "message": 494,
+      "label": "熱情洋溢",
+      "value": 1,
+      "target": "p:enthusiasm",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 36,
+      "name": "玫瑰果",
+      "message": 494,
+      "label": "率直坦誠",
+      "value": 0.95,
+      "target": "p:direct",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 36,
+      "name": "玫瑰果",
+      "message": 494,
+      "label": "忠誠重情義",
+      "value": 0.8,
+      "target": "p:loyal",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 36,
+      "name": "玫瑰果",
+      "message": 494,
+      "label": "堅持自我風格",
+      "value": 0.95,
+      "target": "p:individual",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 36,
+      "name": "玫瑰果",
+      "message": 494,
+      "label": "日常化學反應",
+      "value": 0.95,
+      "target": "a:chemistry",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 32,
+      "name": "阿銀",
+      "message": 494,
+      "label": "中性英氣",
+      "value": 0.95,
+      "target": "v:boyish",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 32,
+      "name": "阿銀",
+      "message": 494,
+      "label": "威風凜凜",
+      "value": 0.95,
+      "target": "v:command",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 32,
+      "name": "阿銀",
+      "message": 494,
+      "label": "堅持自我風格",
+      "value": 1,
+      "target": "p:individual",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 32,
+      "name": "阿銀",
+      "message": 494,
+      "label": "忠誠重情義",
+      "value": 1,
+      "target": "p:loyal",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 32,
+      "name": "阿銀",
+      "message": 494,
+      "label": "領導氣質",
+      "value": 0.95,
+      "target": "p:leader",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 32,
+      "name": "阿銀",
+      "message": 494,
+      "label": "專長展現",
+      "value": 0.85,
+      "target": "a:showcase",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 32,
+      "name": "阿銀",
+      "message": 494,
+      "label": "成全奉獻",
+      "value": 0.9,
+      "target": "a:sacrifice",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 32,
+      "name": "阿銀",
+      "message": 494,
+      "label": "堅持自我（敘事）",
+      "value": 1,
+      "target": "a:persist",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 34,
+      "name": "橙黃白毫",
+      "message": 494,
+      "label": "嬌小玲瓏",
+      "value": 0.88,
+      "target": "v:petite",
+      "status": "hold_height_curve_conflict"
+    },
+    {
+      "id": 34,
+      "name": "橙黃白毫",
+      "message": 494,
+      "label": "端莊優雅",
+      "value": 0.9,
+      "target": "v:elegant",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 34,
+      "name": "橙黃白毫",
+      "message": 494,
+      "label": "威風凜凜",
+      "value": 0.7,
+      "target": "v:command",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 34,
+      "name": "橙黃白毫",
+      "message": 494,
+      "label": "可靠負責",
+      "value": 0.95,
+      "target": "p:dependable",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 34,
+      "name": "橙黃白毫",
+      "message": 494,
+      "label": "領導氣質",
+      "value": 0.8,
+      "target": "p:leader",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 34,
+      "name": "橙黃白毫",
+      "message": 494,
+      "label": "冷靜沉著",
+      "value": 0.85,
+      "target": "p:composed",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 34,
+      "name": "橙黃白毫",
+      "message": 494,
+      "label": "承擔責任",
+      "value": 0.9,
+      "target": "a:duty",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 34,
+      "name": "橙黃白毫",
+      "message": 494,
+      "label": "獲得認可",
+      "value": 0.95,
+      "target": "a:recognition",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 39,
+      "name": "亞理紗",
+      "message": 494,
+      "label": "爽朗大方",
+      "value": 0.8,
+      "target": "v:sunny",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 39,
+      "name": "亞理紗",
+      "message": 494,
+      "label": "率直坦誠",
+      "value": 0.85,
+      "target": "p:direct",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 39,
+      "name": "亞理紗",
+      "message": 494,
+      "label": "足智多謀",
+      "value": 0.95,
+      "target": "p:resourceful",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 39,
+      "name": "亞理紗",
+      "message": 494,
+      "label": "專業能幹",
+      "value": 0.9,
+      "target": "p:skill",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 39,
+      "name": "亞理紗",
+      "message": 494,
+      "label": "興趣投入（情報蒐集）",
+      "value": 0.8,
+      "target": "p:hobby",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 39,
+      "name": "亞理紗",
+      "message": 494,
+      "label": "可靠負責",
+      "value": 0.85,
+      "target": "p:dependable",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 39,
+      "name": "亞理紗",
+      "message": 494,
+      "label": "青澀純真",
+      "value": 0.75,
+      "target": null,
+      "status": "hold_pending_innocent"
+    },
+    {
+      "id": 39,
+      "name": "亞理紗",
+      "message": 494,
+      "label": "專長展現",
+      "value": 0.9,
+      "target": "a:showcase",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 39,
+      "name": "亞理紗",
+      "message": 494,
+      "label": "幕後支援",
+      "value": 0.85,
+      "target": "a:support",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 39,
+      "name": "亞理紗",
+      "message": 494,
+      "label": "反差魅力",
+      "value": 0.55,
+      "target": null,
+      "status": "hold_semantic_mapping"
+    },
+    {
+      "id": 50,
+      "name": "玉田",
+      "message": 496,
+      "label": "率直坦誠",
+      "value": 0.9,
+      "target": "p:direct",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 50,
+      "name": "玉田",
+      "message": 496,
+      "label": "好勝不服輸",
+      "value": 0.9,
+      "target": "p:competitive",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 50,
+      "name": "玉田",
+      "message": 496,
+      "label": "堅持自我風格",
+      "value": 0.8,
+      "target": "p:individual",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 50,
+      "name": "玉田",
+      "message": 496,
+      "label": "英氣俐落",
+      "value": 0.85,
+      "target": "v:cool",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 51,
+      "name": "細見",
+      "message": 496,
+      "label": "端莊優雅",
+      "value": 0.95,
+      "target": "v:elegant",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 51,
+      "name": "細見",
+      "message": 496,
+      "label": "清秀文靜（外型）",
+      "value": 0.85,
+      "target": "v:bookish",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 45,
+      "name": "庫拉拉",
+      "message": 496,
+      "label": "端莊優雅",
+      "value": 0.95,
+      "target": "v:elegant",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 45,
+      "name": "庫拉拉",
+      "message": 496,
+      "label": "母性氣質",
+      "value": 0.85,
+      "target": "v:maternal",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 45,
+      "name": "庫拉拉",
+      "message": 496,
+      "label": "溫柔體貼",
+      "value": 0.9,
+      "target": "p:kind",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 45,
+      "name": "庫拉拉",
+      "message": 496,
+      "label": "忠誠重情義",
+      "value": 0.95,
+      "target": "p:loyal",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 45,
+      "name": "庫拉拉",
+      "message": 496,
+      "label": "照顧與守護",
+      "value": 0.95,
+      "target": "a:caretaking",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 45,
+      "name": "庫拉拉",
+      "message": 496,
+      "label": "成全奉獻",
+      "value": 0.95,
+      "target": "a:sacrifice",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 64,
+      "name": "優克莉莉",
+      "message": 496,
+      "label": "活潑俏麗",
+      "value": 0.9,
+      "target": "v:playful",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 64,
+      "name": "優克莉莉",
+      "message": 496,
+      "label": "爽朗大方",
+      "value": 0.85,
+      "target": "v:sunny",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 64,
+      "name": "優克莉莉",
+      "message": 496,
+      "label": "活潑開朗",
+      "value": 0.85,
+      "target": "p:lively",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 64,
+      "name": "優克莉莉",
+      "message": 496,
+      "label": "率直坦誠",
+      "value": 0.9,
+      "target": "p:direct",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 20,
+      "name": "宇津木優季",
+      "message": 498,
+      "label": "悠然自在",
+      "value": 0.95,
+      "target": "p:easygoing",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 20,
+      "name": "宇津木優季",
+      "message": 498,
+      "label": "率直坦誠",
+      "value": 0.85,
+      "target": "p:direct",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 20,
+      "name": "宇津木優季",
+      "message": 498,
+      "label": "幽默俏皮",
+      "value": 0.85,
+      "target": "p:witty",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 20,
+      "name": "宇津木優季",
+      "message": 498,
+      "label": "堅持自我風格",
+      "value": 0.8,
+      "target": "p:individual",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 20,
+      "name": "宇津木優季",
+      "message": 498,
+      "label": "日常化學反應",
+      "value": 0.9,
+      "target": "a:chemistry",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 20,
+      "name": "宇津木優季",
+      "message": 498,
+      "label": "反差魅力",
+      "value": 0.7,
+      "target": null,
+      "status": "hold_semantic_mapping"
+    },
+    {
+      "id": 17,
+      "name": "山鄉步",
+      "message": 498,
+      "label": "中性英氣",
+      "value": 0.9,
+      "target": "v:boyish",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 17,
+      "name": "山鄉步",
+      "message": 498,
+      "label": "率直坦誠",
+      "value": 0.9,
+      "target": "p:direct",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 17,
+      "name": "山鄉步",
+      "message": 498,
+      "label": "活潑開朗",
+      "value": 0.85,
+      "target": "p:lively",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 17,
+      "name": "山鄉步",
+      "message": 498,
+      "label": "熱情洋溢",
+      "value": 0.85,
+      "target": "p:enthusiasm",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 17,
+      "name": "山鄉步",
+      "message": 498,
+      "label": "悠然自在",
+      "value": 0.75,
+      "target": "p:easygoing",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 25,
+      "name": "中嶋",
+      "message": 498,
+      "label": "冷靜沉著",
+      "value": 0.95,
+      "target": "p:composed",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 25,
+      "name": "中嶋",
+      "message": 498,
+      "label": "溫柔體貼",
+      "value": 0.95,
+      "target": "p:kind",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 25,
+      "name": "中嶋",
+      "message": 498,
+      "label": "母性氣質",
+      "value": 0.8,
+      "target": "v:maternal",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 25,
+      "name": "中嶋",
+      "message": 498,
+      "label": "悠然自在",
+      "value": 0.85,
+      "target": "p:easygoing",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 25,
+      "name": "中嶋",
+      "message": 498,
+      "label": "領導氣質",
+      "value": 0.95,
+      "target": "p:leader",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 25,
+      "name": "中嶋",
+      "message": 498,
+      "label": "專業能幹",
+      "value": 1,
+      "target": "p:skill",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 25,
+      "name": "中嶋",
+      "message": 498,
+      "label": "幕後支援",
+      "value": 1,
+      "target": "a:support",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 28,
+      "name": "土屋",
+      "message": 498,
+      "label": "冷靜沉著",
+      "value": 0.95,
+      "target": "p:composed",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 28,
+      "name": "土屋",
+      "message": 498,
+      "label": "溫柔體貼",
+      "value": 0.65,
+      "target": "p:kind",
+      "status": "hold_weak_evidence"
+    },
+    {
+      "id": 28,
+      "name": "土屋",
+      "message": 498,
+      "label": "母性氣質",
+      "value": 0.3,
+      "target": "v:maternal",
+      "status": "hold_weak_evidence"
+    },
+    {
+      "id": 28,
+      "name": "土屋",
+      "message": 498,
+      "label": "悠然自在",
+      "value": 0.95,
+      "target": "p:easygoing",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 28,
+      "name": "土屋",
+      "message": 498,
+      "label": "領導氣質",
+      "value": 0.6,
+      "target": "p:leader",
+      "status": "hold_weak_evidence"
+    },
+    {
+      "id": 28,
+      "name": "土屋",
+      "message": 498,
+      "label": "專業能幹",
+      "value": 1,
+      "target": "p:skill",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 28,
+      "name": "土屋",
+      "message": 498,
+      "label": "幕後支援",
+      "value": 1,
+      "target": "a:support",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 26,
+      "name": "鈴木",
+      "message": 498,
+      "label": "活潑開朗",
+      "value": 0.85,
+      "target": "p:lively",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 26,
+      "name": "鈴木",
+      "message": 498,
+      "label": "熱情洋溢",
+      "value": 0.85,
+      "target": "p:enthusiasm",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 26,
+      "name": "鈴木",
+      "message": 498,
+      "label": "專業能幹",
+      "value": 0.95,
+      "target": "p:skill",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 26,
+      "name": "鈴木",
+      "message": 498,
+      "label": "興趣投入",
+      "value": 0.9,
+      "target": "p:hobby",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 26,
+      "name": "鈴木",
+      "message": 498,
+      "label": "爽朗大方",
+      "value": 0.85,
+      "target": "v:sunny",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 26,
+      "name": "鈴木",
+      "message": 498,
+      "label": "幕後支援",
+      "value": 1,
+      "target": "a:support",
+      "status": "mapped_candidate"
+    },
+    {
+      "id": 26,
+      "name": "鈴木",
+      "message": 498,
+      "label": "專長展現",
+      "value": 0.85,
+      "target": "a:showcase",
+      "status": "mapped_candidate"
+    }
+  ],
+  "counts": {
+    "mapped_candidate": 73,
+    "hold_height_curve_conflict": 1,
+    "hold_pending_innocent": 1,
+    "hold_semantic_mapping": 2,
+    "hold_weak_evidence": 3
+  },
+  "notes": [
+    "Mapping is reconstructed from baseline labels and CP01/02 aliases; not original CP03 payload.",
+    "Peko height 144 interpolates .88333? CP02 142=.95,145=.85 yields .88333 rounded .88; hold until height application reconciliation, not a proven conflict.",
+    "innocent pending disabled in CP01; reveal mapping for contrast not yet confirmed.",
+    "Maternal is appearance dimension per CP02, not personality."
+  ]
+}
