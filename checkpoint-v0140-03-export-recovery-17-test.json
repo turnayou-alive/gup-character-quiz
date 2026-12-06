@@ -1,0 +1,25 @@
+{
+  "sources": [
+    {
+      "path": "focus-v0140-recovery-12.html",
+      "sha": "86a11371c53988ee7e238fe780759d1064705cd0"
+    },
+    {
+      "path": "focus-v0140-recovery-16.html",
+      "sha": "1ccc8672e153988e70fe029af45ae48341f57dc5"
+    },
+    {
+      "path": "checkpoint-v0140-03-export-recovery-12-test.json",
+      "sha": "1d65fc81e6c5efbf42575df14eadab285f70ef83"
+    },
+    {
+      "path": "checkpoint-v0140-03-export-recovery-13-test.json",
+      "sha": "24796bcc66d77f1150b5506dcd3f2d4c4e2a39cc"
+    }
+  ],
+  "sessions": 910,
+  "exactMatches": 910,
+  "mismatches": [],
+  "characterScoresCompared": 59150,
+  "method": "Re-executed ideal and noisy fixtures on both HTML versions, comparing complete question sequence, answers, rank and all dimension scores; no DOM; not direct comparison against historical saved rows."
+}
