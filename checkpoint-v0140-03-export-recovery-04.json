@@ -1,0 +1,265 @@
+{
+  "status": "historical candidates, not applied",
+  "source": "GUP_original_history(1).md messages 491–502 lines 28317–29190",
+  "rows": [
+    {
+      "name": "玫瑰果",
+      "message": 494,
+      "values": {
+        "活潑開朗": 1,
+        "熱情洋溢": 1,
+        "率直坦誠": 0.95,
+        "忠誠重情義": 0.8,
+        "堅持自我風格": 0.95,
+        "日常化學反應": 0.95
+      },
+      "notes": "率真好動、敬愛前輩",
+      "composite": "puppy_like_charm"
+    },
+    {
+      "name": "阿銀",
+      "message": 494,
+      "values": {
+        "中性英氣": 0.95,
+        "威風凜凜": 0.95,
+        "堅持自我風格": 1,
+        "忠誠重情義": 1,
+        "領導氣質": 0.95,
+        "專長展現": 0.85,
+        "成全奉獻": 0.9,
+        "堅持自我（敘事）": 1
+      },
+      "notes": "以行動貫徹準則，重情義",
+      "composite": "gallant_spirit"
+    },
+    {
+      "name": "橙黃白毫",
+      "message": 494,
+      "values": {
+        "嬌小玲瓏": 0.88,
+        "端莊優雅": 0.9,
+        "威風凜凜": 0.7,
+        "可靠負責": 0.95,
+        "領導氣質": 0.8,
+        "冷靜沉著": 0.85,
+        "承擔責任": 0.9,
+        "獲得認可": 0.95
+      },
+      "notes": "接班人，不預計未來實績",
+      "composite": "growing_reliability"
+    },
+    {
+      "name": "亞理紗",
+      "message": 494,
+      "values": {
+        "爽朗大方": 0.8,
+        "率直坦誠": 0.85,
+        "足智多謀": 0.95,
+        "專業能幹": 0.9,
+        "興趣投入（情報蒐集）": 0.8,
+        "可靠負責": 0.85,
+        "青澀純真": 0.75,
+        "專長展現": 0.9,
+        "幕後支援": 0.85,
+        "反差魅力": 0.55
+      },
+      "notes": "專業受信賴，個別後勤職責未核實",
+      "composite": null
+    },
+    {
+      "name": "玉田",
+      "message": 496,
+      "values": {
+        "率直坦誠": 0.9,
+        "好勝不服輸": 0.9,
+        "堅持自我風格": 0.8,
+        "英氣俐落": 0.85
+      },
+      "notes": "急躁描述不負面計分；家庭背景不預計未來發展",
+      "composite": null
+    },
+    {
+      "name": "細見",
+      "message": 496,
+      "values": {
+        "端莊優雅": 0.95,
+        "清秀文靜（外型）": 0.85
+      },
+      "notes": "大正風髮型，率直維持原值",
+      "composite": null
+    },
+    {
+      "name": "庫拉拉",
+      "message": 496,
+      "values": {
+        "端莊優雅": 0.95,
+        "母性氣質": 0.85,
+        "溫柔體貼": 0.9,
+        "忠誠重情義": 0.95,
+        "照顧與守護": 0.95,
+        "成全奉獻": 0.95
+      },
+      "notes": "真摯關愛，較諾娜少促狹",
+      "composite": null
+    },
+    {
+      "name": "優克莉莉",
+      "message": 496,
+      "values": {
+        "活潑俏麗": 0.9,
+        "爽朗大方": 0.85,
+        "活潑開朗": 0.85,
+        "率直坦誠": 0.9
+      },
+      "notes": "平易近人，不強行設定反差",
+      "composite": null
+    },
+    {
+      "name": "宇津木優季",
+      "message": 498,
+      "values": {
+        "悠然自在": 0.95,
+        "率直坦誠": 0.85,
+        "幽默俏皮": 0.85,
+        "堅持自我風格": 0.8,
+        "日常化學反應": 0.9,
+        "反差魅力": 0.7
+      },
+      "notes": "無意間說出令人介意的話；重戰車殺手",
+      "composite": "natural_tease"
+    },
+    {
+      "name": "山鄉步",
+      "message": 498,
+      "values": {
+        "中性英氣": 0.9,
+        "率直坦誠": 0.9,
+        "活潑開朗": 0.85,
+        "熱情洋溢": 0.85,
+        "悠然自在": 0.75
+      },
+      "notes": "好奇心 metadata，女孩子氣反差證據不足",
+      "composite": null
+    },
+    {
+      "name": "中嶋",
+      "message": 498,
+      "values": {
+        "冷靜沉著": 0.95,
+        "溫柔體貼": 0.95,
+        "母性氣質": 0.8,
+        "悠然自在": 0.85,
+        "領導氣質": 0.95,
+        "專業能幹": 1,
+        "幕後支援": 1
+      },
+      "notes": "溫柔包容",
+      "composite": "gentle_leadership"
+    },
+    {
+      "name": "土屋",
+      "message": 498,
+      "values": {
+        "冷靜沉著": 0.95,
+        "溫柔體貼": 0.65,
+        "母性氣質": 0.3,
+        "悠然自在": 0.95,
+        "領導氣質": 0.6,
+        "專業能幹": 1,
+        "幕後支援": 1
+      },
+      "notes": "低母性等證據不足；甩尾興趣與挑戰極限場景",
+      "composite": "confident_adventurer"
+    },
+    {
+      "name": "鈴木",
+      "message": 498,
+      "values": {
+        "活潑開朗": 0.85,
+        "熱情洋溢": 0.85,
+        "專業能幹": 0.95,
+        "興趣投入": 0.9,
+        "爽朗大方": 0.85,
+        "幕後支援": 1,
+        "專長展現": 0.85
+      },
+      "notes": "夢想職業戰車道隊伍老闆，aspirations 不計未實現成就",
+      "composite": null
+    }
+  ],
+  "count": 80,
+  "policy": {
+    "extraScore": false,
+    "focus": "fans with many favorites; result agreement before synthetic optimization",
+    "priorities": [
+      "P0 incorrect existing values",
+      "P1 missing representative appeal",
+      "P2 insufficient differentiation",
+      "P3 limited canon leave unknown"
+    ],
+    "scope": "12 planned plus Tsuchiya; no further broad manual review before focus group",
+    "sourceLimit": "historical external source claims not independently rechecked; no manga-only scenes"
+  },
+  "historical501": {
+    "characters": 65,
+    "questions": 32,
+    "entries": {
+      "p": 488,
+      "v": 517,
+      "a": 292,
+      "total": 1297
+    },
+    "baseline": {
+      "p": 521,
+      "v": 387,
+      "a": 195,
+      "total": 1103
+    },
+    "sets": {
+      "p": 35,
+      "v": 32,
+      "a": 21,
+      "total": 88
+    },
+    "referenced": {
+      "p": 33,
+      "v": 29,
+      "a": 21,
+      "total": 83
+    },
+    "height": {
+      "known": 62,
+      "unknown": 3
+    },
+    "dormant": {
+      "p": [
+        "喜歡與夥伴相處",
+        "古靈精怪"
+      ],
+      "v": [
+        "女主角氣場",
+        "運動感",
+        "柔弱纖細"
+      ]
+    },
+    "broad": {
+      "p": [
+        21,
+        10
+      ],
+      "v": [
+        17,
+        8
+      ],
+      "a": [
+        8,
+        4
+      ]
+    },
+    "reportedStructuralErrors": 0,
+    "fullRankingRegression": false,
+    "algorithm": "B candidate, unknown .15",
+    "status": "historical report only, original integrated payload absent"
+  },
+  "next": "map names and labels against actual DB; chronological merge, unresolved ledger and fresh audit; no forced count matching"
+}
