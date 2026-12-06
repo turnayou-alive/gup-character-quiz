@@ -1,0 +1,48 @@
+{
+  "sourceSha": "3315fafde68887b52c8edcd5eadabdf698050206",
+  "baselineSha": "86a11371c53988ee7e238fe780759d1064705cd0",
+  "fixtures": [
+    [],
+    [
+      {
+        "id": 25,
+        "d": "a",
+        "selected": [
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "id": 25,
+        "d": "a",
+        "selected": [
+          2,
+          3
+        ]
+      },
+      {
+        "id": 29,
+        "d": "v",
+        "selected": [
+          0
+        ]
+      },
+      {
+        "id": 30,
+        "d": "p",
+        "selected": [
+          0
+        ]
+      }
+    ]
+  ],
+  "exactRankEquality": true,
+  "scoresCompared": 195,
+  "knownIssues": [
+    "Limited candidates capped at five, order still score-based; boundary ties not expanded.",
+    "Tied-first display uses string replacement on rendered HTML; needs safer rendering and QA alignment for ties beyond top10.",
+    "Browser not tested; full regression not rerun.",
+    "Prototype CSS not explicitly merged."
+  ]
+}
