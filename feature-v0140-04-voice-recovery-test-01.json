@@ -1,0 +1,134 @@
+{
+  "sources": [
+    {
+      "path": "focus-v0140-recovery-16.html",
+      "sha": "1ccc8672e153988e70fe029af45ae48341f57dc5"
+    },
+    {
+      "path": "feature-v0140-04-voice-draft-01.html",
+      "sha": "644509638e04d9f05f607a48540703a4a1f2c026"
+    },
+    {
+      "path": "focus-v01312.html",
+      "sha": "ccac3af99d3b68c48b83e27ae23f2e5dced6ad2f"
+    }
+  ],
+  "candidateSha": "ff0983340d84983ed188bdbd9aaebd98bfab6fb0",
+  "changes": [
+    {
+      "id": 1,
+      "field": "title",
+      "before": "哪些角色的第一印象比較吸引你？",
+      "after": "回想動畫中角色初登場、或第一次讓你注意到她的畫面，哪些氣質最吸引你？"
+    },
+    {
+      "id": 4,
+      "field": "title",
+      "before": "哪些說話方式會讓你想多聽一會兒？",
+      "after": "回想動畫中的對話，哪些說話方式會讓你想多聽她說幾句？"
+    },
+    {
+      "id": 4,
+      "index": 0,
+      "before": "沉穩而簡潔。",
+      "after": "簡短而沉穩的語氣，讓人想認真聽她說完。"
+    },
+    {
+      "id": 4,
+      "index": 1,
+      "before": "柔和而從容。",
+      "after": "柔和而從容的語調，讓日常對話也很舒服。"
+    },
+    {
+      "id": 4,
+      "index": 2,
+      "before": "清脆而有精神。",
+      "after": "清脆而有精神的聲音，讓場面活了起來。"
+    },
+    {
+      "id": 4,
+      "index": 3,
+      "before": "認真而有力。",
+      "after": "認真而有力的語氣，讓人感受到她的決心。"
+    },
+    {
+      "id": 7,
+      "field": "title",
+      "before": "哪些造型風格會讓你特別留意？",
+      "after": "回想角色穿著制服、隊服或便服登場的畫面，哪些造型最讓你想多看一眼？"
+    },
+    {
+      "id": 13,
+      "field": "title",
+      "before": "你喜歡角色展現哪些神情？",
+      "after": "回想比賽或日常篇的特寫，哪些神情最容易讓你心動？"
+    },
+    {
+      "id": 15,
+      "field": "title",
+      "before": "在隊伍中，你特別欣賞哪些人？",
+      "after": "回想隊伍遇到難關時，哪些人的表現會讓你特別欣賞她？"
+    },
+    {
+      "id": 19,
+      "field": "title",
+      "before": "休息時間，你喜歡看到哪些日常？",
+      "after": "回想動畫中沒有比賽的日常片段，哪些畫面會讓你想再多看一些？"
+    },
+    {
+      "id": 21,
+      "field": "title",
+      "before": "哪些聲音印象最容易讓你記住角色？",
+      "after": "回想動畫裡的對話或比賽通訊，哪些聲音演出會讓你特別喜歡她？"
+    },
+    {
+      "id": 21,
+      "index": 0,
+      "before": "富有情緒變化的明快語氣。",
+      "after": "情緒起伏鮮明、明快的語氣，讓人也跟著投入。"
+    },
+    {
+      "id": 21,
+      "index": 1,
+      "before": "低調沉穩的語氣。",
+      "after": "低調沉穩的語氣，即使場面緊張也很有存在感。"
+    },
+    {
+      "id": 21,
+      "index": 2,
+      "before": "鮮明有力的語氣。",
+      "after": "鮮明有力的語氣，讓一句話也令人印象深刻。"
+    },
+    {
+      "id": 21,
+      "index": 3,
+      "before": "柔和自然的語氣。",
+      "after": "柔和自然的語氣，讓平凡的對話也很有魅力。"
+    },
+    {
+      "id": 29,
+      "field": "title",
+      "before": "單純從外型與氣質來看，哪些類型容易吸引你的目光？",
+      "after": "回想動畫中讓你忍不住多看一眼的角色，單純從外型與氣質來看，你容易被哪些類型吸引？"
+    },
+    {
+      "id": 30,
+      "field": "title",
+      "before": "哪些個性或行事風格容易讓你喜歡上一位角色？",
+      "after": "回想動畫中讓你漸漸喜歡上一位角色的片段，哪些個性或行事風格最容易打動你？"
+    }
+  ],
+  "stats": {
+    "sessions": 130,
+    "duplicateVoice": 0,
+    "oldDuplicateVoice": 0,
+    "voiceSeen": 26,
+    "oldVoiceSeen": 26,
+    "fixedRankEqual": true,
+    "changedSequences": 0,
+    "badBudget": 0,
+    "oldTop1": 124,
+    "newTop1": 124
+  },
+  "method": "130 deterministic target sessions, equal weights, A/B; fixed old answers compare all 65 scores; no browser"
+}
