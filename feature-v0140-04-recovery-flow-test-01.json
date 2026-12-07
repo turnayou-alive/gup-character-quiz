@@ -1,0 +1,54 @@
+{
+  "sourceSha": "1ccc8672e153988e70fe029af45ae48341f57dc5",
+  "method": "actual inline JS with minimal DOM and stub Blob export; no real browser or reload execution",
+  "checks": [
+    {
+      "name": "opening story weight",
+      "pass": true
+    },
+    {
+      "name": "answer",
+      "pass": true
+    },
+    {
+      "name": "back",
+      "pass": true
+    },
+    {
+      "name": "changed",
+      "pass": true
+    },
+    {
+      "name": "skip",
+      "pass": true
+    },
+    {
+      "name": "preview no final snapshot",
+      "pass": true
+    },
+    {
+      "name": "preview preserves draft",
+      "pass": true
+    },
+    {
+      "name": "finish budget",
+      "pass": true
+    },
+    {
+      "name": "visible QA",
+      "pass": true
+    },
+    {
+      "name": "local download",
+      "pass": true
+    },
+    {
+      "name": "export content",
+      "pass": true
+    },
+    {
+      "name": "restart reload control",
+      "pass": true
+    }
+  ]
+}
