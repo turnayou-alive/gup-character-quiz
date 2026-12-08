@@ -1,0 +1,93 @@
+{
+  "status": "audit and experiment plan; no scoring changes",
+  "base": "feature-v0140-04-voice-recovery-01.html",
+  "userDecision": {
+    "recognition": "認同與肯定 approved; includes giving and receiving",
+    "change": "retain narrative dimension; test combinations for discrimination first; fallback 心境改變 if option count increases"
+  },
+  "threshold": 0.65,
+  "changeIds": [
+    0,
+    16,
+    19,
+    22,
+    29,
+    30,
+    31,
+    39,
+    47,
+    48,
+    49,
+    61,
+    62
+  ],
+  "overlapCounts": {
+    "own": 4,
+    "path": 5,
+    "tradition": 4,
+    "recognition": 1,
+    "acceptance": 2,
+    "belong": 6,
+    "effort": 6,
+    "resilience": 1,
+    "reveal": 3,
+    "respect": 3
+  },
+  "candidateGroups": [
+    {
+      "ids": [
+        0,
+        48,
+        49
+      ],
+      "route": "existing path/own/tradition"
+    },
+    {
+      "ids": [
+        16,
+        19,
+        29,
+        30,
+        31
+      ],
+      "route": "existing effort/belong"
+    },
+    {
+      "ids": [
+        47,
+        61,
+        62
+      ],
+      "route": "candidate attitude softening"
+    },
+    {
+      "ids": [
+        22,
+        39
+      ],
+      "route": "hold for evidence"
+    }
+  ],
+  "experiments": [
+    {
+      "arm": "A",
+      "description": "existing change baseline"
+    },
+    {
+      "arm": "B",
+      "description": "reallocate to existing narrative sets and retain narrowly defined attitude softening only if useful"
+    },
+    {
+      "arm": "C",
+      "description": "single 心境改變 with recalibrated memberships"
+    }
+  ],
+  "constraints": [
+    "No additional options in existing questions for this experiment",
+    "Keep 8–10 question budget",
+    "Do not treat synthetic target hit rate as real satisfaction",
+    "Compare fixed response ranking and adaptive coverage, target discrimination, explanation and discovery quality",
+    "Hold unsupported character changes; user scene interpretations not independently verified"
+  ],
+  "notes": "Overlap audit uses pre-calibration database; recognition approval not yet implemented; group assignments provisional; simulations not yet run."
+}
