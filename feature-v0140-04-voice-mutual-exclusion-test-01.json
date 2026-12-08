@@ -1,0 +1,123 @@
+{
+  "sourceSha": "ff0983340d84983ed188bdbd9aaebd98bfab6fb0",
+  "checks": [
+    {
+      "mode": false,
+      "id": 4,
+      "selected": [],
+      "next": 8,
+      "pass": true,
+      "afterRemovalVoiceCount": 1
+    },
+    {
+      "mode": false,
+      "id": 4,
+      "selected": [
+        0
+      ],
+      "next": 15,
+      "pass": true,
+      "afterRemovalVoiceCount": 1
+    },
+    {
+      "mode": false,
+      "id": 4,
+      "selected": [
+        0,
+        1
+      ],
+      "next": 8,
+      "pass": true,
+      "afterRemovalVoiceCount": 1
+    },
+    {
+      "mode": false,
+      "id": 21,
+      "selected": [],
+      "next": 8,
+      "pass": true,
+      "afterRemovalVoiceCount": 1
+    },
+    {
+      "mode": false,
+      "id": 21,
+      "selected": [
+        0
+      ],
+      "next": 20,
+      "pass": true,
+      "afterRemovalVoiceCount": 1
+    },
+    {
+      "mode": false,
+      "id": 21,
+      "selected": [
+        0,
+        1
+      ],
+      "next": 8,
+      "pass": true,
+      "afterRemovalVoiceCount": 1
+    },
+    {
+      "mode": true,
+      "id": 4,
+      "selected": [],
+      "next": 8,
+      "pass": true,
+      "afterRemovalVoiceCount": 0
+    },
+    {
+      "mode": true,
+      "id": 4,
+      "selected": [
+        0
+      ],
+      "next": 20,
+      "pass": true,
+      "afterRemovalVoiceCount": 0
+    },
+    {
+      "mode": true,
+      "id": 4,
+      "selected": [
+        0,
+        1
+      ],
+      "next": 8,
+      "pass": true,
+      "afterRemovalVoiceCount": 0
+    },
+    {
+      "mode": true,
+      "id": 21,
+      "selected": [],
+      "next": 8,
+      "pass": true,
+      "afterRemovalVoiceCount": 0
+    },
+    {
+      "mode": true,
+      "id": 21,
+      "selected": [
+        0
+      ],
+      "next": 20,
+      "pass": true,
+      "afterRemovalVoiceCount": 0
+    },
+    {
+      "mode": true,
+      "id": 21,
+      "selected": [
+        0,
+        1
+      ],
+      "next": 8,
+      "pass": true,
+      "afterRemovalVoiceCount": 0
+    }
+  ],
+  "method": "forced answer prefixes including both voice IDs, empty and selected answers, both A/B modes; removal simulates answer deletion, not actual back UI",
+  "pass": true
+}
