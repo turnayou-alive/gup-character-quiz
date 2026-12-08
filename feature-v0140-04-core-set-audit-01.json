@@ -1,0 +1,1444 @@
+{
+  "sourceSha": "ff0983340d84983ed188bdbd9aaebd98bfab6fb0",
+  "characters": 65,
+  "questions": 32,
+  "coreQuestions": 31,
+  "invalid": [],
+  "dims": {
+    "p": {
+      "sets": [
+        {
+          "tag": "bond",
+          "label": "友情",
+          "known": 20,
+          "positive": 20,
+          "strong": 20,
+          "questions": [
+            19
+          ]
+        },
+        {
+          "tag": "calm",
+          "label": "從容",
+          "known": 19,
+          "positive": 19,
+          "strong": 19,
+          "questions": [
+            3,
+            12,
+            22,
+            24,
+            26
+          ]
+        },
+        {
+          "tag": "care",
+          "label": "體貼",
+          "known": 15,
+          "positive": 15,
+          "strong": 15,
+          "questions": [
+            0,
+            6,
+            9,
+            12,
+            15,
+            16,
+            22,
+            26,
+            27
+          ]
+        },
+        {
+          "tag": "competitive",
+          "label": "好勝不服輸",
+          "known": 11,
+          "positive": 11,
+          "strong": 11,
+          "questions": [
+            30,
+            31
+          ]
+        },
+        {
+          "tag": "composed",
+          "label": "冷靜沉著",
+          "known": 12,
+          "positive": 12,
+          "strong": 12,
+          "questions": [
+            30
+          ]
+        },
+        {
+          "tag": "dependable",
+          "label": "可靠有責任感",
+          "known": 16,
+          "positive": 16,
+          "strong": 16,
+          "questions": [
+            30
+          ]
+        },
+        {
+          "tag": "direct",
+          "label": "率直坦誠",
+          "known": 15,
+          "positive": 15,
+          "strong": 15,
+          "questions": [
+            27,
+            30
+          ]
+        },
+        {
+          "tag": "easygoing",
+          "label": "悠然自在",
+          "known": 11,
+          "positive": 11,
+          "strong": 11,
+          "questions": [
+            30,
+            31
+          ]
+        },
+        {
+          "tag": "eccentric",
+          "label": "古靈精怪",
+          "known": 5,
+          "positive": 5,
+          "strong": 5,
+          "questions": []
+        },
+        {
+          "tag": "energy",
+          "label": "活力",
+          "known": 20,
+          "positive": 20,
+          "strong": 20,
+          "questions": [
+            0,
+            3,
+            6,
+            9,
+            12,
+            19,
+            24,
+            26,
+            27
+          ]
+        },
+        {
+          "tag": "enthusiasm",
+          "label": "熱情洋溢",
+          "known": 27,
+          "positive": 27,
+          "strong": 19,
+          "questions": [
+            30
+          ]
+        },
+        {
+          "tag": "fairplay",
+          "label": "重視公平",
+          "known": 1,
+          "positive": 1,
+          "strong": 1,
+          "questions": [
+            3,
+            24,
+            30
+          ]
+        },
+        {
+          "tag": "focus",
+          "label": "專注投入",
+          "known": 31,
+          "positive": 31,
+          "strong": 23,
+          "questions": [
+            30
+          ]
+        },
+        {
+          "tag": "free",
+          "label": "隨性",
+          "known": 7,
+          "positive": 7,
+          "strong": 7,
+          "questions": [
+            6,
+            12,
+            16,
+            24,
+            26,
+            27
+          ]
+        },
+        {
+          "tag": "friendly",
+          "label": "喜歡與夥伴相處",
+          "known": 19,
+          "positive": 19,
+          "strong": 19,
+          "questions": []
+        },
+        {
+          "tag": "hobby",
+          "label": "興趣熱忱",
+          "known": 20,
+          "positive": 20,
+          "strong": 20,
+          "questions": [
+            0,
+            6,
+            19,
+            22,
+            26,
+            27,
+            30,
+            31
+          ]
+        },
+        {
+          "tag": "humor",
+          "label": "幽默",
+          "known": 6,
+          "positive": 6,
+          "strong": 6,
+          "questions": [
+            0,
+            6,
+            16,
+            27
+          ]
+        },
+        {
+          "tag": "individual",
+          "label": "堅持自我風格",
+          "known": 13,
+          "positive": 13,
+          "strong": 13,
+          "questions": [
+            30,
+            31
+          ]
+        },
+        {
+          "tag": "kind",
+          "label": "溫柔體貼",
+          "known": 13,
+          "positive": 13,
+          "strong": 13,
+          "questions": [
+            30,
+            31
+          ]
+        },
+        {
+          "tag": "lead",
+          "label": "領導",
+          "known": 18,
+          "positive": 18,
+          "strong": 18,
+          "questions": [
+            3,
+            15,
+            24,
+            27
+          ]
+        },
+        {
+          "tag": "leader",
+          "label": "領導氣質",
+          "known": 21,
+          "positive": 21,
+          "strong": 21,
+          "questions": [
+            30
+          ]
+        },
+        {
+          "tag": "lively",
+          "label": "活潑開朗",
+          "known": 15,
+          "positive": 15,
+          "strong": 15,
+          "questions": [
+            30,
+            31
+          ]
+        },
+        {
+          "tag": "loyal",
+          "label": "忠誠",
+          "known": 38,
+          "positive": 38,
+          "strong": 38,
+          "questions": [
+            9,
+            30,
+            31
+          ]
+        },
+        {
+          "tag": "mystery",
+          "label": "神秘難以捉摸",
+          "known": 3,
+          "positive": 3,
+          "strong": 3,
+          "questions": [
+            30
+          ]
+        },
+        {
+          "tag": "odd",
+          "label": "獨特",
+          "known": 3,
+          "positive": 3,
+          "strong": 3,
+          "questions": [
+            0,
+            6,
+            12,
+            24
+          ]
+        },
+        {
+          "tag": "pride",
+          "label": "自尊競爭",
+          "known": 10,
+          "positive": 10,
+          "strong": 10,
+          "questions": [
+            9,
+            12,
+            16,
+            26,
+            27
+          ]
+        },
+        {
+          "tag": "quiet",
+          "label": "內斂",
+          "known": 11,
+          "positive": 11,
+          "strong": 11,
+          "questions": [
+            0,
+            9,
+            19,
+            26
+          ]
+        },
+        {
+          "tag": "reserved",
+          "label": "內斂細膩",
+          "known": 12,
+          "positive": 12,
+          "strong": 12,
+          "questions": [
+            30,
+            31
+          ]
+        },
+        {
+          "tag": "resourceful",
+          "label": "足智多謀",
+          "known": 9,
+          "positive": 9,
+          "strong": 9,
+          "questions": [
+            30,
+            31
+          ]
+        },
+        {
+          "tag": "serious",
+          "label": "認真努力",
+          "known": 13,
+          "positive": 13,
+          "strong": 13,
+          "questions": [
+            30,
+            31
+          ]
+        },
+        {
+          "tag": "skill",
+          "label": "專業能力",
+          "known": 26,
+          "positive": 26,
+          "strong": 26,
+          "questions": [
+            0,
+            3,
+            9,
+            12,
+            15,
+            24,
+            26,
+            27,
+            30,
+            31
+          ]
+        },
+        {
+          "tag": "strict",
+          "label": "紀律",
+          "known": 8,
+          "positive": 8,
+          "strong": 8,
+          "questions": [
+            12,
+            26,
+            27
+          ]
+        },
+        {
+          "tag": "talent",
+          "label": "天賦出眾",
+          "known": 3,
+          "positive": 3,
+          "strong": 3,
+          "questions": [
+            30
+          ]
+        },
+        {
+          "tag": "wit",
+          "label": "靈活機智",
+          "known": 10,
+          "positive": 10,
+          "strong": 10,
+          "questions": [
+            3,
+            15,
+            22,
+            24,
+            26
+          ]
+        },
+        {
+          "tag": "witty",
+          "label": "幽默俏皮",
+          "known": 6,
+          "positive": 6,
+          "strong": 6,
+          "questions": [
+            30,
+            31
+          ]
+        }
+      ],
+      "active": 33,
+      "knownSets": 35,
+      "memberships": 487,
+      "dormant": [
+        {
+          "tag": "eccentric",
+          "label": "古靈精怪",
+          "known": 5,
+          "positive": 5,
+          "strong": 5,
+          "questions": []
+        },
+        {
+          "tag": "friendly",
+          "label": "喜歡與夥伴相處",
+          "known": 19,
+          "positive": 19,
+          "strong": 19,
+          "questions": []
+        }
+      ],
+      "dangling": [],
+      "pairs": [
+        {
+          "a": "witty",
+          "b": "humor",
+          "labels": [
+            "幽默俏皮",
+            "幽默"
+          ],
+          "counts": [
+            6,
+            6
+          ],
+          "intersection": 6,
+          "jaccard": 1
+        },
+        {
+          "a": "reserved",
+          "b": "quiet",
+          "labels": [
+            "內斂細膩",
+            "內斂"
+          ],
+          "counts": [
+            12,
+            11
+          ],
+          "intersection": 11,
+          "jaccard": 0.9166666666666666
+        },
+        {
+          "a": "competitive",
+          "b": "pride",
+          "labels": [
+            "好勝不服輸",
+            "自尊競爭"
+          ],
+          "counts": [
+            11,
+            10
+          ],
+          "intersection": 10,
+          "jaccard": 0.9090909090909091
+        },
+        {
+          "a": "leader",
+          "b": "lead",
+          "labels": [
+            "領導氣質",
+            "領導"
+          ],
+          "counts": [
+            21,
+            18
+          ],
+          "intersection": 18,
+          "jaccard": 0.8571428571428571
+        },
+        {
+          "a": "bond",
+          "b": "friendly",
+          "labels": [
+            "友情",
+            "喜歡與夥伴相處"
+          ],
+          "counts": [
+            20,
+            19
+          ],
+          "intersection": 17,
+          "jaccard": 0.7727272727272727
+        },
+        {
+          "a": "skill",
+          "b": "focus",
+          "labels": [
+            "專業能力",
+            "專注投入"
+          ],
+          "counts": [
+            26,
+            23
+          ],
+          "intersection": 21,
+          "jaccard": 0.75
+        },
+        {
+          "a": "lively",
+          "b": "enthusiasm",
+          "labels": [
+            "活潑開朗",
+            "熱情洋溢"
+          ],
+          "counts": [
+            15,
+            19
+          ],
+          "intersection": 14,
+          "jaccard": 0.7
+        },
+        {
+          "a": "energy",
+          "b": "enthusiasm",
+          "labels": [
+            "活力",
+            "熱情洋溢"
+          ],
+          "counts": [
+            20,
+            19
+          ],
+          "intersection": 15,
+          "jaccard": 0.625
+        },
+        {
+          "a": "serious",
+          "b": "strict",
+          "labels": [
+            "認真努力",
+            "紀律"
+          ],
+          "counts": [
+            13,
+            8
+          ],
+          "intersection": 8,
+          "jaccard": 0.6153846153846154
+        },
+        {
+          "a": "eccentric",
+          "b": "odd",
+          "labels": [
+            "古靈精怪",
+            "獨特"
+          ],
+          "counts": [
+            5,
+            3
+          ],
+          "intersection": 3,
+          "jaccard": 0.6
+        },
+        {
+          "a": "resourceful",
+          "b": "wit",
+          "labels": [
+            "足智多謀",
+            "靈活機智"
+          ],
+          "counts": [
+            9,
+            10
+          ],
+          "intersection": 7,
+          "jaccard": 0.5833333333333334
+        },
+        {
+          "a": "kind",
+          "b": "care",
+          "labels": [
+            "溫柔體貼",
+            "體貼"
+          ],
+          "counts": [
+            13,
+            15
+          ],
+          "intersection": 10,
+          "jaccard": 0.5555555555555556
+        },
+        {
+          "a": "composed",
+          "b": "quiet",
+          "labels": [
+            "冷靜沉著",
+            "內斂"
+          ],
+          "counts": [
+            12,
+            11
+          ],
+          "intersection": 8,
+          "jaccard": 0.5333333333333333
+        },
+        {
+          "a": "lively",
+          "b": "energy",
+          "labels": [
+            "活潑開朗",
+            "活力"
+          ],
+          "counts": [
+            15,
+            20
+          ],
+          "intersection": 12,
+          "jaccard": 0.5217391304347826
+        },
+        {
+          "a": "friendly",
+          "b": "energy",
+          "labels": [
+            "喜歡與夥伴相處",
+            "活力"
+          ],
+          "counts": [
+            19,
+            20
+          ],
+          "intersection": 13,
+          "jaccard": 0.5
+        },
+        {
+          "a": "reserved",
+          "b": "composed",
+          "labels": [
+            "內斂細膩",
+            "冷靜沉著"
+          ],
+          "counts": [
+            12,
+            12
+          ],
+          "intersection": 8,
+          "jaccard": 0.5
+        }
+      ]
+    },
+    "v": {
+      "sets": [
+        {
+          "tag": "athletic",
+          "label": "運動健美",
+          "known": 16,
+          "positive": 16,
+          "strong": 16,
+          "questions": [
+            7,
+            29
+          ]
+        },
+        {
+          "tag": "bold",
+          "label": "鮮明強勢",
+          "known": 11,
+          "positive": 11,
+          "strong": 11,
+          "questions": [
+            10,
+            13,
+            18
+          ]
+        },
+        {
+          "tag": "bookish",
+          "label": "清秀文靜",
+          "known": 12,
+          "positive": 12,
+          "strong": 12,
+          "questions": [
+            29
+          ]
+        },
+        {
+          "tag": "boyish",
+          "label": "中性英氣",
+          "known": 11,
+          "positive": 11,
+          "strong": 11,
+          "questions": [
+            7,
+            29
+          ]
+        },
+        {
+          "tag": "bright",
+          "label": "明快聲線",
+          "known": 22,
+          "positive": 22,
+          "strong": 22,
+          "questions": [
+            4,
+            21
+          ]
+        },
+        {
+          "tag": "command",
+          "label": "威風凜凜",
+          "known": 14,
+          "positive": 14,
+          "strong": 13,
+          "questions": [
+            29
+          ]
+        },
+        {
+          "tag": "cool",
+          "label": "英氣俐落",
+          "known": 20,
+          "positive": 20,
+          "strong": 20,
+          "questions": [
+            1,
+            10,
+            13
+          ]
+        },
+        {
+          "tag": "cute",
+          "label": "可愛",
+          "known": 20,
+          "positive": 20,
+          "strong": 19,
+          "questions": [
+            10,
+            29
+          ]
+        },
+        {
+          "tag": "delicate",
+          "label": "柔弱纖細",
+          "known": 5,
+          "positive": 5,
+          "strong": 5,
+          "questions": []
+        },
+        {
+          "tag": "distinct",
+          "label": "獨特個人風格",
+          "known": 19,
+          "positive": 19,
+          "strong": 19,
+          "questions": [
+            1,
+            7,
+            18
+          ]
+        },
+        {
+          "tag": "elegant",
+          "label": "端莊優雅",
+          "known": 17,
+          "positive": 17,
+          "strong": 14,
+          "questions": [
+            1,
+            7,
+            10,
+            29
+          ]
+        },
+        {
+          "tag": "fresh",
+          "label": "清新自然",
+          "known": 8,
+          "positive": 8,
+          "strong": 8,
+          "questions": [
+            29
+          ]
+        },
+        {
+          "tag": "gentle",
+          "label": "柔和聲線",
+          "known": 15,
+          "positive": 15,
+          "strong": 15,
+          "questions": [
+            4,
+            21
+          ]
+        },
+        {
+          "tag": "heroine",
+          "label": "女主角氣場",
+          "known": 5,
+          "positive": 5,
+          "strong": 5,
+          "questions": []
+        },
+        {
+          "tag": "icy",
+          "label": "冷艷凜然",
+          "known": 8,
+          "positive": 8,
+          "strong": 5,
+          "questions": [
+            29
+          ]
+        },
+        {
+          "tag": "low",
+          "label": "沉穩聲線",
+          "known": 14,
+          "positive": 14,
+          "strong": 14,
+          "questions": [
+            4,
+            21
+          ]
+        },
+        {
+          "tag": "maternal",
+          "label": "母性氣質",
+          "known": 6,
+          "positive": 6,
+          "strong": 6,
+          "questions": [
+            29
+          ]
+        },
+        {
+          "tag": "mature",
+          "label": "豐滿成熟",
+          "known": 10,
+          "positive": 10,
+          "strong": 8,
+          "questions": [
+            29
+          ]
+        },
+        {
+          "tag": "military",
+          "label": "軍裝制服感",
+          "known": 24,
+          "positive": 24,
+          "strong": 17,
+          "questions": [
+            7
+          ]
+        },
+        {
+          "tag": "ornate",
+          "label": "華麗鮮明",
+          "known": 4,
+          "positive": 4,
+          "strong": 4,
+          "questions": [
+            7,
+            29
+          ]
+        },
+        {
+          "tag": "personalcostume",
+          "label": "個人化裝扮",
+          "known": 12,
+          "positive": 12,
+          "strong": 10,
+          "questions": [
+            7
+          ]
+        },
+        {
+          "tag": "petite",
+          "label": "嬌小玲瓏",
+          "known": 65,
+          "positive": 53,
+          "strong": 16,
+          "questions": [
+            29
+          ]
+        },
+        {
+          "tag": "plain",
+          "label": "自然",
+          "known": 14,
+          "positive": 14,
+          "strong": 14,
+          "questions": [
+            1,
+            18
+          ]
+        },
+        {
+          "tag": "playful",
+          "label": "活潑俏麗",
+          "known": 10,
+          "positive": 10,
+          "strong": 9,
+          "questions": [
+            1,
+            29
+          ]
+        },
+        {
+          "tag": "relaxed",
+          "label": "慵懶隨性",
+          "known": 6,
+          "positive": 6,
+          "strong": 6,
+          "questions": [
+            13,
+            29
+          ]
+        },
+        {
+          "tag": "sharp",
+          "label": "有力聲線",
+          "known": 12,
+          "positive": 12,
+          "strong": 12,
+          "questions": [
+            4,
+            21
+          ]
+        },
+        {
+          "tag": "soft",
+          "label": "柔和",
+          "known": 12,
+          "positive": 12,
+          "strong": 12,
+          "questions": [
+            1
+          ]
+        },
+        {
+          "tag": "sport",
+          "label": "運動感",
+          "known": 20,
+          "positive": 20,
+          "strong": 20,
+          "questions": []
+        },
+        {
+          "tag": "sunny",
+          "label": "爽朗大方",
+          "known": 16,
+          "positive": 16,
+          "strong": 15,
+          "questions": [
+            13,
+            29
+          ]
+        },
+        {
+          "tag": "tall",
+          "label": "高挑",
+          "known": 65,
+          "positive": 51,
+          "strong": 16,
+          "questions": [
+            29
+          ]
+        },
+        {
+          "tag": "understated",
+          "label": "樸素耐看",
+          "known": 9,
+          "positive": 9,
+          "strong": 9,
+          "questions": [
+            7
+          ]
+        },
+        {
+          "tag": "warmlook",
+          "label": "柔和親切",
+          "known": 15,
+          "positive": 15,
+          "strong": 14,
+          "questions": [
+            10,
+            18,
+            29
+          ]
+        }
+      ],
+      "active": 29,
+      "knownSets": 32,
+      "memberships": 517,
+      "dormant": [
+        {
+          "tag": "delicate",
+          "label": "柔弱纖細",
+          "known": 5,
+          "positive": 5,
+          "strong": 5,
+          "questions": []
+        },
+        {
+          "tag": "heroine",
+          "label": "女主角氣場",
+          "known": 5,
+          "positive": 5,
+          "strong": 5,
+          "questions": []
+        },
+        {
+          "tag": "sport",
+          "label": "運動感",
+          "known": 20,
+          "positive": 20,
+          "strong": 20,
+          "questions": []
+        }
+      ],
+      "dangling": [],
+      "pairs": [
+        {
+          "a": "athletic",
+          "b": "sport",
+          "labels": [
+            "運動健美",
+            "運動感"
+          ],
+          "counts": [
+            16,
+            20
+          ],
+          "intersection": 15,
+          "jaccard": 0.7142857142857143
+        },
+        {
+          "a": "soft",
+          "b": "warmlook",
+          "labels": [
+            "柔和",
+            "柔和親切"
+          ],
+          "counts": [
+            12,
+            14
+          ],
+          "intersection": 10,
+          "jaccard": 0.625
+        },
+        {
+          "a": "cool",
+          "b": "low",
+          "labels": [
+            "英氣俐落",
+            "沉穩聲線"
+          ],
+          "counts": [
+            20,
+            14
+          ],
+          "intersection": 13,
+          "jaccard": 0.6190476190476191
+        },
+        {
+          "a": "fresh",
+          "b": "soft",
+          "labels": [
+            "清新自然",
+            "柔和"
+          ],
+          "counts": [
+            8,
+            12
+          ],
+          "intersection": 7,
+          "jaccard": 0.5384615384615384
+        },
+        {
+          "a": "sharp",
+          "b": "bold",
+          "labels": [
+            "有力聲線",
+            "鮮明強勢"
+          ],
+          "counts": [
+            12,
+            11
+          ],
+          "intersection": 8,
+          "jaccard": 0.5333333333333333
+        },
+        {
+          "a": "distinct",
+          "b": "personalcostume",
+          "labels": [
+            "獨特個人風格",
+            "個人化裝扮"
+          ],
+          "counts": [
+            19,
+            10
+          ],
+          "intersection": 10,
+          "jaccard": 0.5263157894736842
+        },
+        {
+          "a": "athletic",
+          "b": "boyish",
+          "labels": [
+            "運動健美",
+            "中性英氣"
+          ],
+          "counts": [
+            16,
+            11
+          ],
+          "intersection": 9,
+          "jaccard": 0.5
+        }
+      ]
+    },
+    "a": {
+      "sets": [
+        {
+          "tag": "acceptance",
+          "label": "找到能夠理解自己、接納自己的夥伴",
+          "known": 11,
+          "positive": 11,
+          "strong": 3,
+          "questions": [
+            25
+          ]
+        },
+        {
+          "tag": "belong",
+          "label": "找到歸屬",
+          "known": 22,
+          "positive": 22,
+          "strong": 22,
+          "questions": [
+            2,
+            11,
+            23
+          ]
+        },
+        {
+          "tag": "caretaking",
+          "label": "照顧與守護",
+          "known": 6,
+          "positive": 6,
+          "strong": 6,
+          "questions": [
+            23
+          ]
+        },
+        {
+          "tag": "change",
+          "label": "改變觀念",
+          "known": 13,
+          "positive": 13,
+          "strong": 13,
+          "questions": [
+            5,
+            20
+          ]
+        },
+        {
+          "tag": "chemistry",
+          "label": "日常化學反應",
+          "known": 16,
+          "positive": 16,
+          "strong": 16,
+          "questions": [
+            14,
+            23
+          ]
+        },
+        {
+          "tag": "duty",
+          "label": "承擔責任",
+          "known": 12,
+          "positive": 12,
+          "strong": 12,
+          "questions": [
+            5,
+            8,
+            20
+          ]
+        },
+        {
+          "tag": "effort",
+          "label": "默默累積努力，在關鍵時刻開花結果",
+          "known": 16,
+          "positive": 16,
+          "strong": 13,
+          "questions": [
+            17,
+            25
+          ]
+        },
+        {
+          "tag": "own",
+          "label": "找到自己的道路",
+          "known": 6,
+          "positive": 6,
+          "strong": 6,
+          "questions": [
+            2,
+            8,
+            11,
+            20
+          ]
+        },
+        {
+          "tag": "path",
+          "label": "突破既有框架，走出自己的道路",
+          "known": 9,
+          "positive": 9,
+          "strong": 7,
+          "questions": [
+            25
+          ]
+        },
+        {
+          "tag": "persist",
+          "label": "堅持自我",
+          "known": 7,
+          "positive": 7,
+          "strong": 7,
+          "questions": [
+            2,
+            5
+          ]
+        },
+        {
+          "tag": "recognition",
+          "label": "獲得認可",
+          "known": 5,
+          "positive": 5,
+          "strong": 5,
+          "questions": [
+            5,
+            8,
+            11,
+            14,
+            20
+          ]
+        },
+        {
+          "tag": "resilience",
+          "label": "即使遭遇挫折，依然保有自己的風格",
+          "known": 13,
+          "positive": 13,
+          "strong": 11,
+          "questions": [
+            14,
+            25
+          ]
+        },
+        {
+          "tag": "respect",
+          "label": "即使立場不同，仍展現值得敬佩的風度",
+          "known": 11,
+          "positive": 11,
+          "strong": 11,
+          "questions": [
+            14,
+            25
+          ]
+        },
+        {
+          "tag": "reveal",
+          "label": "令人喜愛的反差",
+          "known": 18,
+          "positive": 18,
+          "strong": 10,
+          "questions": [
+            23,
+            25
+          ]
+        },
+        {
+          "tag": "rival",
+          "label": "理解對手",
+          "known": 3,
+          "positive": 3,
+          "strong": 1,
+          "questions": [
+            2,
+            11,
+            14,
+            23
+          ]
+        },
+        {
+          "tag": "sacrifice",
+          "label": "成全奉獻",
+          "known": 8,
+          "positive": 8,
+          "strong": 8,
+          "questions": [
+            17
+          ]
+        },
+        {
+          "tag": "showcase",
+          "label": "發揮專長，展現令人拍案叫絕的表現",
+          "known": 35,
+          "positive": 35,
+          "strong": 27,
+          "questions": [
+            17,
+            25
+          ]
+        },
+        {
+          "tag": "support",
+          "label": "幕後支援",
+          "known": 15,
+          "positive": 15,
+          "strong": 15,
+          "questions": [
+            17
+          ]
+        },
+        {
+          "tag": "teamwork",
+          "label": "夥伴之間培養出令人感動的默契",
+          "known": 41,
+          "positive": 41,
+          "strong": 38,
+          "questions": [
+            14,
+            17,
+            23,
+            25
+          ]
+        },
+        {
+          "tag": "tradition",
+          "label": "突破慣例",
+          "known": 5,
+          "positive": 5,
+          "strong": 5,
+          "questions": [
+            8
+          ]
+        },
+        {
+          "tag": "underdog",
+          "label": "以弱勝強",
+          "known": 8,
+          "positive": 8,
+          "strong": 7,
+          "questions": [
+            17
+          ]
+        }
+      ],
+      "active": 21,
+      "knownSets": 21,
+      "memberships": 280,
+      "dormant": [],
+      "dangling": [],
+      "pairs": [
+        {
+          "a": "own",
+          "b": "tradition",
+          "labels": [
+            "找到自己的道路",
+            "突破慣例"
+          ],
+          "counts": [
+            6,
+            5
+          ],
+          "intersection": 5,
+          "jaccard": 0.8333333333333334
+        },
+        {
+          "a": "duty",
+          "b": "path",
+          "labels": [
+            "承擔責任",
+            "突破既有框架，走出自己的道路"
+          ],
+          "counts": [
+            12,
+            7
+          ],
+          "intersection": 7,
+          "jaccard": 0.5833333333333334
+        },
+        {
+          "a": "path",
+          "b": "tradition",
+          "labels": [
+            "突破既有框架，走出自己的道路",
+            "突破慣例"
+          ],
+          "counts": [
+            7,
+            5
+          ],
+          "intersection": 4,
+          "jaccard": 0.5
+        }
+      ]
+    }
+  },
+  "method": "Strong membership >=0.65; Jaccard intersection/union; pairs with intersection >=3 and Jaccard >=0.5; overlap is diagnostic, not merge criterion."
+}
