@@ -1,0 +1,111 @@
+{
+  "status": "candidate calibration patch; user directed definitions; numeric proposals not applied",
+  "date": "2026-12-08",
+  "base": "feature-v0140-04-voice-recovery-01.html",
+  "definitions": {
+    "humor": "愛好幽默：主動享受、創造或分享幽默",
+    "witty": "俏皮：言行中的玩心、淘氣、調侃",
+    "comic": "喜劇魅力：觀眾因角色言行、反差或處境感到好笑，不要求角色有意搞笑"
+  },
+  "rows": [
+    {
+      "id": 1,
+      "humor": null,
+      "witty": 0.8,
+      "comic": 0.95
+    },
+    {
+      "id": 20,
+      "humor": 0.6,
+      "witty": 0.95,
+      "comic": 0.75
+    },
+    {
+      "id": 21,
+      "humor": 0.95,
+      "witty": 0.95,
+      "comic": 0.85
+    },
+    {
+      "id": 37,
+      "humor": 0.9,
+      "witty": 0.55
+    },
+    {
+      "id": 33,
+      "humor": 0.95,
+      "witty": 0.35,
+      "comic": 0.8
+    },
+    {
+      "id": 5,
+      "humor": 0.8,
+      "witty": 0.95,
+      "comic": 0.75
+    },
+    {
+      "id": 40,
+      "humor": 0.75,
+      "witty": 0.65,
+      "comic": 0.95
+    },
+    {
+      "id": 42,
+      "humor": 0.85,
+      "witty": 0.85,
+      "comic": 0.95
+    },
+    {
+      "id": 43,
+      "comic": 0.95
+    }
+  ],
+  "nullMeaning": "remove existing positive membership, not explicit zero",
+  "missingRoster": [
+    {
+      "name": "蘭姆",
+      "humor": 0.85,
+      "witty": 0.95,
+      "status": "not among current 65; do not assign existing ID"
+    }
+  ],
+  "narrative": {
+    "retireCandidate": "rival",
+    "existing": {
+      "33": 0.35,
+      "46": 0.4,
+      "47": 0.95
+    },
+    "recognitionExisting": {
+      "2": 0.95,
+      "3": 0.85,
+      "7": 0.95,
+      "16": 0.75,
+      "34": 0.95
+    },
+    "proposal": "Distinguish receiving recognition from giving recognition; Erika softening change/reveal and receiving recognition candidate; Maho recognizing Miho is giving recognition, not receiving; use respect for giving unless user confirms broader recognition definition.",
+    "proposedRows": [
+      {
+        "id": 47,
+        "recognition": 0.9
+      },
+      {
+        "id": 46,
+        "respect": 0.95
+      }
+    ],
+    "pending": "Confirm episode 5 user-described scene direction and whether recognition covers giver as well as receiver; no independent episode verification. Re-map Q2 Q11 Q14 Q23 before removing rival."
+  },
+  "questionPlan": {
+    "Q0": "odd+comic or witty depending rewritten scene",
+    "Q30": "split witty into witty/humor/comic; 23 options candidate, cap review",
+    "Q31": "serious+comic or humor depending intentionality",
+    "novelty": "remove witty/humor alias in both score and explanation paths",
+    "Q23": "chemistry only for existing banter option"
+  },
+  "notes": [
+    "User scene interpretations are primary evidence for candidate values; no independent source verification this turn.",
+    "Other high overlap merges pending separate audit.",
+    "No HTML or scoring change."
+  ]
+}
