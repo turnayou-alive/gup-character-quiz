@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-08",
+  "status": "user-directed scope priority",
+  "base": "feature-v0140-04-voice-recovery-01.html",
+  "core": [
+    "Identify GUP favorite with grounded explanations",
+    "Ranked candidates TOP2–5 and 6–10",
+    "Independent discovery recommendations based on specific expressed preferences, not merely ranks 11–13"
+  ],
+  "relationship": {
+    "status": "deferred optional module",
+    "spec": "feature-v0140-04-relationship-postresult-spec-02.json",
+    "implementation": "not required for core release; no rank effect; existing narrative situations retain relational appeal"
+  },
+  "nextProposed": [
+    "Audit core result and discovery against existing specs",
+    "Review set definitions and character memberships with user, including friendly and sport",
+    "Refine narrative question mappings and adaptive selection concentration",
+    "Test ranking boundaries, explanation quality and discovery historical signals",
+    "Browser/mobile QA and integrated regression",
+    "Focus group RC"
+  ],
+  "constraints": [
+    "No live version changes",
+    "No new relationship module implementation in core scope",
+    "Preserve existing core scoring until explicit calibration",
+    "Separate checkpoints and verify readback"
+  ],
+  "notes": "Order of remaining tasks proposed; browser validation and historical data discrepancies remain open."
+}
