@@ -1,0 +1,22 @@
+{
+  "status": "user-approved direction; detailed implementation proposed, not implemented",
+  "date": "2026-12-08",
+  "supersedesPlacement": "feature-v0140-04-relationship-ab-spec-01.json",
+  "userDecision": "After results, optionally ask relationship follow-ups when user selects one or multiple members of a known relationship. Single member permits investigating why other members were not selected; multiple permits investigating relationship preference versus coincidence. No ranking effect.",
+  "design": {
+    "trigger": "explicit user-confirmed liked characters, not algorithm ranking; exact selection UI pending",
+    "zero": "no follow-up",
+    "one": "ask whether affection extends to other members and why not selected; nonselection is not dislike",
+    "multiple": "ask independent affinity versus relationship-mediated affinity or both; allow uncertainty",
+    "placement": "after published core result, optional QA",
+    "coreBudget": "8–10 unchanged",
+    "rankEffect": false
+  },
+  "pending": [
+    "selection UI and selection cap",
+    "group sampling when overlapping relationships",
+    "A/B redesign: old pre-result question and result display contrast no longer directly applies; obtain approval before implementing revised experiment",
+    "wording and response categories",
+    "browser and QA tests"
+  ]
+}
