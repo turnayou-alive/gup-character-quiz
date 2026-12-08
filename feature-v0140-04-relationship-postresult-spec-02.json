@@ -1,0 +1,82 @@
+{
+  "status": "candidate specification, user-approved principles, implementation details provisional",
+  "date": "2026-12-08",
+  "base": "feature-v0140-04-voice-recovery-01.html",
+  "supersedes": "feature-v0140-04-relationship-postresult-direction-01.json",
+  "principles": [
+    "Core narrative situations already capture relationship-related appeal; no extra core dimension or relationship bonus.",
+    "Post-result optional research only; no changes to answers, rank, selection, weights, snapshots or discovery.",
+    "Do not infer dislike from nonselection; distinguish independent appeal, relational appeal and uncertainty."
+  ],
+  "flow": {
+    "visibility": "final result only, not preview; optional even for limited/invalid results, tagged by information status",
+    "selection": "Explicit liked characters, all 65 accessible, no prechecked values or hard cap; displayed recommendations may be shortcuts but not exclusive. Separate confirm none, unsure, skip and unsubmitted.",
+    "eligibility": "Intersect confirmed liked IDs with each of seven existing DB.relationships member lists. Zero matches no follow-up. One match single branch, >=2 multiple branch.",
+    "sampling": "Uniformly sample one eligible relationship per confirmed selection, record eligible IDs and probability; freeze until selection changes; clear stale follow-up on edit. Overlap permitted. No priority for multiple matches.",
+    "single": {
+      "prompt": "你選了其中一位成員，其他成員沒有被選取，哪些描述符合你的感受？",
+      "options": {
+        "individual": "主要喜歡這位角色本身",
+        "othersLiked": "也喜歡其他成員，但程度不同或剛才沒有選到",
+        "interaction": "喜歡她們的互動，但沒有特別偏好其他成員",
+        "transfer": "因為這位角色而更在意其他成員",
+        "unfamiliar": "對其他成員不夠熟悉",
+        "unknown": "不確定",
+        "other": "其他"
+      },
+      "mode": "multi; unknown exclusive"
+    },
+    "multiple": {
+      "prompt": "你同時喜歡這些成員，她們之間的關係在你的喜愛中扮演什麼角色？",
+      "options": {
+        "independent": "分別喜歡各自的魅力",
+        "transfer": "先喜歡一位，再因互動喜歡其他成員",
+        "interaction": "互動本身是主要原因",
+        "mixed": "個人魅力與關係都重要",
+        "unknown": "不確定",
+        "other": "其他"
+      },
+      "mode": "single"
+    },
+    "optionalCounterfactual": [
+      "same",
+      "less",
+      "no",
+      "unknown"
+    ],
+    "optionalAffectedMembers": true
+  },
+  "qa": {
+    "schema": 1,
+    "fields": [
+      "selectionStatus",
+      "likedIds",
+      "eligibleGroups",
+      "sampledGroupId",
+      "samplingProbability",
+      "selectedMembers",
+      "unselectedMembers",
+      "branch",
+      "responseStatus",
+      "responseCodes",
+      "affectedMembers",
+      "counterfactual",
+      "informationStatus"
+    ],
+    "privacy": "local JSON only",
+    "analysis": "Report eligible/answered denominators separately by branch, no causal inference; narrative answer associations exploratory; distinguish missing from explicit none."
+  },
+  "ab": "Defer old A/B result display experiment; no random arm or satisfaction causal claim in this prototype. Sampling is not treatment allocation.",
+  "tests": [
+    "zero/one/multiple/all selected",
+    "overlap Miho groups 2 and 5",
+    "unselected members not coded dislike",
+    "skip/none/unknown/unsubmitted distinct",
+    "selection edit clears stale response",
+    "preview no research",
+    "all 65 scores and rank unchanged",
+    "core 8–10 unchanged",
+    "QA matches rendered group and response",
+    "local export and reload browser pending"
+  ]
+}
