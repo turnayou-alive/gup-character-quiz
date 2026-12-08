@@ -1,0 +1,55 @@
+{
+  "status": "user approved design direction; not implemented",
+  "supersedes": "feature-v0140-04-core-change-combination-01.json fallback preference",
+  "evidence": "feature-v0140-04-core-change-combination-test-01.json",
+  "principle": "Preserve meaningful fine-grained narrative memberships; control cognitive load through adaptive question selection rather than merging solely to reduce options.",
+  "candidateFacets": [
+    {
+      "label": "突破思想與傳統束縛",
+      "candidates": [
+        "逸見艾莉卡",
+        "福田",
+        "西絹代"
+      ],
+      "review": "existing path/own/tradition distinctions"
+    },
+    {
+      "label": "歷經磨練而成長",
+      "candidates": [
+        "澤梓",
+        "阪口桂利奈",
+        "食蟻獸隊"
+      ],
+      "review": "distinguish from effort and recognition"
+    },
+    {
+      "label": "放下執著與成見",
+      "candidates": [
+        "逸見艾莉卡",
+        "安藤",
+        "押田"
+      ],
+      "review": "distinguish from recognition and respect"
+    },
+    {
+      "label": "重新審視自己",
+      "candidates": [
+        "逸見艾莉卡",
+        "西住美穗",
+        "そど子",
+        "亞理紗"
+      ],
+      "review": "candidate only; scene evidence required"
+    }
+  ],
+  "constraints": [
+    "Keep core 8–10 total questions",
+    "No mandatory extra module",
+    "Do not mechanically copy broad membership into every facet",
+    "Allow multiple facets per character",
+    "Audit historical merged definitions before assigning IDs",
+    "Broad options may probe related facets; test mean dilution and novelty handling before implementation",
+    "Compare fine-grained adaptive arm against original and ablation; evaluate explanation and discovery"
+  ],
+  "limitations": "Historical merge not verified in this turn; facets and candidate characters provisional; no HTML change or new simulation."
+}
