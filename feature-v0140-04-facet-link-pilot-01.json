@@ -1,0 +1,73 @@
+{
+  "status": "offline experiment; not integrated",
+  "baselineBlob": "7e03479abec288d8844349eeb5cea79e0ddced5d",
+  "facetsSource": "feature-v0140-04-core-fine-grained-pilot-01.json",
+  "method": "240 sessions per arm, 60 per facet growth/softening/reflection/tradition, target cycles through characters with facet >=.65, narrative weights .2,.2,.6; original questions use target affinity .65 plus seeded noise .35, Q32 explicit preferred facet .95 others .15, threshold .48, half cap, 12% skip. A no Q32, B Q32 natural selection, C adds .10 utility when prior selected tags include change/path/own/tradition/effort/recognition. No other pattern/recall bonuses. All arms retain original change.",
+  "results": [
+    {
+      "arm": "A",
+      "n": 240,
+      "top1": 212,
+      "top5": 240,
+      "rankSum": 274,
+      "shown": 0,
+      "budget": 0,
+      "facetTop1": [
+        59,
+        33,
+        60,
+        60
+      ]
+    },
+    {
+      "arm": "B",
+      "n": 240,
+      "top1": 213,
+      "top5": 240,
+      "rankSum": 269,
+      "shown": 36,
+      "budget": 0,
+      "facetTop1": [
+        59,
+        34,
+        60,
+        60
+      ],
+      "facetShown": [
+        8,
+        25,
+        2,
+        1
+      ]
+    },
+    {
+      "arm": "C",
+      "n": 240,
+      "top1": 213,
+      "top5": 240,
+      "rankSum": 269,
+      "shown": 225,
+      "budget": 0,
+      "facetTop1": [
+        59,
+        34,
+        60,
+        60
+      ],
+      "facetShown": [
+        56,
+        54,
+        59,
+        56
+      ]
+    }
+  ],
+  "limitations": [
+    "Target oracle largely character-based; explicit facet preference only affects Q32",
+    "Candidate memberships not independently verified",
+    "Target pool repeated; not representative of general users",
+    "No actual fatigue, explanation or discovery validation",
+    "First execution failed due to duplicate result identifier; corrected and rerun before recording"
+  ],
+  "decision": "Do not adopt blanket .10 bonus. Next test relevance gated by candidate discrimination and unresolved ranking uncertainty; preserve fine-grained sets."
+}
