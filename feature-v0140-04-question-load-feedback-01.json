@@ -1,0 +1,39 @@
+{
+  "status": "single qualitative design review; no HTML changes",
+  "feedback": [
+    {
+      "question": "心境改變",
+      "options": 4,
+      "experience": "直覺且有共鳴"
+    },
+    {
+      "question": "幽默與俏皮",
+      "options": 4,
+      "experience": "選項相似需要思考"
+    },
+    {
+      "question": "精彩比賽 Q17",
+      "options": 6,
+      "experience": "直覺且有共鳴"
+    },
+    {
+      "question": "日常反差 Q31",
+      "options": 6,
+      "experience": "容易回答但比較平淡"
+    },
+    {
+      "question": "外型與姿態",
+      "options": 4,
+      "experience": "有負擔或難以選擇"
+    }
+  ],
+  "userPrinciple": "語意相近的選項很難選，多個答案，但是每個都很鮮明，有差異性比較好做答",
+  "designProposal": [
+    "Preserve fine-grained memberships; distribute similar traits across distinct scene questions rather than require direct semantic comparison.",
+    "Separate option count, semantic similarity, scene concreteness, recall accessibility and emotional engagement in question metadata.",
+    "Retain Q17 six options as positive qualitative example; Q31 easy but flat, not automatically a recall question.",
+    "Revise humor and posture candidates with distinct observable scenes; no automatic merge or membership change.",
+    "Select follow-up questions by candidate discrimination and unresolved information, not semantic relevance alone."
+  ],
+  "limitations": "One reviewer, five questions, no timing or population inference. Candidate metadata and wording changes not yet implemented. Personal answer selections omitted from repository."
+}
