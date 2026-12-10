@@ -1,0 +1,131 @@
+{
+  "baseline": "feature-v0140-04-broad-pace-01.html",
+  "baselineBlob": "7e03479abec288d8844349eeb5cea79e0ddced5d",
+  "status": "offline pilot completed; no HTML changes",
+  "groups": [
+    [
+      "p:skill",
+      "p:focus",
+      "p:talent",
+      "p:quiet",
+      "p:reserved",
+      "p:calm",
+      "p:composed",
+      "a:showcase",
+      "a:support"
+    ],
+    [
+      "p:witty",
+      "p:humor",
+      "p:odd",
+      "p:lively",
+      "v:playful",
+      "a:chemistry"
+    ],
+    [
+      "p:individual",
+      "p:free",
+      "p:direct",
+      "a:own",
+      "a:path",
+      "a:tradition",
+      "a:change"
+    ],
+    [
+      "p:care",
+      "p:kind",
+      "p:dependable",
+      "p:loyal",
+      "a:duty",
+      "a:caretaking",
+      "a:acceptance",
+      "a:belong",
+      "v:maternal"
+    ],
+    [
+      "p:leader",
+      "p:lead",
+      "p:resourceful",
+      "p:wit",
+      "a:underdog",
+      "v:command"
+    ],
+    [
+      "p:enthusiasm",
+      "p:energy",
+      "p:hobby",
+      "a:effort",
+      "a:recognition",
+      "v:athletic"
+    ],
+    [
+      "p:competitive",
+      "p:pride",
+      "p:fairplay",
+      "a:respect",
+      "a:rival",
+      "a:resilience",
+      "a:persist"
+    ]
+  ],
+  "recallIds": [
+    0,
+    1,
+    4,
+    7,
+    13,
+    14,
+    15,
+    17,
+    19,
+    21,
+    24
+  ],
+  "method": "455 paired sessions per arm; seven opening weights; question-keyed RNG as broad pace test; .65 affinity + .35 noise, threshold .48, 12% skip. B adds .06 times mean option maximum linked group preference (selected tag occurrences /3 capped at1). C adds .045 at Q6–8 for recall candidate if no prior deep recall. Existing preferenceBonus retained. No score changes.",
+  "results": {
+    "A": {
+      "top1": 397,
+      "top5": 450,
+      "top10": 454,
+      "sum": 570,
+      "budget": 0,
+      "recallSessions": 403,
+      "options": 33322,
+      "questions": 3917,
+      "lateOptions": 5651,
+      "lateQuestions": 1187
+    },
+    "B": {
+      "top1": 396,
+      "top5": 448,
+      "top10": 455,
+      "sum": 575,
+      "budget": 0,
+      "recallSessions": 392,
+      "options": 33287,
+      "questions": 3917,
+      "lateOptions": 5693,
+      "lateQuestions": 1187
+    },
+    "C": {
+      "top1": 397,
+      "top5": 448,
+      "top10": 455,
+      "sum": 574,
+      "budget": 0,
+      "recallSessions": 410,
+      "options": 33323,
+      "questions": 3916,
+      "lateOptions": 5665,
+      "lateQuestions": 1186
+    }
+  },
+  "limitations": [
+    "Recall labels provisional; no actual emotional or fatigue measurements",
+    "Pattern group counts may overrepresent repeated tags and large groups",
+    "No new fine-grained memberships or independent facet oracle",
+    "No explanation/discovery or browser validation",
+    "C is candidate not proven superior"
+  ],
+  "next": "Normalize pattern evidence, distinguish semantic relevance from redundancy, add fine-grained candidate fixtures and verify discovery before integration."
+}
