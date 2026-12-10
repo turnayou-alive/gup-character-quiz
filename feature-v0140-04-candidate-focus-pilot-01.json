@@ -1,0 +1,79 @@
+{
+  "baselineBlob": "7e03479abec288d8844349eeb5cea79e0ddced5d",
+  "status": "offline pilot",
+  "audit": [
+    {
+      "id": 8,
+      "issue": "own/tradition similarity"
+    },
+    {
+      "id": 9,
+      "issue": "care/skill support overlap"
+    },
+    {
+      "id": 13,
+      "issue": "overlapping facial expressions"
+    },
+    {
+      "id": 14,
+      "issue": "respect/rival/chemistry overlap"
+    },
+    {
+      "id": 18,
+      "issue": "abstract presence"
+    },
+    {
+      "id": 23,
+      "issue": "chemistry concentration"
+    },
+    {
+      "id": 27,
+      "issue": "care overlap"
+    },
+    {
+      "id": 31,
+      "issue": "easy but flat per user"
+    }
+  ],
+  "retain": [
+    17
+  ],
+  "method": "455 paired sessions per arm; seven opening weights; question-keyed RNG, .65 affinity + .35 noise, threshold .48, 12% skip. Starting n>=5 (Q7), blend existing top15 option variance with weighted top5 variance. Top5 weights exp(-(leader.total-c.total)/.06), normalized. B blend .35 local; C .65 local. All other scoring, selection and stop logic unchanged.",
+  "results": {
+    "A": {
+      "top1": 397,
+      "top5": 450,
+      "top10": 454,
+      "sum": 570,
+      "budget": 0,
+      "questions": 3917,
+      "options": 33322
+    },
+    "B": {
+      "top1": 401,
+      "top5": 449,
+      "top10": 454,
+      "sum": 569,
+      "budget": 0,
+      "questions": 3885,
+      "options": 33014
+    },
+    "C": {
+      "top1": 405,
+      "top5": 449,
+      "top10": 454,
+      "sum": 566,
+      "budget": 0,
+      "questions": 3848,
+      "options": 32776
+    }
+  },
+  "limitations": [
+    "Synthetic target oracle; no human burden measurement",
+    "No paired uncertainty estimates or independent seeds",
+    "Stop utility affected by variance blend; shorter sessions not necessarily improvement",
+    "No discovery/explanation regression or browser verification",
+    "Audit qualitative, no wording changes"
+  ],
+  "next": "Test C across independent seeds and discovery/explanation; revise audited questions separately; integrate only after regression."
+}
