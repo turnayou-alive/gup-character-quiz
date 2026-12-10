@@ -1,0 +1,19 @@
+{
+  "status": "user-confirmed design direction; implementation pending",
+  "userDirection": "相似特徵分散於不同題目；角色由多個特徵集合定位；細究玩家對語意相近概念的偏好差異不是測驗主軸；可透過同題之外的方法區分分數。",
+  "principles": [
+    "Primary objective is character identification and discovery, not exhaustive trait preference estimation.",
+    "Preserve fine-grained fuzzy memberships; do not require near-synonym comparison within a question.",
+    "Prefer semantically distinct, concrete scene options; distribute related traits across questions.",
+    "Use cross-question and cross-dimensional evidence to discriminate candidate characters.",
+    "Unobserved preference is unknown, not dislike; avoid forced follow-up and repeated evidence inflation.",
+    "Follow-up selection prioritizes candidate discrimination and unresolved information, with relevance and cognitive burden as secondary constraints."
+  ],
+  "next": [
+    "Audit existing deep questions for within-question semantic similarity and scene concreteness.",
+    "Revise candidate humor/posture questions with contrasting options; retain successful Q17.",
+    "Test candidate-aware selection against current broad pace baseline using paired question-keyed responses.",
+    "Preserve score formula initially; verify ranking, discovery, explanation and 8–10 question budget before integration."
+  ],
+  "limitations": "No new scoring or HTML changes. Proposed selection criteria and metadata require validation; qualitative evidence currently from one reviewer."
+}
