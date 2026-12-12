@@ -1,0 +1,142 @@
+{
+  "baselineBlob": "7e03479abec288d8844349eeb5cea79e0ddced5d",
+  "status": "candidate patch only; no HTML changes",
+  "edits": [
+    {
+      "id": 8,
+      "i": 0,
+      "tags": [
+        "effort"
+      ],
+      "text": "為了勝任新職務，私下反覆練習。"
+    },
+    {
+      "id": 9,
+      "i": 2,
+      "tags": [
+        "quiet",
+        "care"
+      ],
+      "text": "注意到對方累了，悄悄準備一杯飲料。"
+    },
+    {
+      "id": 9,
+      "i": 3,
+      "tags": [
+        "skill",
+        "loyal"
+      ],
+      "text": "在對方遇到技術難題時，熟練地出手解決。"
+    },
+    {
+      "id": 13,
+      "i": 3,
+      "tags": [
+        "bold"
+      ],
+      "text": "面對挑戰時，毫不退縮的自信笑容。"
+    },
+    {
+      "id": 14,
+      "i": 1,
+      "tags": [
+        "sacrifice"
+      ],
+      "text": "曾經退場的夥伴，看見自己創造的機會終於開花結果。"
+    },
+    {
+      "id": 18,
+      "i": 0,
+      "tags": [
+        "distinct"
+      ],
+      "text": "一登場就能從獨特的髮型或配件認出她。"
+    },
+    {
+      "id": 18,
+      "i": 1,
+      "tags": [
+        "warmlook"
+      ],
+      "text": "與夥伴對話時，流露親切柔和的神情。"
+    },
+    {
+      "id": 18,
+      "i": 2,
+      "tags": [
+        "bold"
+      ],
+      "text": "站在隊伍前方時，展現鮮明而有力量的姿態。"
+    },
+    {
+      "id": 18,
+      "i": 3,
+      "tags": [
+        "plain"
+      ],
+      "text": "穿著簡單便服，自然地融入日常街景。"
+    },
+    {
+      "id": 23,
+      "i": 1,
+      "tags": [
+        "own"
+      ],
+      "text": "一個人終於有機會按照自己的想法安排假日。"
+    },
+    {
+      "id": 23,
+      "i": 3,
+      "tags": [
+        "reveal"
+      ],
+      "text": "平時嚴肅的角色，意外展現不為人知的一面。"
+    },
+    {
+      "id": 23,
+      "i": 5,
+      "tags": [
+        "belong"
+      ],
+      "text": "原本獨來獨往的人，第一次主動加入大家的聚會。"
+    },
+    {
+      "id": 27,
+      "i": 3,
+      "tags": [
+        "individual"
+      ],
+      "text": "即使大家流行同一種東西，仍自在地享受自己的興趣。"
+    }
+  ],
+  "indexConvention": "zero-based option index",
+  "method": "455 sessions per arm, seven opening weights, same question-keyed RNG as candidate focus pilot; baseline selection and scoring unchanged; oracle follows edited tags.",
+  "results": {
+    "A": {
+      "top1": 397,
+      "top5": 450,
+      "top10": 454,
+      "sum": 570,
+      "budget": 0,
+      "questions": 3917,
+      "options": 33322
+    },
+    "B": {
+      "top1": 406,
+      "top5": 451,
+      "top10": 455,
+      "sum": 549,
+      "budget": 0,
+      "questions": 3915,
+      "options": 33447
+    }
+  },
+  "limitations": [
+    "Wording-only changes cannot be evaluated by affinity oracle",
+    "Changed tag oracle not independent human preference",
+    "No per-edit ablation, independent seeds or browser test",
+    "Q23 own and Q14 sacrifice wording need semantic review",
+    "No new fine-grained traits yet"
+  ],
+  "next": "Review wording and mappings, then combine candidate focus and rebalance in factorial test with independent seeds; check discovery and explanations."
+}
