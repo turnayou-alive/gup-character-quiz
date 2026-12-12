@@ -1,0 +1,49 @@
+{
+  "status": "offline regression completed",
+  "baselineBlob": "7e03479abec288d8844349eeb5cea79e0ddced5d",
+  "candidate": "question rebalance pilot 01 + candidate focus arm C",
+  "method": "455 paired sessions per arm, seed offset 24680, seven opening weights, question-keyed RNG, affinity oracle, snapshot after each answer. displaySnapshot(rank(),discoveryV014(rank())).",
+  "results": {
+    "A": {
+      "valid": 445,
+      "limited": 10,
+      "invalid": 0,
+      "discovery": 1335,
+      "three": 445,
+      "history": 545,
+      "shared": 1335,
+      "specific": 1300,
+      "dimension": 1032,
+      "primary": 1322,
+      "violations": 0,
+      "uniqueCharacters": 65,
+      "rank11to15": 759
+    },
+    "D": {
+      "valid": 448,
+      "limited": 7,
+      "invalid": 0,
+      "discovery": 1344,
+      "three": 448,
+      "history": 554,
+      "shared": 1344,
+      "specific": 1309,
+      "dimension": 1088,
+      "primary": 1336,
+      "violations": 0,
+      "uniqueCharacters": 65,
+      "rank11to15": 771
+    }
+  },
+  "checks": [
+    "primary and discovery reasons refer to selected option; affinity >=.65; lift >0; supported tag belongs to option and character membership >=.65",
+    "discovery outside top10 and tied first; nonempty signals; unique IDs"
+  ],
+  "limitations": [
+    "Signal counts overlap; not independent verification of each signal's calculation",
+    "No tied reason validation, detailed rank2–10 quality, browser or actual human surprise evaluation",
+    "All shared signal counts saturated; investigate specificity of shared criterion before claiming discovery quality",
+    "No HTML changes or new membership calibration"
+  ],
+  "next": "Audit shared signal saturation and semantic mappings; calibrate fine-grained sets; prepare separate integrated HTML with full flow tests."
+}
