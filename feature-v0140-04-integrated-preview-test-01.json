@@ -1,0 +1,32 @@
+{
+  "status": "offline integration regression passed",
+  "html": "feature-v0140-04-integrated-preview-01.html",
+  "htmlCommit": "d0841d8d54980a1822163af17efeb050b08154ac",
+  "method": "455 synthetic sessions, 65 targets x seven opening weights, seed24680",
+  "before": {
+    "top1": 413,
+    "top5": 450,
+    "top10": 454,
+    "traceBad": 541,
+    "budget": 0,
+    "discovery": 1344,
+    "discoveryBad": 0
+  },
+  "after": {
+    "top1": 413,
+    "top5": 450,
+    "top10": 454,
+    "traceBad": 0,
+    "budget": 0,
+    "discovery": 1344,
+    "discoveryBad": 0,
+    "valid": 448
+  },
+  "fix": "Explicit index-based replacement of rank and scoreTrace novelty blocks with shared exposure helper; both call sites verified by successful regression. Prior failed in-memory source not retained; exact failed replacement not independently reproduced.",
+  "limitations": [
+    "No browser or Pages verification; HTML version labels not checked.",
+    "Q0 mean and narrative calibration pending.",
+    "Synthetic oracle and basic discovery checks only.",
+    "Live version unchanged."
+  ]
+}
