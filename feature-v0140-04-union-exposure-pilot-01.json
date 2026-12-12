@@ -1,0 +1,52 @@
+{
+  "status": "offline pilot; not integrated",
+  "source": "feature-v0140-04-broad-pace-01.html",
+  "method": "455 per arm, 65 targets x seven weights, seed24680, calibrated humor, Q30 max, Q0 mean, Q31 serious/comic mean, no rebalance/focus. Shared exposure function for rank and trace; pick novelty changed to per-option mean of clipped prior, including alias effects in all arms; therefore A not exact production baseline.",
+  "arms": {
+    "A": "full constituent exposure",
+    "B": "fractional constituent exposure 1/k",
+    "C": "sorted union key, union-to-child prior 1/3 per exposure, child-to-union prior mean child exposure /3; provisional asymmetric rule"
+  },
+  "results": [
+    {
+      "top1": 394,
+      "top5": 450,
+      "top10": 454,
+      "sum": 584,
+      "budget": 0,
+      "traceMismatch": 0,
+      "q0": 0,
+      "q31": 0,
+      "questions": 3885
+    },
+    {
+      "top1": 395,
+      "top5": 450,
+      "top10": 454,
+      "sum": 583,
+      "budget": 0,
+      "traceMismatch": 0,
+      "q0": 0,
+      "q31": 0,
+      "questions": 3885
+    },
+    {
+      "top1": 395,
+      "top5": 450,
+      "top10": 454,
+      "sum": 583,
+      "budget": 0,
+      "traceMismatch": 0,
+      "q0": 0,
+      "q31": 0,
+      "questions": 3885
+    }
+  ],
+  "limitations": [
+    "No Q0 or Q31 exposure in any arm; targeted paths necessary.",
+    "C coupling coefficient provisional and asymmetric; no adoption decision.",
+    "Oracle single target, no human validation.",
+    "No browser or discovery regression, no HTML change."
+  ],
+  "next": "Targeted sequences union->child, child->union, repeated union, sibling child, mixed selected options, backtracking; preserve production pick novelty for unrelated options in next pilot."
+}
