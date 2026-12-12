@@ -1,0 +1,111 @@
+{
+  "status": "in-memory engine integration path test",
+  "source": "feature-v0140-04-broad-pace-01.html",
+  "paths": [
+    {
+      "seq": [
+        [
+          30,
+          12
+        ],
+        [
+          31,
+          3
+        ]
+      ],
+      "novelty": [
+        1,
+        0.875
+      ]
+    },
+    {
+      "seq": [
+        [
+          31,
+          3
+        ],
+        [
+          30,
+          12
+        ]
+      ],
+      "novelty": [
+        1,
+        0.75
+      ]
+    },
+    {
+      "seq": [
+        [
+          30,
+          12
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "novelty": [
+        1,
+        0.8333333333333334
+      ]
+    },
+    {
+      "seq": [
+        [
+          30,
+          12
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          16,
+          1
+        ]
+      ],
+      "novelty": [
+        1,
+        0.75,
+        0.42857142857142855
+      ]
+    },
+    {
+      "seq": [
+        [
+          30,
+          12
+        ],
+        [
+          31,
+          3
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "novelty": [
+        1,
+        0.875,
+        0.7261904761904763
+      ]
+    }
+  ],
+  "checks": {
+    "characterTraceComparisons": 325,
+    "mismatches": 0,
+    "unionReasonViolations": 0,
+    "discoveryCandidates": 0,
+    "nextQuestion": 29
+  },
+  "limitations": "No discovery candidates in targeted paths; discovery check vacuous. Pick only tested next broad question; targeted paths not normal full flow. No HTML saved. Need full flow regression and preserve unrelated novelty. Q0 mean provisional.",
+  "roadmap": {
+    "core": "integrate tested rebalance/focus/union, settle narrative and roster scope",
+    "qa": "full synthetic regression, real browser/mobile, human preference feedback",
+    "release": "cleanup, version and QA export, standalone HTML, publish after approval",
+    "deferred": "relationship module, expanded roster, exhaustive taxonomy refinement"
+  },
+  "estimate": "planning estimate only; core prototype ~70-80% of release work, not measured; 3-5 focused work sessions plus user QA, no calendar guarantee"
+}
