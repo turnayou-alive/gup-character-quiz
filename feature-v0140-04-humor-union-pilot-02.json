@@ -1,0 +1,47 @@
+{
+  "status": "offline pilot only",
+  "method": "195 sessions per arm, 65 targets x equal/personality/appearance weights, seed offset 13579, question keyed RNG, calibrated humor rows, Q0 approved text odd/witty/comic, Q30 humor/witty/comic, Q31 serious/comic, remove witty/humor alias in rank and trace; A mean both, B max Q30, C max Q30 and Q0. Baseline broad pace selection, no rebalance/focus.",
+  "results": [
+    {
+      "top1": 173,
+      "top5": 194,
+      "top10": 195,
+      "sum": 230,
+      "budget": 0,
+      "traceMismatch": 0,
+      "reasonViolations": 0,
+      "unionReasons": 0,
+      "q0": 1
+    },
+    {
+      "top1": 173,
+      "top5": 194,
+      "top10": 195,
+      "sum": 230,
+      "budget": 0,
+      "traceMismatch": 0,
+      "reasonViolations": 0,
+      "unionReasons": 216,
+      "q0": 1
+    },
+    {
+      "top1": 174,
+      "top5": 194,
+      "top10": 195,
+      "sum": 229,
+      "budget": 0,
+      "traceMismatch": 0,
+      "reasonViolations": 0,
+      "unionReasons": 249,
+      "q0": 11
+    }
+  ],
+  "checks": "All 65 characters per session: sum trace lift equals total minus dimension prior and .15 baseline; union reasons not partial and supported known >=.65.",
+  "limitations": [
+    "Union still counts all constituent tags as seen in rank, trace and pick; unresolved, not ready for integration.",
+    "Q31 option index 3 verified; Q0 semantic coverage unresolved.",
+    "Oracle follows operator; no independent preference ground truth.",
+    "No full discovery or browser regression; no HTML changes."
+  ],
+  "next": "Represent union exposure separately from explicit trait exposure, test fractional or family-key novelty with consistent trace and pick; verify Q0 semantic fit before adopting max."
+}
