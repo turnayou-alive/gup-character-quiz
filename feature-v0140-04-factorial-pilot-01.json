@@ -1,0 +1,121 @@
+{
+  "status": "offline factorial pilot",
+  "baselineBlob": "7e03479abec288d8844349eeb5cea79e0ddced5d",
+  "patch": "feature-v0140-04-question-rebalance-pilot-01.json",
+  "focus": "feature-v0140-04-candidate-focus-pilot-01.json arm C",
+  "method": "2x2 factorial, 65 targets x7 opening weights x3 seeds (12345,54321,98765), 1365 sessions per arm, 5460 total. Same question-keyed RNG and affinity oracle as prior pilots. A baseline B edits C focus D both.",
+  "results": {
+    "A": {
+      "top1": 1195,
+      "top5": 1348,
+      "top10": 1362,
+      "sum": 1722,
+      "budget": 0,
+      "questions": 11665,
+      "options": 99593,
+      "seeds": [
+        [
+          397,
+          450,
+          454
+        ],
+        [
+          397,
+          446,
+          453
+        ],
+        [
+          401,
+          452,
+          455
+        ]
+      ]
+    },
+    "B": {
+      "top1": 1216,
+      "top5": 1351,
+      "top10": 1363,
+      "sum": 1726,
+      "budget": 0,
+      "questions": 11671,
+      "options": 100037,
+      "seeds": [
+        [
+          406,
+          451,
+          455
+        ],
+        [
+          403,
+          448,
+          453
+        ],
+        [
+          407,
+          452,
+          455
+        ]
+      ]
+    },
+    "C": {
+      "top1": 1226,
+      "top5": 1346,
+      "top10": 1361,
+      "sum": 1687,
+      "budget": 0,
+      "questions": 11451,
+      "options": 97926,
+      "seeds": [
+        [
+          405,
+          449,
+          454
+        ],
+        [
+          410,
+          446,
+          452
+        ],
+        [
+          411,
+          451,
+          455
+        ]
+      ]
+    },
+    "D": {
+      "top1": 1237,
+      "top5": 1349,
+      "top10": 1361,
+      "sum": 1654,
+      "budget": 0,
+      "questions": 11415,
+      "options": 97959,
+      "seeds": [
+        [
+          415,
+          450,
+          455
+        ],
+        [
+          409,
+          446,
+          451
+        ],
+        [
+          413,
+          453,
+          455
+        ]
+      ]
+    }
+  },
+  "limitations": [
+    "Seed 12345 reused from prior experiments; other two new",
+    "Synthetic affinity oracle changes with tag edits; no independent preference ground truth",
+    "No paired confidence intervals or real user validation",
+    "Discovery, explanation, ranks 2–10 detailed quality and browser regression not yet tested",
+    "No HTML or character membership changes"
+  ],
+  "next": "Validate discovery and explanations on integrated candidate, including snapshot history; review semantic mappings and fine-grained calibration before publishing separate HTML."
+}
