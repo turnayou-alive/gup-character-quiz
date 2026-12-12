@@ -1,0 +1,73 @@
+{
+  "status": "static affinity pilot; no HTML change",
+  "source": "feature-v0140-04-core-calibration-humor-recognition-01.json",
+  "q0": "一臉若無其事地說出讓夥伴哭笑不得的話。",
+  "proposal": {
+    "Q0": {
+      "tags": [
+        "odd",
+        "witty",
+        "comic"
+      ],
+      "operator": "max candidate; semantic review needed"
+    },
+    "Q30": {
+      "tags": [
+        "humor",
+        "witty",
+        "comic"
+      ],
+      "operator": "max candidate"
+    },
+    "Q31": {
+      "tags": [
+        "serious",
+        "comic"
+      ],
+      "operator": "existing mean"
+    },
+    "Q6": "humor",
+    "Q16": "humor",
+    "Q27": "lead+humor"
+  },
+  "countsAt065": {
+    "humor": 6,
+    "witty": 6,
+    "comic": 8,
+    "odd": 3
+  },
+  "examples": [
+    {
+      "id": 43,
+      "broadMean": 0.4166666666666667,
+      "broadMax": 0.95
+    },
+    {
+      "id": 37,
+      "broadMean": 0.5333333333333333,
+      "broadMax": 0.9
+    },
+    {
+      "id": 1,
+      "broadMean": 0.6333333333333333,
+      "broadMax": 0.95
+    },
+    {
+      "id": 18,
+      "q0Mean": 0.3666666666666667,
+      "q0Max": 0.8
+    },
+    {
+      "id": 36,
+      "q0Mean": 0.3666666666666667,
+      "q0Max": 0.8
+    },
+    {
+      "id": 52,
+      "q0Mean": 0.3666666666666667,
+      "q0Max": 0.8
+    }
+  ],
+  "limitations": "Static comparison only. Q0 max admits all strong odd members, including Mika, Saki and Rosehip; scene fit not verified. Need operator-aware scoring trace, novelty and discovery evidence before integration. No simulated ranking or human validation. Ram absent from roster.",
+  "next": "Test explicit union operator against mean with consistent score/reason trace and semantic Q0 review; do not change global default mean."
+}
