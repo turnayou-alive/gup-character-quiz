@@ -1,0 +1,28 @@
+{
+  "status": "user-directed scope decision",
+  "supersedes": "optimization-golden-semantic-calibration-02.json candidate formula only",
+  "baseline": "gup-v0140-rc01.html",
+  "decision": "Keep existing scoring and operators for current iteration. Defer primary/secondary bonus and weighting experiments until UX evidence warrants them.",
+  "darjeeling": {
+    "id": 33,
+    "retainElegant": 0.95,
+    "oddTargetMax": 0.25,
+    "contrastTargetMax": 0.25,
+    "option": {
+      "qid": 5,
+      "index": 4,
+      "tags": [
+        "v:elegant"
+      ],
+      "status": "user-approved mapping direction; not yet integrated"
+    }
+  },
+  "next": [
+    "Complete semantic audit using existing traits and scoring",
+    "Correct clear data or mapping errors",
+    "Run fixed-path ranking regression",
+    "Integrate dynamic 8–10 question flow and measure UX"
+  ],
+  "reopenCondition": "Insufficient experience improvement or documented recommendation error after baseline mapping fixes; compare against unchanged baseline.",
+  "deployment": "No HTML or scoring changes"
+}
