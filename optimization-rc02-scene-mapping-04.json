@@ -1,0 +1,312 @@
+{
+  "baseline": "gup-v0140-rc01.html",
+  "candidate": "gup-v0140-rc02.html",
+  "candidateCommit": "aabfc2149c4d7c7cdb43794f3380cf65dd167922",
+  "edits": [
+    {
+      "q": 1,
+      "i": 0,
+      "before": {
+        "tags": [
+          "elegant"
+        ],
+        "text": "端莊而優雅。"
+      },
+      "after": {
+        "tags": [
+          "elegant"
+        ],
+        "text": "端莊的儀態、從容優雅的氣質。"
+      }
+    },
+    {
+      "q": 11,
+      "i": 0,
+      "before": {
+        "tags": [
+          "softening"
+        ],
+        "text": "原本帶刺的態度逐漸柔和，開始願意理解他人。"
+      },
+      "after": {
+        "tags": [
+          "softening"
+        ],
+        "text": "曾經對彼此抱有成見，後來逐漸願意理解對方。"
+      }
+    },
+    {
+      "q": 11,
+      "i": 1,
+      "before": {
+        "tags": [
+          "belong"
+        ],
+        "text": "從孤單到擁有朋友。"
+      },
+      "after": {
+        "tags": [
+          "acceptance"
+        ],
+        "text": "原本孤單、難以找到同好，終於遇見能夠接納自己的夥伴。"
+      }
+    },
+    {
+      "q": 11,
+      "i": 3,
+      "before": {
+        "tags": [
+          "own"
+        ],
+        "text": "從追隨他人到能走自己的路。"
+      },
+      "after": {
+        "tags": [
+          "own"
+        ],
+        "text": "一直追隨自己憧憬的人，最後找到屬於自己的道路。"
+      }
+    },
+    {
+      "q": 23,
+      "i": 0,
+      "before": {
+        "tags": [
+          "chemistry"
+        ],
+        "text": "幾個興趣相投的朋友，聊起喜歡的事物便停不下來。"
+      },
+      "after": {
+        "tags": [
+          "chemistry"
+        ],
+        "text": "興趣相投的夥伴聚在一起，聊起彼此懂得的典故就停不下來。"
+      }
+    },
+    {
+      "q": 23,
+      "i": 2,
+      "before": {
+        "tags": [
+          "caretaking"
+        ],
+        "text": "一個人總是自然地照顧著另一個人。"
+      },
+      "after": {
+        "tags": [
+          "caretaking"
+        ],
+        "text": "一個人自然地照顧另一個人，包容她偶爾孩子氣的一面。"
+      }
+    },
+    {
+      "q": 24,
+      "i": 0,
+      "before": {
+        "text": "紅茶與格言伴隨著激烈的比賽，依然保持從容。",
+        "tags": [
+          "calm",
+          "odd"
+        ]
+      },
+      "after": {
+        "text": "即使戰況激烈，仍然維持喝紅茶的從容。",
+        "tags": [
+          "calm"
+        ]
+      }
+    },
+    {
+      "q": 26,
+      "i": 0,
+      "before": {
+        "text": "在戰車博物館聽她興奮地介紹展品。",
+        "tags": [
+          "hobby",
+          "energy"
+        ]
+      },
+      "after": {
+        "text": "在戰車博物館裡，她興奮地向你介紹各種戰車的歷史與細節。",
+        "tags": [
+          "hobby",
+          "enthusiasm"
+        ]
+      }
+    },
+    {
+      "q": 26,
+      "i": 1,
+      "before": {
+        "text": "在街上閒逛，偶爾聊聊歷史話題。",
+        "tags": [
+          "hobby",
+          "free"
+        ]
+      },
+      "after": {
+        "text": "一起在街上閒逛，偶爾聊聊彼此感興趣的歷史話題。",
+        "tags": [
+          "hobby",
+          "easygoing"
+        ]
+      }
+    },
+    {
+      "q": 26,
+      "i": 2,
+      "before": {
+        "text": "一起準備晚餐，享受熱鬧的相處方式。",
+        "tags": [
+          "energy",
+          "care"
+        ]
+      },
+      "after": {
+        "text": "一起準備晚餐，享受她自然又熱鬧的相處方式。",
+        "tags": [
+          "energy",
+          "care"
+        ]
+      }
+    },
+    {
+      "q": 26,
+      "i": 4,
+      "before": {
+        "text": "一起看比賽，討論雙方戰術。",
+        "tags": [
+          "skill",
+          "wit"
+        ]
+      },
+      "after": {
+        "text": "一起看一場戰車比賽，愉快地討論雙方的戰術表現。",
+        "tags": [
+          "skill",
+          "wit"
+        ]
+      }
+    },
+    {
+      "q": 26,
+      "i": 5,
+      "before": {
+        "text": "在咖啡廳各自做喜歡的事。",
+        "tags": [
+          "quiet",
+          "calm"
+        ]
+      },
+      "after": {
+        "text": "在咖啡廳各自做著喜歡的事情，偶爾聊上幾句。",
+        "tags": [
+          "quiet",
+          "calm"
+        ]
+      }
+    },
+    {
+      "q": 27,
+      "i": 4,
+      "before": {
+        "text": "平時輕鬆自在，關鍵時刻十分可靠。",
+        "tags": [
+          "free",
+          "skill"
+        ]
+      },
+      "after": {
+        "text": "平時總是一副輕鬆自在的模樣，遇到需要認真處理的事情時卻十分可靠。",
+        "tags": [
+          "easygoing",
+          "dependable"
+        ]
+      }
+    }
+  ],
+  "characterChanges": {
+    "id": 33,
+    "odd": 0.25,
+    "reveal": 0.25,
+    "elegant": 0.95
+  },
+  "structural": {
+    "ids": true,
+    "counts": true,
+    "validTags": true,
+    "allFinite": true
+  },
+  "test": [
+    {
+      "id": 33,
+      "name": "大吉嶺",
+      "q": 1,
+      "i": 0,
+      "before": 0.95,
+      "after": 0.95
+    },
+    {
+      "id": 33,
+      "name": "大吉嶺",
+      "q": 24,
+      "i": 0,
+      "before": 0.47500000000000003,
+      "after": 0.8
+    },
+    {
+      "id": 3,
+      "name": "秋山優花里",
+      "q": 11,
+      "i": 1,
+      "before": 0.95,
+      "after": 1
+    },
+    {
+      "id": 47,
+      "name": "逸見艾莉卡",
+      "q": 11,
+      "i": 3,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 13,
+      "name": "艾爾文（松本里子）",
+      "q": 26,
+      "i": 1,
+      "before": 0.5,
+      "after": 0.85
+    },
+    {
+      "id": 44,
+      "name": "諾娜",
+      "q": 23,
+      "i": 2,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 25,
+      "name": "中嶋（中嶋麗羅）",
+      "q": 27,
+      "i": 4,
+      "before": 0.575,
+      "after": 0.85
+    },
+    {
+      "id": 3,
+      "name": "秋山優花里",
+      "q": 26,
+      "i": 0,
+      "before": 0.9,
+      "after": 1
+    }
+  ],
+  "limitations": [
+    "Option affinity checks only, not complete ranking regression or browser UX test.",
+    "No new scoring operators. No new questions. Existing mixed-dimension historical choices remain deferred.",
+    "Reveal used as existing contrast proxy; lowering affects all reveal options and needs regression.",
+    "Golden wording provenance remains unverified."
+  ]
+}
