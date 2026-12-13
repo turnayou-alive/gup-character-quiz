@@ -1,0 +1,44 @@
+{
+  "status": "user-approved review policy",
+  "baseline": "optimization-all-character-audit-15.json",
+  "rules": [
+    {
+      "id": "shared-traits",
+      "rule": "Similar interests and abilities within a crew are legitimate; preserve shared values when evidence does not support individual differences.",
+      "examples": [
+        "Rabbit team",
+        "Automotive club (Leopon)",
+        "History team (Hippo)"
+      ]
+    },
+    {
+      "id": "individual-differences",
+      "rule": "Only differentiate membership values when individual animated scenes, official profiles or adequately corroborated evidence supports the distinction; otherwise use other independently supported traits for discrimination."
+    },
+    {
+      "id": "growth",
+      "rule": "Growth requires an observable before/after narrative supported by events; distinguish existing skill, talent, effort, highlight, group development and individual development."
+    },
+    {
+      "id": "no-artificial-separation",
+      "rule": "Do not force differences to improve numerical discrimination or fit the user's favorite ranking."
+    },
+    {
+      "id": "mapping",
+      "rule": "Preserve fine-grained traits before merging options; verify semantic compatibility. No scoring changes."
+    }
+  ],
+  "reviewFields": [
+    "characterId",
+    "trait",
+    "scope individual/team",
+    "source",
+    "scene",
+    "beforeAfter if applicable",
+    "membership rationale",
+    "uncertainty"
+  ],
+  "limitations": [
+    "Policy checkpoint only; no new evidence review or HTML changes."
+  ]
+}
