@@ -1,0 +1,1809 @@
+{
+  "status": "first-pass question intent inventory; operator candidates not approved",
+  "sourceBlob": "0fb30208364c35f01df393b77d0aef9aa427d47c",
+  "rows": [
+    {
+      "id": 0,
+      "d": "p",
+      "category": "daily",
+      "title": "比賽結束後，大家正在收拾戰車。哪些片段會讓你想多看幾秒？",
+      "options": [
+        {
+          "i": 0,
+          "text": "安靜地幫隊友收拾忘記帶走的東西。",
+          "tags": [
+            "care"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 1,
+          "text": "一臉若無其事地說出讓夥伴哭笑不得的話。",
+          "tags": [
+            "odd",
+            "witty",
+            "comic"
+          ],
+          "review": "semantic operator review"
+        },
+        {
+          "i": 2,
+          "text": "興致勃勃地翻開筆記討論剛才的比賽。",
+          "tags": [
+            "hobby",
+            "energy"
+          ],
+          "review": "semantic operator review"
+        },
+        {
+          "i": 3,
+          "text": "沒說什麼，熟練地完成手上的工作。",
+          "tags": [
+            "skill",
+            "quiet"
+          ],
+          "review": "semantic operator review"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "d": "v",
+      "category": "visual",
+      "title": "回想動畫中角色初登場、或第一次讓你注意到她的畫面，哪些氣質最吸引你？",
+      "options": [
+        {
+          "i": 0,
+          "text": "端莊而優雅。",
+          "tags": [
+            "elegant"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 1,
+          "text": "英氣十足，姿態俐落。",
+          "tags": [
+            "cool"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 2,
+          "text": "柔和而自然。",
+          "tags": [
+            "soft",
+            "plain"
+          ],
+          "review": "semantic operator review"
+        },
+        {
+          "i": 3,
+          "text": "活潑而俏皮。",
+          "tags": [
+            "playful"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 4,
+          "text": "有令人想多看一眼的獨特造型。",
+          "tags": [
+            "distinct"
+          ],
+          "review": "single-tag semantic review"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "d": "a",
+      "category": "arc",
+      "title": "哪些故事的結尾會讓你久久難忘？",
+      "options": [
+        {
+          "i": 0,
+          "text": "終於找到屬於自己的道路。",
+          "tags": [
+            "own"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 1,
+          "text": "找到真正接納自己的夥伴。",
+          "tags": [
+            "belong"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 2,
+          "text": "經歷挫折仍保有最珍貴的特質。",
+          "tags": [
+            "persist"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 3,
+          "text": "一路累積經驗，逐漸成為更成熟可靠的角色。",
+          "tags": [
+            "growth"
+          ],
+          "review": "single-tag semantic review"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "d": "p",
+      "category": "battle",
+      "title": "比賽陷入僵局，哪些表現會讓你眼睛一亮？",
+      "options": [
+        {
+          "i": 0,
+          "text": "安靜觀察後提出意想不到的辦法。",
+          "tags": [
+            "wit",
+            "calm"
+          ],
+          "review": "semantic operator review"
+        },
+        {
+          "i": 1,
+          "text": "笑著鼓舞隊友一起嘗試新方法。",
+          "tags": [
+            "lead",
+            "energy"
+          ],
+          "review": "semantic operator review"
+        },
+        {
+          "i": 2,
+          "text": "在關鍵時刻以熟練技術解決問題。",
+          "tags": [
+            "skill"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 3,
+          "text": "即使不利仍堅持公平競爭。",
+          "tags": [
+            "fairplay"
+          ],
+          "review": "single-tag semantic review"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "d": "v",
+      "category": "voice",
+      "title": "回想動畫中的對話，哪些說話方式會讓你想多聽她說幾句？",
+      "options": [
+        {
+          "i": 0,
+          "text": "簡短而沉穩的語氣，讓人想認真聽她說完。",
+          "tags": [
+            "low"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 1,
+          "text": "柔和而從容的語調，讓日常對話也很舒服。",
+          "tags": [
+            "gentle"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 2,
+          "text": "清脆而有精神的聲音，讓場面活了起來。",
+          "tags": [
+            "bright"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 3,
+          "text": "認真而有力的語氣，讓人感受到她的決心。",
+          "tags": [
+            "sharp"
+          ],
+          "review": "single-tag semantic review"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "d": "a",
+      "category": "arc",
+      "title": "面對過去的失敗，你更期待看見哪些後續？",
+      "options": [
+        {
+          "i": 0,
+          "text": "重新思考曾經深信不疑的觀念。",
+          "tags": [
+            "reflection"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 1,
+          "text": "承擔新的責任。",
+          "tags": [
+            "duty"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 2,
+          "text": "終於以自己的方式得到認可。",
+          "tags": [
+            "recognition"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 3,
+          "text": "帶著不甘心繼續走自己的路。",
+          "tags": [
+            "persist"
+          ],
+          "review": "single-tag semantic review"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "d": "p",
+      "category": "daily",
+      "title": "和朋友一起逛展覽，哪些同行方式最有趣？",
+      "options": [
+        {
+          "i": 0,
+          "text": "熱情分享自己熟悉的知識。",
+          "tags": [
+            "hobby",
+            "energy"
+          ],
+          "review": "semantic operator review"
+        },
+        {
+          "i": 1,
+          "text": "悠閒地走著，偶爾提出奇妙的觀察。",
+          "tags": [
+            "free",
+            "odd"
+          ],
+          "review": "semantic operator review"
+        },
+        {
+          "i": 2,
+          "text": "留意每個人的步調與需求。",
+          "tags": [
+            "care"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 3,
+          "text": "一路有說有笑。",
+          "tags": [
+            "humor"
+          ],
+          "review": "single-tag semantic review"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "d": "v",
+      "category": "visual",
+      "title": "回想角色穿著制服、隊服或便服登場的畫面，哪些造型最讓你想多看一眼？",
+      "options": [
+        {
+          "i": 0,
+          "text": "軍裝與制服感",
+          "tags": [
+            "military"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 1,
+          "text": "古典精緻",
+          "tags": [
+            "elegant"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 2,
+          "text": "運動休閒",
+          "tags": [
+            "athletic"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 3,
+          "text": "中性帥氣",
+          "tags": [
+            "boyish"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 4,
+          "text": "鮮明且具有辨識度",
+          "tags": [
+            "distinct"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 5,
+          "text": "自然樸素",
+          "tags": [
+            "understated"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 6,
+          "text": "華麗裝飾性",
+          "tags": [
+            "ornate"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 7,
+          "text": "具有個人文化或興趣特色",
+          "tags": [
+            "personalcostume"
+          ],
+          "review": "single-tag semantic review"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "d": "a",
+      "category": "arc",
+      "title": "當角色接任新的職務，哪些發展最吸引你？",
+      "options": [
+        {
+          "i": 0,
+          "text": "為了勝任新職務，私下反覆練習。",
+          "tags": [
+            "effort"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 1,
+          "text": "在尊重傳統的同時找到新可能。",
+          "tags": [
+            "tradition"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 2,
+          "text": "開始理解肩上的責任。",
+          "tags": [
+            "duty"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 3,
+          "text": "以實際行動獲得信任。",
+          "tags": [
+            "recognition"
+          ],
+          "review": "single-tag semantic review"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "d": "p",
+      "category": "relationship-behavior",
+      "title": "面對自己敬佩的人，你喜歡看見她怎樣的一面？",
+      "options": [
+        {
+          "i": 0,
+          "text": "平時強勢，唯獨對敬佩的人特別忠誠。",
+          "tags": [
+            "pride",
+            "loyal"
+          ],
+          "review": "semantic operator review"
+        },
+        {
+          "i": 1,
+          "text": "毫不掩飾自己的崇拜。",
+          "tags": [
+            "energy",
+            "loyal"
+          ],
+          "review": "semantic operator review"
+        },
+        {
+          "i": 2,
+          "text": "注意到對方累了，悄悄準備一杯飲料。",
+          "tags": [
+            "quiet",
+            "care"
+          ],
+          "review": "semantic operator review"
+        },
+        {
+          "i": 3,
+          "text": "在對方遇到技術難題時，熟練地出手解決。",
+          "tags": [
+            "skill",
+            "loyal"
+          ],
+          "review": "semantic operator review"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "d": "v",
+      "category": "visual",
+      "title": "哪些整體輪廓與氣質比較吸引你？",
+      "options": [
+        {
+          "i": 0,
+          "text": "可愛的造型與神情。",
+          "tags": [
+            "cute"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 1,
+          "text": "柔和親切。",
+          "tags": [
+            "warmlook"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 2,
+          "text": "鮮明而充滿自信。",
+          "tags": [
+            "bold"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 3,
+          "text": "冷靜俐落。",
+          "tags": [
+            "cool"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 4,
+          "text": "成熟端莊。",
+          "tags": [
+            "elegant"
+          ],
+          "review": "single-tag semantic review"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "d": "a",
+      "category": "arc",
+      "title": "哪些人際關係的變化最讓你感動？",
+      "options": [
+        {
+          "i": 0,
+          "text": "原本帶刺的態度逐漸柔和，開始願意理解他人。",
+          "tags": [
+            "softening"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 1,
+          "text": "從孤單到擁有朋友。",
+          "tags": [
+            "belong"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 2,
+          "text": "努力終於被他人看見。",
+          "tags": [
+            "recognition"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 3,
+          "text": "從追隨他人到能走自己的路。",
+          "tags": [
+            "own"
+          ],
+          "review": "single-tag semantic review"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "d": "p",
+      "category": "contrast",
+      "title": "哪些日常反差會讓你會心一笑？",
+      "options": [
+        {
+          "i": 0,
+          "text": "平時隨性，關鍵時刻卻可靠。",
+          "tags": [
+            "free",
+            "skill"
+          ],
+          "review": "semantic operator review"
+        },
+        {
+          "i": 1,
+          "text": "從容地說出古怪的話。",
+          "tags": [
+            "calm",
+            "odd"
+          ],
+          "review": "semantic operator review"
+        },
+        {
+          "i": 2,
+          "text": "看似嚴格，卻默默照顧別人。",
+          "tags": [
+            "strict",
+            "care"
+          ],
+          "review": "semantic operator review"
+        },
+        {
+          "i": 3,
+          "text": "充滿自信，表情又格外生動。",
+          "tags": [
+            "pride",
+            "energy"
+          ],
+          "review": "semantic operator review"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "d": "v",
+      "category": "visual",
+      "title": "回想比賽或日常篇的特寫，哪些神情最容易讓你心動？",
+      "options": [
+        {
+          "i": 0,
+          "text": "自然開朗的笑容。",
+          "tags": [
+            "sunny"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 1,
+          "text": "專注而俐落的眼神。",
+          "tags": [
+            "cool"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 2,
+          "text": "放鬆而隨性的表情。",
+          "tags": [
+            "relaxed"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 3,
+          "text": "面對挑戰時，毫不退縮的自信笑容。",
+          "tags": [
+            "bold"
+          ],
+          "review": "single-tag semantic review"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "d": "a",
+      "category": "battle-resolution",
+      "title": "一場精彩的戰車道比賽結束後，哪些收尾最容易讓你感動？",
+      "options": [
+        {
+          "i": 0,
+          "text": "即使輸掉比賽，依然由衷肯定對手的表現。",
+          "tags": [
+            "respect"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 1,
+          "text": "曾經退場的夥伴，看見自己創造的機會終於開花結果。",
+          "tags": [
+            "sacrifice"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 2,
+          "text": "比賽時互不相讓，結束後卻像老朋友一樣聊天吃飯。",
+          "tags": [
+            "chemistry"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 3,
+          "text": "即使沒有獲勝，仍然為自己的戰車道感到自豪。",
+          "tags": [
+            "resilience"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 4,
+          "text": "平時不受矚目的夥伴，終於獲得大家的肯定。",
+          "tags": [
+            "recognition"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 5,
+          "text": "比起勝負，更為夥伴之間的默契與共同經歷感到快樂。",
+          "tags": [
+            "teamwork"
+          ],
+          "review": "single-tag semantic review"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "d": "p",
+      "category": "team-role",
+      "title": "回想隊伍遇到難關時，哪些人的表現會讓你特別欣賞她？",
+      "options": [
+        {
+          "i": 0,
+          "text": "能凝聚大家的人。",
+          "tags": [
+            "lead"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 1,
+          "text": "默默把專業工作做到最好的人。",
+          "tags": [
+            "skill"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 2,
+          "text": "照顧同伴的人。",
+          "tags": [
+            "care"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 3,
+          "text": "總能想到不同方法的人。",
+          "tags": [
+            "wit"
+          ],
+          "review": "single-tag semantic review"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "d": "p",
+      "category": "relationship-behavior",
+      "title": "遇到意見不同的朋友，哪些反應讓你有好感？",
+      "options": [
+        {
+          "i": 0,
+          "text": "願意聽取夥伴的想法。",
+          "tags": [
+            "care"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 1,
+          "text": "用玩笑化解尷尬。",
+          "tags": [
+            "humor"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 2,
+          "text": "認真堅持自己的看法。",
+          "tags": [
+            "pride"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 3,
+          "text": "自在地接受差異。",
+          "tags": [
+            "free"
+          ],
+          "review": "single-tag semantic review"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "d": "a",
+      "category": "battle",
+      "title": "回想動畫中的精彩比賽，哪些瞬間最容易讓你對一個角色產生好感？",
+      "options": [
+        {
+          "i": 0,
+          "text": "以精湛的技術完成令人難以置信的行動。",
+          "tags": [
+            "showcase"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 1,
+          "text": "利用有限的資源，展現超乎預期的表現。",
+          "tags": [
+            "underdog"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 2,
+          "text": "默默做好許多重要的事情，讓夥伴們能夠安心地發揮實力。",
+          "tags": [
+            "support"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 3,
+          "text": "即使自己退場，仍為夥伴創造最後的機會。",
+          "tags": [
+            "sacrifice"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 4,
+          "text": "與同伴展現令人驚嘆的配合。",
+          "tags": [
+            "teamwork"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 5,
+          "text": "先前累積的練習，終於在重要時刻得到成果。",
+          "tags": [
+            "effort"
+          ],
+          "review": "single-tag semantic review"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "d": "v",
+      "category": "visual",
+      "title": "回想角色在動畫裡的存在感，哪些最吸引你？",
+      "options": [
+        {
+          "i": 0,
+          "text": "一登場就能從獨特的髮型或配件認出她。",
+          "tags": [
+            "distinct"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 1,
+          "text": "與夥伴對話時，流露親切柔和的神情。",
+          "tags": [
+            "warmlook"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 2,
+          "text": "站在隊伍前方時，展現鮮明而有力量的姿態。",
+          "tags": [
+            "bold"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 3,
+          "text": "穿著簡單便服，自然地融入日常街景。",
+          "tags": [
+            "plain"
+          ],
+          "review": "single-tag semantic review"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "d": "p",
+      "category": "daily",
+      "title": "回想動畫中沒有比賽的日常片段，哪些畫面會讓你想再多看一些？",
+      "options": [
+        {
+          "i": 0,
+          "text": "對自己喜愛的事物充滿熱忱。",
+          "tags": [
+            "hobby"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 1,
+          "text": "與朋友分享生活。",
+          "tags": [
+            "bond"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 2,
+          "text": "安靜享受自己的時間。",
+          "tags": [
+            "quiet"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 3,
+          "text": "主動帶動大家的氣氛。",
+          "tags": [
+            "energy"
+          ],
+          "review": "single-tag semantic review"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "d": "a",
+      "category": "arc",
+      "title": "哪種努力最容易讓你想繼續支持她？",
+      "options": [
+        {
+          "i": 0,
+          "text": "不被理解卻仍努力。",
+          "tags": [
+            "effort"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 1,
+          "text": "願意承認自己需要改變。",
+          "tags": [
+            "change"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 2,
+          "text": "為夥伴承擔責任。",
+          "tags": [
+            "duty"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 3,
+          "text": "逐漸找到自己的方向。",
+          "tags": [
+            "own"
+          ],
+          "review": "single-tag semantic review"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "d": "v",
+      "category": "voice",
+      "title": "回想動畫裡的對話或比賽通訊，哪些聲音演出會讓你特別喜歡她？",
+      "options": [
+        {
+          "i": 0,
+          "text": "情緒起伏鮮明、明快的語氣，讓人也跟著投入。",
+          "tags": [
+            "bright"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 1,
+          "text": "低調沉穩的語氣，即使場面緊張也很有存在感。",
+          "tags": [
+            "low"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 2,
+          "text": "鮮明有力的語氣，讓一句話也令人印象深刻。",
+          "tags": [
+            "sharp"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 3,
+          "text": "柔和自然的語氣，讓平凡的對話也很有魅力。",
+          "tags": [
+            "gentle"
+          ],
+          "review": "single-tag semantic review"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "d": "p",
+      "category": "daily",
+      "title": "在不熟悉的環境中，你欣賞哪些表現？",
+      "options": [
+        {
+          "i": 0,
+          "text": "觀察後靈活調整。",
+          "tags": [
+            "wit"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 1,
+          "text": "談起自己喜愛的事物時特別有精神。",
+          "tags": [
+            "hobby"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 2,
+          "text": "保持一貫的從容。",
+          "tags": [
+            "calm"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 3,
+          "text": "先確認同伴是否需要幫忙。",
+          "tags": [
+            "care"
+          ],
+          "review": "single-tag semantic review"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "d": "a",
+      "category": "OVA",
+      "title": "如果推出一部以角色日常生活為主的OVA，你最想看到哪些場景？",
+      "options": [
+        {
+          "i": 0,
+          "text": "幾個興趣相投的朋友，聊起喜歡的事物便停不下來。",
+          "tags": [
+            "chemistry"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 1,
+          "text": "一個人終於有機會按照自己的想法安排假日。",
+          "tags": [
+            "own"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 2,
+          "text": "一個人總是自然地照顧著另一個人。",
+          "tags": [
+            "caretaking"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 3,
+          "text": "平時嚴肅的角色，意外展現不為人知的一面。",
+          "tags": [
+            "reveal"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 4,
+          "text": "平時互相競爭的人，在重要時刻展現絕佳默契。",
+          "tags": [
+            "teamwork"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 5,
+          "text": "原本獨來獨往的人，第一次主動加入大家的聚會。",
+          "tags": [
+            "belong"
+          ],
+          "review": "single-tag semantic review"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "d": "p",
+      "category": "named-scene",
+      "title": "回想各校在比賽中的表現，哪些瞬間最讓你喜歡？",
+      "options": [
+        {
+          "i": 0,
+          "text": "紅茶與格言伴隨著激烈的比賽，依然保持從容。",
+          "tags": [
+            "calm",
+            "odd"
+          ],
+          "review": "semantic operator review"
+        },
+        {
+          "i": 1,
+          "text": "即使有機會取得額外優勢，仍選擇公平競爭。",
+          "tags": [
+            "fairplay"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 2,
+          "text": "安齊奧即使資源有限，仍然熱情地凝聚隊伍。",
+          "tags": [
+            "energy",
+            "lead"
+          ],
+          "review": "semantic operator review"
+        },
+        {
+          "i": 3,
+          "text": "知波單從其他隊伍的戰術獲得啟發。",
+          "tags": [
+            "wit"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 4,
+          "text": "汽車部在戰車出狀況時展現專業。",
+          "tags": [
+            "skill"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 5,
+          "text": "繼續高中以出人意料的方式作戰。",
+          "tags": [
+            "free",
+            "wit"
+          ],
+          "review": "semantic operator review"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "d": "a",
+      "category": "broad",
+      "title": "回想動畫中的各種場面，哪些角色表現最容易讓你留下深刻印象？",
+      "options": [
+        {
+          "i": 0,
+          "text": "突破既有框架，走出自己的道路",
+          "tags": [
+            "path"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 1,
+          "text": "默默累積努力，在關鍵時刻開花結果",
+          "tags": [
+            "effort"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 2,
+          "text": "發揮專長，展現令人拍案叫絕的表現",
+          "tags": [
+            "showcase"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 3,
+          "text": "夥伴之間培養出令人感動的默契",
+          "tags": [
+            "teamwork"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 4,
+          "text": "平常不為人知的一面，在某個瞬間流露出來",
+          "tags": [
+            "reveal"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 5,
+          "text": "即使立場不同，仍展現值得敬佩的風度",
+          "tags": [
+            "respect"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 6,
+          "text": "即使遭遇挫折，依然保有自己的風格",
+          "tags": [
+            "resilience"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 7,
+          "text": "找到能夠理解自己、接納自己的夥伴",
+          "tags": [
+            "acceptance"
+          ],
+          "review": "single-tag semantic review"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "d": "p",
+      "category": "imagined-daily",
+      "title": "如果有個悠閒的假日，你會期待哪些同行情境？",
+      "options": [
+        {
+          "i": 0,
+          "text": "在戰車博物館聽她興奮地介紹展品。",
+          "tags": [
+            "hobby",
+            "energy"
+          ],
+          "review": "semantic operator review"
+        },
+        {
+          "i": 1,
+          "text": "在街上閒逛，偶爾聊聊歷史話題。",
+          "tags": [
+            "hobby",
+            "free"
+          ],
+          "review": "semantic operator review"
+        },
+        {
+          "i": 2,
+          "text": "一起準備晚餐，享受熱鬧的相處方式。",
+          "tags": [
+            "energy",
+            "care"
+          ],
+          "review": "semantic operator review"
+        },
+        {
+          "i": 3,
+          "text": "一起練習，聽她談起未來的想法。",
+          "tags": [
+            "strict",
+            "pride"
+          ],
+          "review": "semantic operator review"
+        },
+        {
+          "i": 4,
+          "text": "一起看比賽，討論雙方戰術。",
+          "tags": [
+            "skill",
+            "wit"
+          ],
+          "review": "semantic operator review"
+        },
+        {
+          "i": 5,
+          "text": "在咖啡廳各自做喜歡的事。",
+          "tags": [
+            "quiet",
+            "calm"
+          ],
+          "review": "semantic operator review"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "d": "p",
+      "category": "imagined-daily",
+      "title": "如果新日常篇描寫以下魅力，哪些會讓你更加喜歡她？",
+      "options": [
+        {
+          "i": 0,
+          "text": "要求很高，重要時刻卻展現體貼。",
+          "tags": [
+            "strict",
+            "care"
+          ],
+          "review": "semantic operator review"
+        },
+        {
+          "i": 1,
+          "text": "談起喜歡的事物，表情語氣格外生動。",
+          "tags": [
+            "hobby",
+            "energy"
+          ],
+          "review": "semantic operator review"
+        },
+        {
+          "i": 2,
+          "text": "身為隊長，卻毫無架子地開玩笑。",
+          "tags": [
+            "lead",
+            "humor"
+          ],
+          "review": "semantic operator review"
+        },
+        {
+          "i": 3,
+          "text": "即使大家流行同一種東西，仍自在地享受自己的興趣。",
+          "tags": [
+            "individual"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 4,
+          "text": "平時輕鬆自在，關鍵時刻十分可靠。",
+          "tags": [
+            "free",
+            "skill"
+          ],
+          "review": "semantic operator review"
+        },
+        {
+          "i": 5,
+          "text": "坦率欣賞競爭對手的優點。",
+          "tags": [
+            "direct"
+          ],
+          "review": "single-tag semantic review"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "d": "r",
+      "category": "excluded",
+      "title": "如果推出新的日常篇，你期待哪些角色互動？",
+      "options": [
+        {
+          "i": 0,
+          "text": "歷女組：共同興趣與同好默契",
+          "tags": [],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 1,
+          "text": "安齊奧三人組：前後輩之間自然熱鬧的相處",
+          "tags": [],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 2,
+          "text": "艾莉卡 × 美穗：昔日同校與競爭關係；和解與CP為粉絲解讀",
+          "tags": [],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 3,
+          "text": "麻子與沙織：日常陪伴與互相照顧",
+          "tags": [],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 4,
+          "text": "卡秋沙與諾娜：領袖與沉穩的支持者",
+          "tags": [],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 5,
+          "text": "真穗與美穗：姊妹各自走自己的道路",
+          "tags": [],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 6,
+          "text": "大學選拔隊三人組：專業與默契",
+          "tags": [],
+          "review": "single-tag semantic review"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "d": "v",
+      "category": "broad",
+      "title": "回想動畫中讓你忍不住多看一眼的角色，單純從外型與氣質來看，你容易被哪些類型吸引？",
+      "options": [
+        {
+          "i": 0,
+          "text": "嬌小玲瓏",
+          "tags": [
+            "petite"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 1,
+          "text": "活潑俏麗",
+          "tags": [
+            "playful"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 2,
+          "text": "豐滿成熟",
+          "tags": [
+            "mature"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 3,
+          "text": "柔和親切",
+          "tags": [
+            "warmlook"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 4,
+          "text": "運動健美",
+          "tags": [
+            "athletic"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 5,
+          "text": "中性英氣",
+          "tags": [
+            "boyish"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 6,
+          "text": "清秀文靜",
+          "tags": [
+            "bookish"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 7,
+          "text": "端莊優雅",
+          "tags": [
+            "elegant"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 8,
+          "text": "冷艷凜然",
+          "tags": [
+            "icy"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 9,
+          "text": "慵懶隨性",
+          "tags": [
+            "relaxed"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 10,
+          "text": "爽朗大方",
+          "tags": [
+            "sunny"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 11,
+          "text": "華麗鮮明",
+          "tags": [
+            "ornate"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 12,
+          "text": "可愛",
+          "tags": [
+            "cute"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 13,
+          "text": "清新自然",
+          "tags": [
+            "fresh"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 14,
+          "text": "母性氣質",
+          "tags": [
+            "maternal"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 15,
+          "text": "威風凜凜",
+          "tags": [
+            "command"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 16,
+          "text": "高挑",
+          "tags": [
+            "tall"
+          ],
+          "review": "single-tag semantic review"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "d": "p",
+      "category": "broad",
+      "title": "回想動畫中讓你漸漸喜歡上一位角色的片段，哪些個性或行事風格最容易打動你？",
+      "options": [
+        {
+          "i": 0,
+          "text": "認真努力",
+          "tags": [
+            "serious"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 1,
+          "text": "冷靜沉著",
+          "tags": [
+            "composed"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 2,
+          "text": "活潑開朗",
+          "tags": [
+            "lively"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 3,
+          "text": "神秘難以捉摸",
+          "tags": [
+            "mystery"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 4,
+          "text": "足智多謀",
+          "tags": [
+            "resourceful"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 5,
+          "text": "領導氣質",
+          "tags": [
+            "leader"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 6,
+          "text": "溫柔體貼",
+          "tags": [
+            "kind"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 7,
+          "text": "率直坦誠",
+          "tags": [
+            "direct"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 8,
+          "text": "熱情洋溢",
+          "tags": [
+            "enthusiasm"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 9,
+          "text": "做事專注",
+          "tags": [
+            "focus"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 10,
+          "text": "悠然自在",
+          "tags": [
+            "easygoing"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 11,
+          "text": "好勝不服輸",
+          "tags": [
+            "competitive"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 12,
+          "text": "讓人會心一笑的魅力",
+          "tags": [
+            "humor",
+            "witty",
+            "comic"
+          ],
+          "review": "semantic operator review"
+        },
+        {
+          "i": 13,
+          "text": "可靠有責任感",
+          "tags": [
+            "dependable"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 14,
+          "text": "堅持自我風格",
+          "tags": [
+            "individual"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 15,
+          "text": "忠誠重情義",
+          "tags": [
+            "loyal"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 16,
+          "text": "內斂細膩",
+          "tags": [
+            "reserved"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 17,
+          "text": "對喜愛的事物充滿熱忱",
+          "tags": [
+            "hobby"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 18,
+          "text": "重視公平競技",
+          "tags": [
+            "fairplay"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 19,
+          "text": "專業能幹",
+          "tags": [
+            "skill"
+          ],
+          "review": "single-tag semantic review"
+        },
+        {
+          "i": 20,
+          "text": "天賦出眾",
+          "tags": [
+            "talent"
+          ],
+          "review": "single-tag semantic review"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "d": "p",
+      "category": "contrast",
+      "title": "哪些日常反差會讓你特別喜歡一位角色？",
+      "options": [
+        {
+          "i": 0,
+          "text": "平時悠閒，關鍵時刻卻可靠",
+          "tags": [
+            "easygoing",
+            "skill"
+          ],
+          "review": "semantic operator review"
+        },
+        {
+          "i": 1,
+          "text": "看似強勢，其實很在意夥伴",
+          "tags": [
+            "competitive",
+            "kind"
+          ],
+          "review": "semantic operator review"
+        },
+        {
+          "i": 2,
+          "text": "平時沉默，談起興趣卻很投入",
+          "tags": [
+            "reserved",
+            "hobby"
+          ],
+          "review": "semantic operator review"
+        },
+        {
+          "i": 3,
+          "text": "本人一本正經，說出來的話卻令人忍不住發笑。",
+          "tags": [
+            "serious",
+            "comic"
+          ],
+          "review": "semantic operator review"
+        },
+        {
+          "i": 4,
+          "text": "外向爽朗，卻也能冷靜判斷",
+          "tags": [
+            "lively",
+            "resourceful"
+          ],
+          "review": "semantic operator review"
+        },
+        {
+          "i": 5,
+          "text": "有自己的步調，也很重情義",
+          "tags": [
+            "individual",
+            "loyal"
+          ],
+          "review": "semantic operator review"
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "q": 0,
+      "i": 1,
+      "intent": "Enjoy an unexpectedly amusing remark, regardless of deliberate intent",
+      "operatorCandidate": "alternative/union",
+      "risk": "odd alone does not imply amusing"
+    },
+    {
+      "q": 3,
+      "i": 0,
+      "intent": "Unexpected solution after quiet observation",
+      "operatorCandidate": "primary wit, contextual calm",
+      "risk": "calm alone insufficient"
+    },
+    {
+      "q": 12,
+      "i": 0,
+      "intent": "Contrast between relaxed behavior and reliable performance",
+      "operatorCandidate": "conjunction",
+      "risk": "either trait alone loses contrast"
+    },
+    {
+      "q": 27,
+      "i": 1,
+      "intent": "Visible enthusiasm when discussing a personal interest",
+      "operatorCandidate": "primary hobby with energy modifier",
+      "risk": "generic energy not equivalent"
+    },
+    {
+      "q": 27,
+      "i": 2,
+      "intent": "Humor from an unpretentious leader",
+      "operatorCandidate": "conjunction",
+      "risk": "lead alone insufficient"
+    }
+  ],
+  "next": "annotate remaining multi-tag options and compare fixed paths with independent semantic expectations",
+  "limitations": [
+    "Categories assigned by assistant, not human validated",
+    "No scoring changes",
+    "No inference that unchanged text is better"
+  ]
+}
