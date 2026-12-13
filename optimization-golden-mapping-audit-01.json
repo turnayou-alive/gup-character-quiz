@@ -1,0 +1,1178 @@
+{
+  "status": "first-pass proposed semantic audit; not approved mapping",
+  "source": "optimization-golden-bank-recovery-01.json (checkpoint wording, not independently checked against original transcript in this pass)",
+  "baseline": "gup-v0140-rc01.html",
+  "counts": {
+    "conditional": 19,
+    "direct": 2,
+    "progression": 8,
+    "joint": 12,
+    "direct-character-deferred": 12,
+    "relationship-deferred": 6,
+    "unresolved": 1
+  },
+  "rows": [
+    {
+      "qid": 1,
+      "index": 0,
+      "option": "即使戰況激烈，仍然維持喝紅茶的從容。",
+      "kind": "conditional",
+      "tags": [
+        "p:calm",
+        "p:composed"
+      ],
+      "stats": [
+        {
+          "tag": "p:calm",
+          "known": 19,
+          "high": 19
+        },
+        {
+          "tag": "p:composed",
+          "known": 12,
+          "high": 12
+        }
+      ],
+      "status": "needs semantic evidence",
+      "jointHigh": 10
+    },
+    {
+      "qid": 1,
+      "index": 1,
+      "option": "在戰車裡興致勃勃地分享自己的軍事知識。",
+      "kind": "conditional",
+      "tags": [
+        "p:hobby",
+        "p:enthusiasm"
+      ],
+      "stats": [
+        {
+          "tag": "p:hobby",
+          "known": 20,
+          "high": 20
+        },
+        {
+          "tag": "p:enthusiasm",
+          "known": 27,
+          "high": 19
+        }
+      ],
+      "status": "needs semantic evidence",
+      "jointHigh": 8
+    },
+    {
+      "qid": 1,
+      "index": 2,
+      "option": "面對對手使用不公平的手段，仍然堅持公平競爭。",
+      "kind": "direct",
+      "tags": [
+        "p:fairplay"
+      ],
+      "stats": [
+        {
+          "tag": "p:fairplay",
+          "known": 1,
+          "high": 1
+        }
+      ],
+      "status": "candidate",
+      "jointHigh": 1
+    },
+    {
+      "qid": 1,
+      "index": 3,
+      "option": "從其他學校的戰術獲得啟發，重新思考自己的戰法。",
+      "kind": "progression",
+      "tags": [
+        "a:reflection",
+        "a:growth"
+      ],
+      "stats": [
+        {
+          "tag": "a:reflection",
+          "known": 4,
+          "high": 4
+        },
+        {
+          "tag": "a:growth",
+          "known": 9,
+          "high": 9
+        }
+      ],
+      "status": "needs semantic evidence",
+      "jointHigh": 2
+    },
+    {
+      "qid": 1,
+      "index": 4,
+      "option": "在隊友需要幫助時，默默展現自己的專業能力。",
+      "kind": "joint",
+      "tags": [
+        "p:skill",
+        "a:support"
+      ],
+      "stats": [
+        {
+          "tag": "p:skill",
+          "known": 26,
+          "high": 26
+        },
+        {
+          "tag": "a:support",
+          "known": 15,
+          "high": 15
+        }
+      ],
+      "status": "needs semantic evidence",
+      "jointHigh": 9
+    },
+    {
+      "qid": 1,
+      "index": 5,
+      "option": "以看似漫不經心的態度，做出令人驚豔的表現。",
+      "kind": "joint",
+      "tags": [
+        "p:easygoing",
+        "a:showcase"
+      ],
+      "stats": [
+        {
+          "tag": "p:easygoing",
+          "known": 11,
+          "high": 11
+        },
+        {
+          "tag": "a:showcase",
+          "known": 35,
+          "high": 27
+        }
+      ],
+      "status": "needs semantic evidence",
+      "jointHigh": 7
+    },
+    {
+      "qid": 2,
+      "index": 0,
+      "option": "在安齊奧的宴會上，熱情地招待其他學校的同伴，彷彿大家早就是朋友。",
+      "kind": "conditional",
+      "tags": [
+        "p:friendly",
+        "p:care"
+      ],
+      "stats": [
+        {
+          "tag": "p:friendly",
+          "known": 19,
+          "high": 19
+        },
+        {
+          "tag": "p:care",
+          "known": 15,
+          "high": 15
+        }
+      ],
+      "status": "needs semantic evidence",
+      "jointHigh": 6
+    },
+    {
+      "qid": 2,
+      "index": 1,
+      "option": "歷女組聚在一起時，自然而然地用歷史典故與同好交流。",
+      "kind": "conditional",
+      "tags": [
+        "p:hobby",
+        "a:chemistry"
+      ],
+      "stats": [
+        {
+          "tag": "p:hobby",
+          "known": 20,
+          "high": 20
+        },
+        {
+          "tag": "a:chemistry",
+          "known": 16,
+          "high": 16
+        }
+      ],
+      "status": "needs semantic evidence",
+      "jointHigh": 4
+    },
+    {
+      "qid": 2,
+      "index": 2,
+      "option": "即使平時總是一副睡不飽的模樣，朋友有需要時仍然會陪在身邊。",
+      "kind": "joint",
+      "tags": [
+        "p:loyal",
+        "a:support"
+      ],
+      "stats": [
+        {
+          "tag": "p:loyal",
+          "known": 38,
+          "high": 38
+        },
+        {
+          "tag": "a:support",
+          "known": 15,
+          "high": 15
+        }
+      ],
+      "status": "needs semantic evidence",
+      "jointHigh": 6
+    },
+    {
+      "qid": 2,
+      "index": 3,
+      "option": "在湖畔彈著康特勒琴，悠然地說出一些耐人尋味的話。",
+      "kind": "conditional",
+      "tags": [
+        "p:easygoing",
+        "p:mystery"
+      ],
+      "stats": [
+        {
+          "tag": "p:easygoing",
+          "known": 11,
+          "high": 11
+        },
+        {
+          "tag": "p:mystery",
+          "known": 3,
+          "high": 3
+        }
+      ],
+      "status": "needs semantic evidence",
+      "jointHigh": 1
+    },
+    {
+      "qid": 2,
+      "index": 4,
+      "option": "在卡秋沙身邊默默照顧她，包容她孩子氣的一面。",
+      "kind": "conditional",
+      "tags": [
+        "a:caretaking",
+        "p:care"
+      ],
+      "stats": [
+        {
+          "tag": "a:caretaking",
+          "known": 6,
+          "high": 6
+        },
+        {
+          "tag": "p:care",
+          "known": 15,
+          "high": 15
+        }
+      ],
+      "status": "needs semantic evidence",
+      "jointHigh": 4
+    },
+    {
+      "qid": 2,
+      "index": 5,
+      "option": "遇到自己喜歡的戰車時，完全藏不住興奮的心情。",
+      "kind": "conditional",
+      "tags": [
+        "p:hobby",
+        "p:enthusiasm"
+      ],
+      "stats": [
+        {
+          "tag": "p:hobby",
+          "known": 20,
+          "high": 20
+        },
+        {
+          "tag": "p:enthusiasm",
+          "known": 27,
+          "high": 19
+        }
+      ],
+      "status": "needs semantic evidence",
+      "jointHigh": 8
+    },
+    {
+      "qid": 3,
+      "index": 0,
+      "option": "原本孤單、難以找到同好的人，終於遇見能夠分享自己興趣的夥伴。",
+      "kind": "progression",
+      "tags": [
+        "a:belong",
+        "a:acceptance"
+      ],
+      "stats": [
+        {
+          "tag": "a:belong",
+          "known": 22,
+          "high": 22
+        },
+        {
+          "tag": "a:acceptance",
+          "known": 11,
+          "high": 3
+        }
+      ],
+      "status": "needs semantic evidence",
+      "jointHigh": 3
+    },
+    {
+      "qid": 3,
+      "index": 1,
+      "option": "曾經對彼此抱有成見的競爭對手，逐漸理解並認同對方。",
+      "kind": "progression",
+      "tags": [
+        "a:softening",
+        "a:respect"
+      ],
+      "stats": [
+        {
+          "tag": "a:softening",
+          "known": 3,
+          "high": 3
+        },
+        {
+          "tag": "a:respect",
+          "known": 11,
+          "high": 11
+        }
+      ],
+      "status": "needs semantic evidence",
+      "jointHigh": 1
+    },
+    {
+      "qid": 3,
+      "index": 2,
+      "option": "一直追隨著自己憧憬的前輩，最後找到了屬於自己的道路。",
+      "kind": "progression",
+      "tags": [
+        "a:own",
+        "a:path"
+      ],
+      "stats": [
+        {
+          "tag": "a:own",
+          "known": 6,
+          "high": 6
+        },
+        {
+          "tag": "a:path",
+          "known": 9,
+          "high": 7
+        }
+      ],
+      "status": "needs semantic evidence",
+      "jointHigh": 4
+    },
+    {
+      "qid": 3,
+      "index": 3,
+      "option": "身為資歷尚淺的後輩，透過觀察與思考，逐漸改變整個團隊的作風。",
+      "kind": "progression",
+      "tags": [
+        "a:growth",
+        "a:reflection"
+      ],
+      "stats": [
+        {
+          "tag": "a:growth",
+          "known": 9,
+          "high": 9
+        },
+        {
+          "tag": "a:reflection",
+          "known": 4,
+          "high": 4
+        }
+      ],
+      "status": "needs semantic evidence",
+      "jointHigh": 2
+    },
+    {
+      "qid": 3,
+      "index": 4,
+      "option": "即使面對廢校危機與強大的對手，仍然保持原有的樂觀與個人風格。",
+      "kind": "joint",
+      "tags": [
+        "a:resilience",
+        "p:individual"
+      ],
+      "stats": [
+        {
+          "tag": "a:resilience",
+          "known": 13,
+          "high": 11
+        },
+        {
+          "tag": "p:individual",
+          "known": 13,
+          "high": 13
+        }
+      ],
+      "status": "needs semantic evidence",
+      "jointHigh": 9
+    },
+    {
+      "qid": 3,
+      "index": 5,
+      "option": "曾經想要遠離戰車道，卻因為新的朋友與經歷，重新發現其中的樂趣。",
+      "kind": "progression",
+      "tags": [
+        "a:change",
+        "a:belong"
+      ],
+      "stats": [
+        {
+          "tag": "a:change",
+          "known": 13,
+          "high": 13
+        },
+        {
+          "tag": "a:belong",
+          "known": 22,
+          "high": 22
+        }
+      ],
+      "status": "needs semantic evidence",
+      "jointHigh": 6
+    },
+    {
+      "qid": 4,
+      "index": 0,
+      "option": "秋山優花里",
+      "kind": "direct-character-deferred",
+      "tags": [],
+      "stats": [],
+      "status": "deferred",
+      "jointHigh": null
+    },
+    {
+      "qid": 4,
+      "index": 1,
+      "option": "艾爾文",
+      "kind": "direct-character-deferred",
+      "tags": [],
+      "stats": [],
+      "status": "deferred",
+      "jointHigh": null
+    },
+    {
+      "qid": 4,
+      "index": 2,
+      "option": "逸見艾莉卡",
+      "kind": "direct-character-deferred",
+      "tags": [],
+      "stats": [],
+      "status": "deferred",
+      "jointHigh": null
+    },
+    {
+      "qid": 4,
+      "index": 3,
+      "option": "大吉嶺",
+      "kind": "direct-character-deferred",
+      "tags": [],
+      "stats": [],
+      "status": "deferred",
+      "jointHigh": null
+    },
+    {
+      "qid": 4,
+      "index": 4,
+      "option": "冷泉麻子",
+      "kind": "direct-character-deferred",
+      "tags": [],
+      "stats": [],
+      "status": "deferred",
+      "jointHigh": null
+    },
+    {
+      "qid": 4,
+      "index": 5,
+      "option": "安丘比",
+      "kind": "direct-character-deferred",
+      "tags": [],
+      "stats": [],
+      "status": "deferred",
+      "jointHigh": null
+    },
+    {
+      "qid": 5,
+      "index": 0,
+      "option": "平時總是興高采烈地談論自己的興趣，但遇到重要任務時，卻能展現令人信賴的專業能力。",
+      "kind": "joint",
+      "tags": [
+        "p:hobby",
+        "p:skill"
+      ],
+      "stats": [
+        {
+          "tag": "p:hobby",
+          "known": 20,
+          "high": 20
+        },
+        {
+          "tag": "p:skill",
+          "known": 26,
+          "high": 26
+        }
+      ],
+      "status": "needs semantic evidence",
+      "jointHigh": 8
+    },
+    {
+      "qid": 5,
+      "index": 1,
+      "option": "身為一校之長，在比賽中威風凜凜，私底下卻像朋友一樣與隊員打成一片。",
+      "kind": "joint",
+      "tags": [
+        "p:leader",
+        "p:friendly"
+      ],
+      "stats": [
+        {
+          "tag": "p:leader",
+          "known": 21,
+          "high": 21
+        },
+        {
+          "tag": "p:friendly",
+          "known": 19,
+          "high": 19
+        }
+      ],
+      "status": "needs semantic evidence",
+      "jointHigh": 3
+    },
+    {
+      "qid": 5,
+      "index": 2,
+      "option": "平時看起來相當隨性，甚至有些漫不經心，關鍵時刻卻有著敏銳的判斷力。",
+      "kind": "joint",
+      "tags": [
+        "p:easygoing",
+        "p:resourceful"
+      ],
+      "stats": [
+        {
+          "tag": "p:easygoing",
+          "known": 11,
+          "high": 11
+        },
+        {
+          "tag": "p:resourceful",
+          "known": 9,
+          "high": 9
+        }
+      ],
+      "status": "needs semantic evidence",
+      "jointHigh": 3
+    },
+    {
+      "qid": 5,
+      "index": 3,
+      "option": "平時有著強烈的自尊心，但在自己敬重的前輩面前，會展現截然不同的一面。",
+      "kind": "conditional",
+      "tags": [
+        "p:pride",
+        "p:loyal"
+      ],
+      "stats": [
+        {
+          "tag": "p:pride",
+          "known": 10,
+          "high": 10
+        },
+        {
+          "tag": "p:loyal",
+          "known": 38,
+          "high": 38
+        }
+      ],
+      "status": "needs semantic evidence",
+      "jointHigh": 8
+    },
+    {
+      "qid": 5,
+      "index": 4,
+      "option": "總是維持優雅而從容的姿態，卻時不時說出讓身邊的人不知如何接話的言論。",
+      "kind": "joint",
+      "tags": [
+        "v:elegant",
+        "p:odd"
+      ],
+      "stats": [
+        {
+          "tag": "v:elegant",
+          "known": 17,
+          "high": 14
+        },
+        {
+          "tag": "p:odd",
+          "known": 3,
+          "high": 3
+        }
+      ],
+      "status": "needs semantic evidence",
+      "jointHigh": 0
+    },
+    {
+      "qid": 5,
+      "index": 5,
+      "option": "明明身材嬌小，卻充滿領袖氣勢，理所當然地指揮著比自己高大的隊員。",
+      "kind": "joint",
+      "tags": [
+        "v:petite",
+        "p:leader"
+      ],
+      "stats": [
+        {
+          "tag": "v:petite",
+          "known": 65,
+          "high": 16
+        },
+        {
+          "tag": "p:leader",
+          "known": 21,
+          "high": 21
+        }
+      ],
+      "status": "needs semantic evidence",
+      "jointHigh": 6
+    },
+    {
+      "qid": 6,
+      "index": 0,
+      "option": "真穗與美穗：即使選擇了不同的道路，姊妹之間仍然保有默契與關心。",
+      "kind": "relationship-deferred",
+      "tags": [],
+      "stats": [],
+      "status": "deferred",
+      "jointHigh": null
+    },
+    {
+      "qid": 6,
+      "index": 1,
+      "option": "麻子與沙織：平時互相吐槽，卻在對方真正需要幫助時陪伴著她。",
+      "kind": "relationship-deferred",
+      "tags": [],
+      "stats": [],
+      "status": "deferred",
+      "jointHigh": null
+    },
+    {
+      "qid": 6,
+      "index": 2,
+      "option": "卡秋沙與諾娜：一個充滿領袖氣勢，一個沉穩地陪伴與照顧她。",
+      "kind": "relationship-deferred",
+      "tags": [],
+      "stats": [],
+      "status": "deferred",
+      "jointHigh": null
+    },
+    {
+      "qid": 6,
+      "index": 3,
+      "option": "歷女組：因為共同的興趣聚在一起，彼此理解那些旁人未必聽得懂的典故。",
+      "kind": "relationship-deferred",
+      "tags": [],
+      "stats": [],
+      "status": "deferred",
+      "jointHigh": null
+    },
+    {
+      "qid": 6,
+      "index": 4,
+      "option": "安丘比、卡爾帕喬與佩帕羅尼：既有前後輩的關係，又能毫無拘束地一起歡笑。",
+      "kind": "relationship-deferred",
+      "tags": [],
+      "stats": [],
+      "status": "deferred",
+      "jointHigh": null
+    },
+    {
+      "qid": 6,
+      "index": 5,
+      "option": "福田與鴨子組：即使隸屬不同學校，也能透過交流互相學習與成長。",
+      "kind": "relationship-deferred",
+      "tags": [],
+      "stats": [],
+      "status": "deferred",
+      "jointHigh": null
+    },
+    {
+      "qid": 7,
+      "index": 0,
+      "option": "看到她與同好聊得十分開心，自己也會不自覺地露出笑容。",
+      "kind": "conditional",
+      "tags": [
+        "p:hobby",
+        "a:chemistry"
+      ],
+      "stats": [
+        {
+          "tag": "p:hobby",
+          "known": 20,
+          "high": 20
+        },
+        {
+          "tag": "a:chemistry",
+          "known": 16,
+          "high": 16
+        }
+      ],
+      "status": "needs semantic evidence",
+      "jointHigh": 4
+    },
+    {
+      "qid": 7,
+      "index": 1,
+      "option": "即使不是她的主場，只要她在畫面中出現，就會特別留意她的表情與動作。",
+      "kind": "unresolved",
+      "tags": [],
+      "stats": [],
+      "status": "needs semantic evidence",
+      "jointHigh": null
+    },
+    {
+      "qid": 7,
+      "index": 2,
+      "option": "看到她帶領隊員一起歡笑，會覺得自己也想成為那個團隊的一員。",
+      "kind": "conditional",
+      "tags": [
+        "p:lead",
+        "a:belong"
+      ],
+      "stats": [
+        {
+          "tag": "p:lead",
+          "known": 18,
+          "high": 18
+        },
+        {
+          "tag": "a:belong",
+          "known": 22,
+          "high": 22
+        }
+      ],
+      "status": "needs semantic evidence",
+      "jointHigh": 4
+    },
+    {
+      "qid": 7,
+      "index": 3,
+      "option": "看到她在比賽中展現出色的能力，會忍不住想重看那個片段。",
+      "kind": "direct",
+      "tags": [
+        "a:showcase"
+      ],
+      "stats": [
+        {
+          "tag": "a:showcase",
+          "known": 35,
+          "high": 27
+        }
+      ],
+      "status": "candidate",
+      "jointHigh": 27
+    },
+    {
+      "qid": 7,
+      "index": 4,
+      "option": "看到她與曾經有隔閡的人逐漸建立默契，會由衷地替她感到高興。",
+      "kind": "progression",
+      "tags": [
+        "a:softening",
+        "a:chemistry"
+      ],
+      "stats": [
+        {
+          "tag": "a:softening",
+          "known": 3,
+          "high": 3
+        },
+        {
+          "tag": "a:chemistry",
+          "known": 16,
+          "high": 16
+        }
+      ],
+      "status": "needs semantic evidence",
+      "jointHigh": 0
+    },
+    {
+      "qid": 7,
+      "index": 5,
+      "option": "即使她沒有什麼重要的劇情，只是悠閒地做著自己的事情，也會覺得很有魅力。",
+      "kind": "conditional",
+      "tags": [
+        "p:easygoing",
+        "p:individual"
+      ],
+      "stats": [
+        {
+          "tag": "p:easygoing",
+          "known": 11,
+          "high": 11
+        },
+        {
+          "tag": "p:individual",
+          "known": 13,
+          "high": 13
+        }
+      ],
+      "status": "needs semantic evidence",
+      "jointHigh": 6
+    },
+    {
+      "qid": 8,
+      "index": 0,
+      "option": "安丘比",
+      "kind": "direct-character-deferred",
+      "tags": [],
+      "stats": [],
+      "status": "deferred",
+      "jointHigh": null
+    },
+    {
+      "qid": 8,
+      "index": 1,
+      "option": "艾爾文",
+      "kind": "direct-character-deferred",
+      "tags": [],
+      "stats": [],
+      "status": "deferred",
+      "jointHigh": null
+    },
+    {
+      "qid": 8,
+      "index": 2,
+      "option": "秋山優花里",
+      "kind": "direct-character-deferred",
+      "tags": [],
+      "stats": [],
+      "status": "deferred",
+      "jointHigh": null
+    },
+    {
+      "qid": 8,
+      "index": 3,
+      "option": "逸見艾莉卡",
+      "kind": "direct-character-deferred",
+      "tags": [],
+      "stats": [],
+      "status": "deferred",
+      "jointHigh": null
+    },
+    {
+      "qid": 8,
+      "index": 4,
+      "option": "凱",
+      "kind": "direct-character-deferred",
+      "tags": [],
+      "stats": [],
+      "status": "deferred",
+      "jointHigh": null
+    },
+    {
+      "qid": 8,
+      "index": 5,
+      "option": "卡秋沙",
+      "kind": "direct-character-deferred",
+      "tags": [],
+      "stats": [],
+      "status": "deferred",
+      "jointHigh": null
+    },
+    {
+      "qid": 9,
+      "index": 0,
+      "option": "在戰車博物館裡，她興奮地向你介紹各種戰車的歷史與細節。",
+      "kind": "conditional",
+      "tags": [
+        "p:hobby",
+        "p:enthusiasm"
+      ],
+      "stats": [
+        {
+          "tag": "p:hobby",
+          "known": 20,
+          "high": 20
+        },
+        {
+          "tag": "p:enthusiasm",
+          "known": 27,
+          "high": 19
+        }
+      ],
+      "status": "needs semantic evidence",
+      "jointHigh": 8
+    },
+    {
+      "qid": 9,
+      "index": 1,
+      "option": "一起在街上閒逛，偶爾聊聊彼此感興趣的歷史話題。",
+      "kind": "conditional",
+      "tags": [
+        "p:hobby",
+        "p:easygoing"
+      ],
+      "stats": [
+        {
+          "tag": "p:hobby",
+          "known": 20,
+          "high": 20
+        },
+        {
+          "tag": "p:easygoing",
+          "known": 11,
+          "high": 11
+        }
+      ],
+      "status": "needs semantic evidence",
+      "jointHigh": 5
+    },
+    {
+      "qid": 9,
+      "index": 2,
+      "option": "一起準備晚餐，享受她自然又熱鬧的相處方式。",
+      "kind": "conditional",
+      "tags": [
+        "p:energy",
+        "p:care"
+      ],
+      "stats": [
+        {
+          "tag": "p:energy",
+          "known": 20,
+          "high": 20
+        },
+        {
+          "tag": "p:care",
+          "known": 15,
+          "high": 15
+        }
+      ],
+      "status": "needs semantic evidence",
+      "jointHigh": 4
+    },
+    {
+      "qid": 9,
+      "index": 3,
+      "option": "和她一起練習戰車道，偶爾聽見她談起自己對未來的想法。",
+      "kind": "conditional",
+      "tags": [
+        "p:focus",
+        "a:own"
+      ],
+      "stats": [
+        {
+          "tag": "p:focus",
+          "known": 31,
+          "high": 23
+        },
+        {
+          "tag": "a:own",
+          "known": 6,
+          "high": 6
+        }
+      ],
+      "status": "needs semantic evidence",
+      "jointHigh": 3
+    },
+    {
+      "qid": 9,
+      "index": 4,
+      "option": "一起看一場戰車比賽，愉快地討論雙方的戰術表現。",
+      "kind": "conditional",
+      "tags": [
+        "p:skill",
+        "p:wit"
+      ],
+      "stats": [
+        {
+          "tag": "p:skill",
+          "known": 26,
+          "high": 26
+        },
+        {
+          "tag": "p:wit",
+          "known": 10,
+          "high": 10
+        }
+      ],
+      "status": "needs semantic evidence",
+      "jointHigh": 3
+    },
+    {
+      "qid": 9,
+      "index": 5,
+      "option": "在咖啡廳各自做著喜歡的事情，偶爾聊上幾句。",
+      "kind": "conditional",
+      "tags": [
+        "p:quiet",
+        "p:calm"
+      ],
+      "stats": [
+        {
+          "tag": "p:quiet",
+          "known": 11,
+          "high": 11
+        },
+        {
+          "tag": "p:calm",
+          "known": 19,
+          "high": 19
+        }
+      ],
+      "status": "needs semantic evidence",
+      "jointHigh": 9
+    },
+    {
+      "qid": 10,
+      "index": 0,
+      "option": "平時對自己與他人都有很高的要求，卻在重要時刻展現出不為人知的溫柔。",
+      "kind": "joint",
+      "tags": [
+        "p:strict",
+        "p:care"
+      ],
+      "stats": [
+        {
+          "tag": "p:strict",
+          "known": 8,
+          "high": 8
+        },
+        {
+          "tag": "p:care",
+          "known": 15,
+          "high": 15
+        }
+      ],
+      "status": "needs semantic evidence",
+      "jointHigh": 1
+    },
+    {
+      "qid": 10,
+      "index": 1,
+      "option": "談起自己喜歡的事物時，表情與語氣都變得格外生動。",
+      "kind": "conditional",
+      "tags": [
+        "p:hobby",
+        "p:enthusiasm"
+      ],
+      "stats": [
+        {
+          "tag": "p:hobby",
+          "known": 20,
+          "high": 20
+        },
+        {
+          "tag": "p:enthusiasm",
+          "known": 27,
+          "high": 19
+        }
+      ],
+      "status": "needs semantic evidence",
+      "jointHigh": 8
+    },
+    {
+      "qid": 10,
+      "index": 2,
+      "option": "即使身為隊長，也能毫無架子地和其他人開玩笑。",
+      "kind": "joint",
+      "tags": [
+        "p:lead",
+        "p:humor"
+      ],
+      "stats": [
+        {
+          "tag": "p:lead",
+          "known": 18,
+          "high": 18
+        },
+        {
+          "tag": "p:humor",
+          "known": 7,
+          "high": 6
+        }
+      ],
+      "status": "needs semantic evidence",
+      "jointHigh": 4
+    },
+    {
+      "qid": 10,
+      "index": 3,
+      "option": "面對原本不擅長處理的人際關係，逐漸學會用自己的方式表達善意。",
+      "kind": "progression",
+      "tags": [
+        "a:softening"
+      ],
+      "stats": [
+        {
+          "tag": "a:softening",
+          "known": 3,
+          "high": 3
+        }
+      ],
+      "status": "needs semantic evidence",
+      "jointHigh": 3
+    },
+    {
+      "qid": 10,
+      "index": 4,
+      "option": "平時總是一副輕鬆自在的模樣，遇到需要認真處理的事情時卻十分可靠。",
+      "kind": "joint",
+      "tags": [
+        "p:easygoing",
+        "p:dependable"
+      ],
+      "stats": [
+        {
+          "tag": "p:easygoing",
+          "known": 11,
+          "high": 11
+        },
+        {
+          "tag": "p:dependable",
+          "known": 16,
+          "high": 16
+        }
+      ],
+      "status": "needs semantic evidence",
+      "jointHigh": 2
+    },
+    {
+      "qid": 10,
+      "index": 5,
+      "option": "即使面對強大的競爭對手，也能坦率地欣賞對方的優點。",
+      "kind": "conditional",
+      "tags": [
+        "p:fairplay",
+        "a:respect"
+      ],
+      "stats": [
+        {
+          "tag": "p:fairplay",
+          "known": 1,
+          "high": 1
+        },
+        {
+          "tag": "a:respect",
+          "known": 11,
+          "high": 11
+        }
+      ],
+      "status": "needs semantic evidence",
+      "jointHigh": 1
+    }
+  ],
+  "limitations": [
+    "Tags are proxies, not proof of contextual or joint charm. JointHigh is intersection count, not calibrated affinity.",
+    "Named choices deferred, not scored. No new operators or membership edits.",
+    "Historical wording provenance still requires original transcript verification."
+  ],
+  "next": "Validate semantic gaps and compare fixed-path mappings; preserve question budget."
+}
