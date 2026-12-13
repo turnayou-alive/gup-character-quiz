@@ -1,0 +1,73 @@
+{
+  "status": "candidate plan before algorithm/data divergence",
+  "baseline": {
+    "path": "feature-v0140-04-integrated-preview-01.html",
+    "commit": "d0841d8d54980a1822163af17efeb050b08154ac",
+    "blob": "0975212d2350adf7711f34d5c39464e1488c7d25"
+  },
+  "communication": "Continue means mainline roadmap unless user explicitly names a side branch; retain concise purpose, details, outcomes, limitations and consultation.",
+  "facets": {
+    "growth": {
+      "16": 0.9,
+      "19": 0.8,
+      "29": 0.9,
+      "30": 0.85,
+      "31": 0.85
+    },
+    "softening": {
+      "47": 0.95,
+      "48": 0.75,
+      "61": 0.85,
+      "62": 0.85
+    },
+    "reflection": {
+      "0": 0.85,
+      "47": 0.9,
+      "48": 0.85,
+      "49": 0.75
+    }
+  },
+  "edits": [
+    {
+      "id": 2,
+      "i": 3,
+      "tags": [
+        "growth"
+      ],
+      "text": "曾經青澀的角色，終於成為能讓夥伴依靠的人。"
+    },
+    {
+      "id": 5,
+      "i": 0,
+      "tags": [
+        "reflection"
+      ],
+      "text": "重新思考曾經深信不疑的觀念。"
+    },
+    {
+      "id": 11,
+      "i": 0,
+      "tags": [
+        "softening"
+      ],
+      "text": "原本帶刺的態度逐漸柔和，開始願意理解他人。"
+    },
+    {
+      "id": 20,
+      "i": 0,
+      "tags": [
+        "effort"
+      ],
+      "text": "不被理解卻仍努力。"
+    }
+  ],
+  "retain": [
+    "change at Q20",
+    "tradition at Q8",
+    "respect at Q14",
+    "recognition receiving only",
+    "rival data pending retirement; no direct question after edits"
+  ],
+  "expected": "Ranking and question paths may change; trace equality, budget, eligibility and roster must not change. No new question. Existing broad narrative options unchanged to avoid displacing coverage.",
+  "limitations": "Facet memberships provisional from previous pilot, not independent canon verification. Erika recognition .9 remains pending scene direction; Maho respect .95 retained. Rival dormant after patch; do not delete data until audit. Need actual candidate source and paired tests."
+}
