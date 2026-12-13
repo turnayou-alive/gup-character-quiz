@@ -1,0 +1,65 @@
+{
+  "status": "review staging; no production changes",
+  "baseline": "gup-v0140-rc04.html",
+  "extends": "optimization-erwin-user-review-13.json",
+  "erwin": {
+    "proposedOverrides": {
+      "showcase": 0.9,
+      "skill": 0.9
+    },
+    "detailCandidates": {
+      "tactical_application": 0.9,
+      "cross_school_tactical_learning": 0.85,
+      "tactical_innovation": null
+    },
+    "evidence": [
+      {
+        "claim": "Macaroni II command spoken by Erwin",
+        "source": "user observation of film",
+        "status": "pending primary transcript verification"
+      },
+      {
+        "claim": "History team adapted Macaroni operation",
+        "source": "https://w.atwiki.jp/aniwotawiki/pages/45034.html",
+        "status": "secondary fan account"
+      },
+      {
+        "claim": "Erwin supplied pre-match P40 material",
+        "source": "https://w.atwiki.jp/aniwotawiki/pages/45034.html",
+        "status": "secondary fan account; verify original scene"
+      }
+    ],
+    "unresolved": [
+      "Authorship of Macaroni II",
+      "Whether knowledge transferred through Carpaccio or match experience"
+    ]
+  },
+  "caesar": {
+    "id": 12,
+    "officialEvidence": [
+      {
+        "claim": "History team leader",
+        "source": "https://girls-und-panzer.jp/chara/kaesaru/"
+      },
+      {
+        "claim": "Childhood friendship with Carpaccio",
+        "source": "https://girls-und-panzer-finale.jp/chara/carpaccio/"
+      }
+    ],
+    "review": [
+      "Distinguish group leader from tank commander",
+      "Distinguish Roman historical interest from visual bookishness",
+      "Distinguish reciprocal friendship across schools from generic loyalty",
+      "Distinguish rivalry and fair respect from competitive personality",
+      "Separate individual loader performance from team tactical achievements"
+    ],
+    "provisionalCandidates": {
+      "hobby": 1,
+      "individual": 1,
+      "self_persona": 0.95,
+      "shared_interest": 1
+    },
+    "pendingUserReview": true
+  },
+  "policy": "No scoring changes; retain granular evidence and do not automatically add hierarchical descriptors as independent scoring terms."
+}
