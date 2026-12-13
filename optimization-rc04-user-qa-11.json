@@ -1,0 +1,170 @@
+{
+  "status": "RC04 candidate based on two user QA sessions; raw session data excluded",
+  "candidateCommit": "b39b40fc4a105901eaab7401c26e1d436556326c",
+  "feedback": {
+    "q18": {
+      "elapsedSeconds": 47.473,
+      "skipped": true
+    },
+    "threeDimensionReasons": true,
+    "militaryRedefinition": true,
+    "nonaMilitaryNotSelected": true
+  },
+  "changes": [
+    {
+      "id": 12,
+      "name": "凱薩（鈴木貴子）",
+      "old": 0.6,
+      "new": 0.25
+    },
+    {
+      "id": 14,
+      "name": "左衛門佐（杉山清美）",
+      "old": 0.65,
+      "new": 0.25
+    },
+    {
+      "id": 15,
+      "name": "阿龍（野上武子）",
+      "old": 0.4,
+      "new": 0.25
+    },
+    {
+      "id": 33,
+      "name": "大吉嶺",
+      "old": 1,
+      "new": 0.15
+    },
+    {
+      "id": 34,
+      "name": "橙黃白毫",
+      "old": 1,
+      "new": 0.15
+    },
+    {
+      "id": 35,
+      "name": "阿薩姆",
+      "old": 1,
+      "new": 0.15
+    },
+    {
+      "id": 36,
+      "name": "玫瑰果",
+      "old": 1,
+      "new": 0.15
+    },
+    {
+      "id": 37,
+      "name": "凱伊",
+      "old": 0.4,
+      "new": 0.15
+    },
+    {
+      "id": 38,
+      "name": "直美",
+      "old": 0.4,
+      "new": 0.15
+    },
+    {
+      "id": 39,
+      "name": "亞理紗",
+      "old": 0.4,
+      "new": 0.15
+    },
+    {
+      "id": 40,
+      "name": "安丘比（安齋千代美）",
+      "old": 0.7,
+      "new": 0.15
+    },
+    {
+      "id": 41,
+      "name": "卡爾帕喬（小雛）",
+      "old": 0.4,
+      "new": 0.15
+    },
+    {
+      "id": 42,
+      "name": "佩帕羅尼",
+      "old": 0.4,
+      "new": 0.15
+    },
+    {
+      "id": 43,
+      "name": "卡秋沙",
+      "old": 0.7,
+      "new": 0.15
+    },
+    {
+      "id": 44,
+      "name": "諾娜",
+      "old": 0.7,
+      "new": 0.15
+    },
+    {
+      "id": 45,
+      "name": "庫拉拉",
+      "old": 0.7,
+      "new": 0.15
+    },
+    {
+      "id": 46,
+      "name": "西住真穗",
+      "old": 1,
+      "new": 0.15
+    },
+    {
+      "id": 47,
+      "name": "逸見艾莉卡",
+      "old": 1,
+      "new": 0.15
+    },
+    {
+      "id": 48,
+      "name": "西絹代",
+      "old": 1,
+      "new": 0.15
+    },
+    {
+      "id": 49,
+      "name": "福田",
+      "old": 1,
+      "new": 0.15
+    },
+    {
+      "id": 50,
+      "name": "玉田",
+      "old": 1,
+      "new": 0.15
+    },
+    {
+      "id": 51,
+      "name": "細見",
+      "old": 1,
+      "new": 0.15
+    },
+    {
+      "id": 63,
+      "name": "赤星小梅",
+      "old": 0.85,
+      "new": 0.15
+    }
+  ],
+  "checks": {
+    "characterCount": 65,
+    "questionCount": 32,
+    "ids": true,
+    "validTags": true,
+    "rankUnchanged": true,
+    "affinityUnchanged": true,
+    "pickUnchanged": true,
+    "militaryCount": 24
+  },
+  "limitations": [
+    "No browser execution or dynamic regression yet.",
+    "Military values are provisional conservative caps, not independently verified costume audit; preserve existing personalcostume membership.",
+    "Q18 removed overlapping petite-command option; broad Q29 retains petite and command separately.",
+    "Q23 wording now matches general chemistry; shared-interest specificity remains deferred.",
+    "Three-axis reasons display explicit insufficient evidence if no supported match; no fabricated explanation."
+  ]
+}
