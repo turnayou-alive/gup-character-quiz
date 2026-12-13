@@ -1,0 +1,186 @@
+{
+  "status": "integration proposal; not deployed",
+  "baseline": "gup-v0140-rc02.html",
+  "policy": "Preserve existing scoring; prefer replace redundant wording, add options only for distinct coverage, preserve question count; check selection cap changes.",
+  "rows": [
+    {
+      "gold": [
+        1,
+        1
+      ],
+      "target": [
+        24,
+        4
+      ],
+      "action": "do not replace automotive skill; use Q24 new option only if needed or Q19 hobby option as generic recall",
+      "tags": [
+        "hobby",
+        "enthusiasm"
+      ]
+    },
+    {
+      "gold": [
+        2,
+        0
+      ],
+      "target": [
+        19,
+        3
+      ],
+      "action": "candidate wording replacement; retain energy coverage elsewhere",
+      "tags": [
+        "friendly",
+        "care"
+      ]
+    },
+    {
+      "gold": [
+        2,
+        2
+      ],
+      "target": [
+        12,
+        null
+      ],
+      "action": "hold specific sleepy wording: Mako has no explicit care membership; verify scene and membership before inclusion",
+      "tags": [
+        "care"
+      ]
+    },
+    {
+      "gold": [
+        2,
+        3
+      ],
+      "target": [
+        19,
+        null
+      ],
+      "action": "candidate additional distinct option",
+      "tags": [
+        "easygoing",
+        "mystery"
+      ]
+    },
+    {
+      "gold": [
+        5,
+        0
+      ],
+      "target": [
+        31,
+        null
+      ],
+      "action": "candidate additional option",
+      "tags": [
+        "hobby",
+        "skill"
+      ]
+    },
+    {
+      "gold": [
+        5,
+        1
+      ],
+      "target": [
+        15,
+        0
+      ],
+      "action": "candidate replacement",
+      "tags": [
+        "leader",
+        "friendly"
+      ]
+    },
+    {
+      "gold": [
+        5,
+        2
+      ],
+      "target": [
+        31,
+        null
+      ],
+      "action": "candidate distinct option; compare existing reliable contrast",
+      "tags": [
+        "easygoing",
+        "resourceful"
+      ]
+    },
+    {
+      "gold": [
+        5,
+        3
+      ],
+      "target": [
+        9,
+        0
+      ],
+      "action": "wording replacement",
+      "tags": [
+        "pride",
+        "loyal"
+      ]
+    },
+    {
+      "gold": [
+        5,
+        5
+      ],
+      "target": [
+        18,
+        2
+      ],
+      "action": "candidate separate option rather than replace broad bold coverage",
+      "tags": [
+        "petite",
+        "command"
+      ]
+    },
+    {
+      "gold": [
+        7,
+        1
+      ],
+      "target": null,
+      "action": "dynamic named candidate discrimination; defer until dedicated implementation, no trait proxy",
+      "tags": []
+    },
+    {
+      "gold": [
+        7,
+        2
+      ],
+      "target": [
+        15,
+        0
+      ],
+      "action": "merge with leadership option, not separately score",
+      "tags": [
+        "leader",
+        "friendly"
+      ]
+    },
+    {
+      "gold": [
+        7,
+        5
+      ],
+      "target": [
+        19,
+        2
+      ],
+      "action": "candidate separate option or wording replacement after quiet coverage audit",
+      "tags": [
+        "easygoing",
+        "individual"
+      ]
+    }
+  ],
+  "limitations": [
+    "All targets use zero-based RC02 IDs and indices; null index means proposed new option, not committed.",
+    "Mako care is currently unknown, not zero; do not infer from desired rank.",
+    "Petite and command are both existing v tags; baseline mean may be used without cross-dimension changes.",
+    "Scene wording is recall-inspired, not independently episode-verified."
+  ]
+}
