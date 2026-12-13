@@ -1,0 +1,27 @@
+{
+  "status": "user-approved design decision",
+  "baseline": "gup-v0140-rc02.html",
+  "supersedes": [
+    "optimization-golden-hold-integration-07.json named candidate proposal",
+    "optimization-rc02-top-gap-audit-08.json optional named confirmation suggestion"
+  ],
+  "decisions": {
+    "namedCandidateQuestions": "remove from core and do not reserve question slots",
+    "closeScores": "acceptable; explain close candidates in results rather than force a unique winner",
+    "replay": "natural variation from changed answers is desirable; no artificial randomness",
+    "evaluation": "evaluate meaningful favorite clusters, top 2-10 and discovery, not exact top1 repeatability",
+    "characterCalibration": "use exported character traits and user feedback to refine meaningful differences; do not arbitrarily inflate differences or force preferred ranking",
+    "scoring": "unchanged pending UX evidence"
+  },
+  "userExample": "Erwin, Erika and Yukari can alternate as first candidate without invalidating the result",
+  "next": [
+    "Integrate remaining useful scene options without C type",
+    "Audit existing near-tie result wording and thresholds without treating gaps as confidence",
+    "Expose character-level trait membership and answer-linked explanations for review",
+    "Collect repeat-session and result feedback before further scoring changes"
+  ],
+  "limitations": [
+    "No HTML or character membership edits in this checkpoint.",
+    "Close-score thresholds remain uncalibrated."
+  ]
+}
