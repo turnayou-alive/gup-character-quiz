@@ -1,0 +1,79 @@
+{
+  "status": "user-reviewed decision; candidate scoring not deployed",
+  "baseline": "4eed4d836d0b55e94cf8ef79da0b5f99a38b29ca",
+  "character": {
+    "id": 33,
+    "name": "大吉嶺",
+    "retain": {
+      "v:elegant": 0.95,
+      "p:calm": 0.8,
+      "p:humor": 0.95
+    },
+    "proposedMembership": {
+      "p:odd": 0.25
+    },
+    "contrast": {
+      "max": 0.25,
+      "status": "auxiliary semantic evidence only; no new global trait"
+    }
+  },
+  "option": {
+    "qid": 5,
+    "index": 4,
+    "primary": "v:elegant",
+    "auxiliary": [
+      "p:odd"
+    ],
+    "operator": "primary-with-optional-bonus",
+    "candidateFormula": "primary + 0.25 * primary * auxiliary * (1-primary)",
+    "note": "Do not require odd or contrast; retain wording pending provenance check."
+  },
+  "tests": [
+    {
+      "primary": 0.95,
+      "auxiliary": 0,
+      "expected": 0.95
+    },
+    {
+      "primary": 0.95,
+      "auxiliary": 0.25,
+      "expected": 0.95296875
+    },
+    {
+      "primary": 0,
+      "auxiliary": 1,
+      "expected": 0
+    },
+    {
+      "primary": 1,
+      "auxiliary": 1,
+      "expected": 1
+    }
+  ],
+  "reviewQueue": [
+    {
+      "qid": 1,
+      "index": 0,
+      "issue": "calm and composed may duplicate; test primary calm with contextual composure, and review missing elegance signal"
+    },
+    {
+      "qid": 3,
+      "index": 0,
+      "issue": "belong and acceptance do not establish temporal transition; require narrative evidence"
+    },
+    {
+      "qid": 7,
+      "index": 1,
+      "issue": "attention to a named candidate is direct affinity, not a generic trait; defer to dynamic discrimination"
+    },
+    {
+      "qid": 7,
+      "index": 4,
+      "issue": "zero high intersection; inspect narrative transition rather than adding memberships to force overlap"
+    }
+  ],
+  "limitations": [
+    "No production or RC HTML modification. Formula is a proposed test operator, not user-approved numeric option weights.",
+    "Missing membership is not evidence of absence; original wording provenance remains unverified."
+  ]
+}
