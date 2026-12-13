@@ -1,0 +1,82 @@
+{
+  "status": "user-reviewed character evidence; candidate memberships not deployed",
+  "baseline": "gup-v0140-rc04.html",
+  "previous": "optimization-trait-granularity-12.json",
+  "character": {
+    "id": 13,
+    "name": "艾爾文",
+    "proposedExisting": {
+      "bookish": 0.1,
+      "loyal": 0.4,
+      "enthusiasm": 0.4,
+      "resilience": 0.25,
+      "showcase": 0.75,
+      "teamwork": 0.85,
+      "hobby": 1,
+      "individual": 1
+    },
+    "proposedDetailed": [
+      [
+        "military_history_knowledge",
+        1
+      ],
+      [
+        "self_persona",
+        1
+      ],
+      [
+        "shared_interest",
+        1
+      ],
+      [
+        "group_bond",
+        0.85
+      ],
+      [
+        "direct_emotion",
+        0.75
+      ],
+      [
+        "practical_adaptation",
+        0.9
+      ],
+      [
+        "learning_from_failure",
+        0.85
+      ],
+      [
+        "consistent_professional_performance",
+        0.95
+      ],
+      [
+        "reconnaissance",
+        0.7
+      ]
+    ],
+    "userEvidence": {
+      "bookish": "No strong bookish appearance; Saemonza in ordinary appearance recommends specialist books to classmates; separate reading knowledge from appearance.",
+      "loyal": "Ordinary loyalty; history team has strong bonds.",
+      "enthusiasm": "Expresses frustration directly; not necessarily generally exuberant.",
+      "resilience": "History team removed flags after flags exposed position behind wall; adapts tactically; camouflage was detected in movie.",
+      "showcase": "Macaroni operation proposer uncertain (Erwin or Caesar); reconnaissance with Yukari, whose performance was most prominent.",
+      "teamwork": "History team works well together, distinct from Anteater team; consistently strong combat performance, elimination signals crisis."
+    },
+    "attribution": "Team evidence does not prove individual authorship. New traits and numeric values are proposals, not user-confirmed numbers or production data."
+  },
+  "relatedReview": [
+    {
+      "id": 14,
+      "note": "Specialist book recommendations support reading/knowledge interest, not automatically visual bookishness."
+    },
+    {
+      "id": 12,
+      "note": "Macaroni operation authorship unresolved; do not award individual invention credit."
+    }
+  ],
+  "policy": "Preserve granular distinctions and original user evidence before option merging; no algorithm changes.",
+  "limitations": [
+    "No independent episode verification in this checkpoint.",
+    "No HTML or live membership changes.",
+    "Team-level adaptation and consistency need individual attribution review."
+  ]
+}
