@@ -1,0 +1,189 @@
+{
+  "candidate": "gup-v0140-rc03.html",
+  "commit": "1174f1ec87e2e2af8619532baa3e2f611ff57a5a",
+  "edits": [
+    {
+      "q": 19,
+      "i": 0,
+      "old": {
+        "tags": [
+          "hobby"
+        ],
+        "text": "對自己喜愛的事物充滿熱忱。"
+      },
+      "new": {
+        "text": "興致勃勃地向夥伴分享自己喜愛的事物與知識。",
+        "tags": [
+          "hobby",
+          "enthusiasm"
+        ]
+      }
+    },
+    {
+      "q": 19,
+      "i": 1,
+      "old": {
+        "tags": [
+          "bond"
+        ],
+        "text": "與朋友分享生活。"
+      },
+      "new": {
+        "text": "與興趣相投的朋友聊著旁人未必聽得懂的話題。",
+        "tags": [
+          "bond"
+        ]
+      }
+    },
+    {
+      "q": 19,
+      "i": 2,
+      "old": {
+        "tags": [
+          "quiet"
+        ],
+        "text": "安靜享受自己的時間。"
+      },
+      "new": {
+        "text": "安靜地享受自己的時間，不必特別做什麼。",
+        "tags": [
+          "quiet"
+        ]
+      }
+    },
+    {
+      "q": 19,
+      "i": 3,
+      "old": {
+        "tags": [
+          "energy"
+        ],
+        "text": "主動帶動大家的氣氛。"
+      },
+      "new": {
+        "text": "主動帶動大家的氣氛，讓身邊的人也跟著開心起來。",
+        "tags": [
+          "energy"
+        ]
+      }
+    },
+    {
+      "q": 19,
+      "i": 4,
+      "new": {
+        "text": "熱情招待其他學校的同伴，彷彿大家早就是朋友。",
+        "tags": [
+          "friendly",
+          "care"
+        ]
+      }
+    },
+    {
+      "q": 19,
+      "i": 5,
+      "new": {
+        "text": "悠然地彈著琴，偶爾說出一些耐人尋味的話。",
+        "tags": [
+          "easygoing",
+          "mystery"
+        ]
+      }
+    },
+    {
+      "q": 19,
+      "i": 6,
+      "new": {
+        "text": "即使沒有重要劇情，只是悠閒地做著自己的事也很有魅力。",
+        "tags": [
+          "easygoing",
+          "individual"
+        ]
+      }
+    },
+    {
+      "q": 9,
+      "i": 0,
+      "old": {
+        "tags": [
+          "pride",
+          "loyal"
+        ],
+        "text": "平時強勢，唯獨對敬佩的人特別忠誠。"
+      },
+      "new": {
+        "text": "平時有著強烈的自尊心，在敬重的前輩面前卻展現截然不同的一面。",
+        "tags": [
+          "pride",
+          "loyal"
+        ]
+      }
+    },
+    {
+      "q": 31,
+      "i": 0,
+      "old": {
+        "text": "平時悠閒，關鍵時刻卻可靠",
+        "tags": [
+          "easygoing",
+          "skill"
+        ]
+      },
+      "new": {
+        "text": "平時看似漫不經心，關鍵時刻卻有著敏銳的判斷力。",
+        "tags": [
+          "easygoing",
+          "resourceful"
+        ]
+      }
+    },
+    {
+      "q": 31,
+      "i": 6,
+      "new": {
+        "text": "平時熱衷於自己的興趣，重要任務中卻展現令人信賴的專業能力。",
+        "tags": [
+          "hobby",
+          "skill"
+        ]
+      }
+    },
+    {
+      "q": 31,
+      "i": 7,
+      "new": {
+        "text": "比賽中威風凜凜，私底下卻像朋友一樣與隊員打成一片。",
+        "tags": [
+          "leader",
+          "friendly"
+        ]
+      }
+    },
+    {
+      "q": 18,
+      "i": 4,
+      "new": {
+        "text": "明明身材嬌小，站在隊伍前方時卻充滿威風凜凜的氣勢。",
+        "tags": [
+          "petite",
+          "command"
+        ]
+      }
+    }
+  ],
+  "tests": {
+    "questionCount": 32,
+    "characterCount": 65,
+    "ids": true,
+    "validTags": true,
+    "rankUnchanged": true,
+    "affinityUnchanged": true,
+    "pickUnchanged": true
+  },
+  "limitations": [
+    "Browser execution and dynamic ranking regression not yet run.",
+    "Scene claims not independently episode verified.",
+    "Named C question excluded; Mako sleepy-care example held pending evidence.",
+    "Selection cap rises in Q19 from 2 to 3, Q31 from 3 to 4; Q18 stays 2. Increased options require UX validation.",
+    "Near thresholds unchanged; trait review export contains all 65 records, no new membership edits."
+  ]
+}
