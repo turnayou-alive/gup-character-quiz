@@ -1,0 +1,62 @@
+{
+  "status": "user-directed semantic refinement; proposed detailed traits not deployed",
+  "baseline": "gup-v0140-rc04.html",
+  "policy": [
+    "Separate traits before merging; validate semantic quality of option mappings",
+    "Do not constrain trait granularity by question count",
+    "Prioritize question and data polish, not algorithm changes",
+    "Ask user about specific uncertain traits"
+  ],
+  "erwin": {
+    "id": 13,
+    "userEvidence": [
+      "Hobby is history knowledge, specifically WWII German military",
+      "Chemistry is interaction within history team, distinct from other interaction types",
+      "Characters who maintain self-imposed personas should score high on individual style"
+    ],
+    "current": {
+      "p": {
+        "easygoing": 0.85,
+        "individual": 0.85,
+        "hobby": 0.85,
+        "skill": 0.85,
+        "loyal": 0.85,
+        "enthusiasm": 0.4,
+        "focus": 0.7
+      },
+      "v": {
+        "bookish": 0.85,
+        "boyish": 0.9,
+        "relaxed": 0.85,
+        "distinct": 0.95,
+        "cool": 0.8,
+        "low": 0.8,
+        "military": 1,
+        "personalcostume": 1,
+        "petite": 0.13,
+        "tall": 0.3
+      },
+      "a": {
+        "showcase": 1,
+        "teamwork": 0.85,
+        "resilience": 0.7,
+        "chemistry": 1
+      }
+    },
+    "proposed": {
+      "hobby": 1,
+      "individual": 1,
+      "history": 1,
+      "military_history": 1,
+      "wwii_german": 1,
+      "self_persona": 0.95,
+      "shared_interest": 1
+    },
+    "note": "New granular descriptors are candidate data only; hierarchical descriptors must not automatically create multiple scoring terms; generic chemistry needs distinct subtype review."
+  },
+  "next": "Review individual disputed Erwin memberships with user, preserve unresolved values until review; then extend to other characters and audit option merges.",
+  "limitations": [
+    "Proposed numerical values are assistant suggestions, not explicitly user-approved.",
+    "No HTML, scoring or membership changes."
+  ]
+}
