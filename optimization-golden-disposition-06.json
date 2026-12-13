@@ -1,0 +1,684 @@
+{
+  "baseline": "gup-v0140-rc02.html",
+  "status": "all historical choices disposition inventory; not final semantic approval",
+  "counts": {
+    "existing-proxy-review": 30,
+    "hold": 12,
+    "deferred": 18
+  },
+  "rows": [
+    {
+      "qid": 1,
+      "index": 0,
+      "status": "existing-proxy-review",
+      "rc02": {
+        "qid": 24,
+        "index": 0,
+        "d": "p",
+        "tags": [
+          "calm"
+        ],
+        "text": "即使戰況激烈，仍然維持喝紅茶的從容。"
+      },
+      "note": "Existing proxy, not exact semantic equivalence"
+    },
+    {
+      "qid": 1,
+      "index": 1,
+      "status": "hold",
+      "rc02": null,
+      "note": "No safe single-dimension equivalent chosen"
+    },
+    {
+      "qid": 1,
+      "index": 2,
+      "status": "existing-proxy-review",
+      "rc02": {
+        "qid": 24,
+        "index": 1,
+        "d": "p",
+        "tags": [
+          "fairplay"
+        ],
+        "text": "即使有機會取得額外優勢，仍選擇公平競爭。"
+      },
+      "note": "Existing proxy, not exact semantic equivalence"
+    },
+    {
+      "qid": 1,
+      "index": 3,
+      "status": "existing-proxy-review",
+      "rc02": {
+        "qid": 24,
+        "index": 3,
+        "d": "p",
+        "tags": [
+          "wit"
+        ],
+        "text": "知波單從其他隊伍的戰術獲得啟發。"
+      },
+      "note": "Existing proxy, not exact semantic equivalence"
+    },
+    {
+      "qid": 1,
+      "index": 4,
+      "status": "existing-proxy-review",
+      "rc02": {
+        "qid": 24,
+        "index": 4,
+        "d": "p",
+        "tags": [
+          "skill"
+        ],
+        "text": "汽車部在戰車出狀況時展現專業。"
+      },
+      "note": "Existing proxy, not exact semantic equivalence"
+    },
+    {
+      "qid": 1,
+      "index": 5,
+      "status": "existing-proxy-review",
+      "rc02": {
+        "qid": 17,
+        "index": 0,
+        "d": "a",
+        "tags": [
+          "showcase"
+        ],
+        "text": "以精湛的技術完成令人難以置信的行動。"
+      },
+      "note": "Existing proxy, not exact semantic equivalence"
+    },
+    {
+      "qid": 2,
+      "index": 0,
+      "status": "hold",
+      "rc02": null,
+      "note": "No safe single-dimension equivalent chosen"
+    },
+    {
+      "qid": 2,
+      "index": 1,
+      "status": "existing-proxy-review",
+      "rc02": {
+        "qid": 23,
+        "index": 0,
+        "d": "a",
+        "tags": [
+          "chemistry"
+        ],
+        "text": "興趣相投的夥伴聚在一起，聊起彼此懂得的典故就停不下來。"
+      },
+      "note": "Existing proxy, not exact semantic equivalence"
+    },
+    {
+      "qid": 2,
+      "index": 2,
+      "status": "hold",
+      "rc02": null,
+      "note": "No safe single-dimension equivalent chosen"
+    },
+    {
+      "qid": 2,
+      "index": 3,
+      "status": "hold",
+      "rc02": null,
+      "note": "No safe single-dimension equivalent chosen"
+    },
+    {
+      "qid": 2,
+      "index": 4,
+      "status": "existing-proxy-review",
+      "rc02": {
+        "qid": 23,
+        "index": 2,
+        "d": "a",
+        "tags": [
+          "caretaking"
+        ],
+        "text": "一個人自然地照顧另一個人，包容她偶爾孩子氣的一面。"
+      },
+      "note": "Existing proxy, not exact semantic equivalence"
+    },
+    {
+      "qid": 2,
+      "index": 5,
+      "status": "existing-proxy-review",
+      "rc02": {
+        "qid": 26,
+        "index": 0,
+        "d": "p",
+        "tags": [
+          "hobby",
+          "enthusiasm"
+        ],
+        "text": "在戰車博物館裡，她興奮地向你介紹各種戰車的歷史與細節。"
+      },
+      "note": "Existing proxy, not exact semantic equivalence"
+    },
+    {
+      "qid": 3,
+      "index": 0,
+      "status": "existing-proxy-review",
+      "rc02": {
+        "qid": 11,
+        "index": 1,
+        "d": "a",
+        "tags": [
+          "acceptance"
+        ],
+        "text": "原本孤單、難以找到同好，終於遇見能夠接納自己的夥伴。"
+      },
+      "note": "Existing proxy, not exact semantic equivalence"
+    },
+    {
+      "qid": 3,
+      "index": 1,
+      "status": "existing-proxy-review",
+      "rc02": {
+        "qid": 11,
+        "index": 0,
+        "d": "a",
+        "tags": [
+          "softening"
+        ],
+        "text": "曾經對彼此抱有成見，後來逐漸願意理解對方。"
+      },
+      "note": "Existing proxy, not exact semantic equivalence"
+    },
+    {
+      "qid": 3,
+      "index": 2,
+      "status": "existing-proxy-review",
+      "rc02": {
+        "qid": 11,
+        "index": 3,
+        "d": "a",
+        "tags": [
+          "own"
+        ],
+        "text": "一直追隨自己憧憬的人，最後找到屬於自己的道路。"
+      },
+      "note": "Existing proxy, not exact semantic equivalence"
+    },
+    {
+      "qid": 3,
+      "index": 3,
+      "status": "existing-proxy-review",
+      "rc02": {
+        "qid": 5,
+        "index": 0,
+        "d": "a",
+        "tags": [
+          "reflection"
+        ],
+        "text": "重新思考曾經深信不疑的觀念。"
+      },
+      "note": "Existing proxy, not exact semantic equivalence"
+    },
+    {
+      "qid": 3,
+      "index": 4,
+      "status": "existing-proxy-review",
+      "rc02": {
+        "qid": 14,
+        "index": 3,
+        "d": "a",
+        "tags": [
+          "resilience"
+        ],
+        "text": "即使沒有獲勝，仍然為自己的戰車道感到自豪。"
+      },
+      "note": "Existing proxy, not exact semantic equivalence"
+    },
+    {
+      "qid": 3,
+      "index": 5,
+      "status": "existing-proxy-review",
+      "rc02": {
+        "qid": 20,
+        "index": 1,
+        "d": "a",
+        "tags": [
+          "change"
+        ],
+        "text": "願意承認自己需要改變。"
+      },
+      "note": "Existing proxy, not exact semantic equivalence"
+    },
+    {
+      "qid": 4,
+      "index": 0,
+      "status": "deferred",
+      "rc02": null,
+      "note": "No safe single-dimension equivalent chosen"
+    },
+    {
+      "qid": 4,
+      "index": 1,
+      "status": "deferred",
+      "rc02": null,
+      "note": "No safe single-dimension equivalent chosen"
+    },
+    {
+      "qid": 4,
+      "index": 2,
+      "status": "deferred",
+      "rc02": null,
+      "note": "No safe single-dimension equivalent chosen"
+    },
+    {
+      "qid": 4,
+      "index": 3,
+      "status": "deferred",
+      "rc02": null,
+      "note": "No safe single-dimension equivalent chosen"
+    },
+    {
+      "qid": 4,
+      "index": 4,
+      "status": "deferred",
+      "rc02": null,
+      "note": "No safe single-dimension equivalent chosen"
+    },
+    {
+      "qid": 4,
+      "index": 5,
+      "status": "deferred",
+      "rc02": null,
+      "note": "No safe single-dimension equivalent chosen"
+    },
+    {
+      "qid": 5,
+      "index": 0,
+      "status": "hold",
+      "rc02": null,
+      "note": "No safe single-dimension equivalent chosen"
+    },
+    {
+      "qid": 5,
+      "index": 1,
+      "status": "hold",
+      "rc02": null,
+      "note": "No safe single-dimension equivalent chosen"
+    },
+    {
+      "qid": 5,
+      "index": 2,
+      "status": "hold",
+      "rc02": null,
+      "note": "No safe single-dimension equivalent chosen"
+    },
+    {
+      "qid": 5,
+      "index": 3,
+      "status": "hold",
+      "rc02": null,
+      "note": "No safe single-dimension equivalent chosen"
+    },
+    {
+      "qid": 5,
+      "index": 4,
+      "status": "existing-proxy-review",
+      "rc02": {
+        "qid": 1,
+        "index": 0,
+        "d": "v",
+        "tags": [
+          "elegant"
+        ],
+        "text": "端莊的儀態、從容優雅的氣質。"
+      },
+      "note": "User-approved elegance mapping; existing appearance option retains primary signal, full contrast wording not integrated"
+    },
+    {
+      "qid": 5,
+      "index": 5,
+      "status": "hold",
+      "rc02": null,
+      "note": "No safe single-dimension equivalent chosen"
+    },
+    {
+      "qid": 6,
+      "index": 0,
+      "status": "deferred",
+      "rc02": null,
+      "note": "No safe single-dimension equivalent chosen"
+    },
+    {
+      "qid": 6,
+      "index": 1,
+      "status": "deferred",
+      "rc02": null,
+      "note": "No safe single-dimension equivalent chosen"
+    },
+    {
+      "qid": 6,
+      "index": 2,
+      "status": "deferred",
+      "rc02": null,
+      "note": "No safe single-dimension equivalent chosen"
+    },
+    {
+      "qid": 6,
+      "index": 3,
+      "status": "deferred",
+      "rc02": null,
+      "note": "No safe single-dimension equivalent chosen"
+    },
+    {
+      "qid": 6,
+      "index": 4,
+      "status": "deferred",
+      "rc02": null,
+      "note": "No safe single-dimension equivalent chosen"
+    },
+    {
+      "qid": 6,
+      "index": 5,
+      "status": "deferred",
+      "rc02": null,
+      "note": "No safe single-dimension equivalent chosen"
+    },
+    {
+      "qid": 7,
+      "index": 0,
+      "status": "existing-proxy-review",
+      "rc02": {
+        "qid": 23,
+        "index": 0,
+        "d": "a",
+        "tags": [
+          "chemistry"
+        ],
+        "text": "興趣相投的夥伴聚在一起，聊起彼此懂得的典故就停不下來。"
+      },
+      "note": "Existing proxy, not exact semantic equivalence"
+    },
+    {
+      "qid": 7,
+      "index": 1,
+      "status": "hold",
+      "rc02": null,
+      "note": "Direct attention to candidate; defer to dynamic discrimination"
+    },
+    {
+      "qid": 7,
+      "index": 2,
+      "status": "hold",
+      "rc02": null,
+      "note": "No safe single-dimension equivalent chosen"
+    },
+    {
+      "qid": 7,
+      "index": 3,
+      "status": "existing-proxy-review",
+      "rc02": {
+        "qid": 17,
+        "index": 0,
+        "d": "a",
+        "tags": [
+          "showcase"
+        ],
+        "text": "以精湛的技術完成令人難以置信的行動。"
+      },
+      "note": "Existing proxy, not exact semantic equivalence"
+    },
+    {
+      "qid": 7,
+      "index": 4,
+      "status": "existing-proxy-review",
+      "rc02": {
+        "qid": 11,
+        "index": 0,
+        "d": "a",
+        "tags": [
+          "softening"
+        ],
+        "text": "曾經對彼此抱有成見，後來逐漸願意理解對方。"
+      },
+      "note": "Existing proxy, not exact semantic equivalence"
+    },
+    {
+      "qid": 7,
+      "index": 5,
+      "status": "hold",
+      "rc02": null,
+      "note": "No safe single-dimension equivalent chosen"
+    },
+    {
+      "qid": 8,
+      "index": 0,
+      "status": "deferred",
+      "rc02": null,
+      "note": "No safe single-dimension equivalent chosen"
+    },
+    {
+      "qid": 8,
+      "index": 1,
+      "status": "deferred",
+      "rc02": null,
+      "note": "No safe single-dimension equivalent chosen"
+    },
+    {
+      "qid": 8,
+      "index": 2,
+      "status": "deferred",
+      "rc02": null,
+      "note": "No safe single-dimension equivalent chosen"
+    },
+    {
+      "qid": 8,
+      "index": 3,
+      "status": "deferred",
+      "rc02": null,
+      "note": "No safe single-dimension equivalent chosen"
+    },
+    {
+      "qid": 8,
+      "index": 4,
+      "status": "deferred",
+      "rc02": null,
+      "note": "No safe single-dimension equivalent chosen"
+    },
+    {
+      "qid": 8,
+      "index": 5,
+      "status": "deferred",
+      "rc02": null,
+      "note": "No safe single-dimension equivalent chosen"
+    },
+    {
+      "qid": 9,
+      "index": 0,
+      "status": "existing-proxy-review",
+      "rc02": {
+        "qid": 26,
+        "index": 0,
+        "d": "p",
+        "tags": [
+          "hobby",
+          "enthusiasm"
+        ],
+        "text": "在戰車博物館裡，她興奮地向你介紹各種戰車的歷史與細節。"
+      },
+      "note": "Existing proxy, not exact semantic equivalence"
+    },
+    {
+      "qid": 9,
+      "index": 1,
+      "status": "existing-proxy-review",
+      "rc02": {
+        "qid": 26,
+        "index": 1,
+        "d": "p",
+        "tags": [
+          "hobby",
+          "easygoing"
+        ],
+        "text": "一起在街上閒逛，偶爾聊聊彼此感興趣的歷史話題。"
+      },
+      "note": "Existing proxy, not exact semantic equivalence"
+    },
+    {
+      "qid": 9,
+      "index": 2,
+      "status": "existing-proxy-review",
+      "rc02": {
+        "qid": 26,
+        "index": 2,
+        "d": "p",
+        "tags": [
+          "energy",
+          "care"
+        ],
+        "text": "一起準備晚餐，享受她自然又熱鬧的相處方式。"
+      },
+      "note": "Existing proxy, not exact semantic equivalence"
+    },
+    {
+      "qid": 9,
+      "index": 3,
+      "status": "existing-proxy-review",
+      "rc02": {
+        "qid": 26,
+        "index": 3,
+        "d": "p",
+        "tags": [
+          "strict",
+          "pride"
+        ],
+        "text": "一起練習，聽她談起未來的想法。"
+      },
+      "note": "Existing proxy, not exact semantic equivalence"
+    },
+    {
+      "qid": 9,
+      "index": 4,
+      "status": "existing-proxy-review",
+      "rc02": {
+        "qid": 26,
+        "index": 4,
+        "d": "p",
+        "tags": [
+          "skill",
+          "wit"
+        ],
+        "text": "一起看一場戰車比賽，愉快地討論雙方的戰術表現。"
+      },
+      "note": "Existing proxy, not exact semantic equivalence"
+    },
+    {
+      "qid": 9,
+      "index": 5,
+      "status": "existing-proxy-review",
+      "rc02": {
+        "qid": 26,
+        "index": 5,
+        "d": "p",
+        "tags": [
+          "quiet",
+          "calm"
+        ],
+        "text": "在咖啡廳各自做著喜歡的事情，偶爾聊上幾句。"
+      },
+      "note": "Existing proxy, not exact semantic equivalence"
+    },
+    {
+      "qid": 10,
+      "index": 0,
+      "status": "existing-proxy-review",
+      "rc02": {
+        "qid": 27,
+        "index": 0,
+        "d": "p",
+        "tags": [
+          "strict",
+          "care"
+        ],
+        "text": "要求很高，重要時刻卻展現體貼。"
+      },
+      "note": "Existing proxy, not exact semantic equivalence"
+    },
+    {
+      "qid": 10,
+      "index": 1,
+      "status": "existing-proxy-review",
+      "rc02": {
+        "qid": 27,
+        "index": 1,
+        "d": "p",
+        "tags": [
+          "hobby",
+          "energy"
+        ],
+        "text": "談起喜歡的事物，表情語氣格外生動。"
+      },
+      "note": "Existing proxy, not exact semantic equivalence"
+    },
+    {
+      "qid": 10,
+      "index": 2,
+      "status": "existing-proxy-review",
+      "rc02": {
+        "qid": 27,
+        "index": 2,
+        "d": "p",
+        "tags": [
+          "lead",
+          "humor"
+        ],
+        "text": "身為隊長，卻毫無架子地開玩笑。"
+      },
+      "note": "Existing proxy, not exact semantic equivalence"
+    },
+    {
+      "qid": 10,
+      "index": 3,
+      "status": "existing-proxy-review",
+      "rc02": {
+        "qid": 11,
+        "index": 0,
+        "d": "a",
+        "tags": [
+          "softening"
+        ],
+        "text": "曾經對彼此抱有成見，後來逐漸願意理解對方。"
+      },
+      "note": "Existing proxy, not exact semantic equivalence"
+    },
+    {
+      "qid": 10,
+      "index": 4,
+      "status": "existing-proxy-review",
+      "rc02": {
+        "qid": 27,
+        "index": 4,
+        "d": "p",
+        "tags": [
+          "easygoing",
+          "dependable"
+        ],
+        "text": "平時總是一副輕鬆自在的模樣，遇到需要認真處理的事情時卻十分可靠。"
+      },
+      "note": "Existing proxy, not exact semantic equivalence"
+    },
+    {
+      "qid": 10,
+      "index": 5,
+      "status": "existing-proxy-review",
+      "rc02": {
+        "qid": 14,
+        "index": 0,
+        "d": "a",
+        "tags": [
+          "respect"
+        ],
+        "text": "即使輸掉比賽，依然由衷肯定對手的表現。"
+      },
+      "note": "Existing proxy, not exact semantic equivalence"
+    }
+  ],
+  "policy": "Do not force cross-dimension choices into one dimension or add duplicate questions; keep existing scoring.",
+  "next": "Review hold and proxy choices for actual incremental information; prioritize UX experiment over adding all historical content."
+}
