@@ -1,0 +1,82 @@
+{
+  "status": "proposal checkpoint; no implementation",
+  "baseline": "gup-v0140-rc01.html",
+  "constraints": {
+    "totalQuestions": "8–10 including opening",
+    "feedback": "optional post-result QA only",
+    "privacy": "local JSON export; no new external telemetry"
+  },
+  "existing": {
+    "answer": [
+      "id",
+      "d",
+      "selected",
+      "skip",
+      "elapsedMs"
+    ],
+    "feedback": [
+      "fit",
+      "favorite",
+      "length",
+      "scene",
+      "comment",
+      "unexpected",
+      "surpriseFit",
+      "appearanceFit",
+      "surpriseReason",
+      "explanationFit",
+      "discoveryFit"
+    ],
+    "limitations": [
+      "elapsed includes hidden and preview time",
+      "back discards prior answer and resets timer",
+      "no question-level subjective rating"
+    ]
+  },
+  "proposed": {
+    "schemaVersion": 2,
+    "session": [
+      "buildId",
+      "questionBankRevision",
+      "mappingRevision",
+      "scoringRevision"
+    ],
+    "attempt": [
+      "questionId",
+      "attemptIndex",
+      "wallMs",
+      "visibleQuestionMs",
+      "selectionChangeCount",
+      "selected",
+      "exitType"
+    ],
+    "optionalPostResult": {
+      "overall": [
+        "enjoyment",
+        "recall",
+        "expressiveness",
+        "resultFit",
+        "discoveryFit"
+      ],
+      "questionFlags": [
+        "stimulatedRecall",
+        "hardToRecall",
+        "similarOptions",
+        "noSuitableOption",
+        "unclearWording",
+        "repetitive"
+      ],
+      "ratingScale": "1–5 with null for unanswered; reuse existing fields where equivalent",
+      "questionFlagUI": "optional select memorable or problematic questions; no mandatory per-question rating"
+    },
+    "analysis": [
+      "compare same question revision and option count",
+      "report median and sample size; distinguish active visible time from wall time",
+      "cross-tab recall and frustration with time",
+      "track skip and cap saturation without assuming dislike",
+      "compare rank movement and mapping evidence",
+      "do not infer causality from one tester or timing alone"
+    ]
+  },
+  "next": "Continue golden question bank recovery and mapping research; implement QA instrumentation in next human-test candidate, not as separate product feature."
+}
