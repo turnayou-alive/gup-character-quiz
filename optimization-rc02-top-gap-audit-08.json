@@ -1,0 +1,60 @@
+{
+  "baseline": "gup-v0140-rc02.html",
+  "seed": 38219,
+  "method": "same fixed-path randomized simulation as checkpoint 05; ranking reimplementation; no skipped answers or dynamic selection",
+  "all": {
+    "n": 600,
+    "tie": 0,
+    "within001": 183,
+    "within002": 333,
+    "within003": 400,
+    "within006": 545,
+    "within010": 590,
+    "median": 0.01763751319161766,
+    "max": 0.14087500000000003
+  },
+  "byLength": [
+    {
+      "totalQuestions": 8,
+      "n": 200,
+      "tie": 0,
+      "within001": 58,
+      "within002": 108,
+      "within003": 132,
+      "within006": 179,
+      "within010": 198,
+      "median": 0.017989156268567952,
+      "max": 0.11216666666666664
+    },
+    {
+      "totalQuestions": 9,
+      "n": 200,
+      "tie": 0,
+      "within001": 59,
+      "within002": 114,
+      "within003": 132,
+      "within006": 181,
+      "within010": 194,
+      "median": 0.01680950585362348,
+      "max": 0.14087500000000003
+    },
+    {
+      "totalQuestions": 10,
+      "n": 200,
+      "tie": 0,
+      "within001": 66,
+      "within002": 111,
+      "within003": 136,
+      "within006": 185,
+      "within010": 198,
+      "median": 0.017668149752993384,
+      "max": 0.11444647332617258
+    }
+  ],
+  "limitations": [
+    "Synthetic randomized paths are not empirical user probabilities.",
+    "Fixed path does not reproduce dynamic selection or early stopping.",
+    "Scores are uncalibrated relative indices, not probabilities."
+  ],
+  "recommendation": "Do not reserve a mandatory named-candidate question; prioritize broad trait and scene discrimination. Consider optional named confirmation only after UX evidence."
+}
