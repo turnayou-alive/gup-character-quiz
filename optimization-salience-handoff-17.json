@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-14",
+  "status": "user-approved end-of-session checkpoint",
+  "baseline": "gup-v0140-rc04.html",
+  "scale": {
+    "purpose": "Represent how salient a trait is to the character's appeal, not merely whether it exists or objective competence.",
+    "bands": [
+      {
+        "min": 0.95,
+        "max": 1,
+        "label": "core signature appeal"
+      },
+      {
+        "min": 0.8,
+        "max": 0.94,
+        "label": "strong distinctive trait"
+      },
+      {
+        "min": 0.55,
+        "max": 0.79,
+        "label": "supported secondary trait"
+      },
+      {
+        "min": 0.25,
+        "max": 0.54,
+        "label": "ordinary trait"
+      },
+      {
+        "min": 0.1,
+        "max": 0.24,
+        "label": "occasional or non-distinctive"
+      },
+      {
+        "min": 0,
+        "max": 0.09,
+        "label": "clearly not matching"
+      }
+    ],
+    "unknown": "unset; distinguish lack of evidence from non-match",
+    "implementation": "Apply case by case during evidence review, not by global compression. Do not force differences among similar crew members or tune to user's favorite ranking.",
+    "risk": "RC04 missing trait fallback .15 can exceed known low values; keep algorithm unchanged and test after evidence review."
+  },
+  "decisions": [
+    "Remove named candidate C questions from core; accept close favorites and natural replay variation.",
+    "Retain three dimensions and concise evidence-linked reasons for every recommendation.",
+    "Separate granular trait semantics before merging options; distinguish source scene, character attribution and user preference.",
+    "Growth and finding one's own path require narrative before/after evidence; distinguish highlight, teamwork and individual growth.",
+    "Shared crew ability and interests may legitimately match; only differentiate with evidence.",
+    "Assistant leads research using official profiles, animated canon and corroborated fan sources; ask user only about genuinely uncertain or subjective points."
+  ],
+  "state": {
+    "characters": 65,
+    "existingMemberships": 1312,
+    "coreOptions": 183,
+    "priorityFlagged": 175,
+    "candidateChanges": 22,
+    "newDetailRecords": 13,
+    "inventoryComplete": true,
+    "traitEvidenceAuditComplete": false,
+    "productionChanged": false,
+    "scoringChanged": false,
+    "rawQAUploaded": false
+  },
+  "prior": [
+    {
+      "checkpoint": 13,
+      "file": "optimization-erwin-user-review-13.json",
+      "commit": "b756ffa48bdb1c898dbd926d84d5bb6a2af13e4e"
+    },
+    {
+      "checkpoint": 14,
+      "file": "optimization-history-team-review-14.json",
+      "commit": "b5149a743bffca71b9a34868794d0851804baa6f"
+    },
+    {
+      "checkpoint": 15,
+      "file": "optimization-all-character-audit-15.json",
+      "commit": "067a82ed589a2a39d78c29352f9fcce5c604b41d"
+    },
+    {
+      "checkpoint": 16,
+      "file": "optimization-shared-trait-evidence-policy-16.json",
+      "commit": "373e23b4e8bbad6bdbe9858a7852a518166ac88f"
+    }
+  ],
+  "erwin": {
+    "pendingCandidateOverrides": {
+      "loyal": 0.3,
+      "enthusiasm": 0.25,
+      "resilience": 0.15,
+      "bookish": 0.05,
+      "hobby": 1,
+      "individual": 1,
+      "skill": 0.9,
+      "showcase": 0.9,
+      "teamwork": 0.85
+    },
+    "note": "Latest scale proposals accepted in principle; individual numbers are editorial candidates, not explicit individual approvals. Preserve prior evidence. Macaroni II command user-observed; inventor and transfer route unresolved."
+  },
+  "next": [
+    "Resume evidence audit for all 65 characters by school/crew, prioritizing flagged narrative and attribution issues; verify sources directly and track uncertainty.",
+    "Record corrections and unresolved questions separately; do not ask user to complete every character profile.",
+    "Audit all option mappings for semantic compression, near-synonyms, overlap and scene specificity; retain granular evidence.",
+    "Integrate validated corrections into separate RC05 candidate only after sufficient review; replay real QA and run browser/dynamic regression; preserve RC04 and formal release."
+  ],
+  "limitations": [
+    "Fandom direct access previously blocked; use alternate corroborated sources.",
+    "Existing candidate corrections are not fully source-verified or applied to HTML.",
+    "No new web research or code changes in this checkpoint."
+  ]
+}
