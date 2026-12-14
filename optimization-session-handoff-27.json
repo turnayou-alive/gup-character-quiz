@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-15",
+  "status": "end-of-session handoff",
+  "baseline": "gup-v0140-rc04.html",
+  "verifiedFiles": [
+    {
+      "path": "optimization-salience-handoff-17.json",
+      "sha": "65f82fc1ded3371170c7e8953b4429d9960cc320",
+      "status": "user-approved end-of-session checkpoint"
+    },
+    {
+      "path": "optimization-rabbit-anteater-evidence-18.json",
+      "sha": "4c94692e69273ecee72dce1d4c2833f65076b03e",
+      "status": "partial evidence audit of 9 characters; candidate changes only"
+    },
+    {
+      "path": "optimization-nekonya-episode5-evidence-19.json",
+      "error": "NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+    },
+    {
+      "path": "optimization-leopon-nekonya-evidence-20.json",
+      "sha": "a1070abfffb7212c3e780c05ce669c1946d29e52",
+      "status": "source-backed detail candidates; no live changes"
+    },
+    {
+      "path": "optimization-session-semantic-guard-21.json",
+      "sha": "54c7de9e15e7946c1d94832dff98db245e823e8e",
+      "status": "user-approved UX constraint; preliminary mapping audit"
+    },
+    {
+      "path": "optimization-ankou-turtle-evidence-22.json",
+      "sha": "dc3e0a34f75308c70c75469221d8c204d6c7d02e",
+      "status": "official-profile evidence review; candidate data only"
+    },
+    {
+      "path": "optimization-ankou-turtle-user-calibration-24.json",
+      "sha": "0004458b3284c41c0dc91af3ee20375fe25147ba",
+      "status": "user-reviewed candidate corrections; not deployed"
+    },
+    {
+      "path": "optimization-duck-mallard-evidence-25.json",
+      "sha": "690d04a0f38eab64dd5350aa124ab0c0d150c768",
+      "status": "partial source-verified review; candidate only"
+    },
+    {
+      "path": "optimization-duck-mallard-salience-26.json",
+      "sha": "2d47f6b26f6a8b5b2e98eb2201b66c262e06a680",
+      "status": "user-directed salience recalibration; candidate only"
+    }
+  ],
+  "decisions": [
+    "Preserve granular traits; salience rather than mere ability or official setting determines membership.",
+    "Compare official profiles, animated scenes and qualitative fan impressions; no manga-only evidence.",
+    "Do not force differences between crew members, or inflate trait count into scoring advantage.",
+    "Distinguish knowledge, domain skill, technical highlight, comic highlight, received recognition, devotion, deliberate sacrifice and tactical exchange.",
+    "Maximum eight effective discrimination questions per latest user direction; reconcile opening question during integration.",
+    "No semantically near-duplicate choices in a single session, including unselected and skipped options; defer implementation to question-bank and selection stage.",
+    "Two CP25 candidate intents accepted: recovery of purpose and shared goal perseverance."
+  ],
+  "latestCalibration": "CP24 supersedes CP22 Ankou/Turtle proposals and recovers unsaved Yuzu CP23 decisions; CP26 supersedes affected CP25 Duck/Mallard proposals. CP20 preserves Nekonya episode 5 rescue and appearance/ability contrast.",
+  "next": [
+    "Continue Hippo remaining individual evidence and Shark team; then other schools.",
+    "Use stricter salience standard and flag only genuine unresolved issues for user.",
+    "Consolidate candidate revisions and source evidence; audit semantic mapping and session uniqueness before RC05 integration and regression."
+  ],
+  "limitations": [
+    "All revisions remain candidate data, not applied to HTML or scoring.",
+    "Full 65-character evidence adjudication not complete; some fan sources accessible only as excerpts.",
+    "CP19 if absent is covered by CP20 for core Nekonya evidence; CP23 previously absent and recovered in CP24."
+  ]
+}
