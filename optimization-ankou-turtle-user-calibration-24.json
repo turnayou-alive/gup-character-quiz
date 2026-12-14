@@ -1,0 +1,178 @@
+{
+  "baseline": "gup-v0140-rc04.html",
+  "status": "user-reviewed candidate corrections; not deployed",
+  "extends": "optimization-ankou-turtle-evidence-22.json",
+  "yuzuRecovery": {
+    "note": "CP23 file absent on readback; recover prior conversation decisions here rather than claim previous commit succeeded",
+    "id": 6,
+    "overrides": {
+      "p": {
+        "skill": 0.8,
+        "talent": null
+      },
+      "a": {
+        "showcase": null,
+        "support": 0.95
+      }
+    },
+    "details": {
+      "administrative_competence": 0.9,
+      "quiet_behind_scenes_contribution": 0.95,
+      "gentle_temperament": 0.95,
+      "driving_skill": 0.7
+    },
+    "withdraw": [
+      "unexpected_driving_talent"
+    ],
+    "evidence": "User emphasizes quiet administrative work rather than signature driving highlight; earlier assistant reported qualitative fan impressions, not independently reverified here."
+  },
+  "characters": [
+    {
+      "id": 1,
+      "overrides": {
+        "p": {
+          "skill": 0.4
+        },
+        "a": {
+          "effort": 0.35,
+          "belong": 0.15
+        }
+      },
+      "details": {
+        "communication_skill": 0.65
+      },
+      "evidence": "User: ordinary competence and effort should not dilute signature specialists; no deep belonging arc."
+    },
+    {
+      "id": 2,
+      "overrides": {
+        "p": {
+          "skill": 0.6
+        },
+        "a": {
+          "showcase": 0.45,
+          "effort": 0.45,
+          "recognition": 0.95
+        }
+      },
+      "details": {
+        "flower_arrangement_skill": 1,
+        "artistic_self_expression": 1,
+        "personal_aspiration": 0.95,
+        "received_recognition": 0.95,
+        "cross_domain_creative_inspiration": 0.95
+      },
+      "evidence": "User: flower arrangement with impact of tank gun; recognition received, not recognition of others; relatively quick payoff."
+    },
+    {
+      "id": 3,
+      "overrides": {
+        "p": {
+          "skill": 0.65
+        },
+        "a": {
+          "showcase": 0.65
+        }
+      },
+      "details": {
+        "tank_knowledge": 1,
+        "tank_interest": 1,
+        "reconnaissance_initiative": 0.95,
+        "comic_appeal": 0.85,
+        "tank_role_skill": 0.65
+      },
+      "evidence": "User: exceptional knowledge, humorous presentation; distinguish knowledge, skill, highlight."
+    },
+    {
+      "id": 0,
+      "overrides": {
+        "a": {
+          "sacrifice": 0.25
+        }
+      },
+      "details": {
+        "resourceful_use_of_limited_resources": 1
+      },
+      "evidence": "User interprets movie climax as limited-resource tactics rather than intentional sacrifice."
+    },
+    {
+      "id": 5,
+      "overrides": {
+        "a": {
+          "sacrifice": 0.25
+        }
+      },
+      "evidence": "User does not see sacrifice as signature appeal; school commitment separate."
+    },
+    {
+      "id": 7,
+      "overrides": {
+        "a": {
+          "sacrifice": 0.2,
+          "duty": 0.25,
+          "recognition": 0.15
+        }
+      },
+      "details": {
+        "school_devotion": 0.9
+      },
+      "withdraw": [
+        "responsibility_under_anxiety .95"
+      ],
+      "evidence": "User: unusually strong devotion to school ship, much offscreen; personal recognition and new responsibility not salient; assignment better understood as Anzu's initiative."
+    }
+  ],
+  "mappingRules": [
+    {
+      "tag": "skill",
+      "split": [
+        "knowledge_depth",
+        "domain_specific_skill",
+        "ordinary_role_competence"
+      ],
+      "note": "Do not automatically roll high knowledge or non-tank specialist skill into high tank-operation skill."
+    },
+    {
+      "tag": "showcase",
+      "split": [
+        "technical_highlight",
+        "comic_highlight",
+        "key_contribution"
+      ],
+      "note": "Scene and audience salience required."
+    },
+    {
+      "tag": "recognition",
+      "split": [
+        "received_recognition",
+        "recognizing_others"
+      ],
+      "note": "Direction matters; existing recognition options are receiving recognition."
+    },
+    {
+      "tag": "sacrifice",
+      "split": [
+        "deliberate_self_expenditure_for_team",
+        "institutional_devotion",
+        "limited_resource_tactics"
+      ],
+      "note": "User examples: Katyusha shielding in film opening exhibition; Pravda protecting Katyusha; Mika crew one-for-four. Verify scene and intention individually before memberships."
+    },
+    {
+      "tag": "effort",
+      "split": [
+        "long_term_training_payoff",
+        "short_arc_resolution",
+        "qualification_achievement"
+      ],
+      "note": "Completion alone does not establish effort intensity."
+    }
+  ],
+  "constraints": [
+    "Maximum eight effective discrimination questions per latest user clarification; opening and total UX count to reconcile during integration.",
+    "No automatic mapping from granular details to existing score; no algorithm/HTML change.",
+    "All numerical values editorial proposals; source is user interpretation, not independently verified scene research.",
+    "Preserve session-wide semantic uniqueness CP21."
+  ],
+  "next": "Continue character audit; verify sacrifice exemplars and distinguish deliberate sacrifice from tactical exchange; revise option semantics during later integration."
+}
