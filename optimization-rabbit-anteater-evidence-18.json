@@ -1,0 +1,901 @@
+{
+  "baseline": "gup-v0140-rc04.html",
+  "extends": "optimization-salience-handoff-17.json",
+  "status": "partial evidence audit of 9 characters; candidate changes only",
+  "sources": {
+    "rabbit": "https://momiji-mypace-life.com/2017/03/07/post-178/",
+    "azusa": "https://girls-und-panzer.jp/chara/azusa/",
+    "saki": "https://girls-und-panzer-finale.jp/chara/saki/",
+    "karina": "https://girls-und-panzer.jp/chara/karina/",
+    "aya": "https://girls-und-panzer.jp/chara/aya/",
+    "neko": "https://girls-und-panzer.jp/chara/nekonya/",
+    "momo": "https://girls-und-panzer.jp/chara/momoga/",
+    "piyo": "https://girls-und-panzer.jp/chara/piyotan/",
+    "cast": "https://www.sunrise-world.net/news/news.php?id=26334"
+  },
+  "rows": [
+    {
+      "id": 16,
+      "name": "澤梓",
+      "review": [
+        {
+          "t": "duty",
+          "value": 0.95,
+          "disposition": "not-adjudicated"
+        },
+        {
+          "t": "change",
+          "value": 0.8,
+          "disposition": "requires-specific-personal-evidence"
+        },
+        {
+          "t": "path",
+          "value": 0.7,
+          "disposition": "requires-specific-personal-evidence"
+        },
+        {
+          "t": "effort",
+          "value": 0.95,
+          "disposition": "requires-specific-personal-evidence"
+        },
+        {
+          "t": "showcase",
+          "value": 0.4,
+          "disposition": "not-adjudicated"
+        },
+        {
+          "t": "teamwork",
+          "value": 1,
+          "disposition": "retain-team-scope"
+        },
+        {
+          "t": "acceptance",
+          "value": 0.4,
+          "disposition": "requires-specific-personal-evidence"
+        },
+        {
+          "t": "recognition",
+          "value": 0.75,
+          "disposition": "requires-specific-personal-evidence"
+        },
+        {
+          "t": "belong",
+          "value": 0.65,
+          "disposition": "requires-specific-personal-evidence"
+        },
+        {
+          "t": "support",
+          "value": 0.9,
+          "disposition": "not-adjudicated"
+        },
+        {
+          "t": "underdog",
+          "value": 0.95,
+          "disposition": "not-adjudicated"
+        },
+        {
+          "t": "growth",
+          "value": 0.9,
+          "disposition": "requires-specific-personal-evidence"
+        }
+      ],
+      "details": [
+        {
+          "id": 16,
+          "d": "a",
+          "t": "crew_growth",
+          "value": 0.95,
+          "why": "從初戰逃離到決賽及劇場版自主作戰；粉絲場景考據，團隊層級",
+          "source": "https://momiji-mypace-life.com/2017/03/07/post-178/",
+          "scope": "team",
+          "scoring": false
+        },
+        {
+          "id": 16,
+          "d": "p",
+          "t": "cautious_leadership",
+          "value": 0.9,
+          "why": "官方描述慎重且照顧同伴的領導者",
+          "source": "https://girls-und-panzer.jp/chara/azusa/",
+          "scope": "individual",
+          "scoring": false
+        },
+        {
+          "id": 16,
+          "d": "a",
+          "t": "leadership_development",
+          "value": 0.9,
+          "why": "從早期失敗至自主指揮的場景序列，粉絲考據",
+          "source": "https://momiji-mypace-life.com/2017/03/07/post-178/",
+          "scope": "individual",
+          "scoring": false
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "山鄉步",
+      "review": [
+        {
+          "t": "belong",
+          "value": 0.8,
+          "disposition": "requires-specific-personal-evidence"
+        },
+        {
+          "t": "effort",
+          "value": 0.7,
+          "disposition": "requires-specific-personal-evidence"
+        },
+        {
+          "t": "showcase",
+          "value": 0.4,
+          "disposition": "not-adjudicated"
+        },
+        {
+          "t": "teamwork",
+          "value": 1,
+          "disposition": "retain-team-scope"
+        },
+        {
+          "t": "acceptance",
+          "value": 0.4,
+          "disposition": "requires-specific-personal-evidence"
+        }
+      ],
+      "details": [
+        {
+          "id": 17,
+          "d": "a",
+          "t": "crew_growth",
+          "value": 0.95,
+          "why": "從初戰逃離到決賽及劇場版自主作戰；粉絲場景考據，團隊層級",
+          "source": "https://momiji-mypace-life.com/2017/03/07/post-178/",
+          "scope": "team",
+          "scoring": false
+        },
+        {
+          "id": 17,
+          "d": "a",
+          "t": "gunnery_development",
+          "value": 0.8,
+          "why": "劇場版射擊效率較先前提升；粉絲考據，不能精確區分兩人",
+          "source": "https://momiji-mypace-life.com/2017/03/07/post-178/",
+          "scope": "individual",
+          "scoring": false
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "name": "丸山紗希",
+      "review": [
+        {
+          "t": "effort",
+          "value": 0.7,
+          "disposition": "requires-specific-personal-evidence"
+        },
+        {
+          "t": "showcase",
+          "value": 0.4,
+          "disposition": "candidate-corrected"
+        },
+        {
+          "t": "teamwork",
+          "value": 1,
+          "disposition": "retain-team-scope"
+        },
+        {
+          "t": "acceptance",
+          "value": 0.4,
+          "disposition": "requires-specific-personal-evidence"
+        },
+        {
+          "t": "reveal",
+          "value": 0.3,
+          "disposition": "requires-specific-personal-evidence"
+        }
+      ],
+      "details": [
+        {
+          "id": 18,
+          "d": "a",
+          "t": "crew_growth",
+          "value": 0.95,
+          "why": "從初戰逃離到決賽及劇場版自主作戰；粉絲場景考據，團隊層級",
+          "source": "https://momiji-mypace-life.com/2017/03/07/post-178/",
+          "scope": "team",
+          "scoring": false
+        },
+        {
+          "id": 18,
+          "d": "a",
+          "t": "loading_development",
+          "value": 0.8,
+          "why": "劇場版連續交戰的裝填效率；粉絲考據，不區分兩人",
+          "source": "https://momiji-mypace-life.com/2017/03/07/post-178/",
+          "scope": "individual",
+          "scoring": false
+        },
+        {
+          "id": 18,
+          "d": "a",
+          "t": "laconic_crucial_insight",
+          "value": 0.95,
+          "why": "官方明示平時寡言、偶爾以一句話救隊",
+          "source": "https://girls-und-panzer-finale.jp/chara/saki/",
+          "scope": "individual",
+          "scoring": false
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "name": "阪口桂利奈",
+      "review": [
+        {
+          "t": "change",
+          "value": 0.8,
+          "disposition": "requires-specific-personal-evidence"
+        },
+        {
+          "t": "belong",
+          "value": 0.8,
+          "disposition": "requires-specific-personal-evidence"
+        },
+        {
+          "t": "effort",
+          "value": 0.7,
+          "disposition": "requires-specific-personal-evidence"
+        },
+        {
+          "t": "showcase",
+          "value": 0.4,
+          "disposition": "not-adjudicated"
+        },
+        {
+          "t": "teamwork",
+          "value": 1,
+          "disposition": "retain-team-scope"
+        },
+        {
+          "t": "acceptance",
+          "value": 0.4,
+          "disposition": "requires-specific-personal-evidence"
+        },
+        {
+          "t": "growth",
+          "value": 0.8,
+          "disposition": "requires-specific-personal-evidence"
+        }
+      ],
+      "details": [
+        {
+          "id": 19,
+          "d": "a",
+          "t": "crew_growth",
+          "value": 0.95,
+          "why": "從初戰逃離到決賽及劇場版自主作戰；粉絲場景考據，團隊層級",
+          "source": "https://momiji-mypace-life.com/2017/03/07/post-178/",
+          "scope": "team",
+          "scoring": false
+        },
+        {
+          "id": 19,
+          "d": "p",
+          "t": "digital_storage_concern",
+          "value": 0.65,
+          "why": "官方描述關心硬碟剩餘空間，具體興趣種類仍需查證",
+          "source": "https://girls-und-panzer.jp/chara/karina/",
+          "scope": "individual",
+          "scoring": false
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "name": "宇津木優季",
+      "review": [
+        {
+          "t": "belong",
+          "value": 0.8,
+          "disposition": "requires-specific-personal-evidence"
+        },
+        {
+          "t": "effort",
+          "value": 0.7,
+          "disposition": "requires-specific-personal-evidence"
+        },
+        {
+          "t": "showcase",
+          "value": 0.4,
+          "disposition": "not-adjudicated"
+        },
+        {
+          "t": "teamwork",
+          "value": 1,
+          "disposition": "retain-team-scope"
+        },
+        {
+          "t": "acceptance",
+          "value": 0.4,
+          "disposition": "requires-specific-personal-evidence"
+        },
+        {
+          "t": "chemistry",
+          "value": 0.9,
+          "disposition": "not-adjudicated"
+        },
+        {
+          "t": "reveal",
+          "value": 0.7,
+          "disposition": "requires-specific-personal-evidence"
+        }
+      ],
+      "details": [
+        {
+          "id": 20,
+          "d": "a",
+          "t": "crew_growth",
+          "value": 0.95,
+          "why": "從初戰逃離到決賽及劇場版自主作戰；粉絲場景考據，團隊層級",
+          "source": "https://momiji-mypace-life.com/2017/03/07/post-178/",
+          "scope": "team",
+          "scoring": false
+        },
+        {
+          "id": 20,
+          "d": "a",
+          "t": "loading_development",
+          "value": 0.8,
+          "why": "劇場版連續交戰的裝填效率；粉絲考據，不區分兩人",
+          "source": "https://momiji-mypace-life.com/2017/03/07/post-178/",
+          "scope": "individual",
+          "scoring": false
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "name": "大野綾",
+      "review": [
+        {
+          "t": "belong",
+          "value": 0.8,
+          "disposition": "requires-specific-personal-evidence"
+        },
+        {
+          "t": "effort",
+          "value": 0.7,
+          "disposition": "requires-specific-personal-evidence"
+        },
+        {
+          "t": "showcase",
+          "value": 0.4,
+          "disposition": "not-adjudicated"
+        },
+        {
+          "t": "teamwork",
+          "value": 1,
+          "disposition": "retain-team-scope"
+        },
+        {
+          "t": "acceptance",
+          "value": 0.4,
+          "disposition": "requires-specific-personal-evidence"
+        }
+      ],
+      "details": [
+        {
+          "id": 21,
+          "d": "a",
+          "t": "crew_growth",
+          "value": 0.95,
+          "why": "從初戰逃離到決賽及劇場版自主作戰；粉絲場景考據，團隊層級",
+          "source": "https://momiji-mypace-life.com/2017/03/07/post-178/",
+          "scope": "team",
+          "scoring": false
+        },
+        {
+          "id": 21,
+          "d": "a",
+          "t": "gunnery_development",
+          "value": 0.8,
+          "why": "劇場版射擊效率較先前提升；粉絲考據，不能精確區分兩人",
+          "source": "https://momiji-mypace-life.com/2017/03/07/post-178/",
+          "scope": "individual",
+          "scoring": false
+        },
+        {
+          "id": 21,
+          "d": "p",
+          "t": "quirky_collecting",
+          "value": 0.85,
+          "why": "官方描述收集有趣吊飾",
+          "source": "https://girls-und-panzer.jp/chara/aya/",
+          "scope": "individual",
+          "scoring": false
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "name": "貓喵（貓田舞）",
+      "review": [
+        {
+          "t": "change",
+          "value": 0.8,
+          "disposition": "requires-specific-personal-evidence"
+        },
+        {
+          "t": "belong",
+          "value": 0.9,
+          "disposition": "requires-specific-personal-evidence"
+        },
+        {
+          "t": "effort",
+          "value": 1,
+          "disposition": "requires-specific-personal-evidence"
+        },
+        {
+          "t": "teamwork",
+          "value": 0.85,
+          "disposition": "retain-team-scope"
+        },
+        {
+          "t": "acceptance",
+          "value": 0.65,
+          "disposition": "requires-specific-personal-evidence"
+        },
+        {
+          "t": "reveal",
+          "value": 0.9,
+          "disposition": "requires-specific-personal-evidence"
+        },
+        {
+          "t": "growth",
+          "value": 0.9,
+          "disposition": "requires-specific-personal-evidence"
+        }
+      ],
+      "details": [
+        {
+          "id": 29,
+          "d": "p",
+          "t": "online_tank_game",
+          "value": 0.95,
+          "why": "網路戰車遊戲同好",
+          "source": "https://girls-und-panzer.jp/chara/nekonya/",
+          "scope": "team",
+          "scoring": false
+        },
+        {
+          "id": 29,
+          "d": "a",
+          "t": "crew_growth",
+          "value": 0.95,
+          "why": "聲優訪談描述從操縱困難到透過遊戲練習進步",
+          "source": "https://www.sunrise-world.net/news/news.php?id=26334",
+          "scope": "team",
+          "scoring": false
+        },
+        {
+          "id": 29,
+          "d": "p",
+          "t": "modest_reserved",
+          "value": 0.85,
+          "why": "官方描述安靜謙遜",
+          "source": "https://girls-und-panzer.jp/chara/nekonya/",
+          "scope": "individual",
+          "scoring": false
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "name": "桃桃虎（百瀨多希）",
+      "review": [
+        {
+          "t": "change",
+          "value": 0.8,
+          "disposition": "requires-specific-personal-evidence"
+        },
+        {
+          "t": "belong",
+          "value": 0.8,
+          "disposition": "requires-specific-personal-evidence"
+        },
+        {
+          "t": "effort",
+          "value": 1,
+          "disposition": "requires-specific-personal-evidence"
+        },
+        {
+          "t": "teamwork",
+          "value": 0.85,
+          "disposition": "retain-team-scope"
+        },
+        {
+          "t": "acceptance",
+          "value": 0.6,
+          "disposition": "requires-specific-personal-evidence"
+        },
+        {
+          "t": "growth",
+          "value": 0.85,
+          "disposition": "requires-specific-personal-evidence"
+        }
+      ],
+      "details": [
+        {
+          "id": 30,
+          "d": "p",
+          "t": "online_tank_game",
+          "value": 0.95,
+          "why": "網路戰車遊戲同好",
+          "source": "https://girls-und-panzer.jp/chara/nekonya/",
+          "scope": "team",
+          "scoring": false
+        },
+        {
+          "id": 30,
+          "d": "a",
+          "t": "crew_growth",
+          "value": 0.95,
+          "why": "聲優訪談描述從操縱困難到透過遊戲練習進步",
+          "source": "https://www.sunrise-world.net/news/news.php?id=26334",
+          "scope": "team",
+          "scoring": false
+        },
+        {
+          "id": 30,
+          "d": "a",
+          "t": "novice_real_vehicle",
+          "value": 0.85,
+          "why": "官方描述初期實車操縱為初學者",
+          "source": "https://girls-und-panzer.jp/chara/momoga/",
+          "scope": "individual",
+          "scoring": false
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "name": "噗喲炭（日吉葵）",
+      "review": [
+        {
+          "t": "change",
+          "value": 0.8,
+          "disposition": "requires-specific-personal-evidence"
+        },
+        {
+          "t": "belong",
+          "value": 0.8,
+          "disposition": "requires-specific-personal-evidence"
+        },
+        {
+          "t": "effort",
+          "value": 1,
+          "disposition": "requires-specific-personal-evidence"
+        },
+        {
+          "t": "teamwork",
+          "value": 0.85,
+          "disposition": "retain-team-scope"
+        },
+        {
+          "t": "acceptance",
+          "value": 0.6,
+          "disposition": "requires-specific-personal-evidence"
+        },
+        {
+          "t": "growth",
+          "value": 0.85,
+          "disposition": "requires-specific-personal-evidence"
+        }
+      ],
+      "details": [
+        {
+          "id": 31,
+          "d": "p",
+          "t": "online_tank_game",
+          "value": 0.95,
+          "why": "網路戰車遊戲同好",
+          "source": "https://girls-und-panzer.jp/chara/nekonya/",
+          "scope": "team",
+          "scoring": false
+        },
+        {
+          "id": 31,
+          "d": "a",
+          "t": "crew_growth",
+          "value": 0.95,
+          "why": "聲優訪談描述從操縱困難到透過遊戲練習進步",
+          "source": "https://www.sunrise-world.net/news/news.php?id=26334",
+          "scope": "team",
+          "scoring": false
+        },
+        {
+          "id": 31,
+          "d": "p",
+          "t": "accommodating",
+          "value": 0.85,
+          "why": "官方描述好相處且接受邀請加入",
+          "source": "https://girls-und-panzer.jp/chara/piyotan/",
+          "scope": "individual",
+          "scoring": false
+        }
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "id": 18,
+      "d": "a",
+      "t": "showcase",
+      "old": 0.4,
+      "value": 0.85,
+      "why": "關鍵發言是個人高光，不限於戰車技術",
+      "source": "https://girls-und-panzer-finale.jp/chara/saki/",
+      "status": "candidate"
+    },
+    {
+      "id": 29,
+      "d": "p",
+      "t": "reserved",
+      "old": null,
+      "value": 0.85,
+      "why": "官方描述安靜謙遜",
+      "source": "https://girls-und-panzer.jp/chara/nekonya/",
+      "status": "candidate"
+    }
+  ],
+  "details": [
+    {
+      "id": 16,
+      "d": "a",
+      "t": "crew_growth",
+      "value": 0.95,
+      "why": "從初戰逃離到決賽及劇場版自主作戰；粉絲場景考據，團隊層級",
+      "source": "https://momiji-mypace-life.com/2017/03/07/post-178/",
+      "scope": "team",
+      "scoring": false
+    },
+    {
+      "id": 17,
+      "d": "a",
+      "t": "crew_growth",
+      "value": 0.95,
+      "why": "從初戰逃離到決賽及劇場版自主作戰；粉絲場景考據，團隊層級",
+      "source": "https://momiji-mypace-life.com/2017/03/07/post-178/",
+      "scope": "team",
+      "scoring": false
+    },
+    {
+      "id": 18,
+      "d": "a",
+      "t": "crew_growth",
+      "value": 0.95,
+      "why": "從初戰逃離到決賽及劇場版自主作戰；粉絲場景考據，團隊層級",
+      "source": "https://momiji-mypace-life.com/2017/03/07/post-178/",
+      "scope": "team",
+      "scoring": false
+    },
+    {
+      "id": 19,
+      "d": "a",
+      "t": "crew_growth",
+      "value": 0.95,
+      "why": "從初戰逃離到決賽及劇場版自主作戰；粉絲場景考據，團隊層級",
+      "source": "https://momiji-mypace-life.com/2017/03/07/post-178/",
+      "scope": "team",
+      "scoring": false
+    },
+    {
+      "id": 20,
+      "d": "a",
+      "t": "crew_growth",
+      "value": 0.95,
+      "why": "從初戰逃離到決賽及劇場版自主作戰；粉絲場景考據，團隊層級",
+      "source": "https://momiji-mypace-life.com/2017/03/07/post-178/",
+      "scope": "team",
+      "scoring": false
+    },
+    {
+      "id": 21,
+      "d": "a",
+      "t": "crew_growth",
+      "value": 0.95,
+      "why": "從初戰逃離到決賽及劇場版自主作戰；粉絲場景考據，團隊層級",
+      "source": "https://momiji-mypace-life.com/2017/03/07/post-178/",
+      "scope": "team",
+      "scoring": false
+    },
+    {
+      "id": 17,
+      "d": "a",
+      "t": "gunnery_development",
+      "value": 0.8,
+      "why": "劇場版射擊效率較先前提升；粉絲考據，不能精確區分兩人",
+      "source": "https://momiji-mypace-life.com/2017/03/07/post-178/",
+      "scope": "individual",
+      "scoring": false
+    },
+    {
+      "id": 21,
+      "d": "a",
+      "t": "gunnery_development",
+      "value": 0.8,
+      "why": "劇場版射擊效率較先前提升；粉絲考據，不能精確區分兩人",
+      "source": "https://momiji-mypace-life.com/2017/03/07/post-178/",
+      "scope": "individual",
+      "scoring": false
+    },
+    {
+      "id": 18,
+      "d": "a",
+      "t": "loading_development",
+      "value": 0.8,
+      "why": "劇場版連續交戰的裝填效率；粉絲考據，不區分兩人",
+      "source": "https://momiji-mypace-life.com/2017/03/07/post-178/",
+      "scope": "individual",
+      "scoring": false
+    },
+    {
+      "id": 20,
+      "d": "a",
+      "t": "loading_development",
+      "value": 0.8,
+      "why": "劇場版連續交戰的裝填效率；粉絲考據，不區分兩人",
+      "source": "https://momiji-mypace-life.com/2017/03/07/post-178/",
+      "scope": "individual",
+      "scoring": false
+    },
+    {
+      "id": 16,
+      "d": "p",
+      "t": "cautious_leadership",
+      "value": 0.9,
+      "why": "官方描述慎重且照顧同伴的領導者",
+      "source": "https://girls-und-panzer.jp/chara/azusa/",
+      "scope": "individual",
+      "scoring": false
+    },
+    {
+      "id": 16,
+      "d": "a",
+      "t": "leadership_development",
+      "value": 0.9,
+      "why": "從早期失敗至自主指揮的場景序列，粉絲考據",
+      "source": "https://momiji-mypace-life.com/2017/03/07/post-178/",
+      "scope": "individual",
+      "scoring": false
+    },
+    {
+      "id": 18,
+      "d": "a",
+      "t": "laconic_crucial_insight",
+      "value": 0.95,
+      "why": "官方明示平時寡言、偶爾以一句話救隊",
+      "source": "https://girls-und-panzer-finale.jp/chara/saki/",
+      "scope": "individual",
+      "scoring": false
+    },
+    {
+      "id": 19,
+      "d": "p",
+      "t": "digital_storage_concern",
+      "value": 0.65,
+      "why": "官方描述關心硬碟剩餘空間，具體興趣種類仍需查證",
+      "source": "https://girls-und-panzer.jp/chara/karina/",
+      "scope": "individual",
+      "scoring": false
+    },
+    {
+      "id": 21,
+      "d": "p",
+      "t": "quirky_collecting",
+      "value": 0.85,
+      "why": "官方描述收集有趣吊飾",
+      "source": "https://girls-und-panzer.jp/chara/aya/",
+      "scope": "individual",
+      "scoring": false
+    },
+    {
+      "id": 29,
+      "d": "p",
+      "t": "online_tank_game",
+      "value": 0.95,
+      "why": "網路戰車遊戲同好",
+      "source": "https://girls-und-panzer.jp/chara/nekonya/",
+      "scope": "team",
+      "scoring": false
+    },
+    {
+      "id": 29,
+      "d": "a",
+      "t": "crew_growth",
+      "value": 0.95,
+      "why": "聲優訪談描述從操縱困難到透過遊戲練習進步",
+      "source": "https://www.sunrise-world.net/news/news.php?id=26334",
+      "scope": "team",
+      "scoring": false
+    },
+    {
+      "id": 30,
+      "d": "p",
+      "t": "online_tank_game",
+      "value": 0.95,
+      "why": "網路戰車遊戲同好",
+      "source": "https://girls-und-panzer.jp/chara/nekonya/",
+      "scope": "team",
+      "scoring": false
+    },
+    {
+      "id": 30,
+      "d": "a",
+      "t": "crew_growth",
+      "value": 0.95,
+      "why": "聲優訪談描述從操縱困難到透過遊戲練習進步",
+      "source": "https://www.sunrise-world.net/news/news.php?id=26334",
+      "scope": "team",
+      "scoring": false
+    },
+    {
+      "id": 31,
+      "d": "p",
+      "t": "online_tank_game",
+      "value": 0.95,
+      "why": "網路戰車遊戲同好",
+      "source": "https://girls-und-panzer.jp/chara/nekonya/",
+      "scope": "team",
+      "scoring": false
+    },
+    {
+      "id": 31,
+      "d": "a",
+      "t": "crew_growth",
+      "value": 0.95,
+      "why": "聲優訪談描述從操縱困難到透過遊戲練習進步",
+      "source": "https://www.sunrise-world.net/news/news.php?id=26334",
+      "scope": "team",
+      "scoring": false
+    },
+    {
+      "id": 29,
+      "d": "p",
+      "t": "modest_reserved",
+      "value": 0.85,
+      "why": "官方描述安靜謙遜",
+      "source": "https://girls-und-panzer.jp/chara/nekonya/",
+      "scope": "individual",
+      "scoring": false
+    },
+    {
+      "id": 30,
+      "d": "a",
+      "t": "novice_real_vehicle",
+      "value": 0.85,
+      "why": "官方描述初期實車操縱為初學者",
+      "source": "https://girls-und-panzer.jp/chara/momoga/",
+      "scope": "individual",
+      "scoring": false
+    },
+    {
+      "id": 31,
+      "d": "p",
+      "t": "accommodating",
+      "value": 0.85,
+      "why": "官方描述好相處且接受邀請加入",
+      "source": "https://girls-und-panzer.jp/chara/piyotan/",
+      "scope": "individual",
+      "scoring": false
+    }
+  ],
+  "limitations": [
+    "Rabbit scene sequence from one fan analysis, not independently watched; retain attribution uncertainty.",
+    "Anteater interview supports group growth, not precise individual skill differences.",
+    "Other traits not adjudicated; no HTML or scoring changes.",
+    "No user questions yet; research outstanding before asking."
+  ],
+  "next": "Review individual Rabbit profiles and specific scenes, then Leopon and other Oarai teams; distinguish group growth from personal arc."
+}
