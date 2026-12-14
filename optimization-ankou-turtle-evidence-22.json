@@ -1,0 +1,682 @@
+{
+  "baseline": "gup-v0140-rc04.html",
+  "extends": "optimization-session-semantic-guard-21.json",
+  "status": "official-profile evidence review; candidate data only",
+  "policy": "Session semantic uniqueness deferred to bank/selection integration; no scoring changes.",
+  "rows": [
+    {
+      "id": 0,
+      "name": "西住美穗",
+      "source": "https://girls-und-panzer-finale.jp/chara/miho/",
+      "evidence": "溫和性格與超越西住流框架的臨機戰術，凝聚團隊",
+      "narrativeReview": [
+        {
+          "tag": "belong",
+          "value": 1,
+          "status": "scene-specific evidence pending"
+        },
+        {
+          "tag": "own",
+          "value": 1,
+          "status": "scene-specific evidence pending"
+        },
+        {
+          "tag": "duty",
+          "value": 0.8,
+          "status": "not fully adjudicated"
+        },
+        {
+          "tag": "path",
+          "value": 1,
+          "status": "scene-specific evidence pending"
+        },
+        {
+          "tag": "teamwork",
+          "value": 0.9,
+          "status": "not fully adjudicated"
+        },
+        {
+          "tag": "respect",
+          "value": 0.7,
+          "status": "not fully adjudicated"
+        },
+        {
+          "tag": "acceptance",
+          "value": 0.95,
+          "status": "scene-specific evidence pending"
+        },
+        {
+          "tag": "tradition",
+          "value": 0.95,
+          "status": "not fully adjudicated"
+        },
+        {
+          "tag": "change",
+          "value": 0.65,
+          "status": "scene-specific evidence pending"
+        },
+        {
+          "tag": "sacrifice",
+          "value": 0.95,
+          "status": "scene-specific evidence pending"
+        },
+        {
+          "tag": "reveal",
+          "value": 0.3,
+          "status": "scene-specific evidence pending"
+        },
+        {
+          "tag": "reflection",
+          "value": 0.85,
+          "status": "scene-specific evidence pending"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "name": "武部沙織",
+      "source": "https://girls-und-panzer-finale.jp/chara/saori/",
+      "evidence": "手機打字與取得業餘無線電執照，通訊能力貢獻團隊",
+      "narrativeReview": [
+        {
+          "tag": "belong",
+          "value": 0.8,
+          "status": "scene-specific evidence pending"
+        },
+        {
+          "tag": "teamwork",
+          "value": 0.8,
+          "status": "not fully adjudicated"
+        },
+        {
+          "tag": "chemistry",
+          "value": 0.95,
+          "status": "not fully adjudicated"
+        },
+        {
+          "tag": "caretaking",
+          "value": 0.95,
+          "status": "not fully adjudicated"
+        },
+        {
+          "tag": "support",
+          "value": 0.8,
+          "status": "not fully adjudicated"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "五十鈴華",
+      "source": "https://girls-und-panzer-finale.jp/chara/hana/",
+      "evidence": "華道培養集中力，砲手能力高；意欲將力量感加入花藝；會吐槽沙織",
+      "narrativeReview": [
+        {
+          "tag": "own",
+          "value": 0.95,
+          "status": "scene-specific evidence pending"
+        },
+        {
+          "tag": "recognition",
+          "value": 0.95,
+          "status": "scene-specific evidence pending"
+        },
+        {
+          "tag": "teamwork",
+          "value": 0.7,
+          "status": "not fully adjudicated"
+        },
+        {
+          "tag": "tradition",
+          "value": 0.85,
+          "status": "not fully adjudicated"
+        },
+        {
+          "tag": "effort",
+          "value": 0.85,
+          "status": "scene-specific evidence pending"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "秋山優花里",
+      "source": "https://girls-und-panzer-finale.jp/chara/yukari/",
+      "evidence": "裝填能力、豐富戰車知識、單獨進行敵隊偵察的膽識",
+      "narrativeReview": [
+        {
+          "tag": "belong",
+          "value": 0.95,
+          "status": "scene-specific evidence pending"
+        },
+        {
+          "tag": "recognition",
+          "value": 0.85,
+          "status": "scene-specific evidence pending"
+        },
+        {
+          "tag": "effort",
+          "value": 0.65,
+          "status": "scene-specific evidence pending"
+        },
+        {
+          "tag": "teamwork",
+          "value": 0.85,
+          "status": "not fully adjudicated"
+        },
+        {
+          "tag": "acceptance",
+          "value": 1,
+          "status": "scene-specific evidence pending"
+        },
+        {
+          "tag": "support",
+          "value": 0.9,
+          "status": "not fully adjudicated"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "冷泉麻子",
+      "source": "https://girls-und-panzer-finale.jp/chara/mako/",
+      "evidence": "一讀手冊即掌握駕駛，能配合美穗意圖操縱戰車",
+      "narrativeReview": [
+        {
+          "tag": "belong",
+          "value": 0.8,
+          "status": "scene-specific evidence pending"
+        },
+        {
+          "tag": "showcase",
+          "value": 1,
+          "status": "not fully adjudicated"
+        },
+        {
+          "tag": "teamwork",
+          "value": 0.8,
+          "status": "not fully adjudicated"
+        },
+        {
+          "tag": "reveal",
+          "value": 0.45,
+          "status": "scene-specific evidence pending"
+        },
+        {
+          "tag": "chemistry",
+          "value": 0.95,
+          "status": "not fully adjudicated"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "角谷杏",
+      "source": "https://girls-und-panzer-finale.jp/chara/an/",
+      "evidence": "手段強硬且有時隨便，重人情、重視學園",
+      "narrativeReview": [
+        {
+          "tag": "path",
+          "value": 0.7,
+          "status": "scene-specific evidence pending"
+        },
+        {
+          "tag": "teamwork",
+          "value": 0.4,
+          "status": "not fully adjudicated"
+        },
+        {
+          "tag": "reveal",
+          "value": 0.35,
+          "status": "scene-specific evidence pending"
+        },
+        {
+          "tag": "support",
+          "value": 0.95,
+          "status": "not fully adjudicated"
+        },
+        {
+          "tag": "sacrifice",
+          "value": 0.9,
+          "status": "scene-specific evidence pending"
+        },
+        {
+          "tag": "underdog",
+          "value": 1,
+          "status": "not fully adjudicated"
+        },
+        {
+          "tag": "showcase",
+          "value": 0.95,
+          "status": "not fully adjudicated"
+        },
+        {
+          "tag": "duty",
+          "value": 0.95,
+          "status": "not fully adjudicated"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "小山柚子",
+      "source": "https://girls-und-panzer-finale.jp/chara/yuzuko/",
+      "evidence": "代替杏經營學生會，真理戰駕駛38(t)協助擊破強敵",
+      "narrativeReview": [
+        {
+          "tag": "belong",
+          "value": 0.8,
+          "status": "scene-specific evidence pending"
+        },
+        {
+          "tag": "teamwork",
+          "value": 0.4,
+          "status": "not fully adjudicated"
+        },
+        {
+          "tag": "support",
+          "value": 0.95,
+          "status": "not fully adjudicated"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "河嶋桃",
+      "source": "https://girls-und-panzer-finale.jp/chara/momo/",
+      "evidence": "高壓態度與危機時慌張；崇敬杏，第二次廢校危機代行其責；射擊能力差",
+      "narrativeReview": [
+        {
+          "tag": "belong",
+          "value": 0.8,
+          "status": "scene-specific evidence pending"
+        },
+        {
+          "tag": "duty",
+          "value": 1,
+          "status": "not fully adjudicated"
+        },
+        {
+          "tag": "teamwork",
+          "value": 0.4,
+          "status": "not fully adjudicated"
+        },
+        {
+          "tag": "reveal",
+          "value": 1,
+          "status": "candidate revised"
+        },
+        {
+          "tag": "recognition",
+          "value": 0.95,
+          "status": "scene-specific evidence pending"
+        },
+        {
+          "tag": "support",
+          "value": 0.95,
+          "status": "not fully adjudicated"
+        },
+        {
+          "tag": "sacrifice",
+          "value": 0.95,
+          "status": "scene-specific evidence pending"
+        }
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "id": 0,
+      "d": "p",
+      "t": "resourceful",
+      "old": 0.85,
+      "value": 0.95,
+      "reason": "臨機應變為官方明示核心",
+      "source": "https://girls-und-panzer-finale.jp/chara/miho/",
+      "status": "candidate"
+    },
+    {
+      "id": 0,
+      "d": "p",
+      "t": "leader",
+      "old": 0.85,
+      "value": 0.95,
+      "reason": "凝聚團隊",
+      "source": "https://girls-und-panzer-finale.jp/chara/miho/",
+      "status": "candidate"
+    },
+    {
+      "id": 1,
+      "d": "p",
+      "t": "skill",
+      "old": null,
+      "value": 0.85,
+      "reason": "通訊專業與無線電執照",
+      "source": "https://girls-und-panzer-finale.jp/chara/saori/",
+      "status": "candidate"
+    },
+    {
+      "id": 1,
+      "d": "a",
+      "t": "effort",
+      "old": null,
+      "value": 0.8,
+      "reason": "取得資格是具體成果；準備過程仍待場景補證",
+      "source": "https://girls-und-panzer-finale.jp/chara/saori/",
+      "status": "candidate"
+    },
+    {
+      "id": 2,
+      "d": "p",
+      "t": "skill",
+      "old": 0.85,
+      "value": 0.95,
+      "reason": "砲手能力高",
+      "source": "https://girls-und-panzer-finale.jp/chara/hana/",
+      "status": "candidate"
+    },
+    {
+      "id": 2,
+      "d": "p",
+      "t": "focus",
+      "old": 0.9,
+      "value": 0.95,
+      "reason": "花道培養集中力",
+      "source": "https://girls-und-panzer-finale.jp/chara/hana/",
+      "status": "candidate"
+    },
+    {
+      "id": 2,
+      "d": "a",
+      "t": "showcase",
+      "old": null,
+      "value": 0.85,
+      "reason": "砲手能力有證據；具體個人高光待補",
+      "source": "https://girls-und-panzer-finale.jp/chara/hana/",
+      "status": "candidate"
+    },
+    {
+      "id": 3,
+      "d": "p",
+      "t": "skill",
+      "old": null,
+      "value": 0.95,
+      "reason": "覆蓋CP15的.90候選；裝填與偵察",
+      "source": "https://girls-und-panzer-finale.jp/chara/yukari/",
+      "status": "candidate"
+    },
+    {
+      "id": 3,
+      "d": "a",
+      "t": "showcase",
+      "old": null,
+      "value": 0.95,
+      "reason": "獨自偵察敵隊的個人貢獻",
+      "source": "https://girls-und-panzer-finale.jp/chara/yukari/",
+      "status": "candidate"
+    },
+    {
+      "id": 6,
+      "d": "p",
+      "t": "skill",
+      "old": 0.8,
+      "value": 0.9,
+      "reason": "行政與駕駛專業",
+      "source": "https://girls-und-panzer-finale.jp/chara/yuzuko/",
+      "status": "candidate"
+    },
+    {
+      "id": 6,
+      "d": "a",
+      "t": "showcase",
+      "old": null,
+      "value": 0.95,
+      "reason": "真理戰具體個人駕駛貢獻",
+      "source": "https://girls-und-panzer-finale.jp/chara/yuzuko/",
+      "status": "candidate"
+    },
+    {
+      "id": 6,
+      "d": "p",
+      "t": "talent",
+      "old": null,
+      "value": 0.85,
+      "reason": "官方明示意外駕駛資質",
+      "source": "https://girls-und-panzer-finale.jp/chara/yuzuko/",
+      "status": "candidate"
+    },
+    {
+      "id": 7,
+      "d": "p",
+      "t": "dependable",
+      "old": 1,
+      "value": 0.65,
+      "reason": "區分責任感與臨危可靠，官方明示容易慌張",
+      "source": "https://girls-und-panzer-finale.jp/chara/momo/",
+      "status": "candidate"
+    },
+    {
+      "id": 7,
+      "d": "p",
+      "t": "loyal",
+      "old": 0.85,
+      "value": 0.95,
+      "reason": "崇敬杏並代行其責",
+      "source": "https://girls-und-panzer-finale.jp/chara/momo/",
+      "status": "candidate"
+    },
+    {
+      "id": 7,
+      "d": "a",
+      "t": "reveal",
+      "old": 1,
+      "value": 0.8,
+      "reason": "強勢與慌張、努力承擔的反差；不等同特定揭露場景",
+      "source": "https://girls-und-panzer-finale.jp/chara/momo/",
+      "status": "candidate"
+    }
+  ],
+  "details": [
+    {
+      "id": 0,
+      "tag": "adaptive_tactics",
+      "value": 1,
+      "evidence": "溫和性格與超越西住流框架的臨機戰術，凝聚團隊",
+      "source": "https://girls-und-panzer-finale.jp/chara/miho/",
+      "scoring": false
+    },
+    {
+      "id": 0,
+      "tag": "friend_centered_leadership",
+      "value": 0.95,
+      "evidence": "溫和性格與超越西住流框架的臨機戰術，凝聚團隊",
+      "source": "https://girls-und-panzer-finale.jp/chara/miho/",
+      "scoring": false
+    },
+    {
+      "id": 1,
+      "tag": "communication_skill",
+      "value": 0.95,
+      "evidence": "手機打字與取得業餘無線電執照，通訊能力貢獻團隊",
+      "source": "https://girls-und-panzer-finale.jp/chara/saori/",
+      "scoring": false
+    },
+    {
+      "id": 1,
+      "tag": "amateur_radio_qualification",
+      "value": 0.9,
+      "evidence": "手機打字與取得業餘無線電執照，通訊能力貢獻團隊",
+      "source": "https://girls-und-panzer-finale.jp/chara/saori/",
+      "scoring": false
+    },
+    {
+      "id": 2,
+      "tag": "artistic_self_expression",
+      "value": 1,
+      "evidence": "華道培養集中力，砲手能力高；意欲將力量感加入花藝；會吐槽沙織",
+      "source": "https://girls-und-panzer-finale.jp/chara/hana/",
+      "scoring": false
+    },
+    {
+      "id": 2,
+      "tag": "cross_domain_concentration",
+      "value": 0.95,
+      "evidence": "華道培養集中力，砲手能力高；意欲將力量感加入花藝；會吐槽沙織",
+      "source": "https://girls-und-panzer-finale.jp/chara/hana/",
+      "scoring": false
+    },
+    {
+      "id": 2,
+      "tag": "gentle_but_strong_willed",
+      "value": 0.95,
+      "evidence": "華道培養集中力，砲手能力高；意欲將力量感加入花藝；會吐槽沙織",
+      "source": "https://girls-und-panzer-finale.jp/chara/hana/",
+      "scoring": false
+    },
+    {
+      "id": 2,
+      "tag": "friendly_banter",
+      "value": 0.85,
+      "evidence": "華道培養集中力，砲手能力高；意欲將力量感加入花藝；會吐槽沙織",
+      "source": "https://girls-und-panzer-finale.jp/chara/hana/",
+      "scoring": false
+    },
+    {
+      "id": 3,
+      "tag": "tank_knowledge",
+      "value": 1,
+      "evidence": "裝填能力、豐富戰車知識、單獨進行敵隊偵察的膽識",
+      "source": "https://girls-und-panzer-finale.jp/chara/yukari/",
+      "scoring": false
+    },
+    {
+      "id": 3,
+      "tag": "solo_reconnaissance",
+      "value": 1,
+      "evidence": "裝填能力、豐富戰車知識、單獨進行敵隊偵察的膽識",
+      "source": "https://girls-und-panzer-finale.jp/chara/yukari/",
+      "scoring": false
+    },
+    {
+      "id": 3,
+      "tag": "initiative_courage",
+      "value": 0.95,
+      "evidence": "裝填能力、豐富戰車知識、單獨進行敵隊偵察的膽識",
+      "source": "https://girls-und-panzer-finale.jp/chara/yukari/",
+      "scoring": false
+    },
+    {
+      "id": 4,
+      "tag": "rapid_learning_talent",
+      "value": 1,
+      "evidence": "一讀手冊即掌握駕駛，能配合美穗意圖操縱戰車",
+      "source": "https://girls-und-panzer-finale.jp/chara/mako/",
+      "scoring": false
+    },
+    {
+      "id": 4,
+      "tag": "driving_skill",
+      "value": 1,
+      "evidence": "一讀手冊即掌握駕駛，能配合美穗意圖操縱戰車",
+      "source": "https://girls-und-panzer-finale.jp/chara/mako/",
+      "scoring": false
+    },
+    {
+      "id": 5,
+      "tag": "school_commitment",
+      "value": 1,
+      "evidence": "手段強硬且有時隨便，重人情、重視學園",
+      "source": "https://girls-und-panzer-finale.jp/chara/an/",
+      "scoring": false
+    },
+    {
+      "id": 5,
+      "tag": "forceful_leadership",
+      "value": 0.9,
+      "evidence": "手段強硬且有時隨便，重人情、重視學園",
+      "source": "https://girls-und-panzer-finale.jp/chara/an/",
+      "scoring": false
+    },
+    {
+      "id": 6,
+      "tag": "administrative_competence",
+      "value": 1,
+      "evidence": "代替杏經營學生會，真理戰駕駛38(t)協助擊破強敵",
+      "source": "https://girls-und-panzer-finale.jp/chara/yuzuko/",
+      "scoring": false
+    },
+    {
+      "id": 6,
+      "tag": "unexpected_driving_talent",
+      "value": 0.95,
+      "evidence": "代替杏經營學生會，真理戰駕駛38(t)協助擊破強敵",
+      "source": "https://girls-und-panzer-finale.jp/chara/yuzuko/",
+      "scoring": false
+    },
+    {
+      "id": 7,
+      "tag": "admiration_for_senior",
+      "value": 1,
+      "evidence": "高壓態度與危機時慌張；崇敬杏，第二次廢校危機代行其責；射擊能力差",
+      "source": "https://girls-und-panzer-finale.jp/chara/momo/",
+      "scoring": false
+    },
+    {
+      "id": 7,
+      "tag": "responsibility_under_anxiety",
+      "value": 0.95,
+      "evidence": "高壓態度與危機時慌張；崇敬杏，第二次廢校危機代行其責；射擊能力差",
+      "source": "https://girls-und-panzer-finale.jp/chara/momo/",
+      "scoring": false
+    },
+    {
+      "id": 7,
+      "tag": "panic_under_pressure",
+      "value": 0.95,
+      "evidence": "高壓態度與危機時慌張；崇敬杏，第二次廢校危機代行其責；射擊能力差",
+      "source": "https://girls-und-panzer-finale.jp/chara/momo/",
+      "scoring": false
+    }
+  ],
+  "holds": [
+    {
+      "id": 0,
+      "tag": "sacrifice",
+      "note": "Rescuing others and creating opportunity by own elimination differ; verify scenes before scoring."
+    },
+    {
+      "id": 1,
+      "tag": "belong",
+      "note": "Already socially connected; personal belonging arc requires scene evidence."
+    },
+    {
+      "id": 2,
+      "tag": "recognition",
+      "note": "Mother recognition ending needs original episode confirmation."
+    },
+    {
+      "id": 5,
+      "tag": "sacrifice",
+      "note": "School-saving commitment is distinct from literal sacrifice."
+    },
+    {
+      "id": 7,
+      "tag": "recognition",
+      "note": "Admissions arc outcome and personal recognition need episode evidence."
+    },
+    {
+      "id": 7,
+      "tag": "sacrifice",
+      "note": "Acting for absent president does not imply self-sacrifice."
+    }
+  ],
+  "additionalSource": {
+    "url": "https://girls-und-panzer-finale.jp/201304-article_12-html/",
+    "note": "Official Snow War OVA announcement explicitly confirms Yukari and Erwin reconnaissance; preserve for Erwin review."
+  },
+  "limitations": [
+    "Official profile excerpts and opened pages, not episode playback.",
+    "Numeric values are editorial candidate estimates; not all traits adjudicated.",
+    "No HTML or algorithm changes."
+  ]
+}
