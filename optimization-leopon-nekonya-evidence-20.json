@@ -1,0 +1,293 @@
+{
+  "baseline": "gup-v0140-rc04.html",
+  "extends": "optimization-rabbit-anteater-evidence-18.json",
+  "status": "source-backed detail candidates; no live changes",
+  "nekonya": {
+    "id": 29,
+    "scene": "最終章第5話天車救援",
+    "sources": [
+      "https://eigajoho.com/archives/318126",
+      "https://www.animatetimes.com/news/details.php?id=1795236774",
+      "https://momiji-mypace-life.com/2026/10/14/post-18348/",
+      "https://note.com/remi03610/n/nd51c3e6d5b24"
+    ],
+    "sourceAccess": "search excerpts corroborate user scene account; no direct viewing; event report records cast MVP opinion, not formal award",
+    "candidateOverrides": {
+      "a": {
+        "effort": 1,
+        "growth": 1,
+        "showcase": 1,
+        "reveal": 1,
+        "support": 0.95
+      },
+      "v": {
+        "athletic": 0.1
+      }
+    },
+    "details": {
+      "physical_growth_through_training": 1,
+      "accumulated_effort_payoff": 1,
+      "unexpected_capability_reveal": 1,
+      "initiative_rescue": 1,
+      "physical_ability": 1,
+      "appearance_ability_contrast": 1
+    },
+    "visualEvidence": "user describes slender beauty rather than athletic-looking; do not equate ability with visual appearance"
+  },
+  "leopon": {
+    "sources": {
+      "25": "https://girls-und-panzer-finale.jp/chara/nakajima/",
+      "26": "https://girls-und-panzer-finale.jp/chara/suzuki/",
+      "27": "https://girls-und-panzer-finale.jp/chara/hoshino/",
+      "28": "https://girls-und-panzer-finale.jp/chara/tsuchiya/"
+    },
+    "details": [
+      {
+        "id": 25,
+        "tag": "rally_interest",
+        "value": 1,
+        "evidence": "喜愛拉力賽",
+        "source": "https://girls-und-panzer-finale.jp/chara/nakajima/",
+        "scoring": false
+      },
+      {
+        "id": 25,
+        "tag": "rainy_day_interest",
+        "value": 0.9,
+        "evidence": "喜歡雨天外出",
+        "source": "https://girls-und-panzer-finale.jp/chara/nakajima/",
+        "scoring": false
+      },
+      {
+        "id": 26,
+        "tag": "professional_team_owner_aspiration",
+        "value": 1,
+        "evidence": "夢想成為職業戰車道隊伍經營者",
+        "source": "https://girls-und-panzer-finale.jp/chara/suzuki/",
+        "scoring": false
+      },
+      {
+        "id": 27,
+        "tag": "driving_skill",
+        "value": 0.95,
+        "evidence": "官方描述擅長駕車，擁有大洗最快女人稱號",
+        "source": "https://girls-und-panzer-finale.jp/chara/hoshino/",
+        "scoring": false
+      },
+      {
+        "id": 28,
+        "tag": "drifting_interest",
+        "value": 1,
+        "evidence": "官方描述喜愛甩尾",
+        "source": "https://girls-und-panzer-finale.jp/chara/tsuchiya/",
+        "scoring": false
+      },
+      {
+        "id": 28,
+        "tag": "friday_drink_bar_interest",
+        "value": 0.85,
+        "evidence": "官方描述喜愛星期五的飲料吧",
+        "source": "https://girls-und-panzer-finale.jp/chara/tsuchiya/",
+        "scoring": false
+      }
+    ],
+    "roles": {
+      "25": "commander/radio operator",
+      "26": "loader",
+      "27": "gunner",
+      "28": "driver"
+    },
+    "review": [
+      {
+        "id": 25,
+        "name": "中嶋（中嶋麗羅）",
+        "existing": {
+          "p": {
+            "composed": 0.95,
+            "leader": 0.95,
+            "dependable": 0.85,
+            "skill": 1,
+            "hobby": 0.85,
+            "lead": 0.8,
+            "calm": 0.8,
+            "enthusiasm": 0.4,
+            "focus": 1,
+            "kind": 0.95,
+            "easygoing": 0.85
+          },
+          "v": {
+            "athletic": 0.85,
+            "boyish": 0.85,
+            "sport": 0.8,
+            "cool": 0.8,
+            "low": 0.8,
+            "petite": 0.79,
+            "tall": 0.01,
+            "maternal": 0.8
+          },
+          "a": {
+            "showcase": 1,
+            "teamwork": 0.7,
+            "support": 1
+          }
+        },
+        "decision": "retain common mechanical competence; no individual rank difference inferred from roles",
+        "pending": [
+          "individual showcase attribution",
+          "personality evidence beyond profile",
+          "visual evidence"
+        ]
+      },
+      {
+        "id": 26,
+        "name": "鈴木（鈴木真莉阿）",
+        "existing": {
+          "p": {
+            "dependable": 0.85,
+            "skill": 0.95,
+            "hobby": 0.9,
+            "loyal": 0.8,
+            "enthusiasm": 0.85,
+            "focus": 0.7,
+            "lively": 0.85
+          },
+          "v": {
+            "athletic": 0.85,
+            "boyish": 0.85,
+            "understated": 0.85,
+            "sport": 0.8,
+            "plain": 0.8,
+            "bright": 0.8,
+            "petite": 0,
+            "tall": 0.95,
+            "sunny": 0.85
+          },
+          "a": {
+            "showcase": 0.85,
+            "teamwork": 0.7,
+            "support": 1
+          }
+        },
+        "decision": "retain common mechanical competence; no individual rank difference inferred from roles",
+        "pending": [
+          "individual showcase attribution",
+          "personality evidence beyond profile",
+          "visual evidence"
+        ]
+      },
+      {
+        "id": 27,
+        "name": "星野（星野慶子）",
+        "existing": {
+          "p": {
+            "lively": 0.85,
+            "dependable": 0.85,
+            "skill": 0.85,
+            "hobby": 0.85,
+            "energy": 0.8,
+            "enthusiasm": 0.7,
+            "focus": 0.7
+          },
+          "v": {
+            "athletic": 0.85,
+            "boyish": 0.9,
+            "sunny": 0.85,
+            "sport": 0.8,
+            "cool": 0.8,
+            "bright": 0.8,
+            "petite": 0.05,
+            "tall": 0.4
+          },
+          "a": {
+            "showcase": 1,
+            "teamwork": 0.7,
+            "support": 1
+          }
+        },
+        "decision": "retain common mechanical competence; no individual rank difference inferred from roles",
+        "pending": [
+          "individual showcase attribution",
+          "personality evidence beyond profile",
+          "visual evidence"
+        ]
+      },
+      {
+        "id": 28,
+        "name": "土屋（土屋夢屯）",
+        "existing": {
+          "p": {
+            "easygoing": 0.95,
+            "dependable": 0.85,
+            "skill": 1,
+            "hobby": 0.85,
+            "free": 0.8,
+            "enthusiasm": 0.4,
+            "focus": 0.7,
+            "composed": 0.95
+          },
+          "v": {
+            "playful": 0.85,
+            "athletic": 0.85,
+            "boyish": 0.85,
+            "sunny": 0.85,
+            "sport": 0.8,
+            "bright": 0.8,
+            "distinct": 0.8,
+            "petite": 0.55,
+            "tall": 0.05
+          },
+          "a": {
+            "showcase": 1,
+            "teamwork": 0.7,
+            "support": 1
+          }
+        },
+        "decision": "retain common mechanical competence; no individual rank difference inferred from roles",
+        "pending": [
+          "individual showcase attribution",
+          "personality evidence beyond profile",
+          "visual evidence"
+        ]
+      }
+    ],
+    "sharedEvidence": {
+      "source": "https://gup.fandom.com/wiki/Leopon_Team",
+      "access": "search excerpt only; direct access failed",
+      "claim": "team blocks entrance in TV final; individual authorship not established"
+    },
+    "candidateChanges": [
+      {
+        "id": 27,
+        "d": "p",
+        "t": "skill",
+        "old": 0.85,
+        "value": 0.95,
+        "reason": "official profile explicitly exceptional driving skill; broad skill is not solely gunner ability"
+      }
+    ],
+    "hold": [
+      "Suzuki lively .85 and enthusiasm .85 lack direct profile confirmation; retain pending scene review",
+      "Nakajima kindness .95 and maternal .8 depend on user observations and further scene review",
+      "Tsuchiya adventurousness supported by prior user observation; drift interest alone does not establish general risk-taking",
+      "Team sacrifice and individual highpoints should not be conflated"
+    ]
+  },
+  "options": [
+    {
+      "text": "平時的專業職責之外，還有另一項令人佩服的拿手本領。",
+      "intent": "cross-domain competence",
+      "status": "unmerged candidate"
+    },
+    {
+      "text": "對自己的興趣不只滿足於現狀，還有一個明確想實現的未來夢想。",
+      "intent": "future aspiration",
+      "status": "unmerged candidate"
+    }
+  ],
+  "limitations": [
+    "All numeric values editorial candidates.",
+    "No HTML or algorithm changes.",
+    "Fandom direct access failed; official four profiles opened successfully.",
+    "No fabricated precise differences in shared mechanical abilities."
+  ]
+}
