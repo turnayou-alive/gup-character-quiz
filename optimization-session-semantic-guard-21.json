@@ -1,0 +1,234 @@
+{
+  "baseline": "gup-v0140-rc04.html",
+  "extends": "optimization-leopon-nekonya-evidence-20.json",
+  "status": "user-approved UX constraint; preliminary mapping audit",
+  "rules": [
+    "No near-equivalent options within one question or across questions displayed in the same session.",
+    "Track all displayed options, including unselected and skipped questions, not just selected tags.",
+    "Alternative wording may coexist in bank only on mutually exclusive session paths.",
+    "Shared character or source scene alone is not proof of duplicate intent; distinguish what preference is elicited.",
+    "Keep granular underlying traits independent; semantic presentation constraints do not merge trait memberships.",
+    "If a follow-up cannot elicit materially different preference information, suppress it or replace it with a distinct option/question.",
+    "No relaxation of semantic rule to meet target question count; validate coverage and viable 8–10-question paths during integration."
+  ],
+  "currentImplementation": {
+    "finding": "pick uses selected answers and tag novelty as soft weighting; exposure uses selected options; voice Q4/Q21 explicitly mutually exclusive; no general all-displayed-option semantic conflict guarantee",
+    "action": "Do not change rank or exposure formula now; prepare bank-level semantic conflicts and session eligibility QA. Any later selection guard is separate from scoring."
+  },
+  "clusters": [
+    {
+      "id": "interest_enthusiasm",
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          22,
+          1
+        ],
+        [
+          26,
+          0
+        ],
+        [
+          27,
+          1
+        ],
+        [
+          30,
+          17
+        ]
+      ],
+      "note": "興趣投入與分享知識仍須細分；廣域興趣與後續情境可能重複表態，逐對判定，不直接合併底層特徵",
+      "options": [
+        {
+          "qid": 0,
+          "index": 2,
+          "text": "興致勃勃地翻開筆記討論剛才的比賽。"
+        },
+        {
+          "qid": 6,
+          "index": 0,
+          "text": "熱情分享自己熟悉的知識。"
+        },
+        {
+          "qid": 19,
+          "index": 0,
+          "text": "興致勃勃地向夥伴分享自己喜愛的事物與知識。"
+        },
+        {
+          "qid": 22,
+          "index": 1,
+          "text": "談起自己喜愛的事物時特別有精神。"
+        },
+        {
+          "qid": 26,
+          "index": 0,
+          "text": "在戰車博物館裡，她興奮地向你介紹各種戰車的歷史與細節。"
+        },
+        {
+          "qid": 27,
+          "index": 1,
+          "text": "談起喜歡的事物，表情語氣格外生動。"
+        },
+        {
+          "qid": 30,
+          "index": 17,
+          "text": "對喜愛的事物充滿熱忱"
+        }
+      ],
+      "status": "candidate semantic conflict cluster; not blanket equivalence"
+    },
+    {
+      "id": "own_path",
+      "pairs": [
+        [
+          2,
+          0
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          20,
+          3
+        ],
+        [
+          25,
+          0
+        ]
+      ],
+      "note": "走出自己的方向；追隨前輩的特定情境可能有額外資訊，但不得只換句話重問",
+      "options": [
+        {
+          "qid": 2,
+          "index": 0,
+          "text": "終於找到屬於自己的道路。"
+        },
+        {
+          "qid": 11,
+          "index": 3,
+          "text": "一直追隨自己憧憬的人，最後找到屬於自己的道路。"
+        },
+        {
+          "qid": 20,
+          "index": 3,
+          "text": "逐漸找到自己的方向。"
+        },
+        {
+          "qid": 25,
+          "index": 0,
+          "text": "突破既有框架，走出自己的道路"
+        }
+      ],
+      "status": "candidate semantic conflict cluster; not blanket equivalence"
+    },
+    {
+      "id": "earned_payoff",
+      "pairs": [
+        [
+          17,
+          5
+        ],
+        [
+          25,
+          1
+        ]
+      ],
+      "note": "先前練習在關鍵時刻得到成果，明顯近義",
+      "options": [
+        {
+          "qid": 17,
+          "index": 5,
+          "text": "先前累積的練習，終於在重要時刻得到成果。"
+        },
+        {
+          "qid": 25,
+          "index": 1,
+          "text": "默默累積努力，在關鍵時刻開花結果"
+        }
+      ],
+      "status": "candidate semantic conflict cluster; not blanket equivalence"
+    },
+    {
+      "id": "hidden_side",
+      "pairs": [
+        [
+          23,
+          3
+        ],
+        [
+          25,
+          4
+        ]
+      ],
+      "note": "意外展現不為人知的一面；嚴肅角色為較窄情境",
+      "options": [
+        {
+          "qid": 23,
+          "index": 3,
+          "text": "平時嚴肅的角色，意外展現不為人知的一面。"
+        },
+        {
+          "qid": 25,
+          "index": 4,
+          "text": "平常不為人知的一面，在某個瞬間流露出來"
+        }
+      ],
+      "status": "candidate semantic conflict cluster; not blanket equivalence"
+    },
+    {
+      "id": "skill_highlight",
+      "pairs": [
+        [
+          17,
+          0
+        ],
+        [
+          25,
+          2
+        ]
+      ],
+      "note": "精湛技術完成精彩表現，明顯近義",
+      "options": [
+        {
+          "qid": 17,
+          "index": 0,
+          "text": "以精湛的技術完成令人難以置信的行動。"
+        },
+        {
+          "qid": 25,
+          "index": 2,
+          "text": "發揮專長，展現令人拍案叫絕的表現"
+        }
+      ],
+      "status": "candidate semantic conflict cluster; not blanket equivalence"
+    }
+  ],
+  "qa": {
+    "hardFailure": "confirmed duplicate intent shown twice within a single session, including skipped/unselected options",
+    "checks": [
+      "review within-question pairs",
+      "review cross-question conflict pairs and candidate options",
+      "test all opening preferences, skip patterns, late branches and no eligible-question fallback",
+      "assert no confirmed conflict across displayed option history",
+      "verify adequate choice counts and dimension coverage without forcing near-duplicate options"
+    ],
+    "limitations": "Static inspection only; no dynamic session run or completed semantic pairwise audit in this checkpoint."
+  },
+  "newCandidates": {
+    "status": "user accepted as candidate wording, not integrated",
+    "source": "optimization-leopon-nekonya-evidence-20.json",
+    "note": "earned payoff, rescue highlight, appearance/ability contrast may recall same scene; check actual intent and co-occurrence in session."
+  }
+}
