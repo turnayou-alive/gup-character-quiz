@@ -1,0 +1,171 @@
+{
+  "baseline": "gup-v0140-rc04.html",
+  "extends": "optimization-duck-mallard-evidence-25.json",
+  "status": "user-directed salience recalibration; candidate only",
+  "sources": [
+    {
+      "url": "https://animemiru.jp/articles/9409",
+      "access": "opened full relevant paragraphs",
+      "finding": "Individual author's technical ranking describes Shinobu early driving difficulty, Saunders/Anzio/Pravda performance and Akebi early hits and Anzio moving-target hits; supports scene evidence, not audience-wide appeal."
+    },
+    {
+      "url": "https://girls-und-panzer-finale.jp/chara/shinobu/",
+      "access": "opened",
+      "finding": "Driving improvement stated."
+    },
+    {
+      "url": "https://girls-und-panzer-finale.jp/chara/akebi/",
+      "access": "opened",
+      "finding": "High hit accuracy but weak gun."
+    },
+    {
+      "url": "https://momiji-mypace-life.com/2022/10/24/post-10639/",
+      "access": "opened",
+      "finding": "Reviewer distinguishes limited animated Mallard arc from expanded Variante manga; manga-only scenes excluded."
+    },
+    {
+      "url": "https://www.reddit.com/r/GIRLSundPANZER/comments/1xy0d3y/freeze_frame_bonus_hasty_retreat/",
+      "access": "search excerpt only; direct open failed",
+      "finding": "Comment notes Shinobu responds promptly; also credits crew and mechanical club."
+    },
+    {
+      "url": "https://www.reddit.com/r/GIRLSundPANZER/comments/1x0ru6s/belated_shinobu_birthday_image_dump/",
+      "access": "search excerpt",
+      "finding": "Individual fan praises cool/beautiful appearance."
+    },
+    {
+      "url": "https://www.reddit.com/r/GIRLSundPANZER/comments/xducbc",
+      "access": "search excerpt",
+      "finding": "Individual comment associates Shinobu with seriousness and Akebi with gentleness; mixed-source context, not canon evidence."
+    }
+  ],
+  "overrides": [
+    {
+      "id": 10,
+      "d": "a",
+      "tag": "growth",
+      "previous": 0.8,
+      "value": 0.45
+    },
+    {
+      "id": 10,
+      "d": "p",
+      "tag": "skill",
+      "previous": 0.85,
+      "value": 0.7
+    },
+    {
+      "id": 11,
+      "d": "p",
+      "tag": "skill",
+      "previous": 0.7,
+      "value": 0.5
+    },
+    {
+      "id": 22,
+      "d": "p",
+      "tag": "strict",
+      "previous": 0.95,
+      "value": 0.9
+    },
+    {
+      "id": 22,
+      "d": "a",
+      "tag": "change",
+      "previous": 0.85,
+      "value": 0.5
+    },
+    {
+      "id": 22,
+      "d": "a",
+      "tag": "reveal",
+      "previous": 0.9,
+      "value": 0.65
+    },
+    {
+      "id": 24,
+      "d": "p",
+      "tag": "reserved",
+      "previous": 0.75,
+      "value": 0.6
+    }
+  ],
+  "detailOverrides": [
+    {
+      "id": 10,
+      "tag": "driving_development",
+      "previous": 0.85,
+      "value": 0.6
+    },
+    {
+      "id": 11,
+      "tag": "gunnery_accuracy",
+      "previous": 0.8,
+      "value": 0.65
+    },
+    {
+      "id": 22,
+      "tag": "rule_identity",
+      "previous": 1,
+      "value": 0.85
+    },
+    {
+      "id": 22,
+      "tag": "loss_and_recovery_of_purpose",
+      "previous": 0.95,
+      "value": 0.65
+    },
+    {
+      "id": 22,
+      "tag": "unexpected_mutual_understanding",
+      "previous": 0.95,
+      "value": 0.7
+    },
+    {
+      "id": 22,
+      "tag": "rule_behavior_contrast",
+      "previous": 0.95,
+      "value": 0.75
+    },
+    {
+      "id": 23,
+      "tag": "patient_straight_man",
+      "previous": 0.8,
+      "value": 0.55
+    },
+    {
+      "id": 24,
+      "tag": "quiet_mischief",
+      "previous": 0.8,
+      "value": 0.55
+    }
+  ],
+  "crewOverride": {
+    "ids": [
+      22,
+      23,
+      24
+    ],
+    "tag": "crew_loss_of_purpose",
+    "previous": 0.85,
+    "value": 0.6
+  },
+  "acceptedOptions": [
+    {
+      "text": "原本堅持的生活信念失去依託，在意想不到的人鼓勵下重新振作。",
+      "intent": "recovery of purpose",
+      "status": "user-approved candidate; unmerged; CP21 session semantic conflict review required"
+    },
+    {
+      "text": "為了讓自己珍視的社團重新復活，始終不放棄努力。",
+      "intent": "club revival aspiration",
+      "status": "user-approved candidate; unmerged; CP21 session semantic conflict review required"
+    }
+  ],
+  "policy": "Separate existence of capability, scene evidence, audience-facing salience, and scope. Do not count number of fine-grained descriptors as extra scoring evidence. Exclude manga-only additions.",
+  "limitations": [
+    "Qualitative, small and nonrepresentative fan samples; not independent episode playback.",
+    "Candidate numerical values editorial; no HTML or algorithm changes.",
+    "Prior CP25 remaining candidates unchanged pending further review."
+  ]
+}
