@@ -1,0 +1,230 @@
+{
+  "baseline": "gup-v0140-rc04.html",
+  "extends": "optimization-giri-intent-30.json",
+  "status": "partial St Gloriana candidate audit; not deployed",
+  "giri": {
+    "status": "user accepted CP30 candidate",
+    "previousBlob": "e7b147e9854d551d1eb69d2d46e4017ce2fb4adb"
+  },
+  "sources": [
+    {
+      "id": "darj",
+      "url": "https://girls-und-panzer-finale.jp/chara/darjilin/",
+      "access": "opened",
+      "claim": "overall team commander"
+    },
+    {
+      "id": "peko",
+      "url": "https://girls-und-panzer-finale.jp/chara/orangepeko/",
+      "access": "search result full profile",
+      "claim": "quiet first-year loader, precise loading"
+    },
+    {
+      "id": "assam",
+      "url": "https://girls-und-panzer-finale.jp/chara/assam/",
+      "access": "opened",
+      "claim": "gunner, enjoys jokes, blonde ringlets and large ribbon"
+    },
+    {
+      "id": "rose",
+      "url": "https://girls-und-panzer-finale.jp/chara/rosehip/",
+      "access": "opened",
+      "claim": "speed enthusiast, admires seniors, rough manner leaks through, Crusader commander"
+    },
+    {
+      "id": "ruku",
+      "url": "https://girls-und-panzer-finale.jp/chara/rukuriri/",
+      "access": "opened",
+      "claim": "Matilda commander, hot-blooded and rough spoken, capable frontline support"
+    },
+    {
+      "id": "cast5",
+      "url": "https://www.bnfw.co.jp/eye/articles/n26796/",
+      "access": "search excerpt; direct open failed",
+      "claim": "Assam voice actor notes Rosehip restraining other students in episode 5; comparison also references animated spinoff, not used as core canon"
+    },
+    {
+      "id": "cast5b",
+      "url": "https://www.animatetimes.com/news/details.php?id=1792205084",
+      "access": "search excerpt",
+      "claim": "cast highlighted contrast of Darjeeling refined behavior and Rosehip bold behavior in episode 5"
+    },
+    {
+      "id": "fan5",
+      "url": "https://filmarks.com/movies/125873/reviews/225386207",
+      "access": "search excerpt",
+      "claim": "viewer appreciates Rosehip growth and cute scenes"
+    },
+    {
+      "id": "fan5b",
+      "url": "https://filmarks.com/movies/125873/reviews/225604535",
+      "access": "search excerpt",
+      "claim": "viewer notices growth from reckless persona"
+    },
+    {
+      "id": "fan5c",
+      "url": "https://eiga.com/movie/105083/review/",
+      "access": "search excerpt",
+      "claim": "viewer notes new-generation Pekoe presence and Darjeeling overall command ability"
+    },
+    {
+      "id": "fanR",
+      "url": "https://www.reddit.com/r/GIRLSundPANZER/comments/tzd689",
+      "access": "search excerpt",
+      "claim": "fan art reaction distinguishes composed Darjeeling/Pekoe, ecstatic Rosehip, calculating Assam, determined Rukuriri; weak salience evidence only"
+    }
+  ],
+  "overrides": [
+    {
+      "id": 33,
+      "d": "a",
+      "tag": "sacrifice",
+      "old": 0.9,
+      "value": 0.3,
+      "reason": "no specific intentional sacrifice established; provisional conservative salience"
+    },
+    {
+      "id": 34,
+      "d": "p",
+      "tag": "dependable",
+      "old": 0.95,
+      "value": 0.7,
+      "reason": "accurate loader official profile alone not signature reliability"
+    },
+    {
+      "id": 34,
+      "d": "a",
+      "tag": "recognition",
+      "old": 0.95,
+      "value": null,
+      "reason": "no specific received recognition arc established"
+    },
+    {
+      "id": 34,
+      "d": "a",
+      "tag": "duty",
+      "old": 0.9,
+      "value": 0.45,
+      "reason": "new role evidence pending; episode 5 fan mentions new-generation presence but no arc established"
+    },
+    {
+      "id": 35,
+      "d": "p",
+      "tag": "humor",
+      "old": null,
+      "value": 0.55,
+      "reason": "official enjoyment of jokes, not equivalent to comic performance"
+    },
+    {
+      "id": 35,
+      "d": "p",
+      "tag": "focus",
+      "old": 1,
+      "value": 0.65,
+      "reason": "no signature concentration scene established"
+    },
+    {
+      "id": 35,
+      "d": "a",
+      "tag": "showcase",
+      "old": 0.7,
+      "value": 0.45,
+      "reason": "gunner position does not establish standout scene"
+    },
+    {
+      "id": 36,
+      "d": "a",
+      "tag": "growth",
+      "old": null,
+      "value": 0.75,
+      "reason": "cast and independent viewer reports of episode 5 behavioral growth"
+    },
+    {
+      "id": 36,
+      "d": "p",
+      "tag": "skill",
+      "old": 0.8,
+      "value": 0.65,
+      "reason": "commander, not driver; generic operational skill not signature driving"
+    },
+    {
+      "id": 64,
+      "d": "a",
+      "tag": "showcase",
+      "old": 0.7,
+      "value": 0.45,
+      "reason": "official strong frontline ability alone, no individual signature scene verified"
+    }
+  ],
+  "details": [
+    {
+      "id": 33,
+      "tag": "elegant_manner",
+      "value": 0.95,
+      "source": "cast5b",
+      "scoring": false
+    },
+    {
+      "id": 34,
+      "tag": "accurate_loading",
+      "value": 0.65,
+      "source": "peko",
+      "scoring": false
+    },
+    {
+      "id": 35,
+      "tag": "enjoys_jokes",
+      "value": 0.75,
+      "source": "assam",
+      "scoring": false
+    },
+    {
+      "id": 36,
+      "tag": "speed_enthusiasm",
+      "value": 1,
+      "source": "rose",
+      "scoring": false
+    },
+    {
+      "id": 36,
+      "tag": "aspiration_to_elegance_vs_rough_manner",
+      "value": 0.95,
+      "source": "rose",
+      "scoring": false
+    },
+    {
+      "id": 36,
+      "tag": "growing_restraint_and_junior_guidance",
+      "value": 0.85,
+      "source": "cast5",
+      "scoring": false
+    },
+    {
+      "id": 64,
+      "tag": "hot_blooded_rough_speech",
+      "value": 0.9,
+      "source": "ruku",
+      "scoring": false
+    }
+  ],
+  "holds": [
+    "Darjeeling elegance .95, odd/reveal .25 prior user calibration preserved; leadership and sacrifice scenes need deeper audit.",
+    "Pekoe episode 5 role, command and actual recognition not verified; no invented growth.",
+    "Assam data analysis and technical highlights require specific animated scenes; do not promote from fan art.",
+    "Rosehip showcase .4 retained pending specific individual command feat; no direct driving credit; growth separate from generic effort.",
+    "Rukuriri repeated duck-team gag needs actual episode corroboration; no inferred growth or comic score yet.",
+    "No verified new GIRI exemplar; do not equate senior admiration with giri.",
+    "Alice id56 deferred to separate university/transfer arc review."
+  ],
+  "options": [
+    {
+      "text": "原本總是最容易衝動的人，後來反而懂得提醒其他夥伴不要冒進。",
+      "intent": "growth_in_restraint",
+      "status": "unmerged; CP21 conflict review; narrow Rosehip example, cross-character coverage required"
+    }
+  ],
+  "limitations": [
+    "Five roster characters reviewed, not all traits adjudicated. Official profiles plus search excerpts; no episode playback. Fan samples qualitative. Null means unset. Numerical estimates editorial, not user-approved. No HTML or rank changes."
+  ],
+  "next": "Continue deeper St Gloriana scene audit as needed, then Saunders; preserve CP30 GIRI and CP21 semantic guard."
+}
