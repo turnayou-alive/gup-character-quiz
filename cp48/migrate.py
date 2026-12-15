@@ -26,10 +26,10 @@ def migrate(base, sources):
         c=cells.setdefault(key,dict(characterId=i,dimension=d,tag=t,baselineValue=None,candidateValue=None,state="unknown",history=[]))
         old=c["candidateValue"]
         expected=record.get("previous",record.get("old",old))
-        if expected!=old and v!=old:
+        if expected!=old and v!=old and not (cp==22 and i==3 and d=="p" and t=="skill" and "覆蓋CP15" in record.get("reason","")):
             conflicts.append(dict(cp=cp,path=path,issue="old mismatch",expected=expected,actual=old,proposed=v))
             holds.append(dict(cp=cp,path=path,record=record)); return
-        if v is None and not (record.get("operation","").startswith("withdraw") or cp==24):
+        if v is None and not (record.get("operation","").startswith("withdraw") or cp in (24,31)):
             holds.append(dict(cp=cp,path=path,record=record,issue="null semantics not adjudicated")); return
         c["history"].append(dict(cp=cp,path=path,old=old,value=v,record=record))
         c.update(candidateValue=v,state="withdrawn" if v is None else "candidate")
@@ -40,11 +40,12 @@ def migrate(base, sources):
                 elif isinstance(r,list) and len(r)==2: details({r[0]:r[1]},cp,f"{path}/{j}",i)
                 else: holds.append(dict(cp=cp,path=f"{path}/{j}",record=r))
         elif isinstance(obj,dict):
-            if "tag" in obj and "value" in obj:
+            if ("tag" in obj or "t" in obj) and ("value" in obj or "e" in obj):
+                obj=dict(obj,tag=obj.get("tag",obj.get("t")),value=obj.get("value"))
                 ids=obj.get("ids"); cid=obj.get("id",i)
                 if ids is not None and any(x not in chars for x in ids) or cid is not None and cid not in chars:
                     conflicts.append(dict(cp=cp,path=path,issue="orphan detail",record=obj)); return
-                atomic.append(dict(detailId=f"{cp}:{path}",characterId=cid,crewIds=ids,scope=obj.get("scope","crew" if ids else "unspecified"),dimension=None,tag=obj["tag"],value=obj["value"],scoring=False,sourceCP=cp,sourcePath=path,record=obj))
+                atomic.append(dict(detailId=f"{cp}:{path}:{cid}:{obj['tag']}",characterId=cid,crewIds=ids,scope=obj.get("scope","crew" if ids else "unspecified"),dimension=obj.get("dimension",obj.get("d")),tag=obj["tag"],value=obj["value"],scoring=False,sourceCP=cp,sourcePath=path,record=obj))
             elif i is not None:
                 for t,v in obj.items():
                     if v is None or isinstance(v,(int,float)) and not isinstance(v,bool): details(dict(tag=t,value=v),cp,f"{path}/{t}",i)
@@ -64,7 +65,9 @@ def migrate(base, sources):
                 if k in obj: adapt(obj[k],cp,f"{path}/{k}",i)
             for k in ("details","atomic_details","detailOverrides","crewEvidence","crewOverride","detailCandidates","proposedDetailed"):
                 if k in obj: details(obj[k],cp,f"{path}/{k}",i)
-            if "withdraw" in obj: holds.append(dict(cp=cp,path=path+"/withdraw",record=obj["withdraw"]))
+            if "withdraw" in obj:
+                for n,tag in enumerate(obj["withdraw"]):
+                    details({"tag":tag.split(" ")[0],"value":None,"operation":"withdraw"},cp,f"{path}/withdraw/{n}",i)
     erwin_dims={"bookish":"v","loyal":"p","enthusiasm":"p","resilience":"a","showcase":"a","teamwork":"a","hobby":"p","individual":"p","skill":"p"}
     for cp,j in sources:
         before=sum(len(c["history"]) for c in cells.values())
@@ -76,6 +79,27 @@ def migrate(base, sources):
                 c=cells.get((r["id"],"v","military"))
                 if not c or c["candidateValue"]!=r["new"]: conflicts.append(dict(cp=cp,issue="military baseline mismatch",record=r))
             handled.add("changes")
+        if cp==12:
+            r=j["erwin"]
+            for t,v in r["proposed"].items():
+                if t in ("hobby","individual"): patch(13,"p",t,v,cp,"/erwin/proposed/"+t,r)
+                else: details({t:v},cp,"/erwin/proposed",13)
+            handled.add("erwin")
+        if cp==29: take("saemonza",lambda r:details(r,cp,"/saemonza"))
+        if cp==32: intents.append(dict(cp=cp,path="/assam/mappingCoverage",status="pending_mapping",record=j["assam"]["mappingCoverage"]))
+        if cp in (33,36):
+            for sid,r in j["retained"].items():
+                if cp==36: adapt(dict(r,id=int(sid)),cp,"/retained/"+sid)
+                else:
+                    for t,v in r.items(): patch(int(sid),"a" if t=="showcase" else "p",t,v,cp,"/retained/"+sid+"/"+t,r)
+        if cp==45:
+            r=j["prior_user_calibration"]
+            for i in r["bermuda_ids"]:
+                patch(i,"v","mature",r["v_mature"],cp,"/prior_user_calibration/v_mature",r)
+                for t in ("older_sister_appearance","specific_captain_doting","maternal_candidate","general_caretaking"):
+                    details({"tag":t,"value":r[t],"status":"candidate"},cp,"/prior_user_calibration/"+str(i)+"/"+t,i)
+                details({"tag":"cute_small_things_preference","value":r["cute_small_things_preference"]["candidate"],"status":"hypothesis_not_scoring"},cp,"/prior_user_calibration/"+str(i)+"/cute_small_things_preference",i)
+            intents.append(dict(cp=cp,path="/prior_user_calibration",status="pending_mapping",record=r))
         if cp==13:
             r=j["character"]
             for t,v in r["proposedExisting"].items(): patch(13,erwin_dims[t],t,v,cp,"/character/proposedExisting/"+t,r)
@@ -103,22 +127,40 @@ def migrate(base, sources):
             take(k,lambda r,k=k:holds.append(dict(cp=cp,path="/"+k,record=r)))
         # Preserve every original field, including nested fields not yet mapped.
         dispositions.append(dict(cp=cp,updates=sum(len(c["history"]) for c in cells.values())-before,handledTopLevel=sorted(handled),unmappedTopLevel=sorted(set(j)-handled),original=j))
+    # Preserve historical records; current view uses last explicit record per subject and tag.
+    latest={}
+    for a in atomic:
+        key=(a["characterId"],tuple(a["crewIds"] or []),a["tag"])
+        prev=latest.get(key)
+        a["state"]=a["record"].get("status","candidate")
+        if a["value"] is None:
+            a["state"]="withdrawn" if a["record"].get("operation")=="withdraw" or (a["sourceCP"]==37 and a["tag"]=="giri") else "superseded" if a["record"].get("status","").startswith("superseded") else "unknown"
+        if a["sourceCP"]==37 and a["tag"]=="crew_daily_chemistry": a["scope"]="crew"
+        if a["sourceCP"]==29 and a["tag"] in ("crew_hospitality_comedy","voluntary_risk_for_allies","repaying_debt_to_momo"): a["scope"]="crew"
+        if a["tag"]=="bermuda_team_coordination": a["scope"]="crew"
+        if prev:
+            if "previous" in a["record"] and a["record"]["previous"]!=prev["value"]:
+                conflicts.append(dict(cp=a["sourceCP"],path=a["sourcePath"],issue="detail previous mismatch",expected=a["record"]["previous"],actual=prev["value"]))
+            prev["supersededBy"]=a["detailId"]
+            a["supersedes"]=prev["detailId"]
+        latest[key]=a
     for a in atomic:
         r=a["record"]
-        if any(k in r for k in ("evidence","source","sources")):
+        if not a.get("supersededBy") and a["state"] not in ("withdrawn","superseded") and any(k in r for k in ("evidence","source","sources","why","e")):
             evidence.append(dict(characterId=a["characterId"],crewIds=a["crewIds"],dimension=None,intentId=None,detailRefs=[a["detailId"]],reasonText=None,status="pending_mapping",sourceCP=a["sourceCP"]))
     return dict(L1=base,L2=[dict(id=i,name=chars[i]["name"],traits=[c for k,c in sorted(cells.items()) if k[0]==i]) for i in sorted(chars)],L3=atomic,L4=intents,L5=evidence,conflicts=conflicts,holds=holds,dispositions=dispositions)
 def main():
     p=argparse.ArgumentParser(); p.add_argument("--out",type=pathlib.Path,default=pathlib.Path(tempfile.gettempdir())/"gup-cp48"); args=p.parse_args()
     m=read(ROOT/"cp48/source-manifest.json"); b=read(ROOT/"cp48/baseline.json")
     def get(path,sha):
-        raw=subprocess.check_output(["git","-C",str(ROOT),"show",m["ref"]+":"+path])
+        raw=(ROOT/path).read_bytes()
         assert blob(raw)==sha,(path,"blob mismatch")
         return raw
     raw=get(m["baseline"]["path"],m["baseline"]["blob"]).decode()
     assert json.loads(raw.split("const DB=",1)[1].split(";\nconst D=",1)[0])==b["db"]
     src=[(r["cp"],json.loads(get(r["path"],r["blob"]))) for r in m["sources"]]
     assert len(src)==33
+    get(m["handoff"]["path"],m["handoff"]["blob"])
     result=migrate(b,src); assert result==migrate(b,src)
     assert len(result["L2"])==65 and all(not a["scoring"] for a in result["L3"])
     args.out.mkdir(parents=True,exist_ok=True); dump(args.out/"candidate.json",result)
