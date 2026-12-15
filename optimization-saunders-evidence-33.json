@@ -1,0 +1,212 @@
+{
+  "baseline": "gup-v0140-rc04.html",
+  "extends": "optimization-assam-rosehip-calibration-32.json",
+  "status": "Saunders first-pass candidate audit",
+  "userAcceptance": {
+    "checkpoint": 32,
+    "status": "accepted"
+  },
+  "sources": [
+    {
+      "id": "kay",
+      "url": "https://girls-und-panzer-finale.jp/chara/kei/",
+      "access": "opened",
+      "claim": "open cheerful personality unifies team"
+    },
+    {
+      "id": "naomi",
+      "url": "https://girls-und-panzer-finale.jp/chara/naomi/",
+      "access": "opened",
+      "claim": "quiet skilled vice commander"
+    },
+    {
+      "id": "alisa",
+      "url": "https://girls-und-panzer-finale.jp/chara/arisa/",
+      "access": "opened",
+      "claim": "strategist supports Kay"
+    },
+    {
+      "id": "tv6",
+      "url": "https://apg.blog3.fc2.com/blog-entry-2603.html",
+      "access": "search excerpt",
+      "claim": "Kay limits participating force after interception discovered"
+    },
+    {
+      "id": "fanroles",
+      "url": "https://kurubushianyo.hatenadiary.jp/entry/2014/08/03/203531",
+      "access": "opened",
+      "claim": "Naomi calm reliable senior, Alisa strategist; insecurity interpretation is author's inference"
+    },
+    {
+      "id": "film3",
+      "url": "https://romankoubou.com/girlpan1228",
+      "access": "search excerpt",
+      "claim": "Naomi shooting gets Alisa out of difficulty in Finale 3"
+    },
+    {
+      "id": "comic",
+      "url": "https://www.inside-games.jp/article/2016/01/30/95466_3.html",
+      "access": "opened",
+      "claim": "author singles out Alisa's comic dialogue during TV6 retreat"
+    },
+    {
+      "id": "cast",
+      "url": "https://girls-und-panzer-finale.jp/10th-site/comment/",
+      "access": "search excerpt",
+      "claim": "Alisa voice actor describes her rushing forward supported by Kay and Naomi"
+    },
+    {
+      "id": "fairfan",
+      "url": "https://www.reddit.com/r/GIRLSundPANZER/comments/u5zvld",
+      "access": "search excerpt",
+      "claim": "individual fan mentions Kay fair play"
+    }
+  ],
+  "overrides": [
+    {
+      "id": 37,
+      "p": {
+        "lively": 0.95,
+        "friendly": 0.95,
+        "leader": 0.9
+      },
+      "a": {
+        "persist": 0.4
+      }
+    },
+    {
+      "id": 38,
+      "p": {
+        "composed": 0.9,
+        "quiet": 0.95,
+        "dependable": 0.9,
+        "focus": 0.85
+      }
+    },
+    {
+      "id": 39,
+      "p": {
+        "resourceful": 0.75,
+        "skill": 0.65,
+        "dependable": 0.5,
+        "comic": 0.95
+      },
+      "a": {
+        "change": 0.35,
+        "showcase": 0.5,
+        "support": 0.7
+      }
+    }
+  ],
+  "details": [
+    {
+      "id": 37,
+      "tag": "fairness_despite_cost",
+      "value": 1,
+      "source": "tv6",
+      "scoring": false
+    },
+    {
+      "id": 37,
+      "tag": "positive_team_leadership",
+      "value": 0.95,
+      "source": "kay",
+      "scoring": false
+    },
+    {
+      "id": 37,
+      "tag": "enjoyment_of_competition",
+      "value": 0.95,
+      "source": "film3",
+      "scoring": false
+    },
+    {
+      "id": 37,
+      "tag": "principled_highlight",
+      "value": 1,
+      "source": "tv6",
+      "scoring": false
+    },
+    {
+      "id": 38,
+      "tag": "gunnery_skill",
+      "value": 1,
+      "source": "film3",
+      "scoring": false
+    },
+    {
+      "id": 38,
+      "tag": "competence_rescues_teammate",
+      "value": 0.9,
+      "source": "film3",
+      "scoring": false
+    },
+    {
+      "id": 39,
+      "tag": "competitive_information_advantage",
+      "value": 0.9,
+      "source": "tv6",
+      "scoring": false
+    },
+    {
+      "id": 39,
+      "tag": "scheming_backfires",
+      "value": 0.95,
+      "source": "fanroles",
+      "scoring": false
+    },
+    {
+      "id": 39,
+      "tag": "comic_panic",
+      "value": 1,
+      "source": "comic",
+      "scoring": false
+    },
+    {
+      "id": 39,
+      "tag": "flawed_but_endearing",
+      "value": 0.85,
+      "source": "comic",
+      "scoring": false
+    },
+    {
+      "id": 39,
+      "tag": "romantic_frustration",
+      "value": 0.85,
+      "source": "fanroles",
+      "scoring": false
+    }
+  ],
+  "retained": {
+    "37": {
+      "fairplay": 1,
+      "humor": 0.9
+    },
+    "38": {
+      "skill": 0.95,
+      "showcase": 1
+    }
+  },
+  "holds": [
+    "Alisa Fandom direct access failed; search snippet about fair 1v1 lacks verified animated context; do not score growth from it.",
+    "Do not treat information exploitation as Assam data-driven reasoning; do not infer GIRI from Kay fairness.",
+    "Do not conflate Alisa comic performance with intentional humor or technical showcase.",
+    "Kay fairness value and its scene are supporting evidence not automatic double score."
+  ],
+  "options": [
+    {
+      "text": "即使有機會輕鬆獲勝，也願意放棄不公平的優勢，堂堂正正地競爭。",
+      "intent": "fairness_despite_cost",
+      "status": "candidate replacement for existing fairplay wording; avoid duplicate"
+    },
+    {
+      "text": "明明自信滿滿地策劃好一切，事情卻不如預期，慌張的反應反而令人會心一笑。",
+      "intent": "scheming_backfires_comedy",
+      "status": "unmerged candidate"
+    }
+  ],
+  "limitations": [
+    "No direct episode viewing; some sources only excerpts; fan interpretations not representative. Numerical changes editorial candidates. No HTML/scoring changes."
+  ],
+  "next": "Anzio; audit Anchovy, Carpaccio, Pepperoni and preserve semantic uniqueness CP21."
+}
