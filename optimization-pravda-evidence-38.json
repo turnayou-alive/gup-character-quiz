@@ -1,0 +1,158 @@
+{
+  "baseline": "gup-v0140-rc04.html",
+  "extends": "optimization-anzio-crew-calibration-37.json",
+  "status": "local candidate only; not pushed",
+  "sources": [
+    {
+      "url": "https://www.animatetimes.com/news/details.php?id=1653389201",
+      "evidence": "manga creators discuss animated film shield scene; exclude manga-only scenes"
+    },
+    {
+      "url": "https://kurubushianyo.hatenadiary.jp/entry/2016/01/03/183256",
+      "evidence": "film review confirms sacrifice and critiques subsequent Katyusha payoff"
+    },
+    {
+      "url": "https://girls-und-panzer.jp/chara/nonna/",
+      "evidence": "public and private support of Katyusha"
+    },
+    {
+      "url": "https://www.4gamer.net/games/114/G011469/20140423107/",
+      "evidence": "voice actor on devotion"
+    },
+    {
+      "url": "https://girls-und-panzer-finale.jp/chara/clarla/",
+      "evidence": "admiration and fluent Japanese"
+    },
+    {
+      "url": "https://girls-und-panzer-finale.jp/201512-article_13-html/",
+      "evidence": "cast identifies recurring Russian dialogue gag"
+    },
+    {
+      "url": "https://animemiru.jp/articles/8472",
+      "evidence": "fan analysis of Nonna teasing and caretaking"
+    }
+  ],
+  "overrides": [
+    {
+      "id": 43,
+      "p": {
+        "leader": 0.95,
+        "pride": 0.95,
+        "comic": 0.95
+      },
+      "a": {
+        "resilience": 0.6,
+        "chemistry": 1
+      }
+    },
+    {
+      "id": 44,
+      "p": {
+        "loyal": 1,
+        "skill": 0.95,
+        "maternal_personality": 0.95
+      },
+      "a": {
+        "sacrifice": 1,
+        "caretaking": 0.4,
+        "showcase": 0.7,
+        "reveal": 0.55
+      }
+    },
+    {
+      "id": 45,
+      "p": {
+        "loyal": 0.95,
+        "skill": 0.85,
+        "maternal_personality": 0.95
+      },
+      "a": {
+        "sacrifice": 0.95,
+        "caretaking": 0.4,
+        "showcase": 0.6,
+        "chemistry": 0.95
+      }
+    }
+  ],
+  "details": [
+    {
+      "id": 43,
+      "tag": "overconfidence_comic_setback",
+      "value": 0.95,
+      "scoring": false,
+      "source": "user comparison CP34; precise scene corroboration pending"
+    },
+    {
+      "id": 43,
+      "tag": "trusted_by_subordinates",
+      "value": 1,
+      "scoring": false
+    },
+    {
+      "id": 44,
+      "tag": "composed_teasing",
+      "value": 0.85,
+      "scoring": false,
+      "display": false
+    },
+    {
+      "id": 44,
+      "tag": "devotion_to_specific_person",
+      "value": 1,
+      "scoring": false
+    },
+    {
+      "id": 45,
+      "tag": "devotion_to_specific_person",
+      "value": 0.95,
+      "scoring": false
+    },
+    {
+      "id": 44,
+      "tag": "maternal_care_toward_katyusha",
+      "value": 1,
+      "dimension": "p",
+      "scoring": false,
+      "source": "user observation: OVA depicts comparable maternal care toward Katyusha",
+      "display": false
+    },
+    {
+      "id": 45,
+      "tag": "maternal_care_toward_katyusha",
+      "value": 0.95,
+      "dimension": "p",
+      "scoring": false,
+      "source": "user observation: OVA depicts comparable maternal care toward Katyusha",
+      "display": false
+    }
+  ],
+  "holds": [
+    "Katyusha exhibition shielding user observation; independently verify before numeric sacrifice assignment",
+    "Do not infer GIRI from loyalty or devotion",
+    "No new technical showcase values without individual scene evidence",
+    "CP21 session-wide semantic uniqueness; CP35 neutral setback wording recovered in CP36"
+  ],
+  "option": {
+    "text": "即使自己無法繼續參與，也願意保護並將希望託付給深信不疑的夥伴。",
+    "status": "alternative to existing sacrifice options, not additional duplicate"
+  },
+  "limitations": [
+    "Search excerpts, not episode playback; qualitative reviews not representative; values editorial candidates",
+    "No HTML, scoring or GitHub changes"
+  ],
+  "next": "Pending GitHub push of CP37–39; next school Chihatan.",
+  "userCalibration": {
+    "note": "OVA對卡秋莎母性相當；兩人一般照顧傾向降至.40，母性個性均.95；不新增按對象區分的母性選項。",
+    "independentVerification": false
+  },
+  "maternalMapping": {
+    "required": true,
+    "intent": "一般母性魅力",
+    "members": {
+      "44": 0.95,
+      "45": 0.95
+    },
+    "rule": "同一母性選項連結所有具母性魅力的角色，包括中嶋；不按照顧對象細分選項。與普遍照顧及外型母性感區分。證據細項不獨立計分。",
+    "source": "user calibration after revised backup"
+  }
+}

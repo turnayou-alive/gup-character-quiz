@@ -1,0 +1,90 @@
+{
+  "baseline": "gup-v0140-rc04.html",
+  "extends": "optimization-kuromorimine-evidence-39.json",
+  "status": "local candidate only; not pushed",
+  "user_feedback": {
+    "46": "真穗較具傳統承繼魅力，對妹妹有包容描寫；質疑反差高值",
+    "63": "尊重可降低，知恩是人物重要支點"
+  },
+  "overrides": [
+    {
+      "id": 46,
+      "d": "a",
+      "tag": "reveal",
+      "previous": 0.85,
+      "value": 0.35
+    },
+    {
+      "id": 46,
+      "d": "a",
+      "tag": "tradition",
+      "value": 0.95
+    },
+    {
+      "id": 63,
+      "d": "a",
+      "tag": "respect",
+      "previous": 0.95,
+      "value": 0.6
+    }
+  ],
+  "details": [
+    {
+      "id": 46,
+      "tag": "supporting_younger_sister",
+      "value": 0.95,
+      "scoring": false
+    },
+    {
+      "id": 46,
+      "tag": "respect_for_independent_path",
+      "value": 0.95,
+      "scoring": false
+    },
+    {
+      "id": 46,
+      "tag": "encouraging_successor_independence",
+      "value": 0.95,
+      "scoring": false
+    },
+    {
+      "id": 63,
+      "tag": "expressing_gratitude",
+      "value": 0.95,
+      "scoring": false
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://moemee.jp/post/4427/2/",
+      "access": "search excerpt",
+      "finding": "TV and film show sisterly warmth beneath stern impression"
+    },
+    {
+      "url": "https://cinema.ne.jp/article/detail/35404",
+      "access": "search excerpt",
+      "finding": "film gives more attention to sisters relationship"
+    },
+    {
+      "url": "https://dengekionline.com/elem/000/001/420/1420648/",
+      "access": "search excerpt",
+      "finding": "film depicts sisters cooperation and handshake"
+    },
+    {
+      "url": "https://bit666.hatenablog.jp/entry/20160104/p1",
+      "access": "search excerpt",
+      "finding": "fan interprets sisterly affection as consistent rather than exaggerated contrast"
+    }
+  ],
+  "rules": [
+    "Do not automatically map sister-specific kindness to universal care, maternal or generic contrast.",
+    "Tradition inheritance differs from insisting others follow tradition.",
+    "Koume gratitude is a strong evidence detail; GIRI not yet assigned; consider partial fit only when option wording supports gratitude rather than action alone.",
+    "CP21 semantic uniqueness and no additional scoring for synonymous details."
+  ],
+  "limitations": [
+    "Values editorial candidates, no episode playback; current research uses search excerpts.",
+    "No HTML or scoring changes; no GitHub write attempted."
+  ],
+  "next": "Chihatan; preserve pending CP37–40 for authorized push."
+}

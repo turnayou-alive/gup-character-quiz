@@ -1,0 +1,52 @@
+{
+  "baseline": "gup-v0140-rc04.html",
+  "extends": "optimization-anzio-evidence-36.json",
+  "status": "corrected candidate; local backup; GitHub upload unverified",
+  "evidence": {
+    "work": "劇場版",
+    "corrected_phrase": "ノリと勢いとパスタ",
+    "meaning": "氣氛、氣勢與義大利麵",
+    "verification": "前輪台詞考據的結論；未直接核對原片",
+    "ending_scene": "使用者觀察：安齊奧三人乘卡車離開，唱歌搖頭晃腦；有同好製作GK，未獨立核實。",
+    "scope": "crew"
+  },
+  "members": [
+    {
+      "id": 40,
+      "details": {
+        "crew_daily_chemistry": 1.0,
+        "giri": null
+      },
+      "scoring": false
+    },
+    {
+      "id": 41,
+      "details": {
+        "crew_daily_chemistry": 1.0,
+        "giri": null
+      },
+      "scoring": false
+    },
+    {
+      "id": 42,
+      "details": {
+        "crew_daily_chemistry": 1.0,
+        "giri": null
+      },
+      "scoring": false
+    }
+  ],
+  "withdrawn": "撤回三人統一 GIRI 0.80；原台詞不支持義氣。未設定不代表否定該特質。",
+  "rules": [
+    "保留熱情與氣勢的既有候選值。",
+    "團體日常化學反應可共享，不重複計分。",
+    "尊重對手與賽後款待與義氣分開。",
+    "不映射至賽後敵手友情。",
+    "不修改HTML或計分。"
+  ],
+  "option": {
+    "text": "幾個性格各異的夥伴聚在一起，即使只是唱歌、聊天或做些平凡的事，也讓人想一直看下去。",
+    "status": "alternative candidate for daily chemistry; CP21 semantic uniqueness; not additional duplicate"
+  },
+  "next": "補存 GitHub 並回讀驗證後，接續真理高中。"
+}

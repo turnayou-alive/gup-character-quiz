@@ -1,0 +1,196 @@
+{
+  "baseline": "gup-v0140-rc04.html",
+  "baselineEvidence": "local RC04 QA traitReview export, not live repository",
+  "extends": "optimization-pravda-evidence-38.json",
+  "status": "local candidate only; not pushed",
+  "sources": [
+    {
+      "url": "https://girls-und-panzer-finale.jp/chara/erika/",
+      "access": "search excerpt",
+      "claim": "succeeds Maho as commander"
+    },
+    {
+      "url": "https://w.atwiki.jp/aniwotawiki/pages/34444.html",
+      "access": "opened",
+      "claim": "anxiety, Maho advice, breaks rigid approach during Finale 3; only animated section used"
+    },
+    {
+      "url": "https://blog.livedoor.jp/hyokotto/archives/28746292.html",
+      "access": "search excerpt",
+      "claim": "viewer praises Erika finding her own way"
+    },
+    {
+      "url": "https://note.com/k_mitsuru/n/na5dad78f8113",
+      "access": "search excerpt",
+      "claim": "fan moved by tactical change and victory"
+    },
+    {
+      "url": "https://eiga.com/movie/98386/review/",
+      "access": "search excerpt",
+      "claim": "reviewers notice communication and flexible command in Finale 4"
+    },
+    {
+      "url": "https://girls-und-panzer-finale.jp/chara/maho/",
+      "access": "opened",
+      "claim": "recognized successor, commander, international development player"
+    },
+    {
+      "url": "https://moemee.jp/post/4427/2/",
+      "access": "search excerpt",
+      "claim": "sisterly support in film"
+    },
+    {
+      "url": "https://kurubushianyo.hatenadiary.jp/entry/2016/01/03/183256",
+      "access": "search excerpt",
+      "claim": "viewer impressed by sisters coordinated fighting"
+    },
+    {
+      "url": "https://girls-und-panzer-finale.jp/chara/koume/",
+      "access": "opened",
+      "claim": "expressed gratitude to Miho before final match after being rescued"
+    },
+    {
+      "url": "https://note.com/unity_shine/n/naefdb23d3d3f",
+      "access": "search excerpt",
+      "claim": "viewer values Koume supporting commander while asking for directions"
+    },
+    {
+      "url": "https://w.atwiki.jp/aniwotawiki/pages/48573.html",
+      "access": "search excerpt",
+      "claim": "Koume accompanies Erika to look for route in Finale 4"
+    }
+  ],
+  "overrides": [
+    {
+      "id": 47,
+      "d": "a",
+      "tag": "change",
+      "old": 0.95,
+      "value": 1
+    },
+    {
+      "id": 47,
+      "d": "a",
+      "tag": "growth",
+      "old": null,
+      "value": 1
+    },
+    {
+      "id": 47,
+      "d": "a",
+      "tag": "showcase",
+      "old": 0.7,
+      "value": 0.9
+    },
+    {
+      "id": 47,
+      "d": "p",
+      "tag": "leader",
+      "old": 0.85,
+      "value": 0.9
+    },
+    {
+      "id": 46,
+      "d": "a",
+      "tag": "showcase",
+      "old": 0.7,
+      "value": 0.9
+    },
+    {
+      "id": 46,
+      "d": "a",
+      "tag": "path",
+      "old": 0.7,
+      "value": 0.35
+    },
+    {
+      "id": 46,
+      "d": "a",
+      "tag": "sacrifice",
+      "old": 0.85,
+      "value": 0.4
+    },
+    {
+      "id": 63,
+      "d": "p",
+      "tag": "dependable",
+      "old": null,
+      "value": 0.65
+    }
+  ],
+  "details": [
+    {
+      "id": 47,
+      "tag": "finding_own_way_after_inheritance",
+      "value": 1,
+      "scoring": false,
+      "evidence": "Finale 3 and 4"
+    },
+    {
+      "id": 47,
+      "tag": "adaptive_command_development",
+      "value": 0.95,
+      "scoring": false,
+      "evidence": "Finale 3 and 4"
+    },
+    {
+      "id": 46,
+      "tag": "supporting_younger_sister",
+      "value": 0.95,
+      "scoring": false,
+      "evidence": "film fan scene descriptions"
+    },
+    {
+      "id": 46,
+      "tag": "encouraging_successor_independence",
+      "value": 0.95,
+      "scoring": false,
+      "evidence": "Finale 3 advice"
+    },
+    {
+      "id": 46,
+      "tag": "sibling_combat_coordination",
+      "value": 0.95,
+      "scoring": false,
+      "evidence": "film review"
+    },
+    {
+      "id": 63,
+      "tag": "expressing_gratitude",
+      "value": 0.95,
+      "scoring": false,
+      "evidence": "official profile"
+    },
+    {
+      "id": 63,
+      "tag": "supportive_followership",
+      "value": 0.7,
+      "scoring": false,
+      "evidence": "Finale 3 and 4 secondary descriptions"
+    }
+  ],
+  "holds": [
+    "Erika tradition .9 describes starting point rather than narrative payoff; remap after question audit; no automatic score duplication across own/path/change/growth.",
+    "Maho sacrifice .4 is provisional; distinguish tactical exchange, sister support, and deliberate sacrifice.",
+    "Koume gratitude alone does not establish high GIRI; no individual technical highlight confirmed.",
+    "Maternal mapping updated in CP38; no new maternal subquestions."
+  ],
+  "options": [
+    {
+      "text": "原本遵循前人的道路，最後找到自己真正認同的做法。",
+      "intent": "finding_own_way_after_inheritance",
+      "status": "alternative to existing own/path options; CP21 conflict review"
+    },
+    {
+      "text": "明明有能力替後輩決定方向，卻鼓勵她自己找到答案。",
+      "intent": "encouraging_successor_independence",
+      "status": "unmerged; cross-character coverage pending"
+    }
+  ],
+  "limitations": [
+    "No episode playback; fan samples qualitative, not representative.",
+    "Numeric values editorial candidates.",
+    "No HTML or scoring changes; no GitHub write attempted."
+  ],
+  "next": "Chihatan; push CP37–39 only when user requests and authorized."
+}
