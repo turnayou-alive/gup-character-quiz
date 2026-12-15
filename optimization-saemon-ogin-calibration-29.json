@@ -1,0 +1,84 @@
+{
+  "baseline": "gup-v0140-rc04.html",
+  "extends": "optimization-hippo-shark-evidence-28.json",
+  "status": "user-directed refinement and web corroboration; candidate only",
+  "saemonza": {
+    "id": 14,
+    "tag": "composed_exterior_bold_behavior",
+    "value": 0.75,
+    "scoring": false,
+    "display": false,
+    "activation": "Only if a future precisely matching option is actually selected and the evidence supports its meaning; no generic reveal mapping; do not proactively show as recommendation reason."
+  },
+  "ogin": {
+    "id": 32,
+    "overrides": {
+      "a": {
+        "sacrifice": 0.6,
+        "chemistry": 0.95,
+        "teamwork": 0.85
+      }
+    },
+    "details": {
+      "crew_hospitality_comedy": 0.85,
+      "voluntary_risk_for_allies": 0.8,
+      "repaying_debt_to_momo": 0.95
+    },
+    "scope": {
+      "voluntary_risk_for_allies": "crew; individual order unverified",
+      "crew_hospitality_comedy": "crew; user's observation of recurring Ogin daily scenes supports higher salience",
+      "repaying_debt_to_momo": "crew motivation and commander relationship"
+    },
+    "sources": [
+      {
+        "url": "https://febri.jp/series/gppedia/story01/",
+        "access": "opened relevant passage",
+        "claim": "episode 1 ramp tactic proposed by Miho; not independent sacrifice"
+      },
+      {
+        "url": "https://smeagol19.hateblo.jp/entry/2021/11/16/222958",
+        "access": "search excerpt",
+        "claim": "episode 2 crew blocks opponent and allies finish match"
+      },
+      {
+        "url": "https://w.atwiki.jp/aniwotawiki/pages/38546.html",
+        "access": "opened relevant passages",
+        "claim": "flag destruction and reckless elimination; episode 4 voluntary shield and ramp support"
+      },
+      {
+        "url": "https://note.com/atoyomi_note/n/n5369189fac58",
+        "access": "search excerpt",
+        "claim": "episode 5 ramp and no eliminations"
+      },
+      {
+        "url": "https://www.animatetimes.com/news/details.php?id=1513766880",
+        "access": "search excerpt",
+        "claim": "crew enters tournament to repay debt to Momo"
+      },
+      {
+        "url": "https://www.animatetimes.com/news/details.php?id=1742102132",
+        "access": "search excerpt",
+        "claim": "Ogin voice actor appreciates attitude change around Momo"
+      },
+      {
+        "url": "https://note.com/oyakodon/n/na2437182f1aa",
+        "access": "search excerpt",
+        "claim": "episode 5 Shark crew hospitality comedy"
+      },
+      {
+        "url": "https://girls-und-panzer-finale.jp/chara/ogin/",
+        "access": "opened",
+        "claim": "crew commander and leader of delinquent maritime students"
+      }
+    ],
+    "holds": [
+      "Do not attribute crew shielding exclusively to Ogin without dialogue evidence.",
+      "No deliberate own elimination established; distinguish support and sacrifice.",
+      "Do not map daily chemistry to rival postmatch friendship; only suitable scene-specific questions."
+    ]
+  },
+  "limitations": [
+    "No direct episode playback; secondary descriptions and user observations; numeric proposals editorial.",
+    "No HTML or scoring changes."
+  ]
+}
