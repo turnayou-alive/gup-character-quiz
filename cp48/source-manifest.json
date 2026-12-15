@@ -1,0 +1,259 @@
+{
+  "schema": 1,
+  "ref": "d78ec42a3fca3a1adc1b0a5edfaf80b66244117c",
+  "baseline": {
+    "path": "gup-v0140-rc04.html",
+    "blob": "bb49837789620368abc8b684e3abbc1b06990bcd"
+  },
+  "handoff": {
+    "path": "optimization-integration-handoff-47.md",
+    "blob": "6e0980cf83927ce7e66a9189bffc4664679c9002"
+  },
+  "missing": [
+    {
+      "cp": 19,
+      "recoveredBy": 20
+    },
+    {
+      "cp": 23,
+      "recoveredBy": 24
+    },
+    {
+      "cp": 35,
+      "recoveredBy": 36
+    }
+  ],
+  "sources": [
+    {
+      "cp": 11,
+      "path": "optimization-rc04-user-qa-11.json",
+      "blob": "5f5dbd558c3b5201eaad192e1fcfcc8b60b24b98",
+      "retrieval": "parsed in prior turn at pinned ref",
+      "migration": "pending"
+    },
+    {
+      "cp": 12,
+      "path": "optimization-trait-granularity-12.json",
+      "blob": "18788c41a5a5b3bacc4eca4fac58440ed2479f2e",
+      "retrieval": "parsed in prior turn at pinned ref",
+      "migration": "pending"
+    },
+    {
+      "cp": 13,
+      "path": "optimization-erwin-user-review-13.json",
+      "blob": "12496d521ee7b896bdc96405fa4bb33361333cb1",
+      "retrieval": "parsed in prior turn at pinned ref",
+      "migration": "pending"
+    },
+    {
+      "cp": 14,
+      "path": "optimization-history-team-review-14.json",
+      "blob": "04365b93830061198f4537cd456b77b58f00f7d0",
+      "retrieval": "parsed in prior turn at pinned ref",
+      "migration": "pending"
+    },
+    {
+      "cp": 15,
+      "path": "optimization-all-character-audit-15.json",
+      "blob": "cbea28a22b993e3f99c9941b4f0f215134c3703f",
+      "retrieval": "parsed in prior turn at pinned ref",
+      "migration": "pending"
+    },
+    {
+      "cp": 16,
+      "path": "optimization-shared-trait-evidence-policy-16.json",
+      "blob": "f31a974b84eca6da824bfc9210ed224c3a605bf8",
+      "retrieval": "parsed in prior turn at pinned ref",
+      "migration": "pending"
+    },
+    {
+      "cp": 17,
+      "path": "optimization-salience-handoff-17.json",
+      "blob": "65f82fc1ded3371170c7e8953b4429d9960cc320",
+      "retrieval": "parsed in prior turn at pinned ref",
+      "migration": "pending"
+    },
+    {
+      "cp": 18,
+      "path": "optimization-rabbit-anteater-evidence-18.json",
+      "blob": "4c94692e69273ecee72dce1d4c2833f65076b03e",
+      "retrieval": "parsed in prior turn at pinned ref",
+      "migration": "pending"
+    },
+    {
+      "cp": 20,
+      "path": "optimization-leopon-nekonya-evidence-20.json",
+      "blob": "a1070abfffb7212c3e780c05ce669c1946d29e52",
+      "retrieval": "parsed in prior turn at pinned ref",
+      "migration": "pending"
+    },
+    {
+      "cp": 21,
+      "path": "optimization-session-semantic-guard-21.json",
+      "blob": "54c7de9e15e7946c1d94832dff98db245e823e8e",
+      "retrieval": "parsed in prior turn at pinned ref",
+      "migration": "pending"
+    },
+    {
+      "cp": 22,
+      "path": "optimization-ankou-turtle-evidence-22.json",
+      "blob": "dc3e0a34f75308c70c75469221d8c204d6c7d02e",
+      "retrieval": "parsed in prior turn at pinned ref",
+      "migration": "pending"
+    },
+    {
+      "cp": 24,
+      "path": "optimization-ankou-turtle-user-calibration-24.json",
+      "blob": "0004458b3284c41c0dc91af3ee20375fe25147ba",
+      "retrieval": "parsed in prior turn at pinned ref",
+      "migration": "pending"
+    },
+    {
+      "cp": 25,
+      "path": "optimization-duck-mallard-evidence-25.json",
+      "blob": "690d04a0f38eab64dd5350aa124ab0c0d150c768",
+      "retrieval": "parsed in prior turn at pinned ref",
+      "migration": "pending"
+    },
+    {
+      "cp": 26,
+      "path": "optimization-duck-mallard-salience-26.json",
+      "blob": "2d47f6b26f6a8b5b2e98eb2201b66c262e06a680",
+      "retrieval": "parsed in prior turn at pinned ref",
+      "migration": "pending"
+    },
+    {
+      "cp": 27,
+      "path": "optimization-session-handoff-27.json",
+      "blob": "db8a3c71a52db0ea88386b78c5e5cc20d907b838",
+      "retrieval": "parsed in prior turn at pinned ref",
+      "migration": "pending"
+    },
+    {
+      "cp": 28,
+      "path": "optimization-hippo-shark-evidence-28.json",
+      "blob": "6a9551b3071af0665543cd27971939c571b29e00",
+      "retrieval": "parsed in prior turn at pinned ref",
+      "migration": "pending"
+    },
+    {
+      "cp": 29,
+      "path": "optimization-saemon-ogin-calibration-29.json",
+      "blob": "d7b4232cc093051dc59a6dcd8f6dc5ffd4b2e85f",
+      "retrieval": "parsed in prior turn at pinned ref",
+      "migration": "pending"
+    },
+    {
+      "cp": 30,
+      "path": "optimization-giri-intent-30.json",
+      "blob": "e7b147e9854d551d1eb69d2d46e4017ce2fb4adb",
+      "retrieval": "parsed in prior turn at pinned ref",
+      "migration": "pending"
+    },
+    {
+      "cp": 31,
+      "path": "optimization-st-gloriana-evidence-31.json",
+      "blob": "eb5250986db5f2ad5e013cf00a86c79bb4f0c6a2",
+      "retrieval": "parsed in prior turn at pinned ref",
+      "migration": "pending"
+    },
+    {
+      "cp": 32,
+      "path": "optimization-assam-rosehip-calibration-32.json",
+      "blob": "5d713ab3ad9ba5a9c98a22a2c3c21fd4cdf807d4",
+      "retrieval": "parsed in prior turn at pinned ref",
+      "migration": "pending"
+    },
+    {
+      "cp": 33,
+      "path": "optimization-saunders-evidence-33.json",
+      "blob": "89a110fa9189c65fc84a3d257cc98b14fbdd0978",
+      "retrieval": "parsed in prior turn at pinned ref",
+      "migration": "pending"
+    },
+    {
+      "cp": 34,
+      "path": "optimization-comic-setback-intent-34.json",
+      "blob": "3b98f0c32418a9c825dd9c90f412e7b8468670e6",
+      "retrieval": "parsed in prior turn at pinned ref",
+      "migration": "pending"
+    },
+    {
+      "cp": 36,
+      "path": "optimization-anzio-evidence-36.json",
+      "blob": "5293e31f2ffc1469865b398165f858e48297d14d",
+      "retrieval": "parsed in prior turn at pinned ref",
+      "migration": "pending"
+    },
+    {
+      "cp": 37,
+      "path": "optimization-anzio-crew-calibration-37.json",
+      "blob": "3c1f86532f38c009679a515b82278bb65b85b9ea",
+      "retrieval": "parsed in prior turn at pinned ref",
+      "migration": "pending"
+    },
+    {
+      "cp": 38,
+      "path": "optimization-pravda-evidence-38.json",
+      "blob": "affb1d0f75dc8e0451464e776f3aabaca07f0e96",
+      "retrieval": "parsed in prior turn at pinned ref",
+      "migration": "pending"
+    },
+    {
+      "cp": 39,
+      "path": "optimization-kuromorimine-evidence-39.json",
+      "blob": "05cd7e60be013bd35fc09daf528988ba911105af",
+      "retrieval": "parsed in prior turn at pinned ref",
+      "migration": "pending"
+    },
+    {
+      "cp": 40,
+      "path": "optimization-maho-koume-calibration-40.json",
+      "blob": "28d215cc322ea3de8ecbce2a7a08e967fc7ebb31",
+      "retrieval": "parsed in prior turn at pinned ref",
+      "migration": "pending"
+    },
+    {
+      "cp": 41,
+      "path": "optimization-chihatan-evidence-41.json",
+      "blob": "3b7c67426e015db739d10ca5934a67b412c21e33",
+      "retrieval": "parsed in prior turn at pinned ref",
+      "migration": "pending"
+    },
+    {
+      "cp": 42,
+      "path": "optimization-chihatan-calibration-42.json",
+      "blob": "5f278cab07003ce1773d3a3347c30f3ce9db0560",
+      "retrieval": "parsed in prior turn at pinned ref",
+      "migration": "pending"
+    },
+    {
+      "cp": 43,
+      "path": "optimization-continuation-evidence-43.json",
+      "blob": "34f35431b593874f94730792484356483acb4727",
+      "retrieval": "parsed in prior turn at pinned ref",
+      "migration": "pending"
+    },
+    {
+      "cp": 44,
+      "path": "optimization-university-evidence-44.json",
+      "blob": "08d9d33f29c82073c63f64b06c569f49fbe8b124",
+      "retrieval": "parsed in prior turn at pinned ref",
+      "migration": "pending"
+    },
+    {
+      "cp": 45,
+      "path": "optimization-bc-freedom-evidence-45.json",
+      "blob": "1cc14cbba5ef3c5232b555e9929306ef32838f72",
+      "retrieval": "parsed in prior turn at pinned ref",
+      "migration": "pending"
+    },
+    {
+      "cp": 46,
+      "path": "optimization-bc-freedom-calibration-46.json",
+      "blob": "4e221054927b3d4fc409e9b4e311fe2b029b0969",
+      "retrieval": "parsed in prior turn at pinned ref",
+      "migration": "pending"
+    }
+  ]
+}
