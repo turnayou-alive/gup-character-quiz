@@ -1,0 +1,75 @@
+{
+  "baseline": "gup-v0140-rc04.html",
+  "extends": "optimization-saemon-ogin-calibration-29.json",
+  "status": "user-directed semantic correction; candidate only",
+  "existingOptions": [
+    {
+      "qid": 9,
+      "index": 0,
+      "tags": [
+        "pride",
+        "loyal"
+      ]
+    },
+    {
+      "qid": 30,
+      "index": 15,
+      "text": "忠誠重情義",
+      "tags": [
+        "loyal"
+      ]
+    },
+    {
+      "qid": 31,
+      "index": 5,
+      "text": "有自己的步調，也很重情義",
+      "tags": [
+        "individual",
+        "loyal"
+      ]
+    },
+    {
+      "qid": 17,
+      "index": 3,
+      "tags": [
+        "sacrifice"
+      ]
+    }
+  ],
+  "finding": "義氣 is present in wording but conflated with loyalty; sacrifice and deference are not sufficient proxies.",
+  "trait": {
+    "id": "giri",
+    "dimension": "p",
+    "definition": "重視恩情、承諾與道義，願意為此付出",
+    "distinctFrom": [
+      "loyal",
+      "sacrifice",
+      "care",
+      "selective_deference_contrast"
+    ],
+    "scoring": false
+  },
+  "ogin": {
+    "id": 32,
+    "value": 1,
+    "status": "editorial candidate based on user interpretation",
+    "evidence": [
+      "敬重桃與報恩",
+      "鯊魚組主動承擔友軍風險，個人指令尚未確認"
+    ],
+    "rule": "Behavioral evidence for giri does not independently add duplicate score; preserve crew scope."
+  },
+  "option": {
+    "text": "重情重義，將別人給予的恩情記在心上，到了需要自己的時候，絕不袖手旁觀。",
+    "intent": "giri",
+    "status": "unmerged candidate"
+  },
+  "integration": [
+    "Review existing Q30 and Q31 loyalty wording and split semantics before mapping.",
+    "CP21 session-wide semantic uniqueness applies to all displayed options.",
+    "Do not roll giri into loyalty or sacrifice automatically; review other characters individually.",
+    "Only display giri in recommendation reasons when matched by a selected option.",
+    "No HTML or scoring changes."
+  ],
+  "limitations": "No new external source verification; uses user interpretation and CP29 evidence; numeric value is editorial proposal."
+}
