@@ -1,0 +1,94 @@
+{
+  "baseline": "gup-v0140-rc04.html",
+  "extends": "optimization-st-gloriana-evidence-31.json",
+  "status": "user-directed calibration; candidate only",
+  "priorBlob": "eb5250986db5f2ad5e013cf00a86c79bb4f0c6a2",
+  "assam": {
+    "id": 35,
+    "source": "user observation of recurring analytical personality and teammate recognition",
+    "details": {
+      "data_driven": 1,
+      "data_collection_analysis": 0.95,
+      "evidence_based_judgment": 0.95,
+      "analysis_trusted_by_team": 0.9
+    },
+    "mappingCoverage": {
+      "required": true,
+      "currentGap": "RC04 has observation, knowledge sharing and tactical discussion but no explicit data-driven option",
+      "options": [
+        {
+          "dimension": "p",
+          "text": "習慣蒐集資料、分析數據，比起直覺，更相信有根據的推論。",
+          "intent": "data_driven"
+        },
+        {
+          "dimension": "a",
+          "text": "在其他人還摸不著頭緒時，透過事前蒐集的資料與分析，為團隊提供值得信賴的判斷。",
+          "intent": "analysis_contribution"
+        }
+      ],
+      "sameSessionMutuallyExclusive": true,
+      "status": "unmerged candidates; verify mapping coverage during integration"
+    },
+    "rules": [
+      "Separate data-driven thinking from domain knowledge, technical skill, wit, calm and general focus.",
+      "Trusted existing competence is not automatically a received-recognition narrative arc.",
+      "Do not add multiple scores from synonymous fine-grained evidence.",
+      "Do not proactively display unmatched traits."
+    ]
+  },
+  "rosehip": {
+    "id": 36,
+    "overrides": [
+      {
+        "d": "a",
+        "tag": "growth",
+        "previous": 0.75,
+        "value": 0.55
+      },
+      {
+        "d": "a",
+        "tag": "showcase",
+        "previous": 0.4,
+        "value": 0.85
+      }
+    ],
+    "details": [
+      {
+        "tag": "growing_restraint_and_junior_guidance",
+        "previous": 0.85,
+        "value": 0.65
+      },
+      {
+        "tag": "high_speed_tactical_highlight",
+        "value": 0.95
+      },
+      {
+        "tag": "protecting_commander_under_risk",
+        "value": 0.85
+      }
+    ],
+    "evidence": [
+      {
+        "work": "劇場版",
+        "description": "高速加速飛車攻擊，形成關鍵演出效果",
+        "source": "user observation"
+      },
+      {
+        "work": "動畫；具體集數待核",
+        "description": "飛車替大吉嶺承受足以擊破的致命傷害",
+        "source": "user observation"
+      }
+    ],
+    "rules": [
+      "Credit command and crew maneuver, not individual driving skill.",
+      "Do not automatically raise sacrifice or giri without distinguishing intention and individual attribution.",
+      "Keep existing skill .65 proposal unless further evidence."
+    ]
+  },
+  "constraints": [
+    "CP21 session-wide semantic uniqueness; no automatic score rollup.",
+    "All numeric values editorial proposals; no independent episode verification in this turn.",
+    "No HTML or scoring changes."
+  ]
+}
