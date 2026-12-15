@@ -1,0 +1,43 @@
+{
+  "baseline": "gup-v0140-rc04.html",
+  "extends": "optimization-saunders-evidence-33.json",
+  "status": "user-endorsed shared appeal; candidate only",
+  "trait": {
+    "id": "overconfidence_comic_setback",
+    "dimension": "p",
+    "definition": "自信滿滿卻意外吃癟，反應令人覺得可愛",
+    "distinctFrom": [
+      "intentional_humor",
+      "generic_comic",
+      "scheming_backfires",
+      "growth"
+    ],
+    "scoring": false
+  },
+  "option": {
+    "text": "平時自信滿滿，事情卻意外不如預期，吃癟時的反應反而令人覺得可愛。",
+    "supersedes": "明明自信滿滿地策劃好一切，事情卻不如預期，慌張的反應反而令人會心一笑。",
+    "status": "revised candidate; not integrated"
+  },
+  "members": [
+    {
+      "id": 39,
+      "name": "亞理紗",
+      "value": 0.95,
+      "evidence": "計策失算及慌張反應； CP33 and user comparison"
+    },
+    {
+      "id": 43,
+      "name": "卡秋莎",
+      "value": 0.95,
+      "evidence": "user identifies similar comic setback appeal; scene-specific review pending"
+    }
+  ],
+  "rules": [
+    "Shared appeal can identify multiple characters; use other dimensions to discriminate.",
+    "Do not force differences in shared trait values.",
+    "Preserve specific mechanisms separately without double scoring.",
+    "CP21 session-wide semantic uniqueness; replacement not additional near-duplicate."
+  ],
+  "limitations": "No new external verification; numeric values editorial candidates; no HTML or scoring changes."
+}
