@@ -1,0 +1,200 @@
+{
+  "baseline": "gup-v0140-rc04.html",
+  "extends": "optimization-comic-setback-intent-34.json",
+  "status": "Anzio first-pass candidate audit; not deployed",
+  "recoveredCP35": {
+    "text": "原本自信滿滿，事情卻不如預期，露出慌張或不甘心的一面。",
+    "placement": "undecided; scene recall candidate must measure liking rather than memorability",
+    "members": [
+      39,
+      43
+    ],
+    "rule": "Do not prescribe cute or funny; CP21 semantic uniqueness; no fixed question ID or dimension yet"
+  },
+  "sources": [
+    {
+      "id": "officialA",
+      "url": "https://girls-und-panzer.jp/chara/anchovy/",
+      "access": "opened",
+      "fact": "commander only"
+    },
+    {
+      "id": "officialC",
+      "url": "https://girls-und-panzer-finale.jp/chara/carpaccio/",
+      "access": "opened",
+      "fact": "vice commander, commander/loader, Caesar childhood friend, unusually sensible for Anzio"
+    },
+    {
+      "id": "officialP",
+      "url": "https://girls-und-panzer-finale.jp/chara/peparoni/",
+      "access": "opened",
+      "fact": "vice commander, CV33 commander, careless planning, admires Anchovy"
+    },
+    {
+      "id": "cast",
+      "url": "https://dengekionline.com/elem/000/000/877/877177/",
+      "access": "opened",
+      "fact": "Yoshioka contrasts calm intellectual Carpaccio and energetic impulsive Pepperoni"
+    },
+    {
+      "id": "fanC",
+      "url": "https://www.reddit.com/r/GIRLSundPANZER/comments/1n04cko",
+      "access": "search excerpt",
+      "fact": "fan values calm balancing Anzio eccentricity"
+    },
+    {
+      "id": "fanA",
+      "url": "https://gup.fandom.com/wiki/Anchovy",
+      "access": "search excerpt",
+      "fact": "OVA accepts defeat; manga distinction preserved"
+    },
+    {
+      "id": "fanP",
+      "url": "https://gup.fandom.com/wiki/Pepperoni",
+      "access": "search excerpt",
+      "fact": "OVA uses excess decoys, gives away trap"
+    },
+    {
+      "id": "film",
+      "url": "https://note.com/cheeky_wasp2646/n/naaadcb8b8155",
+      "access": "search excerpt",
+      "fact": "viewer singles out Anchovy reconnaissance contribution"
+    },
+    {
+      "id": "film2",
+      "url": "https://www.anime-graffiti.com/20161008-gpm08/",
+      "access": "search excerpt",
+      "fact": "Anchovy interprets enemy movement in amusement park"
+    },
+    {
+      "id": "fanBalance",
+      "url": "https://kurubushianyo.hatenadiary.jp/entry/2014/07/31/214337",
+      "access": "search excerpt",
+      "fact": "viewer contrasts Pepperoni rallying and Carpaccio follow-up"
+    }
+  ],
+  "overrides": [
+    {
+      "id": 40,
+      "p": {
+        "leader": 0.95,
+        "friendly": 0.95,
+        "humor": 0.85
+      },
+      "a": {
+        "resilience": 0.65
+      }
+    },
+    {
+      "id": 41,
+      "p": {
+        "calm": 0.95,
+        "composed": 0.85
+      },
+      "a": {
+        "belong": 0.25,
+        "teamwork": 0.85
+      }
+    },
+    {
+      "id": 42,
+      "p": {
+        "witty": 0.35,
+        "humor": 0.5,
+        "lively": 0.95
+      },
+      "a": {
+        "resilience": 0.35
+      }
+    }
+  ],
+  "details": [
+    {
+      "id": 40,
+      "tag": "positive_team_leadership",
+      "value": 0.95,
+      "scope": "individual",
+      "scoring": false
+    },
+    {
+      "id": 40,
+      "tag": "reconnaissance_contribution",
+      "value": 0.95,
+      "scope": "individual supported by crew",
+      "scoring": false
+    },
+    {
+      "id": 40,
+      "tag": "gracious_defeat",
+      "value": 0.9,
+      "scope": "individual",
+      "scoring": false
+    },
+    {
+      "id": 41,
+      "tag": "grounded_among_exuberant_peers",
+      "value": 0.95,
+      "scope": "individual",
+      "scoring": false
+    },
+    {
+      "id": 41,
+      "tag": "friendship_across_rival_teams",
+      "value": 0.95,
+      "scope": "pair",
+      "scoring": false
+    },
+    {
+      "id": 42,
+      "tag": "impulsive_enthusiasm",
+      "value": 1,
+      "scope": "individual",
+      "scoring": false
+    },
+    {
+      "id": 42,
+      "tag": "unintentional_comic_mistakes",
+      "value": 0.95,
+      "scope": "individual",
+      "scoring": false
+    }
+  ],
+  "retained": {
+    "40": {
+      "a": {
+        "showcase": 0.95,
+        "chemistry": 1
+      },
+      "p": {
+        "comic": 0.95
+      }
+    },
+    "42": {
+      "p": {
+        "comic": 0.95,
+        "enthusiasm": 1
+      },
+      "a": {
+        "chemistry": 1
+      }
+    }
+  },
+  "options": [
+    {
+      "text": "周圍的人常常憑著氣勢行動，她卻能保持冷靜，適時提醒大家注意被忽略的事情。",
+      "intent": "grounded_among_exuberant_peers",
+      "status": "unmerged; check overlap with composed and caretaker"
+    }
+  ],
+  "holds": [
+    "No GIRI high value inferred from hospitality or admiration alone.",
+    "Carpaccio personal combat showcase and Napoli turn attribution require further evidence.",
+    "Pepperoni's mistakes are not necessarily overconfident setbacks; do not auto-map CP34.",
+    "Shared chemistry is not post-match rival friendship; remap at integration.",
+    "Anchovy humor .85 editorial, intentional jokes not fully verified."
+  ],
+  "limitations": [
+    "Official pages and Dengeki interview opened; other sources search excerpts; official Finale Anchovy and BNFW interview failed direct access. No episode playback. Numeric values editorial candidates. No HTML or scoring changes."
+  ],
+  "next": "Pravda; revisit Katyusha comic setbacks and deliberate sacrifice, Nonna and Klara."
+}
