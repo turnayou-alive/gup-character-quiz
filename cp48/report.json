@@ -1,0 +1,113 @@
+{
+  "characters": 65,
+  "conflicts": 0,
+  "details": 275,
+  "deterministic": true,
+  "holds": 18,
+  "memberships": 1363,
+  "sources": 33,
+  "status": "partial_adapter_requires_review",
+  "tests": [
+    {
+      "name": "65 unique roster IDs",
+      "pass": true
+    },
+    {
+      "name": "baseline memberships preserved",
+      "pass": true
+    },
+    {
+      "name": "32 baseline questions",
+      "pass": true
+    },
+    {
+      "name": "unique matrix keys",
+      "pass": true
+    },
+    {
+      "name": "L2 legal values",
+      "pass": true
+    },
+    {
+      "name": "L3 legal values",
+      "pass": true
+    },
+    {
+      "name": "L3 no independent scoring",
+      "pass": true
+    },
+    {
+      "name": "L3 valid subject IDs",
+      "pass": true
+    },
+    {
+      "name": "unique detail IDs",
+      "pass": true
+    },
+    {
+      "name": "33 sources",
+      "pass": true
+    },
+    {
+      "name": "CP17 Erwin",
+      "pass": true
+    },
+    {
+      "name": "CP24 Yuzu/Yukari/Miho",
+      "pass": true
+    },
+    {
+      "name": "CP42 Chihatan",
+      "pass": true
+    },
+    {
+      "name": "CP38 maternal/caretaking",
+      "pass": true
+    },
+    {
+      "name": "CP37 GIRI withdrawal",
+      "pass": true
+    },
+    {
+      "name": "CP40 Maho/Koume",
+      "pass": true
+    },
+    {
+      "name": "CP45 Bermuda",
+      "pass": true
+    },
+    {
+      "name": "CP46 Mary/Ando/Oshida",
+      "pass": true
+    },
+    {
+      "name": "CP20/33/43 personal highlights",
+      "pass": true
+    },
+    {
+      "name": "all candidate changes traceable",
+      "pass": true
+    },
+    {
+      "name": "L5 references valid",
+      "pass": true
+    },
+    {
+      "name": "no detected unresolved numeric conflict",
+      "pass": true
+    }
+  ],
+  "passed": 22,
+  "failed": 0,
+  "currentDetails": 243,
+  "intents": 27,
+  "evidence": 116,
+  "changedCells": 214,
+  "withdrawnCells": 5,
+  "limitations": [
+    "L4 and L5 remain pending mapping, not ready for live use",
+    "Scope and source claims not independently reverified; unspecified scope remains unresolved",
+    "Remaining unmapped fields preserved in dispositions; not a complete semantic audit",
+    "CP49 horizontal calibration not performed"
+  ]
+}
