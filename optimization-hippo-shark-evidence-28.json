@@ -1,0 +1,192 @@
+{
+  "baseline": "gup-v0140-rc04.html",
+  "extends": "optimization-session-handoff-27.json",
+  "status": "candidate evidence audit; not deployed",
+  "scope": {
+    "reviewed": [
+      12,
+      14,
+      15,
+      32
+    ],
+    "erwin": "retain CP17 and prior user calibration",
+    "roster": "65; only Ogin from Shark crew, no expansion authorized",
+    "missingSharkMembers": [
+      "カトラス",
+      "ムラカミ",
+      "フリント",
+      "ラム"
+    ]
+  },
+  "sources": {
+    "caesar": "https://girls-und-panzer.jp/chara/kaesaru/",
+    "saemon": "https://girls-und-panzer.jp/chara/saemon/",
+    "oryo": "https://girls-und-panzer.jp/chara/oryo/",
+    "hippo": "https://w.atwiki.jp/aniwotawiki/pages/45034.html",
+    "febri": "https://febri.jp/series/gppedia/story01/",
+    "appget": "https://appget.com/c/special/217485/purple-93/",
+    "oryoFan": "https://www.reddit.com/r/GIRLSundPANZER/comments/1xwux14/happy_birthday_oryou/",
+    "collab": "https://worldoftanks.asia/ja/news/general-news/girls-und-panzer-march-2026/",
+    "ogin": "https://girls-und-panzer-finale.jp/chara/ogin/",
+    "cast": "https://www.animatetimes.com/news/details.php?id=1742102132",
+    "appearanceCast": "https://www.animatetimes.com/news/details.php?id=1698387695&p=2",
+    "ep2": "https://cinema.ne.jp/article/detail/43907",
+    "ep4": "https://note.com/affterseven/n/n13d8e2e19ff5",
+    "ep5": "https://eiga.com/movie/105083/review/"
+  },
+  "overrides": [
+    {
+      "id": 12,
+      "p": {
+        "hobby": 1,
+        "individual": 1,
+        "leader": 0.85
+      },
+      "a": {
+        "resilience": 0.3,
+        "showcase": 0.45
+      }
+    },
+    {
+      "id": 14,
+      "p": {
+        "hobby": 1,
+        "individual": 1
+      },
+      "a": {
+        "showcase": 0.7,
+        "resilience": 0.3
+      }
+    },
+    {
+      "id": 15,
+      "p": {
+        "hobby": 1,
+        "individual": 1,
+        "skill": 0.7
+      },
+      "a": {
+        "showcase": 0.6,
+        "resilience": 0.3
+      }
+    },
+    {
+      "id": 32,
+      "p": {
+        "loyal": 0.85
+      },
+      "a": {
+        "sacrifice": 0.25,
+        "persist": 0.45,
+        "resilience": 0.4,
+        "showcase": 0.65,
+        "teamwork": 0.8,
+        "chemistry": 0.85
+      }
+    }
+  ],
+  "details": [
+    {
+      "id": 12,
+      "tag": "roman_history_knowledge",
+      "value": 1,
+      "source": "caesar",
+      "scoring": false
+    },
+    {
+      "id": 12,
+      "tag": "history_group_leadership",
+      "value": 0.85,
+      "source": "caesar",
+      "scoring": false
+    },
+    {
+      "id": 14,
+      "tag": "sengoku_history_knowledge",
+      "value": 1,
+      "source": "saemon",
+      "scoring": false
+    },
+    {
+      "id": 14,
+      "tag": "historical_reference_in_daily_life",
+      "value": 0.95,
+      "source": "febri",
+      "scoring": false
+    },
+    {
+      "id": 14,
+      "tag": "composed_exterior_bold_behavior",
+      "value": 0.75,
+      "source": "hippo",
+      "scoring": false
+    },
+    {
+      "id": 15,
+      "tag": "bakumatsu_history_knowledge",
+      "value": 1,
+      "source": "oryo",
+      "scoring": false
+    },
+    {
+      "id": 15,
+      "tag": "driving_skill",
+      "value": 0.7,
+      "source": "appget",
+      "scoring": false
+    },
+    {
+      "id": 32,
+      "tag": "pirate_persona",
+      "value": 1,
+      "source": "ogin",
+      "scoring": false
+    },
+    {
+      "id": 32,
+      "tag": "rough_exterior_respect_for_senior",
+      "value": 0.95,
+      "source": "cast",
+      "scoring": false
+    },
+    {
+      "id": 32,
+      "tag": "crew_leadership",
+      "value": 0.95,
+      "source": "ogin",
+      "scoring": false
+    },
+    {
+      "id": 32,
+      "tag": "crew_hospitality_comedy",
+      "value": 0.75,
+      "source": "ep5",
+      "scope": "team",
+      "scoring": false
+    }
+  ],
+  "holds": [
+    "Hippo chemistry1 is shared-interest interaction, not postmatch rival friendship; preserve detail, remap later; no automatic score rollup.",
+    "Caesar bookish visual .85 not confirmed by reading habit; appearance review pending.",
+    "Ogin crew cooperation in ep4 and hospitality in ep5 do not establish individual sacrifice or heroism; numeric reductions are editorial candidates, not absence proof.",
+    "No individual contribution attribution for Shark crew outside commander role yet."
+  ],
+  "options": [
+    {
+      "text": "不只喜愛某種文化或歷史，還將它融入自己的說話方式與日常裝扮。",
+      "intent": "self_persona_from_interest",
+      "status": "unmerged; CP21 conflict review required"
+    },
+    {
+      "text": "平時氣勢十足、難以親近，卻在自己敬重的人面前展現截然不同的態度。",
+      "intent": "selective_deference_contrast",
+      "status": "unmerged; CP21 conflict review required"
+    }
+  ],
+  "limitations": [
+    "Official TV Caesar, Saemonza, Oryou and Finale Ogin pages opened; fan wiki and Febri opened; other reviews and cast reports used search excerpts only.",
+    "No episode playback; small qualitative fan sample; collaboration promotion not standalone evidence of narrative highlight.",
+    "No HTML or scoring changes; candidate values editorial. Lack of evidence does not prove nonexistence."
+  ],
+  "next": "Review remaining non-Oarai schools; reconcile roster coverage separately; later merge all candidate overrides and test."
+}
