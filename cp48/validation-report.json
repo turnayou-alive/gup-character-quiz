@@ -1,181 +1,113 @@
 {
-  "checkpoint": "CP48A",
-  "status": "partial; baseline and manifest verified; Python adapter not executed",
-  "baseRef": "d78ec42a3fca3a1adc1b0a5edfaf80b66244117c",
-  "checks": {
-    "baselineDeepEqual": true,
-    "baselineBlob": true,
-    "characters": 65,
-    "uniqueIds": 65,
-    "memberships": 1312,
-    "questions": 32,
-    "invalidValues": 0,
-    "manifestCount": 33,
-    "uniqueSourceCPs": 33,
-    "militaryMatches": 23,
-    "militaryTotal": 23,
-    "changedFiles": [
-      {
-        "filename": "cp48/baseline.json",
-        "status": "added",
-        "additions": 8572,
-        "deletions": 0,
-        "changes": 8572,
-        "previous_filename": null
-      },
-      {
-        "filename": "cp48/migrate.py",
-        "status": "added",
-        "additions": 126,
-        "deletions": 0,
-        "changes": 126,
-        "previous_filename": null
-      },
-      {
-        "filename": "cp48/source-manifest.json",
-        "status": "added",
-        "additions": 259,
-        "deletions": 0,
-        "changes": 259,
-        "previous_filename": null
-      }
-    ],
-    "pythonExecuted": false
-  },
-  "artifacts": [
+  "characters": 65,
+  "conflicts": 0,
+  "details": 275,
+  "deterministic": true,
+  "holds": 18,
+  "memberships": 1363,
+  "sources": 33,
+  "status": "partial_adapter_requires_review",
+  "tests": [
     {
-      "path": "cp48/baseline.json",
-      "blob": "5f965db3bc895d41cec27df23e5a5cea2bf7a0ee"
+      "name": "65 unique roster IDs",
+      "pass": true
     },
     {
-      "path": "cp48/source-manifest.json",
-      "blob": "39a6075b840eb6300bc76d5e122b4c8fc12dfa48"
+      "name": "baseline memberships preserved",
+      "pass": true
     },
     {
-      "path": "cp48/migrate.py",
-      "blob": "902fca62ddfd00745cc60c04181f48fca9894842"
+      "name": "32 baseline questions",
+      "pass": true
+    },
+    {
+      "name": "unique matrix keys",
+      "pass": true
+    },
+    {
+      "name": "L2 legal values",
+      "pass": true
+    },
+    {
+      "name": "L3 legal values",
+      "pass": true
+    },
+    {
+      "name": "L3 no independent scoring",
+      "pass": true
+    },
+    {
+      "name": "L3 valid subject IDs",
+      "pass": true
+    },
+    {
+      "name": "unique detail IDs",
+      "pass": true
+    },
+    {
+      "name": "33 sources",
+      "pass": true
+    },
+    {
+      "name": "CP17 Erwin",
+      "pass": true
+    },
+    {
+      "name": "CP24 Yuzu/Yukari/Miho",
+      "pass": true
+    },
+    {
+      "name": "CP42 Chihatan",
+      "pass": true
+    },
+    {
+      "name": "CP38 maternal/caretaking",
+      "pass": true
+    },
+    {
+      "name": "CP37 GIRI withdrawal",
+      "pass": true
+    },
+    {
+      "name": "CP40 Maho/Koume",
+      "pass": true
+    },
+    {
+      "name": "CP45 Bermuda",
+      "pass": true
+    },
+    {
+      "name": "CP46 Mary/Ando/Oshida",
+      "pass": true
+    },
+    {
+      "name": "CP20/33/43 personal highlights",
+      "pass": true
+    },
+    {
+      "name": "all candidate changes traceable",
+      "pass": true
+    },
+    {
+      "name": "L5 references valid",
+      "pass": true
+    },
+    {
+      "name": "no detected unresolved numeric conflict",
+      "pass": true
     }
   ],
-  "military": [
-    {
-      "id": 12,
-      "expected": 0.25,
-      "actual": 0.25
-    },
-    {
-      "id": 14,
-      "expected": 0.25,
-      "actual": 0.25
-    },
-    {
-      "id": 15,
-      "expected": 0.25,
-      "actual": 0.25
-    },
-    {
-      "id": 33,
-      "expected": 0.15,
-      "actual": 0.15
-    },
-    {
-      "id": 34,
-      "expected": 0.15,
-      "actual": 0.15
-    },
-    {
-      "id": 35,
-      "expected": 0.15,
-      "actual": 0.15
-    },
-    {
-      "id": 36,
-      "expected": 0.15,
-      "actual": 0.15
-    },
-    {
-      "id": 37,
-      "expected": 0.15,
-      "actual": 0.15
-    },
-    {
-      "id": 38,
-      "expected": 0.15,
-      "actual": 0.15
-    },
-    {
-      "id": 39,
-      "expected": 0.15,
-      "actual": 0.15
-    },
-    {
-      "id": 40,
-      "expected": 0.15,
-      "actual": 0.15
-    },
-    {
-      "id": 41,
-      "expected": 0.15,
-      "actual": 0.15
-    },
-    {
-      "id": 42,
-      "expected": 0.15,
-      "actual": 0.15
-    },
-    {
-      "id": 43,
-      "expected": 0.15,
-      "actual": 0.15
-    },
-    {
-      "id": 44,
-      "expected": 0.15,
-      "actual": 0.15
-    },
-    {
-      "id": 45,
-      "expected": 0.15,
-      "actual": 0.15
-    },
-    {
-      "id": 46,
-      "expected": 0.15,
-      "actual": 0.15
-    },
-    {
-      "id": 47,
-      "expected": 0.15,
-      "actual": 0.15
-    },
-    {
-      "id": 48,
-      "expected": 0.15,
-      "actual": 0.15
-    },
-    {
-      "id": 49,
-      "expected": 0.15,
-      "actual": 0.15
-    },
-    {
-      "id": 50,
-      "expected": 0.15,
-      "actual": 0.15
-    },
-    {
-      "id": 51,
-      "expected": 0.15,
-      "actual": 0.15
-    },
-    {
-      "id": 63,
-      "expected": 0.15,
-      "actual": 0.15
-    }
-  ],
+  "passed": 22,
+  "failed": 0,
+  "currentDetails": 243,
+  "intents": 27,
+  "evidence": 116,
+  "changedCells": 214,
+  "withdrawnCells": 5,
   "limitations": [
-    "Python migration has not run against the repository in this environment; no candidate matrix or migration test pass is claimed.",
-    "Adapter scaffold still requires explicit treatment of retained values, nested holds, CP12, CP29 Saemonza, CP38 maternal mapping, CP45 prior calibration, new trait routing, and detail supersession before CP48B acceptance.",
-    "33 historical JSONs were parsed at the pinned ref in preceding turns; the manifest records their original blob SHAs. Raw source copies remain in Git history."
+    "L4 and L5 remain pending mapping, not ready for live use",
+    "Scope and source claims not independently reverified; unspecified scope remains unresolved",
+    "Remaining unmapped fields preserved in dispositions; not a complete semantic audit",
+    "CP49 horizontal calibration not performed"
   ]
 }
