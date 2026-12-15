@@ -1,0 +1,100 @@
+{
+  "checkpoint": 46,
+  "parent": 45,
+  "baseline": "gup-v0140-rc04.html",
+  "status": "candidate_local_only",
+  "overrides": [
+    {
+      "id": 60,
+      "d": "a",
+      "tag": "reveal",
+      "value": 0.65,
+      "status": "retained_pending_horizontal_review"
+    },
+    {
+      "id": 61,
+      "d": "a",
+      "tag": "chemistry",
+      "value": null,
+      "operation": "withdraw_cp45_proposal"
+    },
+    {
+      "id": 62,
+      "d": "a",
+      "tag": "chemistry",
+      "value": null,
+      "operation": "withdraw_cp45_proposal"
+    }
+  ],
+  "details": [
+    {
+      "id": 60,
+      "tag": "physical_ability",
+      "value": 0.95,
+      "scoring": false,
+      "evidence": "user observation; scene not independently verified"
+    },
+    {
+      "id": 60,
+      "tag": "body_control_balance",
+      "value": 0.95,
+      "scoring": false,
+      "evidence": "user observation; scene not independently verified"
+    },
+    {
+      "id": 60,
+      "tag": "graceful_movement",
+      "value": 0.95,
+      "scoring": false,
+      "evidence": "user observation; scene not independently verified"
+    },
+    {
+      "id": 60,
+      "tag": "leisure_physical_ability_contrast",
+      "value": 0.9,
+      "scoring": false,
+      "evidence": "user observation; scene not independently verified"
+    },
+    {
+      "id": 60,
+      "tag": "leisure_leadership_contrast",
+      "value": 0.45,
+      "scoring": false,
+      "evidence": "user observation; scene not independently verified"
+    },
+    {
+      "id": 61,
+      "tag": "bickering_chemistry",
+      "value": 1,
+      "scoring": false,
+      "mapping": "activate only when selected option specifically concerns amusing bickering or mutual rivalry in daily interaction; not generic chemistry"
+    },
+    {
+      "id": 62,
+      "tag": "bickering_chemistry",
+      "value": 1,
+      "scoring": false,
+      "mapping": "activate only when selected option specifically concerns amusing bickering or mutual rivalry in daily interaction; not generic chemistry"
+    }
+  ],
+  "mapping_policy": {
+    "supersedes": "CP45 generic chemistry mapping for Ando and Oshida",
+    "physical_ability": "separate from athletic appearance; do not infer ballet hobby",
+    "reveal": "retain .65 provisionally per user; review cross-character scale",
+    "scoring": "no independent detail bonus or formula changes"
+  },
+  "next_phase": {
+    "required": "full 65-character matrix merge and horizontal calibration before question integration",
+    "additional_checks": [
+      "physical ability vs appearance",
+      "chemistry subtype mapping across all 65",
+      "verify important inherited source claims",
+      "preserve CP42–45 integration requirements"
+    ]
+  },
+  "limitations": [
+    "user observation not independently scene-verified",
+    "no HTML or scoring changes",
+    "GitHub upload pending"
+  ]
+}

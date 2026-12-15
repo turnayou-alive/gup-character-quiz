@@ -1,0 +1,130 @@
+{
+  "checkpoint": 43,
+  "parent": 42,
+  "status": "candidate_local_only",
+  "baseline": "gup-v0140-rc04.html",
+  "coverage": {
+    "reviewed": 58,
+    "total": 65
+  },
+  "characters": [
+    {
+      "id": 52,
+      "name": "米卡",
+      "changes": {
+        "p": {
+          "mystery": 1,
+          "easygoing": 1,
+          "individual": 0.95,
+          "free": 1,
+          "resourceful": 0.95
+        },
+        "a": {
+          "own": 0.25,
+          "persist": 0.45,
+          "showcase": 0.9,
+          "teamwork": 0.95,
+          "chemistry": 0.95
+        }
+      },
+      "notes": "既有自我哲學非尋找道路；領導表現不直接視為成長。",
+      "sources": [
+        "https://girls-und-panzer-finale.jp/chara/mika/",
+        "https://www.bnfw.co.jp/eye/articles/n26446/"
+      ]
+    },
+    {
+      "id": 53,
+      "name": "亞紀",
+      "changes": {
+        "p": {
+          "lively": 0.85,
+          "energy": 0.75,
+          "care": 0.5,
+          "skill": 0.9
+        },
+        "a": {
+          "showcase": 0.65,
+          "teamwork": 0.95,
+          "chemistry": 0.95,
+          "belong": 0.3
+        }
+      },
+      "atomic_details": {
+        "multiple_professional_roles": 0.95,
+        "common_sense_reaction": 0.95
+      },
+      "sources": [
+        "https://girls-und-panzer-finale.jp/chara/aki/"
+      ]
+    },
+    {
+      "id": 54,
+      "name": "米科",
+      "changes": {
+        "p": {
+          "skill": 1,
+          "talent": 1
+        },
+        "a": {
+          "showcase": 1,
+          "teamwork": 0.95,
+          "chemistry": 0.85
+        }
+      },
+      "atomic_details": {
+        "driving": 1
+      },
+      "sources": [
+        "https://girls-und-panzer-finale.jp/chara/mikko/",
+        "https://cinema.eiga.com/movie/98386/review/",
+        "https://cinemarche.net/anime/girls-and-panzer-final-episode4-ito/"
+      ]
+    },
+    {
+      "id": 55,
+      "name": "洋子",
+      "changes": {
+        "p": {
+          "skill": 0.95,
+          "focus": 0.85,
+          "quiet": 0.95,
+          "mystery": 0.75,
+          "serious": 0.95
+        },
+        "a": {
+          "showcase": 0.95
+        }
+      },
+      "atomic_details": {
+        "gunnery": 0.95,
+        "inflexibility": 0.65
+      },
+      "sources": [
+        "https://girls-und-panzer-finale.jp/chara/youko/",
+        "https://game.watch.impress.co.jp/docs/review/rev1/1314507.html",
+        "https://onoderaiser.com/garupan-final-chapter-4-review/"
+      ]
+    }
+  ],
+  "integration_required": [
+    {
+      "character_id": 51,
+      "feature": "近代復古美感",
+      "candidate": 0.95,
+      "evidence": "使用者觀察：大正摩登姑娘般的髮型與氣質",
+      "rule": "不得僅併入優雅；跨角色評估適當外型選項，保留精確推薦理由，不另設單角專屬選項。"
+    }
+  ],
+  "rules": [
+    "原子證據不獨立重複計分",
+    "區分專業能力、個人高光與車組共同表現",
+    "所有候選待跨角色校準；不修改公式或正式HTML",
+    "未直接重看動畫，未涵蓋第5話新證據；基準沿用本對話先前實際回讀的RC04資料"
+  ],
+  "github": {
+    "uploaded": false,
+    "last_verified_checkpoint": 40,
+    "last_verified_commit": "fbf4b226dab67b0ef53ee5f56557bea4bf7db1a1"
+  }
+}

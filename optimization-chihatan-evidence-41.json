@@ -1,0 +1,306 @@
+{
+  "baseline": "gup-v0140-rc04.html",
+  "baselineEvidence": "live GitHub fetch; ids 48–51",
+  "extends": "optimization-maho-koume-calibration-40.json",
+  "parentCommit": "fbf4b226dab67b0ef53ee5f56557bea4bf7db1a1",
+  "status": "local candidate; not pushed",
+  "sources": [
+    {
+      "url": "https://girls-und-panzer.jp/chara/kinuyo/",
+      "access": "opened",
+      "claim": "Nishi: passionate, warmhearted, jumps to conclusions, doubts tradition"
+    },
+    {
+      "url": "https://girls-und-panzer.jp/chara/hukuda/",
+      "access": "opened",
+      "claim": "Fukuda learns from Duck team"
+    },
+    {
+      "url": "https://girls-und-panzer.jp/chara/tamada/",
+      "access": "opened",
+      "claim": "Tamada role; no detailed personality"
+    },
+    {
+      "url": "https://girls-und-panzer.jp/chara/hosomi/",
+      "access": "opened",
+      "claim": "Hosomi role; no detailed personality"
+    },
+    {
+      "url": "https://www.animatetimes.com/news/details.php?id=1617353637",
+      "access": "search excerpt",
+      "claim": "cast discusses juniors gaining voice and Tamada requesting final charge"
+    },
+    {
+      "url": "https://www.famitsu.com/news/202103/27216710.html",
+      "access": "search excerpt",
+      "claim": "cast discusses restraint and final charge"
+    },
+    {
+      "url": "https://www.bnfw.co.jp/eye/articles/n26410/",
+      "access": "search excerpt; full page inaccessible",
+      "claim": "Nishi cast highlights Tamada and Fukuda"
+    },
+    {
+      "url": "https://www.bnfw.co.jp/eye/articles/n26392/",
+      "access": "search excerpt",
+      "claim": "Fukuda cast discusses questioning charge"
+    },
+    {
+      "url": "https://game.watch.impress.co.jp/docs/review/rev1/1314507.html",
+      "access": "search excerpt",
+      "claim": "Fukuda proposes alternative approach"
+    }
+  ],
+  "overrides": [
+    {
+      "id": 48,
+      "d": "p",
+      "tag": "energy",
+      "old": 0.8,
+      "value": 0.95
+    },
+    {
+      "id": 48,
+      "d": "p",
+      "tag": "enthusiasm",
+      "old": 0.7,
+      "value": 0.95
+    },
+    {
+      "id": 48,
+      "d": "p",
+      "tag": "individual",
+      "old": 0.95,
+      "value": 0.7
+    },
+    {
+      "id": 48,
+      "d": "a",
+      "tag": "growth",
+      "old": 0.85,
+      "value": 0.95
+    },
+    {
+      "id": 48,
+      "d": "a",
+      "tag": "reflection",
+      "old": 0.75,
+      "value": 0.85
+    },
+    {
+      "id": 48,
+      "d": "a",
+      "tag": "caretaking",
+      "old": 0.85,
+      "value": 0.45
+    },
+    {
+      "id": 49,
+      "d": "p",
+      "tag": "resourceful",
+      "old": 0.85,
+      "value": 0.95
+    },
+    {
+      "id": 49,
+      "d": "a",
+      "tag": "growth",
+      "old": 0.9,
+      "value": 1
+    },
+    {
+      "id": 49,
+      "d": "a",
+      "tag": "reflection",
+      "old": 0.9,
+      "value": 0.95
+    },
+    {
+      "id": 49,
+      "d": "a",
+      "tag": "showcase",
+      "old": null,
+      "value": 0.9
+    },
+    {
+      "id": 49,
+      "d": "a",
+      "tag": "tradition",
+      "old": 1,
+      "value": 0.4
+    },
+    {
+      "id": 50,
+      "d": "p",
+      "tag": "direct",
+      "old": 0.9,
+      "value": 0.95
+    },
+    {
+      "id": 50,
+      "d": "p",
+      "tag": "energy",
+      "old": 0.8,
+      "value": 0.9
+    },
+    {
+      "id": 50,
+      "d": "a",
+      "tag": "growth",
+      "old": null,
+      "value": 0.8
+    },
+    {
+      "id": 50,
+      "d": "a",
+      "tag": "showcase",
+      "old": null,
+      "value": 0.85
+    },
+    {
+      "id": 50,
+      "d": "a",
+      "tag": "tradition",
+      "old": null,
+      "value": 0.9
+    },
+    {
+      "id": 51,
+      "d": "v",
+      "tag": "bookish",
+      "old": 0.85,
+      "value": 0.4
+    },
+    {
+      "id": 51,
+      "d": "p",
+      "tag": "direct",
+      "old": 0.85,
+      "value": 0.6
+    },
+    {
+      "id": 51,
+      "d": "a",
+      "tag": "growth",
+      "old": null,
+      "value": 0.45
+    }
+  ],
+  "details": [
+    {
+      "id": 48,
+      "tag": "hot_blooded_warmhearted",
+      "value": 0.95,
+      "scoring": false,
+      "evidence": "official profile and/or cast/report evidence; interpretive candidate"
+    },
+    {
+      "id": 48,
+      "tag": "premature_judgment",
+      "value": 0.85,
+      "scoring": false,
+      "evidence": "official profile and/or cast/report evidence; interpretive candidate"
+    },
+    {
+      "id": 48,
+      "tag": "receptive_to_juniors",
+      "value": 0.95,
+      "scoring": false,
+      "evidence": "official profile and/or cast/report evidence; interpretive candidate"
+    },
+    {
+      "id": 48,
+      "tag": "leading_team_reform",
+      "value": 1,
+      "scoring": false,
+      "evidence": "official profile and/or cast/report evidence; interpretive candidate"
+    },
+    {
+      "id": 49,
+      "tag": "learning_from_observation",
+      "value": 1,
+      "scoring": false,
+      "evidence": "official profile and/or cast/report evidence; interpretive candidate"
+    },
+    {
+      "id": 49,
+      "tag": "questioning_convention",
+      "value": 0.95,
+      "scoring": false,
+      "evidence": "official profile and/or cast/report evidence; interpretive candidate"
+    },
+    {
+      "id": 49,
+      "tag": "junior_emerging_contribution",
+      "value": 1,
+      "scoring": false,
+      "evidence": "official profile and/or cast/report evidence; interpretive candidate"
+    },
+    {
+      "id": 49,
+      "tag": "catalyst_for_team_growth",
+      "value": 1,
+      "scoring": false,
+      "evidence": "official profile and/or cast/report evidence; interpretive candidate"
+    },
+    {
+      "id": 50,
+      "tag": "impatience",
+      "value": 0.9,
+      "scoring": false,
+      "evidence": "user prior observations; interpretive candidate"
+    },
+    {
+      "id": 50,
+      "tag": "learned_restraint",
+      "value": 0.85,
+      "scoring": false,
+      "evidence": "official profile and/or cast/report evidence; interpretive candidate"
+    },
+    {
+      "id": 50,
+      "tag": "retaining_conviction_after_growth",
+      "value": 0.95,
+      "scoring": false,
+      "evidence": "official profile and/or cast/report evidence; interpretive candidate"
+    },
+    {
+      "id": 51,
+      "tag": "polite_manner",
+      "value": 0.9,
+      "scoring": false,
+      "evidence": "user prior observations; interpretive candidate"
+    },
+    {
+      "id": 51,
+      "tag": "classical_beauty",
+      "value": 0.95,
+      "scoring": false,
+      "evidence": "user prior observations; interpretive candidate"
+    }
+  ],
+  "holds": [
+    "Team growth does not automatically establish individual growth.",
+    "Preserve separate tradition adherence and breakthrough semantics; Fukuda tradition reduction assumes adherence meaning, pending mapping audit.",
+    "Hosomi individual arc and appearance need further review; no inference from school alone.",
+    "No new maternal subquestions; CP38/40 preserved.",
+    "No formula or HTML changes. CP21 shown-option semantic guard remains."
+  ],
+  "options": [
+    {
+      "text": "從別人的做法中受到啟發，將學到的東西轉化為改變團隊的力量。",
+      "intent": "learning_to_catalyze_team_growth",
+      "status": "alternative candidate; cross-character coverage and CP21 audit pending"
+    }
+  ],
+  "limitations": [
+    "No episode playback; some sources accessed as search excerpts only.",
+    "Numeric values editorial candidates; no independent verification of user prior observations.",
+    "No GitHub write attempted."
+  ],
+  "coverage": {
+    "reviewed": 54,
+    "total": 65
+  },
+  "next": "Keizoku ids 52–55"
+}

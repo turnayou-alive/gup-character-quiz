@@ -1,0 +1,158 @@
+{
+  "checkpoint": 45,
+  "parent": 44,
+  "baseline": "gup-v0140-rc04.html",
+  "parentCommit": "fbf4b226dab67b0ef53ee5f56557bea4bf7db1a1",
+  "status": "candidate_local_only",
+  "coverage": {
+    "reviewed": 65,
+    "total": 65,
+    "meaning": "first-pass group review coverage, not verification of every feature"
+  },
+  "characters": [
+    {
+      "id": 60,
+      "name": "瑪麗",
+      "changes": {
+        "p": {
+          "easygoing": 0.95,
+          "individual": 0.95,
+          "leader": 0.85,
+          "calm": 0.85,
+          "hobby": 0.85
+        },
+        "a": {
+          "resilience": 0.65,
+          "respect": 0.75,
+          "reveal": 0.65,
+          "showcase": 0.75,
+          "chemistry": 0.95
+        }
+      },
+      "atomic_details": {
+        "sweet_food_enjoyment": 1,
+        "conflict_mediation": 0.95,
+        "seemingly_self_indulgent_responsible_leader": 0.85,
+        "post_match_hospitality": 0.9
+      },
+      "note": "官方設定甜食與悠然性格；OVA簡介支持嘗試協調，不等於成功化解所有衝突。高光暫定，未直接重看場景。"
+    },
+    {
+      "id": 61,
+      "name": "安藤",
+      "changes": {
+        "p": {
+          "direct": 0.95,
+          "pride": 0.9,
+          "leader": 0.85
+        },
+        "a": {
+          "change": 0.6,
+          "growth": 0.55,
+          "softening": 0.6,
+          "chemistry": 1,
+          "showcase": 0.45
+        }
+      },
+      "atomic_details": {
+        "provocative_directness": 0.95,
+        "factional_pride": 0.95,
+        "bickering_chemistry": 1
+      },
+      "note": "保留 boyish .95。官方明確外部生組領袖及對內部生的成見；不把合作推定成徹底和解。"
+    },
+    {
+      "id": 62,
+      "name": "押田",
+      "changes": {
+        "p": {
+          "serious": 0.8,
+          "pride": 0.95,
+          "strict": 0.7,
+          "loyal": 0.85
+        },
+        "a": {
+          "change": 0.6,
+          "growth": 0.55,
+          "softening": 0.6,
+          "chemistry": 1,
+          "showcase": 0.45
+        }
+      },
+      "atomic_details": {
+        "factional_pride": 0.95,
+        "bickering_chemistry": 1,
+        "admiration_for_captain": 0.95
+      },
+      "note": "保留 boyish .95 / elegant .9。官方支持敬愛瑪麗及與安藤對立，不推定普遍母性或永久和解。"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://girls-und-panzer-finale.jp/chara/mary/",
+      "support": "甜食、悠然、隊長、派系態度"
+    },
+    {
+      "url": "https://girls-und-panzer-finale.jp/chara/ando/",
+      "support": "外部生領袖、對內部生的成見"
+    },
+    {
+      "url": "https://girls-und-panzer-finale.jp/chara/oshida/",
+      "support": "內部生領袖、敬愛瑪麗、與安藤對立"
+    },
+    {
+      "url": "https://girls-und-panzer-finale.jp/201912-article_3-html/",
+      "support": "OVA官方簡介：瑪麗試圖解決兩派衝突"
+    },
+    {
+      "url": "https://www.famitsu.com/news/201905/04175315.html",
+      "support": "2019聲優訪談：瑪麗任性與率真、安藤押田關係曖昧"
+    },
+    {
+      "url": "https://cho-animedia.jp/article/2019/08/20/13769.html",
+      "support": "賽後蛋糕場景與聲優觀察"
+    },
+    {
+      "url": "https://www.animatetimes.com/news/details.php?id=1742712594",
+      "support": "2025舞台報告：三人互動及關係難以判定的趣味"
+    }
+  ],
+  "mapping_policy": {
+    "bickering_chemistry": "可映射共通日常互動，不能映射已和解、友善或親密關係；若選項精確提及鬥嘴可用證據細項，避免重複計分。",
+    "candidate_option": "明明經常拌嘴、互不相讓，聚在一起時卻總是讓人忍不住想看下去。",
+    "candidate_status": "替代候選，須檢查跨角色適用性及同場語意重複；不直接新增題數。"
+  },
+  "prior_user_calibration": {
+    "bermuda_ids": [
+      57,
+      58,
+      59
+    ],
+    "v_mature": 0.95,
+    "older_sister_appearance": 0.95,
+    "specific_captain_doting": 0.95,
+    "maternal_candidate": 0.6,
+    "cute_small_things_preference": {
+      "candidate": 0.85,
+      "status": "hypothesis_not_scoring"
+    },
+    "general_caretaking": null,
+    "note": "使用者原作觀察；疼愛愛里壽不等於母性，亦不能推定喜歡所有嬌小事物。成熟與大姊姊外型同一魅力不得重複加分。"
+  },
+  "next_phase": {
+    "required_before_question_integration": true,
+    "tasks": [
+      "合併 RC04 與所有歷史 CP 候選修正，檢查 precedence、缺漏、資料格式、未確認來源",
+      "全65人橫向校正：skill/talent、showcase、energy/enthusiasm、maternal/caretaking、禮儀、外型成熟與細見近代復古、成長、忠誠犧牲義氣感恩",
+      "亞紀與米科具體專業推薦理由；只在對應玩家選擇時啟用",
+      "原子特徵與選項映射審查、同場語意去重；計分公式維持凍結"
+    ],
+    "note": "不宣稱第一輪所有數值或來源已驗證。先前CP來源須重新核實重要事實。"
+  },
+  "limitations": [
+    "未直接重看動畫",
+    "候選數值非官方評分",
+    "未修改HTML或計分公式",
+    "未上傳GitHub"
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "checkpoint": 42,
+  "extends": "optimization-chihatan-evidence-41.json",
+  "baseline": "gup-v0140-rc04.html",
+  "parentCommit": "fbf4b226dab67b0ef53ee5f56557bea4bf7db1a1",
+  "status": "local candidate; not pushed",
+  "overrides": [
+    {
+      "id": 48,
+      "d": "p",
+      "tag": "energy",
+      "previous": 0.95,
+      "value": 0.65
+    },
+    {
+      "id": 48,
+      "d": "p",
+      "tag": "enthusiasm",
+      "previous": 0.95,
+      "value": 0.7
+    },
+    {
+      "id": 49,
+      "d": "a",
+      "tag": "showcase",
+      "previous": 0.9,
+      "value": 0.75
+    },
+    {
+      "id": 50,
+      "d": "a",
+      "tag": "showcase",
+      "previous": 0.85,
+      "value": 0.7
+    },
+    {
+      "id": 50,
+      "d": "p",
+      "tag": "energy",
+      "previous": 0.9,
+      "value": 0.8
+    }
+  ],
+  "details": [
+    {
+      "id": 48,
+      "tag": "polite_manner",
+      "value": 1,
+      "scoring": false,
+      "mapping": "priority candidate for shared etiquette intent; audit existing bank first",
+      "evidence": "user observation: exemplary etiquette"
+    },
+    {
+      "id": 48,
+      "tag": "hot_blooded_warmhearted",
+      "previous": 0.95,
+      "value": 0.9,
+      "scoring": false
+    },
+    {
+      "id": 50,
+      "tag": "rough_manners",
+      "value": 0.8,
+      "scoring": false,
+      "evidence": "user observation: eating manners in Das Finale; not generalized to malice or disrespect"
+    },
+    {
+      "id": 51,
+      "tag": "polite_manner",
+      "previous": 0.9,
+      "value": 0.65,
+      "scoring": false
+    },
+    {
+      "id": 51,
+      "tag": "classical_beauty",
+      "previous": 0.95,
+      "value": null,
+      "scoring": false,
+      "status": "superseded by modern_period_beauty"
+    },
+    {
+      "id": 51,
+      "tag": "modern_period_beauty",
+      "value": 0.95,
+      "scoring": false,
+      "evidence": "user aesthetic observation: Taisho modern girl association, not literal costume claim"
+    }
+  ],
+  "retained": [
+    "Fukuda growth 1 and all four specific evidence details from CP41; those details do not automatically increase generic showcase.",
+    "Hosomi elegant .95; no extra question merely for Taisho modern aesthetic.",
+    "Tamada direct .95 and impatience .9; rough manners distinct from directness."
+  ],
+  "calibration": {
+    "baseline_energy_max": 0.8,
+    "baseline_energy_count_at_max": 20,
+    "baseline_enthusiasm_1": [
+      "秋山優花里",
+      "磯邊典子",
+      "玫瑰果",
+      "安丘比",
+      "佩帕羅尼"
+    ],
+    "showcase_anchors": {
+      "1": "signature standout e.g. Nekonya rescue candidate CP20, Naomi RC04",
+      "0.85": "strong highlight e.g. Rosehip CP32",
+      "0.70–0.75": "clear memorable individual contribution below MVP tier e.g. Fukuda/Tamada candidate",
+      "0.55–0.69": "supported secondary highlight",
+      "0.25–0.54": "ordinary or modest highlight"
+    },
+    "policy": "Compare across all characters against CP17 scale before integration; no quotas or global compression; distinguish team contribution, growth, and individual showcase. Specific evidence strength is not generic salience. No automatic score from detail tags. Etiquette and respect separate; rough manners not automatic negative scoring. No new question without coverage/semantic audit."
+  },
+  "limitations": [
+    "RC04 live read, CP32 and CP24 spot checks; full merged candidate registry not yet audited.",
+    "User observations not independently replayed.",
+    "No HTML or formula modifications; no GitHub write."
+  ],
+  "coverage": {
+    "reviewed": 54,
+    "total": 65
+  },
+  "next": "Keizoku ids 52–55"
+}

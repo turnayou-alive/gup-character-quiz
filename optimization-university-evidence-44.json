@@ -1,0 +1,150 @@
+{
+  "checkpoint": 44,
+  "parent": 43,
+  "status": "candidate_local_only",
+  "baseline": "gup-v0140-rc04.html",
+  "coverage": {
+    "reviewed": 62,
+    "total": 65
+  },
+  "characters": [
+    {
+      "id": 56,
+      "name": "島田愛里壽",
+      "changes": {
+        "p": {
+          "talent": 1,
+          "skill": 1,
+          "leader": 0.85,
+          "hobby": 1,
+          "enthusiasm": 0.4
+        },
+        "a": {
+          "showcase": 1,
+          "reveal": 0.85,
+          "rival": 0.9
+        }
+      },
+      "atomic_details": {
+        "young_prodigy": 1,
+        "specific_interest_passion": 1,
+        "youth_skill_contrast": 1,
+        "respected_rival": 0.95
+      },
+      "sources": [
+        "https://girls-und-panzer.jp/chara/arisu/",
+        "https://press.moviewalker.jp/news/article/1446776/p2",
+        "https://www.youtube.com/watch?v=8lIi4YLBOUU"
+      ],
+      "note": "保留同一ID，劇場版大學選拔及最終章聖葛羅莉安娜編入為同一人；第5話詳細演出待核。"
+    },
+    {
+      "id": 57,
+      "name": "惠",
+      "changes": {
+        "p": {
+          "skill": 0.85,
+          "leader": 0.75,
+          "direct": 0.85
+        },
+        "a": {
+          "teamwork": 0.95,
+          "showcase": 0.65
+        }
+      },
+      "atomic_details": {
+        "bermuda_team_coordination": 1,
+        "rough_and_ready": 0.85,
+        "appearance_personality_contrast": 0.7
+      },
+      "sources": [
+        "https://girls-und-panzer.jp/chara/megumi/",
+        "https://moemee.jp/post/1744/",
+        "https://w.atwiki.jp/aniwotawiki/pages/36658.html"
+      ],
+      "note": "個性依二手評論暫定，衍生作品來源未明者不計分。"
+    },
+    {
+      "id": 58,
+      "name": "安曇",
+      "changes": {
+        "p": {
+          "skill": 0.85,
+          "leader": 0.75,
+          "composed": 0.85
+        },
+        "a": {
+          "teamwork": 0.95,
+          "showcase": 0.65
+        }
+      },
+      "atomic_details": {
+        "bermuda_team_coordination": 1,
+        "mediator": 0.85,
+        "fashion_interest": null
+      },
+      "sources": [
+        "https://girls-und-panzer.jp/chara/azumi/",
+        "https://moemee.jp/post/1744/",
+        "https://w.atwiki.jp/aniwotawiki/pages/36658.html"
+      ],
+      "note": "個性依二手評論暫定，衍生作品來源未明者不計分。"
+    },
+    {
+      "id": 59,
+      "name": "留美",
+      "changes": {
+        "p": {
+          "skill": 0.85,
+          "leader": 0.75,
+          "lively": 0.65,
+          "enthusiasm": 0.6,
+          "direct": 0.85
+        },
+        "a": {
+          "teamwork": 0.95,
+          "showcase": 0.65
+        }
+      },
+      "atomic_details": {
+        "bermuda_team_coordination": 1,
+        "short_tempered": 0.8,
+        "situational_observation": 0.8
+      },
+      "sources": [
+        "https://girls-und-panzer.jp/chara/rumi/",
+        "https://moemee.jp/post/1744/",
+        "https://w.atwiki.jp/aniwotawiki/pages/36658.html"
+      ],
+      "note": "個性依二手評論暫定，衍生作品來源未明者不計分。"
+    }
+  ],
+  "pending_evidence": [
+    {
+      "ids": [
+        57,
+        58,
+        59
+      ],
+      "source": "https://gup-mottolovelove.jp/article-b4/",
+      "fact": "官方動畫第4話三人共同擔任博科渡假設施宣傳人員",
+      "rule": "先核對衍生動畫納入範圍及具體個人演出，不直接提升母性、忠誠或日常互動。"
+    }
+  ],
+  "integration_required": [
+    "完成BC自由三人後，先合併全部Checkpoint並進行65人橫向校正，再進行題庫映射整合；不修改計分公式。",
+    "校正SKILL/TALENT/SHOWCASE高值群，依原作展演及觀眾可辨識性，不以設定或團體成績直接給滿分。",
+    "亞紀與米科候選值維持；專業推薦理由必須分別具體說明一人包辦砲塔多項工作、超凡駕駛；僅相關選擇觸發；觀眾認知度不新增計分權重。",
+    "保留CP43細見近代復古美感待辦及CP38母性共通映射。",
+    "原子證據不得重複計分；遵守全場已展示選項語意去重、最多8道有效鑑別題。"
+  ],
+  "limitations": [
+    "未直接觀看動畫；官方介紹與二手分析分開；個性及數值皆為候選。",
+    "未重新合併所有歷史Checkpoint；未修改HTML、資料庫、演算法。"
+  ],
+  "github": {
+    "uploaded": false,
+    "last_verified_checkpoint": 40,
+    "last_verified_commit": "fbf4b226dab67b0ef53ee5f56557bea4bf7db1a1"
+  }
+}
