@@ -1,6 +1,9 @@
-import json, pathlib, csv, collections
-P=pathlib.Path(__file__).parent
-j=json.loads((P/'candidate.json').read_text()); b=j['L1']['db']; c={(r['id'],t['dimension'],t['tag']):t for r in j['L2'] for t in r['traits']}; a={(r['characterId'],r['tag']):r for r in j['L3'] if not r.get('supersededBy') and r['characterId'] is not None}; ids={r['id'] for r in b['characters']}; tests=[]
+import argparse, csv, json, pathlib
+
+parser = argparse.ArgumentParser()
+parser.add_argument("--out", type=pathlib.Path, default=pathlib.Path(__file__).parent)
+P = parser.parse_args().out
+j=json.loads((P/'candidate.json').read_text(encoding='utf-8')); b=j['L1']['db']; c={(r['id'],t['dimension'],t['tag']):t for r in j['L2'] for t in r['traits']}; a={(r['characterId'],r['tag']):r for r in j['L3'] if not r.get('supersededBy') and r['characterId'] is not None}; ids={r['id'] for r in b['characters']}; tests=[]
 def check(name, condition):
     tests.append({'name':name,'pass':bool(condition)})
 def cv(i,d,t,v): return (i,d,t) in c and c[i,d,t]['candidateValue']==v
@@ -27,10 +30,12 @@ check('CP20/33/43 personal highlights',cv(29,'a','showcase',1) and cv(38,'a','sh
 check('all candidate changes traceable',all(t['history'] for t in c.values() if t['state'] in ('candidate','withdrawn')))
 check('L5 references valid',all(set(r['detailRefs'])<={d['detailId'] for d in j['L3']} for r in j['L5']))
 check('no detected unresolved numeric conflict',not j['conflicts'])
-report=json.loads((P/'report.json').read_text());report.update(tests=tests,passed=sum(t['pass'] for t in tests),failed=sum(not t['pass'] for t in tests),currentDetails=sum(not r.get('supersededBy') for r in j['L3']),intents=len(j['L4']),evidence=len(j['L5']),changedCells=sum(t['baselineValue']!=t['candidateValue'] for t in c.values()),withdrawnCells=sum(t['state']=='withdrawn' for t in c.values()),limitations=['L4 and L5 remain pending mapping, not ready for live use','Scope and source claims not independently reverified; unspecified scope remains unresolved','Remaining unmapped fields preserved in dispositions; not a complete semantic audit','CP49 horizontal calibration not performed'])
+report=json.loads((P/'report.json').read_text(encoding='utf-8'));report.update(tests=tests,passed=sum(t['pass'] for t in tests),failed=sum(not t['pass'] for t in tests),currentDetails=sum(not r.get('supersededBy') for r in j['L3']),intents=len(j['L4']),evidence=len(j['L5']),changedCells=sum(t['baselineValue']!=t['candidateValue'] for t in c.values()),withdrawnCells=sum(t['state']=='withdrawn' for t in c.values()),limitations=['L4 and L5 remain pending mapping, not ready for live use','Scope and source claims not independently reverified; unspecified scope remains unresolved','Remaining unmapped fields preserved in dispositions; not a complete semantic audit','CP49 horizontal calibration not performed'])
 (P/'report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
 with (P/'matrix.csv').open('w',encoding='utf-8-sig',newline='') as f:
-    w=csv.writer(f);w.writerow(['id','name','dimension','tag','baseline','candidate','state','source_cp']);
+    w=csv.writer(f, lineterminator='\n');w.writerow(['id','name','dimension','tag','baseline','candidate','state','source_cp']);
     for r in j['L2']:
         for t in sorted(r['traits'],key=lambda t:(t['dimension'],t['candidateValue'] is None,-(t['candidateValue'] or 0),t['tag'])): w.writerow([r['id'],r['name'],t['dimension'],t['tag'],t['baselineValue'],t['candidateValue'],t['state'],','.join(str(h['cp']) for h in t['history'])])
-print(json.dumps(report,ensure_ascii=False,indent=2)); assert report['failed']==0
+print(json.dumps(report,ensure_ascii=False,indent=2))
+if report['failed']:
+    raise SystemExit(1)
