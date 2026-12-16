@@ -1671,6 +1671,2676 @@
         }
       ],
       "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-001",
+      "targetId": "item/CP15/rows/0",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~10/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/0"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~10/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-002",
+      "targetId": "item/CP15/rows/1",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~11/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/1"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~11/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-003",
+      "targetId": "item/CP15/rows/10",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~110/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/10"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~110/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-004",
+      "targetId": "item/CP15/rows/11",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~111/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/11"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~111/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-005",
+      "targetId": "item/CP15/rows/12",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~112/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/12"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~112/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-006",
+      "targetId": "item/CP15/rows/13",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~113/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/13"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~113/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-007",
+      "targetId": "item/CP15/rows/14",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~114/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/14"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~114/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-008",
+      "targetId": "item/CP15/rows/15",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~115/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/15"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~115/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-009",
+      "targetId": "item/CP15/rows/16",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~116/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/16"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~116/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-010",
+      "targetId": "item/CP15/rows/17",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~117/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/17"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~117/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-011",
+      "targetId": "item/CP15/rows/18",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~118/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/18"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~118/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-012",
+      "targetId": "item/CP15/rows/19",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~119/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/19"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~119/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-013",
+      "targetId": "item/CP15/rows/2",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~12/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/2"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~12/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-014",
+      "targetId": "item/CP15/rows/20",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~120/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/20"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~120/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-015",
+      "targetId": "item/CP15/rows/21",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~121/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/21"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~121/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-016",
+      "targetId": "item/CP15/rows/22",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~122/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/22"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~122/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-017",
+      "targetId": "item/CP15/rows/23",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~123/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/23"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~123/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-018",
+      "targetId": "item/CP15/rows/24",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~124/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/24"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~124/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-019",
+      "targetId": "item/CP15/rows/25",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~125/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/25"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~125/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-020",
+      "targetId": "item/CP15/rows/26",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~126/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/26"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~126/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-021",
+      "targetId": "item/CP15/rows/27",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~127/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/27"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~127/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-022",
+      "targetId": "item/CP15/rows/28",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~128/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/28"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~128/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-023",
+      "targetId": "item/CP15/rows/29",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~129/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/29"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~129/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-024",
+      "targetId": "item/CP15/rows/3",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~13/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/3"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~13/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-025",
+      "targetId": "item/CP15/rows/30",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~130/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/30"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~130/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-026",
+      "targetId": "item/CP15/rows/31",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~131/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/31"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~131/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-027",
+      "targetId": "item/CP15/rows/32",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~132/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/32"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~132/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-028",
+      "targetId": "item/CP15/rows/33",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~133/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/33"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~133/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-029",
+      "targetId": "item/CP15/rows/34",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~134/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/34"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~134/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-030",
+      "targetId": "item/CP15/rows/35",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~135/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/35"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~135/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-031",
+      "targetId": "item/CP15/rows/36",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~136/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/36"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~136/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-032",
+      "targetId": "item/CP15/rows/37",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~137/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/37"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~137/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-033",
+      "targetId": "item/CP15/rows/38",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~138/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/38"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~138/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-034",
+      "targetId": "item/CP15/rows/39",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~139/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/39"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~139/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-035",
+      "targetId": "item/CP15/rows/4",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~14/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/4"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~14/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-036",
+      "targetId": "item/CP15/rows/40",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~140/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/40"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~140/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-037",
+      "targetId": "item/CP15/rows/41",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~141/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/41"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~141/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-038",
+      "targetId": "item/CP15/rows/42",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~142/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/42"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~142/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-039",
+      "targetId": "item/CP15/rows/43",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~143/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/43"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~143/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-040",
+      "targetId": "item/CP15/rows/44",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~144/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/44"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~144/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-041",
+      "targetId": "item/CP15/rows/45",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~145/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/45"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~145/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-042",
+      "targetId": "item/CP15/rows/46",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~146/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/46"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~146/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-043",
+      "targetId": "item/CP15/rows/47",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~147/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/47"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~147/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-044",
+      "targetId": "item/CP15/rows/48",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~148/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/48"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~148/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-045",
+      "targetId": "item/CP15/rows/49",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~149/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/49"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~149/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-046",
+      "targetId": "item/CP15/rows/5",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~15/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/5"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~15/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-047",
+      "targetId": "item/CP15/rows/50",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~150/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/50"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~150/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-048",
+      "targetId": "item/CP15/rows/51",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~151/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/51"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~151/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-049",
+      "targetId": "item/CP15/rows/52",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~152/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/52"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~152/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-050",
+      "targetId": "item/CP15/rows/53",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~153/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/53"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~153/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-051",
+      "targetId": "item/CP15/rows/54",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~154/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/54"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~154/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-052",
+      "targetId": "item/CP15/rows/55",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~155/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/55"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~155/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-053",
+      "targetId": "item/CP15/rows/56",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~156/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/56"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~156/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-054",
+      "targetId": "item/CP15/rows/57",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~157/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/57"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~157/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-055",
+      "targetId": "item/CP15/rows/58",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~158/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/58"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~158/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-056",
+      "targetId": "item/CP15/rows/59",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~159/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/59"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~159/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-057",
+      "targetId": "item/CP15/rows/6",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~16/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/6"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~16/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-058",
+      "targetId": "item/CP15/rows/60",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~160/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/60"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~160/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-059",
+      "targetId": "item/CP15/rows/61",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~161/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/61"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~161/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-060",
+      "targetId": "item/CP15/rows/62",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~162/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/62"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~162/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-061",
+      "targetId": "item/CP15/rows/63",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~163/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/63"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~163/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-062",
+      "targetId": "item/CP15/rows/64",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~164/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/64"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~164/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-063",
+      "targetId": "item/CP15/rows/7",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~17/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/7"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~17/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-064",
+      "targetId": "item/CP15/rows/8",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~18/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/8"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~18/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-065",
+      "targetId": "item/CP15/rows/9",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP15~1rows~19/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/9"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP15~1rows~19/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-066",
+      "targetId": "item/CP18/rows/0",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP18~1rows~10/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-rabbit-anteater-evidence-18.json",
+          "pointer": "/rows/0"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP18~1rows~10/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-067",
+      "targetId": "item/CP18/rows/1",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP18~1rows~11/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-rabbit-anteater-evidence-18.json",
+          "pointer": "/rows/1"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP18~1rows~11/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-068",
+      "targetId": "item/CP18/rows/2",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP18~1rows~12/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-rabbit-anteater-evidence-18.json",
+          "pointer": "/rows/2"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP18~1rows~12/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-069",
+      "targetId": "item/CP18/rows/3",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP18~1rows~13/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-rabbit-anteater-evidence-18.json",
+          "pointer": "/rows/3"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP18~1rows~13/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-070",
+      "targetId": "item/CP18/rows/4",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP18~1rows~14/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-rabbit-anteater-evidence-18.json",
+          "pointer": "/rows/4"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP18~1rows~14/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-071",
+      "targetId": "item/CP18/rows/5",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP18~1rows~15/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-rabbit-anteater-evidence-18.json",
+          "pointer": "/rows/5"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP18~1rows~15/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-072",
+      "targetId": "item/CP18/rows/6",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP18~1rows~16/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-rabbit-anteater-evidence-18.json",
+          "pointer": "/rows/6"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP18~1rows~16/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-073",
+      "targetId": "item/CP18/rows/7",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP18~1rows~17/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-rabbit-anteater-evidence-18.json",
+          "pointer": "/rows/7"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP18~1rows~17/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-074",
+      "targetId": "item/CP18/rows/8",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP18~1rows~18/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-rabbit-anteater-evidence-18.json",
+          "pointer": "/rows/8"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP18~1rows~18/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-075",
+      "targetId": "item/CP22/rows/0",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP22~1rows~10/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-ankou-turtle-evidence-22.json",
+          "pointer": "/rows/0"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP22~1rows~10/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-076",
+      "targetId": "item/CP22/rows/1",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP22~1rows~11/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-ankou-turtle-evidence-22.json",
+          "pointer": "/rows/1"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP22~1rows~11/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-077",
+      "targetId": "item/CP22/rows/2",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP22~1rows~12/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-ankou-turtle-evidence-22.json",
+          "pointer": "/rows/2"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP22~1rows~12/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-078",
+      "targetId": "item/CP22/rows/3",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP22~1rows~13/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-ankou-turtle-evidence-22.json",
+          "pointer": "/rows/3"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP22~1rows~13/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-079",
+      "targetId": "item/CP22/rows/4",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP22~1rows~14/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-ankou-turtle-evidence-22.json",
+          "pointer": "/rows/4"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP22~1rows~14/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-080",
+      "targetId": "item/CP22/rows/5",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP22~1rows~15/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-ankou-turtle-evidence-22.json",
+          "pointer": "/rows/5"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP22~1rows~15/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-081",
+      "targetId": "item/CP22/rows/6",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP22~1rows~16/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-ankou-turtle-evidence-22.json",
+          "pointer": "/rows/6"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP22~1rows~16/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-082",
+      "targetId": "item/CP22/rows/7",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP22~1rows~17/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-ankou-turtle-evidence-22.json",
+          "pointer": "/rows/7"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP22~1rows~17/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-083",
+      "targetId": "item/CP25/rows/0",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP25~1rows~10/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-duck-mallard-evidence-25.json",
+          "pointer": "/rows/0"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP25~1rows~10/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-084",
+      "targetId": "item/CP25/rows/1",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP25~1rows~11/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-duck-mallard-evidence-25.json",
+          "pointer": "/rows/1"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP25~1rows~11/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-085",
+      "targetId": "item/CP25/rows/2",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP25~1rows~12/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-duck-mallard-evidence-25.json",
+          "pointer": "/rows/2"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP25~1rows~12/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-086",
+      "targetId": "item/CP25/rows/3",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP25~1rows~13/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-duck-mallard-evidence-25.json",
+          "pointer": "/rows/3"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP25~1rows~13/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-087",
+      "targetId": "item/CP25/rows/4",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP25~1rows~14/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-duck-mallard-evidence-25.json",
+          "pointer": "/rows/4"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP25~1rows~14/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-088",
+      "targetId": "item/CP25/rows/5",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP25~1rows~15/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-duck-mallard-evidence-25.json",
+          "pointer": "/rows/5"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP25~1rows~15/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R03-089",
+      "targetId": "item/CP25/rows/6",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP25~1rows~16/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-duck-mallard-evidence-25.json",
+          "pointer": "/rows/6"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP25~1rows~16/unfinished"
+        }
+      ],
+      "reason": "既有盤點移交CP49，按角色、維度及原子特徵審查；後續修訂只適用明示範圍。此為主項路由，非子項結案。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "保留全部子項、風險與證據缺口，不新增數值或重開已結案規則。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "relatedIds": []
     }
   ]
 }
