@@ -1,3 +1,7 @@
+# 專案最新狀態｜CP49-00 LEDGER-02
+PR9已合併並回讀四檔blob，merge e516582000f6503afdf93bd6443a838c95920777。Codex報告80項測試通過，理乃未獨立重跑，台帳本體僅抽讀。142原始ID、1588盤點子項，尚未正式裁定。下一步 Codex 執行 cp49/CP49-00-LEDGER-02.md（commit 468719a6b4fe822edf23193d86ef5ce5342e25b0），建立獨立裁定覆層；理乃驗收及清理狀態，再同步V2管理入口與防返工HAT。製作人指定Codex正式工單結尾 PANZER VOR！一般對話不強制。CP48結案維持，CP49橫向校正及CP50未啟動，正式HTML、候選矩陣、計分公式、提案數值凍結。
+
+## 歷史狀態（以下由最新狀態取代）
 # 專案最新狀態｜CP49-00
 製作人核准基盤鞏固V2.0，取代逐角色ID校正排程。CP48已結案；CP49橫向校正待基盤驗收。ROADMAP.md、FOUNDATION.md、CHANGE_CONTROL.md已建立。下一步：Codex執行 cp48/handoffs/CP49-00-LEDGER-01.md（commit ef241310b4c3605d6f56924bccc31ce034145dbe），理乃驗收並判定歷史問題狀態、同步管理入口及防返工HAT。ISSUE_LEDGER.json尚未建立。凍結正式HTML、候選矩陣、計分公式、提案數值。CP50未啟動。
 
