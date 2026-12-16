@@ -1,0 +1,1837 @@
+{
+  "crossLayer": {
+    "L4": [
+      "L4/20/options",
+      "L4/21/clusters",
+      "L4/24/mappingRules",
+      "L4/24/constraints",
+      "L4/25/options",
+      "L4/26/acceptedOptions",
+      "L4/28/options",
+      "L4/30/option",
+      "L4/30/trait",
+      "L4/31/options",
+      "L4/32/assam/mappingCoverage",
+      "L4/32/constraints",
+      "L4/33/options",
+      "L4/34/option",
+      "L4/34/trait",
+      "L4/36/options",
+      "L4/36/recoveredCP35",
+      "L4/37/option",
+      "L4/38/option",
+      "L4/38/maternalMapping",
+      "L4/39/options",
+      "L4/41/options",
+      "L4/43/integration_required",
+      "L4/44/integration_required",
+      "L4/45/prior_user_calibration",
+      "L4/45/mapping_policy",
+      "L4/46/mapping_policy"
+    ],
+    "L5": [
+      "L5/15:/details/0:1:romance_enthusiasm",
+      "L5/15:/details/1:2:flower_arrangement_self_expression",
+      "L5/15:/details/3:4:academic_talent",
+      "L5/15:/details/4:4:morning_difficulty",
+      "L5/15:/details/5:7:student_council_coordination",
+      "L5/15:/details/6:9:social_blind_spot",
+      "L5/15:/details/7:10:short_temper",
+      "L5/15:/details/9:12:roman_history",
+      "L5/15:/details/10:13:wwii_german_history",
+      "L5/15:/details/11:15:bakumatsu_history",
+      "L5/18:/details/0:16:crew_growth",
+      "L5/18:/details/1:17:crew_growth",
+      "L5/18:/details/2:18:crew_growth",
+      "L5/18:/details/3:19:crew_growth",
+      "L5/18:/details/4:20:crew_growth",
+      "L5/18:/details/5:21:crew_growth",
+      "L5/18:/details/6:17:gunnery_development",
+      "L5/18:/details/7:21:gunnery_development",
+      "L5/18:/details/8:18:loading_development",
+      "L5/18:/details/9:20:loading_development",
+      "L5/18:/details/10:16:cautious_leadership",
+      "L5/18:/details/11:16:leadership_development",
+      "L5/18:/details/12:18:laconic_crucial_insight",
+      "L5/18:/details/13:19:digital_storage_concern",
+      "L5/18:/details/14:21:quirky_collecting",
+      "L5/18:/details/15:29:online_tank_game",
+      "L5/18:/details/16:29:crew_growth",
+      "L5/18:/details/17:30:online_tank_game",
+      "L5/18:/details/18:30:crew_growth",
+      "L5/18:/details/19:31:online_tank_game",
+      "L5/18:/details/20:31:crew_growth",
+      "L5/18:/details/21:29:modest_reserved",
+      "L5/18:/details/22:30:novice_real_vehicle",
+      "L5/18:/details/23:31:accommodating",
+      "L5/20:/leopon/details/0:25:rally_interest",
+      "L5/20:/leopon/details/1:25:rainy_day_interest",
+      "L5/20:/leopon/details/2:26:professional_team_owner_aspiration",
+      "L5/20:/leopon/details/3:27:driving_skill",
+      "L5/20:/leopon/details/4:28:drifting_interest",
+      "L5/20:/leopon/details/5:28:friday_drink_bar_interest",
+      "L5/22:/details/0:0:adaptive_tactics",
+      "L5/22:/details/1:0:friend_centered_leadership",
+      "L5/22:/details/3:1:amateur_radio_qualification",
+      "L5/22:/details/5:2:cross_domain_concentration",
+      "L5/22:/details/6:2:gentle_but_strong_willed",
+      "L5/22:/details/7:2:friendly_banter",
+      "L5/22:/details/9:3:solo_reconnaissance",
+      "L5/22:/details/10:3:initiative_courage",
+      "L5/22:/details/11:4:rapid_learning_talent",
+      "L5/22:/details/12:4:driving_skill",
+      "L5/22:/details/13:5:school_commitment",
+      "L5/22:/details/14:5:forceful_leadership",
+      "L5/22:/details/17:7:admiration_for_senior",
+      "L5/22:/details/19:7:panic_under_pressure",
+      "L5/25:/details/0:8:club_revival_aspiration",
+      "L5/25:/details/1:8:daily_volleyball_practice",
+      "L5/25:/details/2:8:motivational_leadership",
+      "L5/25:/details/3:9:volleyball_jump_serve",
+      "L5/25:/details/4:9:calm_straight_man",
+      "L5/25:/details/7:11:volleyball_blocking",
+      "L5/25:/details/8:11:patience",
+      "L5/25:/crewEvidence/0:None:club_revival_shared_goal",
+      "L5/25:/crewEvidence/1:None:crew_perseverance",
+      "L5/28:/details/0:12:roman_history_knowledge",
+      "L5/28:/details/1:12:history_group_leadership",
+      "L5/28:/details/2:14:sengoku_history_knowledge",
+      "L5/28:/details/3:14:historical_reference_in_daily_life",
+      "L5/28:/details/5:15:bakumatsu_history_knowledge",
+      "L5/28:/details/6:15:driving_skill",
+      "L5/28:/details/7:32:pirate_persona",
+      "L5/28:/details/8:32:rough_exterior_respect_for_senior",
+      "L5/28:/details/9:32:crew_leadership",
+      "L5/30:/ogin:32:giri",
+      "L5/31:/details/0:33:elegant_manner",
+      "L5/31:/details/1:34:accurate_loading",
+      "L5/31:/details/2:35:enjoys_jokes",
+      "L5/31:/details/3:36:speed_enthusiasm",
+      "L5/31:/details/4:36:aspiration_to_elegance_vs_rough_manner",
+      "L5/31:/details/6:64:hot_blooded_rough_speech",
+      "L5/33:/details/0:37:fairness_despite_cost",
+      "L5/33:/details/1:37:positive_team_leadership",
+      "L5/33:/details/2:37:enjoyment_of_competition",
+      "L5/33:/details/3:37:principled_highlight",
+      "L5/33:/details/4:38:gunnery_skill",
+      "L5/33:/details/5:38:competence_rescues_teammate",
+      "L5/33:/details/6:39:competitive_information_advantage",
+      "L5/33:/details/7:39:scheming_backfires",
+      "L5/33:/details/8:39:comic_panic",
+      "L5/33:/details/9:39:flawed_but_endearing",
+      "L5/33:/details/10:39:romantic_frustration",
+      "L5/34:/members/0:39:overconfidence_comic_setback",
+      "L5/38:/details/0:43:overconfidence_comic_setback",
+      "L5/38:/details/5:44:maternal_care_toward_katyusha",
+      "L5/38:/details/6:45:maternal_care_toward_katyusha",
+      "L5/39:/details/0:47:finding_own_way_after_inheritance",
+      "L5/39:/details/1:47:adaptive_command_development",
+      "L5/39:/details/4:46:sibling_combat_coordination",
+      "L5/39:/details/6:63:supportive_followership",
+      "L5/41:/details/1:48:premature_judgment",
+      "L5/41:/details/2:48:receptive_to_juniors",
+      "L5/41:/details/3:48:leading_team_reform",
+      "L5/41:/details/4:49:learning_from_observation",
+      "L5/41:/details/5:49:questioning_convention",
+      "L5/41:/details/6:49:junior_emerging_contribution",
+      "L5/41:/details/7:49:catalyst_for_team_growth",
+      "L5/41:/details/8:50:impatience",
+      "L5/41:/details/9:50:learned_restraint",
+      "L5/41:/details/10:50:retaining_conviction_after_growth",
+      "L5/42:/details/0:48:polite_manner",
+      "L5/42:/details/2:50:rough_manners",
+      "L5/42:/details/5:51:modern_period_beauty",
+      "L5/46:/details/0:60:physical_ability",
+      "L5/46:/details/1:60:body_control_balance",
+      "L5/46:/details/2:60:graceful_movement",
+      "L5/46:/details/3:60:leisure_physical_ability_contrast",
+      "L5/46:/details/4:60:leisure_leadership_contrast"
+    ],
+    "issues": [],
+    "limitation": "L4 為來源片段，尚無正式 intentId。L5 僅查核 L3 引用及未啟用狀態。"
+  },
+  "isolation": {
+    "L2": [
+      {
+        "id": "6/a/showcase",
+        "state": "withdrawn",
+        "value": null
+      },
+      {
+        "id": "6/p/talent",
+        "state": "withdrawn",
+        "value": null
+      },
+      {
+        "id": "34/a/recognition",
+        "state": "withdrawn",
+        "value": null
+      },
+      {
+        "id": "61/a/chemistry",
+        "state": "withdrawn",
+        "value": null
+      },
+      {
+        "id": "62/a/chemistry",
+        "state": "withdrawn",
+        "value": null
+      }
+    ],
+    "L3": {
+      "14:/erwin/detailCandidates/tactical_innovation:13:tactical_innovation": "unknown",
+      "15:/details/0:1:romance_enthusiasm": "unknown",
+      "15:/details/10:13:wwii_german_history": "unknown",
+      "15:/details/11:15:bakumatsu_history": "unknown",
+      "15:/details/1:2:flower_arrangement_self_expression": "unknown",
+      "15:/details/3:4:academic_talent": "unknown",
+      "15:/details/4:4:morning_difficulty": "unknown",
+      "15:/details/5:7:student_council_coordination": "unknown",
+      "15:/details/6:9:social_blind_spot": "unknown",
+      "15:/details/7:10:short_temper": "unknown",
+      "15:/details/9:12:roman_history": "unknown",
+      "24:/characters/5/withdraw/0:7:responsibility_under_anxiety": "withdrawn",
+      "24:/yuzuRecovery/withdraw/0:6:unexpected_driving_talent": "withdrawn",
+      "37:/members/0/details/giri:40:giri": "withdrawn",
+      "37:/members/1/details/giri:41:giri": "withdrawn",
+      "37:/members/2/details/giri:42:giri": "withdrawn",
+      "42:/details/4:51:classical_beauty": "superseded",
+      "44:/characters/2/atomic_details/fashion_interest:58:fashion_interest": "unknown",
+      "45:/prior_user_calibration/57/cute_small_things_preference:57:cute_small_things_preference": "hypothesis_not_scoring",
+      "45:/prior_user_calibration/57/general_caretaking:57:general_caretaking": "unknown",
+      "45:/prior_user_calibration/58/cute_small_things_preference:58:cute_small_things_preference": "hypothesis_not_scoring",
+      "45:/prior_user_calibration/58/general_caretaking:58:general_caretaking": "unknown",
+      "45:/prior_user_calibration/59/cute_small_things_preference:59:cute_small_things_preference": "hypothesis_not_scoring",
+      "45:/prior_user_calibration/59/general_caretaking:59:general_caretaking": "unknown"
+    },
+    "pendingL5ReferencesToIsolated": [
+      "15:/details/0:1:romance_enthusiasm",
+      "15:/details/1:2:flower_arrangement_self_expression",
+      "15:/details/3:4:academic_talent",
+      "15:/details/4:4:morning_difficulty",
+      "15:/details/5:7:student_council_coordination",
+      "15:/details/6:9:social_blind_spot",
+      "15:/details/7:10:short_temper",
+      "15:/details/9:12:roman_history",
+      "15:/details/10:13:wwii_german_history",
+      "15:/details/11:15:bakumatsu_history"
+    ],
+    "warning": "待映射引用不具計分效力，啟用前須排除未知、假設與撤回項。"
+  },
+  "noCurrentDetail": [
+    52
+  ],
+  "potentialOverlap": [
+    {
+      "L2": [],
+      "characterId": 13,
+      "detailRefs": [
+        "12:/erwin/proposed/history:13:history",
+        "12:/erwin/proposed/military_history:13:military_history",
+        "12:/erwin/proposed/wwii_german:13:wwii_german",
+        "13:/character/proposedDetailed/0/military_history_knowledge:13:military_history_knowledge",
+        "15:/details/10:13:wwii_german_history"
+      ],
+      "id": "overlap/13/history-military_history-military_history_knowledge-wwii_german-wwii_german_history",
+      "reason": "歷史興趣、領域與知識可能重疊",
+      "status": "pending"
+    },
+    {
+      "L2": [],
+      "characterId": 32,
+      "detailRefs": [
+        "29:/ogin/details/voluntary_risk_for_allies:32:voluntary_risk_for_allies",
+        "29:/ogin/details/repaying_debt_to_momo:32:repaying_debt_to_momo",
+        "30:/ogin:32:giri"
+      ],
+      "id": "overlap/32/giri-repaying_debt_to_momo-voluntary_risk_for_allies",
+      "reason": "CP30 報恩及團體風險是行為證據，不另加分",
+      "status": "pending"
+    },
+    {
+      "L2": [],
+      "characterId": 35,
+      "detailRefs": [
+        "32:/assam/details/data_driven:35:data_driven",
+        "32:/assam/details/data_collection_analysis:35:data_collection_analysis",
+        "32:/assam/details/evidence_based_judgment:35:evidence_based_judgment"
+      ],
+      "id": "overlap/35/data_driven-data_collection_analysis-evidence_based_judgment",
+      "reason": "資料分析、方法與判斷可能共用證據",
+      "status": "pending"
+    },
+    {
+      "L2": [
+        "44/p/maternal_personality"
+      ],
+      "characterId": 44,
+      "detailRefs": [
+        "38:/details/5:44:maternal_care_toward_katyusha"
+      ],
+      "id": "overlap/44/maternal_personality-maternal_care_toward_katyusha",
+      "reason": "CP38 特定對象與一般母性不可疊加推論",
+      "status": "pending"
+    },
+    {
+      "L2": [
+        "45/p/maternal_personality"
+      ],
+      "characterId": 45,
+      "detailRefs": [
+        "38:/details/6:45:maternal_care_toward_katyusha"
+      ],
+      "id": "overlap/45/maternal_personality-maternal_care_toward_katyusha",
+      "reason": "CP38 特定對象與一般母性不可疊加推論",
+      "status": "pending"
+    },
+    {
+      "L2": [],
+      "characterId": 51,
+      "detailRefs": [
+        "42:/details/4:51:classical_beauty",
+        "42:/details/5:51:modern_period_beauty"
+      ],
+      "id": "overlap/51/classical_beauty-modern_period_beauty",
+      "reason": "CP42 舊描述已取代",
+      "status": "pending"
+    },
+    {
+      "L2": [
+        "57/v/mature"
+      ],
+      "characterId": 57,
+      "detailRefs": [
+        "45:/prior_user_calibration/57/older_sister_appearance:57:older_sister_appearance"
+      ],
+      "id": "overlap/57/mature-older_sister_appearance",
+      "reason": "CP45 明示同一外型魅力",
+      "status": "pending"
+    },
+    {
+      "L2": [
+        "58/v/mature"
+      ],
+      "characterId": 58,
+      "detailRefs": [
+        "45:/prior_user_calibration/58/older_sister_appearance:58:older_sister_appearance"
+      ],
+      "id": "overlap/58/mature-older_sister_appearance",
+      "reason": "CP45 明示同一外型魅力",
+      "status": "pending"
+    },
+    {
+      "L2": [
+        "59/v/mature"
+      ],
+      "characterId": 59,
+      "detailRefs": [
+        "45:/prior_user_calibration/59/older_sister_appearance:59:older_sister_appearance"
+      ],
+      "id": "overlap/59/mature-older_sister_appearance",
+      "reason": "CP45 明示同一外型魅力",
+      "status": "pending"
+    },
+    {
+      "L2": [],
+      "characterId": 60,
+      "detailRefs": [
+        "46:/details/0:60:physical_ability",
+        "46:/details/1:60:body_control_balance",
+        "46:/details/2:60:graceful_movement"
+      ],
+      "id": "overlap/60/physical_ability-body_control_balance-graceful_movement",
+      "reason": "CP46 相近身體表現，需核對是否來自同場景",
+      "status": "pending"
+    },
+    {
+      "L2": [
+        "61/a/chemistry"
+      ],
+      "characterId": 61,
+      "detailRefs": [
+        "46:/details/5:61:bickering_chemistry"
+      ],
+      "id": "overlap/61/chemistry-bickering_chemistry",
+      "reason": "CP46 已撤回通用項，僅保留特定互動",
+      "status": "pending"
+    },
+    {
+      "L2": [
+        "62/a/chemistry"
+      ],
+      "characterId": 62,
+      "detailRefs": [
+        "46:/details/6:62:bickering_chemistry"
+      ],
+      "id": "overlap/62/chemistry-bickering_chemistry",
+      "reason": "CP46 已撤回通用項，僅保留特定互動",
+      "status": "pending"
+    }
+  ],
+  "roster": [
+    {
+      "detailRefs": [
+        "22:/details/0:0:adaptive_tactics",
+        "22:/details/1:0:friend_centered_leadership",
+        "24:/characters/3/details/resourceful_use_of_limited_resources:0:resourceful_use_of_limited_resources"
+      ],
+      "id": 0,
+      "name": "西住美穗"
+    },
+    {
+      "detailRefs": [
+        "15:/details/0:1:romance_enthusiasm",
+        "22:/details/3:1:amateur_radio_qualification",
+        "24:/characters/0/details/communication_skill:1:communication_skill"
+      ],
+      "id": 1,
+      "name": "武部沙織"
+    },
+    {
+      "detailRefs": [
+        "15:/details/1:2:flower_arrangement_self_expression",
+        "22:/details/5:2:cross_domain_concentration",
+        "22:/details/6:2:gentle_but_strong_willed",
+        "22:/details/7:2:friendly_banter",
+        "24:/characters/1/details/flower_arrangement_skill:2:flower_arrangement_skill",
+        "24:/characters/1/details/artistic_self_expression:2:artistic_self_expression",
+        "24:/characters/1/details/personal_aspiration:2:personal_aspiration",
+        "24:/characters/1/details/received_recognition:2:received_recognition",
+        "24:/characters/1/details/cross_domain_creative_inspiration:2:cross_domain_creative_inspiration"
+      ],
+      "id": 2,
+      "name": "五十鈴華"
+    },
+    {
+      "detailRefs": [
+        "22:/details/9:3:solo_reconnaissance",
+        "22:/details/10:3:initiative_courage",
+        "24:/characters/2/details/tank_knowledge:3:tank_knowledge",
+        "24:/characters/2/details/tank_interest:3:tank_interest",
+        "24:/characters/2/details/reconnaissance_initiative:3:reconnaissance_initiative",
+        "24:/characters/2/details/comic_appeal:3:comic_appeal",
+        "24:/characters/2/details/tank_role_skill:3:tank_role_skill"
+      ],
+      "id": 3,
+      "name": "秋山優花里"
+    },
+    {
+      "detailRefs": [
+        "15:/details/3:4:academic_talent",
+        "15:/details/4:4:morning_difficulty",
+        "22:/details/11:4:rapid_learning_talent",
+        "22:/details/12:4:driving_skill"
+      ],
+      "id": 4,
+      "name": "冷泉麻子"
+    },
+    {
+      "detailRefs": [
+        "22:/details/13:5:school_commitment",
+        "22:/details/14:5:forceful_leadership"
+      ],
+      "id": 5,
+      "name": "角谷杏"
+    },
+    {
+      "detailRefs": [
+        "24:/yuzuRecovery/details/administrative_competence:6:administrative_competence",
+        "24:/yuzuRecovery/details/quiet_behind_scenes_contribution:6:quiet_behind_scenes_contribution",
+        "24:/yuzuRecovery/details/gentle_temperament:6:gentle_temperament",
+        "24:/yuzuRecovery/details/driving_skill:6:driving_skill",
+        "24:/yuzuRecovery/withdraw/0:6:unexpected_driving_talent"
+      ],
+      "id": 6,
+      "name": "小山柚子"
+    },
+    {
+      "detailRefs": [
+        "15:/details/5:7:student_council_coordination",
+        "22:/details/17:7:admiration_for_senior",
+        "22:/details/19:7:panic_under_pressure",
+        "24:/characters/5/details/school_devotion:7:school_devotion",
+        "24:/characters/5/withdraw/0:7:responsibility_under_anxiety"
+      ],
+      "id": 7,
+      "name": "河嶋桃"
+    },
+    {
+      "detailRefs": [
+        "25:/details/0:8:club_revival_aspiration",
+        "25:/details/1:8:daily_volleyball_practice",
+        "25:/details/2:8:motivational_leadership",
+        "25:/crewEvidence/0:None:club_revival_shared_goal",
+        "25:/crewEvidence/1:None:crew_perseverance"
+      ],
+      "id": 8,
+      "name": "磯邊典子"
+    },
+    {
+      "detailRefs": [
+        "15:/details/6:9:social_blind_spot",
+        "25:/details/3:9:volleyball_jump_serve",
+        "25:/details/4:9:calm_straight_man",
+        "25:/crewEvidence/0:None:club_revival_shared_goal",
+        "25:/crewEvidence/1:None:crew_perseverance"
+      ],
+      "id": 9,
+      "name": "近藤妙子"
+    },
+    {
+      "detailRefs": [
+        "15:/details/7:10:short_temper",
+        "25:/crewEvidence/0:None:club_revival_shared_goal",
+        "25:/crewEvidence/1:None:crew_perseverance",
+        "26:/detailOverrides/0:10:driving_development"
+      ],
+      "id": 10,
+      "name": "河西忍"
+    },
+    {
+      "detailRefs": [
+        "25:/details/7:11:volleyball_blocking",
+        "25:/details/8:11:patience",
+        "25:/crewEvidence/0:None:club_revival_shared_goal",
+        "25:/crewEvidence/1:None:crew_perseverance",
+        "26:/detailOverrides/1:11:gunnery_accuracy"
+      ],
+      "id": 11,
+      "name": "佐佐木木通"
+    },
+    {
+      "detailRefs": [
+        "15:/details/9:12:roman_history",
+        "28:/details/0:12:roman_history_knowledge",
+        "28:/details/1:12:history_group_leadership"
+      ],
+      "id": 12,
+      "name": "凱薩（鈴木貴子）"
+    },
+    {
+      "detailRefs": [
+        "12:/erwin/proposed/history:13:history",
+        "12:/erwin/proposed/military_history:13:military_history",
+        "12:/erwin/proposed/wwii_german:13:wwii_german",
+        "13:/character/proposedDetailed/0/military_history_knowledge:13:military_history_knowledge",
+        "13:/character/proposedDetailed/1/self_persona:13:self_persona",
+        "13:/character/proposedDetailed/2/shared_interest:13:shared_interest",
+        "13:/character/proposedDetailed/3/group_bond:13:group_bond",
+        "13:/character/proposedDetailed/4/direct_emotion:13:direct_emotion",
+        "13:/character/proposedDetailed/5/practical_adaptation:13:practical_adaptation",
+        "13:/character/proposedDetailed/6/learning_from_failure:13:learning_from_failure",
+        "13:/character/proposedDetailed/7/consistent_professional_performance:13:consistent_professional_performance",
+        "13:/character/proposedDetailed/8/reconnaissance:13:reconnaissance",
+        "14:/erwin/detailCandidates/tactical_application:13:tactical_application",
+        "14:/erwin/detailCandidates/cross_school_tactical_learning:13:cross_school_tactical_learning",
+        "14:/erwin/detailCandidates/tactical_innovation:13:tactical_innovation",
+        "15:/details/10:13:wwii_german_history"
+      ],
+      "id": 13,
+      "name": "艾爾文（松本里子）"
+    },
+    {
+      "detailRefs": [
+        "28:/details/2:14:sengoku_history_knowledge",
+        "28:/details/3:14:historical_reference_in_daily_life",
+        "29:/saemonza:14:composed_exterior_bold_behavior"
+      ],
+      "id": 14,
+      "name": "左衛門佐（杉山清美）"
+    },
+    {
+      "detailRefs": [
+        "15:/details/11:15:bakumatsu_history",
+        "28:/details/5:15:bakumatsu_history_knowledge",
+        "28:/details/6:15:driving_skill"
+      ],
+      "id": 15,
+      "name": "阿龍（野上武子）"
+    },
+    {
+      "detailRefs": [
+        "18:/details/0:16:crew_growth",
+        "18:/details/10:16:cautious_leadership",
+        "18:/details/11:16:leadership_development"
+      ],
+      "id": 16,
+      "name": "澤梓"
+    },
+    {
+      "detailRefs": [
+        "18:/details/1:17:crew_growth",
+        "18:/details/6:17:gunnery_development"
+      ],
+      "id": 17,
+      "name": "山鄉步"
+    },
+    {
+      "detailRefs": [
+        "18:/details/2:18:crew_growth",
+        "18:/details/8:18:loading_development",
+        "18:/details/12:18:laconic_crucial_insight"
+      ],
+      "id": 18,
+      "name": "丸山紗希"
+    },
+    {
+      "detailRefs": [
+        "18:/details/3:19:crew_growth",
+        "18:/details/13:19:digital_storage_concern"
+      ],
+      "id": 19,
+      "name": "阪口桂利奈"
+    },
+    {
+      "detailRefs": [
+        "18:/details/4:20:crew_growth",
+        "18:/details/9:20:loading_development"
+      ],
+      "id": 20,
+      "name": "宇津木優季"
+    },
+    {
+      "detailRefs": [
+        "18:/details/5:21:crew_growth",
+        "18:/details/7:21:gunnery_development",
+        "18:/details/14:21:quirky_collecting"
+      ],
+      "id": 21,
+      "name": "大野綾"
+    },
+    {
+      "detailRefs": [
+        "26:/detailOverrides/2:22:rule_identity",
+        "26:/detailOverrides/3:22:loss_and_recovery_of_purpose",
+        "26:/detailOverrides/4:22:unexpected_mutual_understanding",
+        "26:/detailOverrides/5:22:rule_behavior_contrast",
+        "26:/crewOverride:None:crew_loss_of_purpose"
+      ],
+      "id": 22,
+      "name": "そど子（園 みどり子）"
+    },
+    {
+      "detailRefs": [
+        "26:/detailOverrides/6:23:patient_straight_man",
+        "26:/crewOverride:None:crew_loss_of_purpose"
+      ],
+      "id": 23,
+      "name": "ごも代（後藤 モヨ子）"
+    },
+    {
+      "detailRefs": [
+        "26:/detailOverrides/7:24:quiet_mischief",
+        "26:/crewOverride:None:crew_loss_of_purpose"
+      ],
+      "id": 24,
+      "name": "パゾ美（金春 希美）"
+    },
+    {
+      "detailRefs": [
+        "20:/leopon/details/0:25:rally_interest",
+        "20:/leopon/details/1:25:rainy_day_interest"
+      ],
+      "id": 25,
+      "name": "中嶋（中嶋麗羅）"
+    },
+    {
+      "detailRefs": [
+        "20:/leopon/details/2:26:professional_team_owner_aspiration"
+      ],
+      "id": 26,
+      "name": "鈴木（鈴木真莉阿）"
+    },
+    {
+      "detailRefs": [
+        "20:/leopon/details/3:27:driving_skill"
+      ],
+      "id": 27,
+      "name": "星野（星野慶子）"
+    },
+    {
+      "detailRefs": [
+        "20:/leopon/details/4:28:drifting_interest",
+        "20:/leopon/details/5:28:friday_drink_bar_interest"
+      ],
+      "id": 28,
+      "name": "土屋（土屋夢屯）"
+    },
+    {
+      "detailRefs": [
+        "18:/details/15:29:online_tank_game",
+        "18:/details/16:29:crew_growth",
+        "18:/details/21:29:modest_reserved",
+        "20:/nekonya/details/physical_growth_through_training:29:physical_growth_through_training",
+        "20:/nekonya/details/accumulated_effort_payoff:29:accumulated_effort_payoff",
+        "20:/nekonya/details/unexpected_capability_reveal:29:unexpected_capability_reveal",
+        "20:/nekonya/details/initiative_rescue:29:initiative_rescue",
+        "20:/nekonya/details/physical_ability:29:physical_ability",
+        "20:/nekonya/details/appearance_ability_contrast:29:appearance_ability_contrast"
+      ],
+      "id": 29,
+      "name": "貓喵（貓田舞）"
+    },
+    {
+      "detailRefs": [
+        "18:/details/17:30:online_tank_game",
+        "18:/details/18:30:crew_growth",
+        "18:/details/22:30:novice_real_vehicle"
+      ],
+      "id": 30,
+      "name": "桃桃虎（百瀨多希）"
+    },
+    {
+      "detailRefs": [
+        "18:/details/19:31:online_tank_game",
+        "18:/details/20:31:crew_growth",
+        "18:/details/23:31:accommodating"
+      ],
+      "id": 31,
+      "name": "噗喲炭（日吉葵）"
+    },
+    {
+      "detailRefs": [
+        "28:/details/7:32:pirate_persona",
+        "28:/details/8:32:rough_exterior_respect_for_senior",
+        "28:/details/9:32:crew_leadership",
+        "29:/ogin/details/crew_hospitality_comedy:32:crew_hospitality_comedy",
+        "29:/ogin/details/voluntary_risk_for_allies:32:voluntary_risk_for_allies",
+        "29:/ogin/details/repaying_debt_to_momo:32:repaying_debt_to_momo",
+        "30:/ogin:32:giri"
+      ],
+      "id": 32,
+      "name": "阿銀"
+    },
+    {
+      "detailRefs": [
+        "31:/details/0:33:elegant_manner"
+      ],
+      "id": 33,
+      "name": "大吉嶺"
+    },
+    {
+      "detailRefs": [
+        "31:/details/1:34:accurate_loading"
+      ],
+      "id": 34,
+      "name": "橙黃白毫"
+    },
+    {
+      "detailRefs": [
+        "31:/details/2:35:enjoys_jokes",
+        "32:/assam/details/data_driven:35:data_driven",
+        "32:/assam/details/data_collection_analysis:35:data_collection_analysis",
+        "32:/assam/details/evidence_based_judgment:35:evidence_based_judgment",
+        "32:/assam/details/analysis_trusted_by_team:35:analysis_trusted_by_team"
+      ],
+      "id": 35,
+      "name": "阿薩姆"
+    },
+    {
+      "detailRefs": [
+        "31:/details/3:36:speed_enthusiasm",
+        "31:/details/4:36:aspiration_to_elegance_vs_rough_manner",
+        "32:/rosehip/details/0:36:growing_restraint_and_junior_guidance",
+        "32:/rosehip/details/1:36:high_speed_tactical_highlight",
+        "32:/rosehip/details/2:36:protecting_commander_under_risk"
+      ],
+      "id": 36,
+      "name": "玫瑰果"
+    },
+    {
+      "detailRefs": [
+        "33:/details/0:37:fairness_despite_cost",
+        "33:/details/1:37:positive_team_leadership",
+        "33:/details/2:37:enjoyment_of_competition",
+        "33:/details/3:37:principled_highlight"
+      ],
+      "id": 37,
+      "name": "凱伊"
+    },
+    {
+      "detailRefs": [
+        "33:/details/4:38:gunnery_skill",
+        "33:/details/5:38:competence_rescues_teammate"
+      ],
+      "id": 38,
+      "name": "直美"
+    },
+    {
+      "detailRefs": [
+        "33:/details/6:39:competitive_information_advantage",
+        "33:/details/7:39:scheming_backfires",
+        "33:/details/8:39:comic_panic",
+        "33:/details/9:39:flawed_but_endearing",
+        "33:/details/10:39:romantic_frustration",
+        "34:/members/0:39:overconfidence_comic_setback"
+      ],
+      "id": 39,
+      "name": "亞理紗"
+    },
+    {
+      "detailRefs": [
+        "36:/details/0:40:positive_team_leadership",
+        "36:/details/1:40:reconnaissance_contribution",
+        "36:/details/2:40:gracious_defeat",
+        "37:/members/0/details/crew_daily_chemistry:40:crew_daily_chemistry",
+        "37:/members/0/details/giri:40:giri"
+      ],
+      "id": 40,
+      "name": "安丘比（安齋千代美）"
+    },
+    {
+      "detailRefs": [
+        "36:/details/3:41:grounded_among_exuberant_peers",
+        "36:/details/4:41:friendship_across_rival_teams",
+        "37:/members/1/details/crew_daily_chemistry:41:crew_daily_chemistry",
+        "37:/members/1/details/giri:41:giri"
+      ],
+      "id": 41,
+      "name": "卡爾帕喬（小雛）"
+    },
+    {
+      "detailRefs": [
+        "36:/details/5:42:impulsive_enthusiasm",
+        "36:/details/6:42:unintentional_comic_mistakes",
+        "37:/members/2/details/crew_daily_chemistry:42:crew_daily_chemistry",
+        "37:/members/2/details/giri:42:giri"
+      ],
+      "id": 42,
+      "name": "佩帕羅尼"
+    },
+    {
+      "detailRefs": [
+        "38:/details/0:43:overconfidence_comic_setback",
+        "38:/details/1:43:trusted_by_subordinates"
+      ],
+      "id": 43,
+      "name": "卡秋沙"
+    },
+    {
+      "detailRefs": [
+        "38:/details/2:44:composed_teasing",
+        "38:/details/3:44:devotion_to_specific_person",
+        "38:/details/5:44:maternal_care_toward_katyusha"
+      ],
+      "id": 44,
+      "name": "諾娜"
+    },
+    {
+      "detailRefs": [
+        "38:/details/4:45:devotion_to_specific_person",
+        "38:/details/6:45:maternal_care_toward_katyusha"
+      ],
+      "id": 45,
+      "name": "庫拉拉"
+    },
+    {
+      "detailRefs": [
+        "39:/details/4:46:sibling_combat_coordination",
+        "40:/details/0:46:supporting_younger_sister",
+        "40:/details/1:46:respect_for_independent_path",
+        "40:/details/2:46:encouraging_successor_independence"
+      ],
+      "id": 46,
+      "name": "西住真穗"
+    },
+    {
+      "detailRefs": [
+        "39:/details/0:47:finding_own_way_after_inheritance",
+        "39:/details/1:47:adaptive_command_development"
+      ],
+      "id": 47,
+      "name": "逸見艾莉卡"
+    },
+    {
+      "detailRefs": [
+        "41:/details/1:48:premature_judgment",
+        "41:/details/2:48:receptive_to_juniors",
+        "41:/details/3:48:leading_team_reform",
+        "42:/details/0:48:polite_manner",
+        "42:/details/1:48:hot_blooded_warmhearted"
+      ],
+      "id": 48,
+      "name": "西絹代"
+    },
+    {
+      "detailRefs": [
+        "41:/details/4:49:learning_from_observation",
+        "41:/details/5:49:questioning_convention",
+        "41:/details/6:49:junior_emerging_contribution",
+        "41:/details/7:49:catalyst_for_team_growth"
+      ],
+      "id": 49,
+      "name": "福田"
+    },
+    {
+      "detailRefs": [
+        "41:/details/8:50:impatience",
+        "41:/details/9:50:learned_restraint",
+        "41:/details/10:50:retaining_conviction_after_growth",
+        "42:/details/2:50:rough_manners"
+      ],
+      "id": 50,
+      "name": "玉田"
+    },
+    {
+      "detailRefs": [
+        "42:/details/3:51:polite_manner",
+        "42:/details/4:51:classical_beauty",
+        "42:/details/5:51:modern_period_beauty"
+      ],
+      "id": 51,
+      "name": "細見"
+    },
+    {
+      "detailRefs": [],
+      "id": 52,
+      "name": "米卡"
+    },
+    {
+      "detailRefs": [
+        "43:/characters/1/atomic_details/multiple_professional_roles:53:multiple_professional_roles",
+        "43:/characters/1/atomic_details/common_sense_reaction:53:common_sense_reaction"
+      ],
+      "id": 53,
+      "name": "亞紀"
+    },
+    {
+      "detailRefs": [
+        "43:/characters/2/atomic_details/driving:54:driving"
+      ],
+      "id": 54,
+      "name": "米科"
+    },
+    {
+      "detailRefs": [
+        "43:/characters/3/atomic_details/gunnery:55:gunnery",
+        "43:/characters/3/atomic_details/inflexibility:55:inflexibility"
+      ],
+      "id": 55,
+      "name": "洋子"
+    },
+    {
+      "detailRefs": [
+        "44:/characters/0/atomic_details/young_prodigy:56:young_prodigy",
+        "44:/characters/0/atomic_details/specific_interest_passion:56:specific_interest_passion",
+        "44:/characters/0/atomic_details/youth_skill_contrast:56:youth_skill_contrast",
+        "44:/characters/0/atomic_details/respected_rival:56:respected_rival"
+      ],
+      "id": 56,
+      "name": "島田愛里壽"
+    },
+    {
+      "detailRefs": [
+        "44:/characters/1/atomic_details/bermuda_team_coordination:57:bermuda_team_coordination",
+        "44:/characters/1/atomic_details/rough_and_ready:57:rough_and_ready",
+        "44:/characters/1/atomic_details/appearance_personality_contrast:57:appearance_personality_contrast",
+        "45:/prior_user_calibration/57/older_sister_appearance:57:older_sister_appearance",
+        "45:/prior_user_calibration/57/specific_captain_doting:57:specific_captain_doting",
+        "45:/prior_user_calibration/57/maternal_candidate:57:maternal_candidate",
+        "45:/prior_user_calibration/57/general_caretaking:57:general_caretaking",
+        "45:/prior_user_calibration/57/cute_small_things_preference:57:cute_small_things_preference"
+      ],
+      "id": 57,
+      "name": "惠"
+    },
+    {
+      "detailRefs": [
+        "44:/characters/2/atomic_details/bermuda_team_coordination:58:bermuda_team_coordination",
+        "44:/characters/2/atomic_details/mediator:58:mediator",
+        "44:/characters/2/atomic_details/fashion_interest:58:fashion_interest",
+        "45:/prior_user_calibration/58/older_sister_appearance:58:older_sister_appearance",
+        "45:/prior_user_calibration/58/specific_captain_doting:58:specific_captain_doting",
+        "45:/prior_user_calibration/58/maternal_candidate:58:maternal_candidate",
+        "45:/prior_user_calibration/58/general_caretaking:58:general_caretaking",
+        "45:/prior_user_calibration/58/cute_small_things_preference:58:cute_small_things_preference"
+      ],
+      "id": 58,
+      "name": "安曇（アズミ）"
+    },
+    {
+      "detailRefs": [
+        "44:/characters/3/atomic_details/bermuda_team_coordination:59:bermuda_team_coordination",
+        "44:/characters/3/atomic_details/short_tempered:59:short_tempered",
+        "44:/characters/3/atomic_details/situational_observation:59:situational_observation",
+        "45:/prior_user_calibration/59/older_sister_appearance:59:older_sister_appearance",
+        "45:/prior_user_calibration/59/specific_captain_doting:59:specific_captain_doting",
+        "45:/prior_user_calibration/59/maternal_candidate:59:maternal_candidate",
+        "45:/prior_user_calibration/59/general_caretaking:59:general_caretaking",
+        "45:/prior_user_calibration/59/cute_small_things_preference:59:cute_small_things_preference"
+      ],
+      "id": 59,
+      "name": "留美"
+    },
+    {
+      "detailRefs": [
+        "45:/characters/0/atomic_details/sweet_food_enjoyment:60:sweet_food_enjoyment",
+        "45:/characters/0/atomic_details/conflict_mediation:60:conflict_mediation",
+        "45:/characters/0/atomic_details/seemingly_self_indulgent_responsible_leader:60:seemingly_self_indulgent_responsible_leader",
+        "45:/characters/0/atomic_details/post_match_hospitality:60:post_match_hospitality",
+        "46:/details/0:60:physical_ability",
+        "46:/details/1:60:body_control_balance",
+        "46:/details/2:60:graceful_movement",
+        "46:/details/3:60:leisure_physical_ability_contrast",
+        "46:/details/4:60:leisure_leadership_contrast"
+      ],
+      "id": 60,
+      "name": "瑪麗"
+    },
+    {
+      "detailRefs": [
+        "45:/characters/1/atomic_details/provocative_directness:61:provocative_directness",
+        "45:/characters/1/atomic_details/factional_pride:61:factional_pride",
+        "46:/details/5:61:bickering_chemistry"
+      ],
+      "id": 61,
+      "name": "安藤"
+    },
+    {
+      "detailRefs": [
+        "45:/characters/2/atomic_details/factional_pride:62:factional_pride",
+        "45:/characters/2/atomic_details/admiration_for_captain:62:admiration_for_captain",
+        "46:/details/6:62:bickering_chemistry"
+      ],
+      "id": 62,
+      "name": "押田"
+    },
+    {
+      "detailRefs": [
+        "39:/details/6:63:supportive_followership",
+        "40:/details/3:63:expressing_gratitude"
+      ],
+      "id": 63,
+      "name": "赤星小梅"
+    },
+    {
+      "detailRefs": [
+        "31:/details/6:64:hot_blooded_rough_speech"
+      ],
+      "id": 64,
+      "name": "優克莉莉"
+    }
+  ],
+  "scopeMissing": [
+    "12:/erwin/proposed/history:13:history",
+    "12:/erwin/proposed/military_history:13:military_history",
+    "12:/erwin/proposed/wwii_german:13:wwii_german",
+    "13:/character/proposedDetailed/0/military_history_knowledge:13:military_history_knowledge",
+    "13:/character/proposedDetailed/1/self_persona:13:self_persona",
+    "13:/character/proposedDetailed/2/shared_interest:13:shared_interest",
+    "13:/character/proposedDetailed/3/group_bond:13:group_bond",
+    "13:/character/proposedDetailed/4/direct_emotion:13:direct_emotion",
+    "13:/character/proposedDetailed/5/practical_adaptation:13:practical_adaptation",
+    "13:/character/proposedDetailed/6/learning_from_failure:13:learning_from_failure",
+    "13:/character/proposedDetailed/7/consistent_professional_performance:13:consistent_professional_performance",
+    "13:/character/proposedDetailed/8/reconnaissance:13:reconnaissance",
+    "14:/erwin/detailCandidates/tactical_application:13:tactical_application",
+    "14:/erwin/detailCandidates/cross_school_tactical_learning:13:cross_school_tactical_learning",
+    "14:/erwin/detailCandidates/tactical_innovation:13:tactical_innovation",
+    "15:/details/0:1:romance_enthusiasm",
+    "15:/details/1:2:flower_arrangement_self_expression",
+    "15:/details/3:4:academic_talent",
+    "15:/details/4:4:morning_difficulty",
+    "15:/details/5:7:student_council_coordination",
+    "15:/details/6:9:social_blind_spot",
+    "15:/details/7:10:short_temper",
+    "15:/details/9:12:roman_history",
+    "15:/details/10:13:wwii_german_history",
+    "15:/details/11:15:bakumatsu_history",
+    "20:/nekonya/details/physical_growth_through_training:29:physical_growth_through_training",
+    "20:/nekonya/details/accumulated_effort_payoff:29:accumulated_effort_payoff",
+    "20:/nekonya/details/unexpected_capability_reveal:29:unexpected_capability_reveal",
+    "20:/nekonya/details/initiative_rescue:29:initiative_rescue",
+    "20:/nekonya/details/physical_ability:29:physical_ability",
+    "20:/nekonya/details/appearance_ability_contrast:29:appearance_ability_contrast",
+    "20:/leopon/details/0:25:rally_interest",
+    "20:/leopon/details/1:25:rainy_day_interest",
+    "20:/leopon/details/2:26:professional_team_owner_aspiration",
+    "20:/leopon/details/3:27:driving_skill",
+    "20:/leopon/details/4:28:drifting_interest",
+    "20:/leopon/details/5:28:friday_drink_bar_interest",
+    "22:/details/0:0:adaptive_tactics",
+    "22:/details/1:0:friend_centered_leadership",
+    "22:/details/3:1:amateur_radio_qualification",
+    "22:/details/5:2:cross_domain_concentration",
+    "22:/details/6:2:gentle_but_strong_willed",
+    "22:/details/7:2:friendly_banter",
+    "22:/details/9:3:solo_reconnaissance",
+    "22:/details/10:3:initiative_courage",
+    "22:/details/11:4:rapid_learning_talent",
+    "22:/details/12:4:driving_skill",
+    "22:/details/13:5:school_commitment",
+    "22:/details/14:5:forceful_leadership",
+    "22:/details/17:7:admiration_for_senior",
+    "22:/details/19:7:panic_under_pressure",
+    "24:/characters/0/details/communication_skill:1:communication_skill",
+    "24:/characters/1/details/flower_arrangement_skill:2:flower_arrangement_skill",
+    "24:/characters/1/details/artistic_self_expression:2:artistic_self_expression",
+    "24:/characters/1/details/personal_aspiration:2:personal_aspiration",
+    "24:/characters/1/details/received_recognition:2:received_recognition",
+    "24:/characters/1/details/cross_domain_creative_inspiration:2:cross_domain_creative_inspiration",
+    "24:/characters/2/details/tank_knowledge:3:tank_knowledge",
+    "24:/characters/2/details/tank_interest:3:tank_interest",
+    "24:/characters/2/details/reconnaissance_initiative:3:reconnaissance_initiative",
+    "24:/characters/2/details/comic_appeal:3:comic_appeal",
+    "24:/characters/2/details/tank_role_skill:3:tank_role_skill",
+    "24:/characters/3/details/resourceful_use_of_limited_resources:0:resourceful_use_of_limited_resources",
+    "24:/characters/5/details/school_devotion:7:school_devotion",
+    "24:/characters/5/withdraw/0:7:responsibility_under_anxiety",
+    "24:/yuzuRecovery/details/administrative_competence:6:administrative_competence",
+    "24:/yuzuRecovery/details/quiet_behind_scenes_contribution:6:quiet_behind_scenes_contribution",
+    "24:/yuzuRecovery/details/gentle_temperament:6:gentle_temperament",
+    "24:/yuzuRecovery/details/driving_skill:6:driving_skill",
+    "24:/yuzuRecovery/withdraw/0:6:unexpected_driving_talent",
+    "25:/details/0:8:club_revival_aspiration",
+    "25:/details/1:8:daily_volleyball_practice",
+    "25:/details/2:8:motivational_leadership",
+    "25:/details/3:9:volleyball_jump_serve",
+    "25:/details/4:9:calm_straight_man",
+    "25:/details/7:11:volleyball_blocking",
+    "25:/details/8:11:patience",
+    "26:/detailOverrides/0:10:driving_development",
+    "26:/detailOverrides/1:11:gunnery_accuracy",
+    "26:/detailOverrides/2:22:rule_identity",
+    "26:/detailOverrides/3:22:loss_and_recovery_of_purpose",
+    "26:/detailOverrides/4:22:unexpected_mutual_understanding",
+    "26:/detailOverrides/5:22:rule_behavior_contrast",
+    "26:/detailOverrides/6:23:patient_straight_man",
+    "26:/detailOverrides/7:24:quiet_mischief",
+    "28:/details/0:12:roman_history_knowledge",
+    "28:/details/1:12:history_group_leadership",
+    "28:/details/2:14:sengoku_history_knowledge",
+    "28:/details/3:14:historical_reference_in_daily_life",
+    "28:/details/5:15:bakumatsu_history_knowledge",
+    "28:/details/6:15:driving_skill",
+    "28:/details/7:32:pirate_persona",
+    "28:/details/8:32:rough_exterior_respect_for_senior",
+    "28:/details/9:32:crew_leadership",
+    "29:/saemonza:14:composed_exterior_bold_behavior",
+    "30:/ogin:32:giri",
+    "31:/details/0:33:elegant_manner",
+    "31:/details/1:34:accurate_loading",
+    "31:/details/2:35:enjoys_jokes",
+    "31:/details/3:36:speed_enthusiasm",
+    "31:/details/4:36:aspiration_to_elegance_vs_rough_manner",
+    "31:/details/6:64:hot_blooded_rough_speech",
+    "32:/rosehip/details/0:36:growing_restraint_and_junior_guidance",
+    "32:/rosehip/details/1:36:high_speed_tactical_highlight",
+    "32:/rosehip/details/2:36:protecting_commander_under_risk",
+    "32:/assam/details/data_driven:35:data_driven",
+    "32:/assam/details/data_collection_analysis:35:data_collection_analysis",
+    "32:/assam/details/evidence_based_judgment:35:evidence_based_judgment",
+    "32:/assam/details/analysis_trusted_by_team:35:analysis_trusted_by_team",
+    "33:/details/0:37:fairness_despite_cost",
+    "33:/details/1:37:positive_team_leadership",
+    "33:/details/2:37:enjoyment_of_competition",
+    "33:/details/3:37:principled_highlight",
+    "33:/details/4:38:gunnery_skill",
+    "33:/details/5:38:competence_rescues_teammate",
+    "33:/details/6:39:competitive_information_advantage",
+    "33:/details/7:39:scheming_backfires",
+    "33:/details/8:39:comic_panic",
+    "33:/details/9:39:flawed_but_endearing",
+    "33:/details/10:39:romantic_frustration",
+    "34:/members/0:39:overconfidence_comic_setback",
+    "37:/members/0/details/giri:40:giri",
+    "37:/members/1/details/giri:41:giri",
+    "37:/members/2/details/giri:42:giri",
+    "38:/details/0:43:overconfidence_comic_setback",
+    "38:/details/1:43:trusted_by_subordinates",
+    "38:/details/2:44:composed_teasing",
+    "38:/details/3:44:devotion_to_specific_person",
+    "38:/details/4:45:devotion_to_specific_person",
+    "38:/details/5:44:maternal_care_toward_katyusha",
+    "38:/details/6:45:maternal_care_toward_katyusha",
+    "39:/details/0:47:finding_own_way_after_inheritance",
+    "39:/details/1:47:adaptive_command_development",
+    "39:/details/4:46:sibling_combat_coordination",
+    "39:/details/6:63:supportive_followership",
+    "40:/details/0:46:supporting_younger_sister",
+    "40:/details/1:46:respect_for_independent_path",
+    "40:/details/2:46:encouraging_successor_independence",
+    "40:/details/3:63:expressing_gratitude",
+    "41:/details/1:48:premature_judgment",
+    "41:/details/2:48:receptive_to_juniors",
+    "41:/details/3:48:leading_team_reform",
+    "41:/details/4:49:learning_from_observation",
+    "41:/details/5:49:questioning_convention",
+    "41:/details/6:49:junior_emerging_contribution",
+    "41:/details/7:49:catalyst_for_team_growth",
+    "41:/details/8:50:impatience",
+    "41:/details/9:50:learned_restraint",
+    "41:/details/10:50:retaining_conviction_after_growth",
+    "42:/details/0:48:polite_manner",
+    "42:/details/1:48:hot_blooded_warmhearted",
+    "42:/details/2:50:rough_manners",
+    "42:/details/3:51:polite_manner",
+    "42:/details/4:51:classical_beauty",
+    "42:/details/5:51:modern_period_beauty",
+    "43:/characters/1/atomic_details/multiple_professional_roles:53:multiple_professional_roles",
+    "43:/characters/1/atomic_details/common_sense_reaction:53:common_sense_reaction",
+    "43:/characters/2/atomic_details/driving:54:driving",
+    "43:/characters/3/atomic_details/gunnery:55:gunnery",
+    "43:/characters/3/atomic_details/inflexibility:55:inflexibility",
+    "44:/characters/0/atomic_details/young_prodigy:56:young_prodigy",
+    "44:/characters/0/atomic_details/specific_interest_passion:56:specific_interest_passion",
+    "44:/characters/0/atomic_details/youth_skill_contrast:56:youth_skill_contrast",
+    "44:/characters/0/atomic_details/respected_rival:56:respected_rival",
+    "44:/characters/1/atomic_details/rough_and_ready:57:rough_and_ready",
+    "44:/characters/1/atomic_details/appearance_personality_contrast:57:appearance_personality_contrast",
+    "44:/characters/2/atomic_details/mediator:58:mediator",
+    "44:/characters/2/atomic_details/fashion_interest:58:fashion_interest",
+    "44:/characters/3/atomic_details/short_tempered:59:short_tempered",
+    "44:/characters/3/atomic_details/situational_observation:59:situational_observation",
+    "45:/prior_user_calibration/57/older_sister_appearance:57:older_sister_appearance",
+    "45:/prior_user_calibration/57/specific_captain_doting:57:specific_captain_doting",
+    "45:/prior_user_calibration/57/maternal_candidate:57:maternal_candidate",
+    "45:/prior_user_calibration/57/general_caretaking:57:general_caretaking",
+    "45:/prior_user_calibration/57/cute_small_things_preference:57:cute_small_things_preference",
+    "45:/prior_user_calibration/58/older_sister_appearance:58:older_sister_appearance",
+    "45:/prior_user_calibration/58/specific_captain_doting:58:specific_captain_doting",
+    "45:/prior_user_calibration/58/maternal_candidate:58:maternal_candidate",
+    "45:/prior_user_calibration/58/general_caretaking:58:general_caretaking",
+    "45:/prior_user_calibration/58/cute_small_things_preference:58:cute_small_things_preference",
+    "45:/prior_user_calibration/59/older_sister_appearance:59:older_sister_appearance",
+    "45:/prior_user_calibration/59/specific_captain_doting:59:specific_captain_doting",
+    "45:/prior_user_calibration/59/maternal_candidate:59:maternal_candidate",
+    "45:/prior_user_calibration/59/general_caretaking:59:general_caretaking",
+    "45:/prior_user_calibration/59/cute_small_things_preference:59:cute_small_things_preference",
+    "45:/characters/0/atomic_details/sweet_food_enjoyment:60:sweet_food_enjoyment",
+    "45:/characters/0/atomic_details/conflict_mediation:60:conflict_mediation",
+    "45:/characters/0/atomic_details/seemingly_self_indulgent_responsible_leader:60:seemingly_self_indulgent_responsible_leader",
+    "45:/characters/0/atomic_details/post_match_hospitality:60:post_match_hospitality",
+    "45:/characters/1/atomic_details/provocative_directness:61:provocative_directness",
+    "45:/characters/1/atomic_details/factional_pride:61:factional_pride",
+    "45:/characters/2/atomic_details/factional_pride:62:factional_pride",
+    "45:/characters/2/atomic_details/admiration_for_captain:62:admiration_for_captain",
+    "46:/details/0:60:physical_ability",
+    "46:/details/1:60:body_control_balance",
+    "46:/details/2:60:graceful_movement",
+    "46:/details/3:60:leisure_physical_ability_contrast",
+    "46:/details/4:60:leisure_leadership_contrast",
+    "46:/details/5:61:bickering_chemistry",
+    "46:/details/6:62:bickering_chemistry"
+  ],
+  "specialChecks": {
+    "CP25": {
+      "baselineEvidence": "TV：排球部成員，擔任裝填手。",
+      "finding": "原文保留砲手修正，L2 無職責欄位，L1 仍沿用原裝填手描述。",
+      "original": {
+        "field": "role",
+        "id": 11,
+        "note": "RC04 evidence erroneously calls her loader; Noriko is commander/loader.",
+        "source": "https://girls-und-panzer-finale.jp/chara/akebi/",
+        "value": "gunner"
+      },
+      "pointer": "/corrections/0",
+      "preservedInOriginal": true,
+      "roleInL2": null
+    },
+    "CP31": {
+      "acceptanceInL3": null,
+      "detailRef": "30:/ogin:32:giri",
+      "finding": "原文保留接受決定，CP30 義氣細項仍為候選，未附 CP31 接受狀態。",
+      "matchesCP30": true,
+      "original": {
+        "previousBlob": "e7b147e9854d551d1eb69d2d46e4017ce2fb4adb",
+        "status": "user accepted CP30 candidate"
+      },
+      "pointer": "/giri",
+      "preservedInOriginal": true,
+      "state": "candidate"
+    }
+  },
+  "suggestions": {
+    "crew": 20,
+    "directed": 6,
+    "individual": 24,
+    "mixed": 3,
+    "pair": 3,
+    "shared_individual": 3,
+    "unresolved": 184
+  },
+  "unmapped": {
+    "11": {
+      "file": "optimization-rc04-user-qa-11.json",
+      "topLevel": [
+        "candidateCommit",
+        "checks",
+        "feedback",
+        "limitations",
+        "status"
+      ]
+    },
+    "12": {
+      "file": "optimization-trait-granularity-12.json",
+      "topLevel": [
+        "baseline",
+        "limitations",
+        "next",
+        "policy",
+        "status"
+      ]
+    },
+    "13": {
+      "file": "optimization-erwin-user-review-13.json",
+      "topLevel": [
+        "baseline",
+        "limitations",
+        "policy",
+        "previous",
+        "relatedReview",
+        "status"
+      ]
+    },
+    "14": {
+      "file": "optimization-history-team-review-14.json",
+      "topLevel": [
+        "baseline",
+        "caesar",
+        "extends",
+        "policy",
+        "status"
+      ]
+    },
+    "15": {
+      "file": "optimization-all-character-audit-15.json",
+      "topLevel": [
+        "baseline",
+        "limitations",
+        "status"
+      ]
+    },
+    "16": {
+      "file": "optimization-shared-trait-evidence-policy-16.json",
+      "topLevel": [
+        "baseline",
+        "limitations",
+        "reviewFields",
+        "rules",
+        "status"
+      ]
+    },
+    "17": {
+      "file": "optimization-salience-handoff-17.json",
+      "topLevel": [
+        "baseline",
+        "date",
+        "decisions",
+        "limitations",
+        "next",
+        "prior",
+        "scale",
+        "state",
+        "status"
+      ]
+    },
+    "18": {
+      "file": "optimization-rabbit-anteater-evidence-18.json",
+      "topLevel": [
+        "baseline",
+        "extends",
+        "limitations",
+        "next",
+        "sources",
+        "status"
+      ]
+    },
+    "20": {
+      "file": "optimization-leopon-nekonya-evidence-20.json",
+      "topLevel": [
+        "baseline",
+        "extends",
+        "limitations",
+        "status"
+      ]
+    },
+    "21": {
+      "file": "optimization-session-semantic-guard-21.json",
+      "topLevel": [
+        "baseline",
+        "currentImplementation",
+        "extends",
+        "newCandidates",
+        "qa",
+        "rules",
+        "status"
+      ]
+    },
+    "22": {
+      "file": "optimization-ankou-turtle-evidence-22.json",
+      "topLevel": [
+        "additionalSource",
+        "baseline",
+        "extends",
+        "limitations",
+        "policy",
+        "status"
+      ]
+    },
+    "24": {
+      "file": "optimization-ankou-turtle-user-calibration-24.json",
+      "topLevel": [
+        "baseline",
+        "extends",
+        "next",
+        "status"
+      ]
+    },
+    "25": {
+      "file": "optimization-duck-mallard-evidence-25.json",
+      "topLevel": [
+        "baseline",
+        "corrections",
+        "extends",
+        "limitations",
+        "status"
+      ]
+    },
+    "26": {
+      "file": "optimization-duck-mallard-salience-26.json",
+      "topLevel": [
+        "baseline",
+        "extends",
+        "limitations",
+        "policy",
+        "sources",
+        "status"
+      ]
+    },
+    "27": {
+      "file": "optimization-session-handoff-27.json",
+      "topLevel": [
+        "baseline",
+        "date",
+        "decisions",
+        "latestCalibration",
+        "limitations",
+        "next",
+        "status",
+        "verifiedFiles"
+      ]
+    },
+    "28": {
+      "file": "optimization-hippo-shark-evidence-28.json",
+      "topLevel": [
+        "baseline",
+        "extends",
+        "limitations",
+        "next",
+        "scope",
+        "sources",
+        "status"
+      ]
+    },
+    "29": {
+      "file": "optimization-saemon-ogin-calibration-29.json",
+      "topLevel": [
+        "baseline",
+        "extends",
+        "limitations",
+        "status"
+      ]
+    },
+    "30": {
+      "file": "optimization-giri-intent-30.json",
+      "topLevel": [
+        "baseline",
+        "existingOptions",
+        "extends",
+        "finding",
+        "integration",
+        "limitations",
+        "status"
+      ]
+    },
+    "31": {
+      "file": "optimization-st-gloriana-evidence-31.json",
+      "topLevel": [
+        "baseline",
+        "extends",
+        "giri",
+        "limitations",
+        "next",
+        "sources",
+        "status"
+      ]
+    },
+    "32": {
+      "file": "optimization-assam-rosehip-calibration-32.json",
+      "topLevel": [
+        "baseline",
+        "extends",
+        "priorBlob",
+        "status"
+      ]
+    },
+    "33": {
+      "file": "optimization-saunders-evidence-33.json",
+      "topLevel": [
+        "baseline",
+        "extends",
+        "limitations",
+        "next",
+        "sources",
+        "status",
+        "userAcceptance"
+      ]
+    },
+    "34": {
+      "file": "optimization-comic-setback-intent-34.json",
+      "topLevel": [
+        "baseline",
+        "extends",
+        "limitations",
+        "rules",
+        "status"
+      ]
+    },
+    "36": {
+      "file": "optimization-anzio-evidence-36.json",
+      "topLevel": [
+        "baseline",
+        "extends",
+        "limitations",
+        "next",
+        "sources",
+        "status"
+      ]
+    },
+    "37": {
+      "file": "optimization-anzio-crew-calibration-37.json",
+      "topLevel": [
+        "baseline",
+        "evidence",
+        "extends",
+        "next",
+        "rules",
+        "status",
+        "withdrawn"
+      ]
+    },
+    "38": {
+      "file": "optimization-pravda-evidence-38.json",
+      "topLevel": [
+        "baseline",
+        "extends",
+        "limitations",
+        "next",
+        "sources",
+        "status",
+        "userCalibration"
+      ]
+    },
+    "39": {
+      "file": "optimization-kuromorimine-evidence-39.json",
+      "topLevel": [
+        "baseline",
+        "baselineEvidence",
+        "extends",
+        "limitations",
+        "next",
+        "sources",
+        "status"
+      ]
+    },
+    "40": {
+      "file": "optimization-maho-koume-calibration-40.json",
+      "topLevel": [
+        "baseline",
+        "extends",
+        "limitations",
+        "next",
+        "rules",
+        "sources",
+        "status",
+        "user_feedback"
+      ]
+    },
+    "41": {
+      "file": "optimization-chihatan-evidence-41.json",
+      "topLevel": [
+        "baseline",
+        "baselineEvidence",
+        "coverage",
+        "extends",
+        "limitations",
+        "next",
+        "parentCommit",
+        "sources",
+        "status"
+      ]
+    },
+    "42": {
+      "file": "optimization-chihatan-calibration-42.json",
+      "topLevel": [
+        "baseline",
+        "calibration",
+        "checkpoint",
+        "coverage",
+        "extends",
+        "limitations",
+        "next",
+        "parentCommit",
+        "status"
+      ]
+    },
+    "43": {
+      "file": "optimization-continuation-evidence-43.json",
+      "topLevel": [
+        "baseline",
+        "checkpoint",
+        "coverage",
+        "github",
+        "parent",
+        "rules",
+        "status"
+      ]
+    },
+    "44": {
+      "file": "optimization-university-evidence-44.json",
+      "topLevel": [
+        "baseline",
+        "checkpoint",
+        "coverage",
+        "github",
+        "limitations",
+        "parent",
+        "status"
+      ]
+    },
+    "45": {
+      "file": "optimization-bc-freedom-evidence-45.json",
+      "topLevel": [
+        "baseline",
+        "checkpoint",
+        "coverage",
+        "limitations",
+        "next_phase",
+        "parent",
+        "parentCommit",
+        "sources",
+        "status"
+      ]
+    },
+    "46": {
+      "file": "optimization-bc-freedom-calibration-46.json",
+      "topLevel": [
+        "baseline",
+        "checkpoint",
+        "limitations",
+        "next_phase",
+        "parent",
+        "status"
+      ]
+    }
+  },
+  "unregisteredL2": [
+    {
+      "id": "44/p/maternal_personality",
+      "name": "諾娜",
+      "sources": [
+        [
+          38,
+          "/overrides/1/p/maternal_personality"
+        ]
+      ],
+      "state": "candidate"
+    },
+    {
+      "id": "45/p/maternal_personality",
+      "name": "庫拉拉",
+      "sources": [
+        [
+          38,
+          "/overrides/2/p/maternal_personality"
+        ]
+      ],
+      "state": "candidate"
+    }
+  ],
+  "unresolved": [
+    "12:/erwin/proposed/history:13:history",
+    "12:/erwin/proposed/military_history:13:military_history",
+    "12:/erwin/proposed/wwii_german:13:wwii_german",
+    "13:/character/proposedDetailed/0/military_history_knowledge:13:military_history_knowledge",
+    "13:/character/proposedDetailed/1/self_persona:13:self_persona",
+    "13:/character/proposedDetailed/2/shared_interest:13:shared_interest",
+    "13:/character/proposedDetailed/3/group_bond:13:group_bond",
+    "13:/character/proposedDetailed/4/direct_emotion:13:direct_emotion",
+    "13:/character/proposedDetailed/5/practical_adaptation:13:practical_adaptation",
+    "13:/character/proposedDetailed/6/learning_from_failure:13:learning_from_failure",
+    "13:/character/proposedDetailed/7/consistent_professional_performance:13:consistent_professional_performance",
+    "13:/character/proposedDetailed/8/reconnaissance:13:reconnaissance",
+    "14:/erwin/detailCandidates/tactical_application:13:tactical_application",
+    "14:/erwin/detailCandidates/cross_school_tactical_learning:13:cross_school_tactical_learning",
+    "14:/erwin/detailCandidates/tactical_innovation:13:tactical_innovation",
+    "15:/details/0:1:romance_enthusiasm",
+    "15:/details/1:2:flower_arrangement_self_expression",
+    "15:/details/3:4:academic_talent",
+    "15:/details/4:4:morning_difficulty",
+    "15:/details/5:7:student_council_coordination",
+    "15:/details/6:9:social_blind_spot",
+    "15:/details/7:10:short_temper",
+    "15:/details/9:12:roman_history",
+    "15:/details/10:13:wwii_german_history",
+    "15:/details/11:15:bakumatsu_history",
+    "20:/nekonya/details/physical_growth_through_training:29:physical_growth_through_training",
+    "20:/nekonya/details/accumulated_effort_payoff:29:accumulated_effort_payoff",
+    "20:/nekonya/details/unexpected_capability_reveal:29:unexpected_capability_reveal",
+    "20:/leopon/details/0:25:rally_interest",
+    "20:/leopon/details/1:25:rainy_day_interest",
+    "20:/leopon/details/2:26:professional_team_owner_aspiration",
+    "20:/leopon/details/3:27:driving_skill",
+    "20:/leopon/details/4:28:drifting_interest",
+    "20:/leopon/details/5:28:friday_drink_bar_interest",
+    "22:/details/0:0:adaptive_tactics",
+    "22:/details/1:0:friend_centered_leadership",
+    "22:/details/3:1:amateur_radio_qualification",
+    "22:/details/5:2:cross_domain_concentration",
+    "22:/details/6:2:gentle_but_strong_willed",
+    "22:/details/7:2:friendly_banter",
+    "22:/details/9:3:solo_reconnaissance",
+    "22:/details/10:3:initiative_courage",
+    "22:/details/11:4:rapid_learning_talent",
+    "22:/details/12:4:driving_skill",
+    "22:/details/13:5:school_commitment",
+    "22:/details/14:5:forceful_leadership",
+    "22:/details/17:7:admiration_for_senior",
+    "22:/details/19:7:panic_under_pressure",
+    "24:/characters/0/details/communication_skill:1:communication_skill",
+    "24:/characters/1/details/flower_arrangement_skill:2:flower_arrangement_skill",
+    "24:/characters/1/details/artistic_self_expression:2:artistic_self_expression",
+    "24:/characters/1/details/personal_aspiration:2:personal_aspiration",
+    "24:/characters/1/details/received_recognition:2:received_recognition",
+    "24:/characters/1/details/cross_domain_creative_inspiration:2:cross_domain_creative_inspiration",
+    "24:/characters/2/details/tank_knowledge:3:tank_knowledge",
+    "24:/characters/2/details/tank_interest:3:tank_interest",
+    "24:/characters/2/details/reconnaissance_initiative:3:reconnaissance_initiative",
+    "24:/characters/2/details/comic_appeal:3:comic_appeal",
+    "24:/characters/2/details/tank_role_skill:3:tank_role_skill",
+    "24:/characters/3/details/resourceful_use_of_limited_resources:0:resourceful_use_of_limited_resources",
+    "24:/characters/5/details/school_devotion:7:school_devotion",
+    "24:/characters/5/withdraw/0:7:responsibility_under_anxiety",
+    "24:/yuzuRecovery/details/administrative_competence:6:administrative_competence",
+    "24:/yuzuRecovery/details/quiet_behind_scenes_contribution:6:quiet_behind_scenes_contribution",
+    "24:/yuzuRecovery/details/gentle_temperament:6:gentle_temperament",
+    "24:/yuzuRecovery/details/driving_skill:6:driving_skill",
+    "24:/yuzuRecovery/withdraw/0:6:unexpected_driving_talent",
+    "25:/details/0:8:club_revival_aspiration",
+    "25:/details/2:8:motivational_leadership",
+    "25:/details/3:9:volleyball_jump_serve",
+    "25:/details/7:11:volleyball_blocking",
+    "25:/details/8:11:patience",
+    "26:/detailOverrides/0:10:driving_development",
+    "26:/detailOverrides/1:11:gunnery_accuracy",
+    "26:/detailOverrides/2:22:rule_identity",
+    "26:/detailOverrides/3:22:loss_and_recovery_of_purpose",
+    "26:/detailOverrides/4:22:unexpected_mutual_understanding",
+    "26:/detailOverrides/5:22:rule_behavior_contrast",
+    "26:/detailOverrides/6:23:patient_straight_man",
+    "26:/detailOverrides/7:24:quiet_mischief",
+    "28:/details/0:12:roman_history_knowledge",
+    "28:/details/1:12:history_group_leadership",
+    "28:/details/2:14:sengoku_history_knowledge",
+    "28:/details/3:14:historical_reference_in_daily_life",
+    "28:/details/5:15:bakumatsu_history_knowledge",
+    "28:/details/6:15:driving_skill",
+    "28:/details/7:32:pirate_persona",
+    "28:/details/8:32:rough_exterior_respect_for_senior",
+    "28:/details/9:32:crew_leadership",
+    "29:/saemonza:14:composed_exterior_bold_behavior",
+    "31:/details/0:33:elegant_manner",
+    "31:/details/1:34:accurate_loading",
+    "31:/details/2:35:enjoys_jokes",
+    "31:/details/3:36:speed_enthusiasm",
+    "31:/details/4:36:aspiration_to_elegance_vs_rough_manner",
+    "31:/details/6:64:hot_blooded_rough_speech",
+    "32:/rosehip/details/0:36:growing_restraint_and_junior_guidance",
+    "32:/rosehip/details/1:36:high_speed_tactical_highlight",
+    "32:/rosehip/details/2:36:protecting_commander_under_risk",
+    "32:/assam/details/data_driven:35:data_driven",
+    "32:/assam/details/data_collection_analysis:35:data_collection_analysis",
+    "32:/assam/details/evidence_based_judgment:35:evidence_based_judgment",
+    "32:/assam/details/analysis_trusted_by_team:35:analysis_trusted_by_team",
+    "33:/details/0:37:fairness_despite_cost",
+    "33:/details/1:37:positive_team_leadership",
+    "33:/details/2:37:enjoyment_of_competition",
+    "33:/details/3:37:principled_highlight",
+    "33:/details/4:38:gunnery_skill",
+    "33:/details/5:38:competence_rescues_teammate",
+    "33:/details/6:39:competitive_information_advantage",
+    "33:/details/7:39:scheming_backfires",
+    "33:/details/8:39:comic_panic",
+    "33:/details/9:39:flawed_but_endearing",
+    "33:/details/10:39:romantic_frustration",
+    "34:/members/0:39:overconfidence_comic_setback",
+    "37:/members/0/details/giri:40:giri",
+    "37:/members/1/details/giri:41:giri",
+    "37:/members/2/details/giri:42:giri",
+    "38:/details/0:43:overconfidence_comic_setback",
+    "38:/details/1:43:trusted_by_subordinates",
+    "38:/details/2:44:composed_teasing",
+    "38:/details/3:44:devotion_to_specific_person",
+    "38:/details/4:45:devotion_to_specific_person",
+    "39:/details/0:47:finding_own_way_after_inheritance",
+    "39:/details/1:47:adaptive_command_development",
+    "39:/details/4:46:sibling_combat_coordination",
+    "39:/details/6:63:supportive_followership",
+    "40:/details/1:46:respect_for_independent_path",
+    "40:/details/2:46:encouraging_successor_independence",
+    "40:/details/3:63:expressing_gratitude",
+    "41:/details/1:48:premature_judgment",
+    "41:/details/2:48:receptive_to_juniors",
+    "41:/details/3:48:leading_team_reform",
+    "41:/details/4:49:learning_from_observation",
+    "41:/details/5:49:questioning_convention",
+    "41:/details/6:49:junior_emerging_contribution",
+    "41:/details/7:49:catalyst_for_team_growth",
+    "41:/details/8:50:impatience",
+    "41:/details/9:50:learned_restraint",
+    "41:/details/10:50:retaining_conviction_after_growth",
+    "42:/details/0:48:polite_manner",
+    "42:/details/1:48:hot_blooded_warmhearted",
+    "42:/details/2:50:rough_manners",
+    "42:/details/3:51:polite_manner",
+    "42:/details/4:51:classical_beauty",
+    "42:/details/5:51:modern_period_beauty",
+    "43:/characters/1/atomic_details/common_sense_reaction:53:common_sense_reaction",
+    "43:/characters/3/atomic_details/gunnery:55:gunnery",
+    "43:/characters/3/atomic_details/inflexibility:55:inflexibility",
+    "44:/characters/0/atomic_details/young_prodigy:56:young_prodigy",
+    "44:/characters/0/atomic_details/specific_interest_passion:56:specific_interest_passion",
+    "44:/characters/0/atomic_details/youth_skill_contrast:56:youth_skill_contrast",
+    "44:/characters/0/atomic_details/respected_rival:56:respected_rival",
+    "44:/characters/1/atomic_details/bermuda_team_coordination:57:bermuda_team_coordination",
+    "44:/characters/1/atomic_details/rough_and_ready:57:rough_and_ready",
+    "44:/characters/1/atomic_details/appearance_personality_contrast:57:appearance_personality_contrast",
+    "44:/characters/2/atomic_details/bermuda_team_coordination:58:bermuda_team_coordination",
+    "44:/characters/2/atomic_details/mediator:58:mediator",
+    "44:/characters/2/atomic_details/fashion_interest:58:fashion_interest",
+    "44:/characters/3/atomic_details/bermuda_team_coordination:59:bermuda_team_coordination",
+    "44:/characters/3/atomic_details/short_tempered:59:short_tempered",
+    "44:/characters/3/atomic_details/situational_observation:59:situational_observation",
+    "45:/prior_user_calibration/57/maternal_candidate:57:maternal_candidate",
+    "45:/prior_user_calibration/57/general_caretaking:57:general_caretaking",
+    "45:/prior_user_calibration/57/cute_small_things_preference:57:cute_small_things_preference",
+    "45:/prior_user_calibration/58/maternal_candidate:58:maternal_candidate",
+    "45:/prior_user_calibration/58/general_caretaking:58:general_caretaking",
+    "45:/prior_user_calibration/58/cute_small_things_preference:58:cute_small_things_preference",
+    "45:/prior_user_calibration/59/maternal_candidate:59:maternal_candidate",
+    "45:/prior_user_calibration/59/general_caretaking:59:general_caretaking",
+    "45:/prior_user_calibration/59/cute_small_things_preference:59:cute_small_things_preference",
+    "45:/characters/0/atomic_details/sweet_food_enjoyment:60:sweet_food_enjoyment",
+    "45:/characters/0/atomic_details/conflict_mediation:60:conflict_mediation",
+    "45:/characters/0/atomic_details/seemingly_self_indulgent_responsible_leader:60:seemingly_self_indulgent_responsible_leader",
+    "45:/characters/0/atomic_details/post_match_hospitality:60:post_match_hospitality",
+    "45:/characters/1/atomic_details/provocative_directness:61:provocative_directness",
+    "45:/characters/1/atomic_details/factional_pride:61:factional_pride",
+    "45:/characters/2/atomic_details/factional_pride:62:factional_pride",
+    "45:/characters/2/atomic_details/admiration_for_captain:62:admiration_for_captain",
+    "46:/details/0:60:physical_ability",
+    "46:/details/1:60:body_control_balance",
+    "46:/details/2:60:graceful_movement",
+    "46:/details/3:60:leisure_physical_ability_contrast",
+    "46:/details/4:60:leisure_leadership_contrast"
+  ]
+}
