@@ -4341,6 +4341,195 @@
         }
       ],
       "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R04-01",
+      "targetId": "CP15/rows/13/traits/1",
+      "previousEventId": null,
+      "status": "SUPERSEDED",
+      "source": {
+        "file": "optimization-all-character-audit-15.json",
+        "pointer": "/rows/13/changes/7"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/13/traits/1"
+        },
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/13/changes/7"
+        }
+      ],
+      "reason": "同角色同維度同標籤的明示候選修訂取代舊盤點值；僅舊值不再獨立派工，修訂候選仍待橫向校正。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "不採用候選值，不關閉修訂子項或證據風險。",
+      "remaining": [],
+      "relatedIds": [
+        "CP15/rows/13/changes/7"
+      ]
+    },
+    {
+      "eventId": "CP49-00-R04-02",
+      "targetId": "CP15/rows/13/traits/2",
+      "previousEventId": null,
+      "status": "SUPERSEDED",
+      "source": {
+        "file": "optimization-all-character-audit-15.json",
+        "pointer": "/rows/13/changes/0"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/13/traits/2"
+        },
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/13/changes/0"
+        }
+      ],
+      "reason": "同角色同維度同標籤的明示候選修訂取代舊盤點值；僅舊值不再獨立派工，修訂候選仍待橫向校正。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "不採用候選值，不關閉修訂子項或證據風險。",
+      "remaining": [],
+      "relatedIds": [
+        "CP15/rows/13/changes/0"
+      ]
+    },
+    {
+      "eventId": "CP49-00-R04-03",
+      "targetId": "CP15/rows/13/traits/3",
+      "previousEventId": null,
+      "status": "SUPERSEDED",
+      "source": {
+        "file": "optimization-all-character-audit-15.json",
+        "pointer": "/rows/13/changes/8"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/13/traits/3"
+        },
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/13/changes/8"
+        }
+      ],
+      "reason": "同角色同維度同標籤的明示候選修訂取代舊盤點值；僅舊值不再獨立派工，修訂候選仍待橫向校正。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "不採用候選值，不關閉修訂子項或證據風險。",
+      "remaining": [],
+      "relatedIds": [
+        "CP15/rows/13/changes/8"
+      ]
+    },
+    {
+      "eventId": "CP49-00-R04-04",
+      "targetId": "CP15/rows/13/traits/4",
+      "previousEventId": null,
+      "status": "SUPERSEDED",
+      "source": {
+        "file": "optimization-all-character-audit-15.json",
+        "pointer": "/rows/13/changes/2"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/13/traits/4"
+        },
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/13/changes/2"
+        }
+      ],
+      "reason": "同角色同維度同標籤的明示候選修訂取代舊盤點值；僅舊值不再獨立派工，修訂候選仍待橫向校正。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "不採用候選值，不關閉修訂子項或證據風險。",
+      "remaining": [],
+      "relatedIds": [
+        "CP15/rows/13/changes/2"
+      ]
+    },
+    {
+      "eventId": "CP49-00-R04-05",
+      "targetId": "CP15/rows/13/traits/7",
+      "previousEventId": null,
+      "status": "SUPERSEDED",
+      "source": {
+        "file": "optimization-all-character-audit-15.json",
+        "pointer": "/rows/13/changes/1"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/13/traits/7"
+        },
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/13/changes/1"
+        }
+      ],
+      "reason": "同角色同維度同標籤的明示候選修訂取代舊盤點值；僅舊值不再獨立派工，修訂候選仍待橫向校正。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "不採用候選值，不關閉修訂子項或證據風險。",
+      "remaining": [],
+      "relatedIds": [
+        "CP15/rows/13/changes/1"
+      ]
+    },
+    {
+      "eventId": "CP49-00-R04-06",
+      "targetId": "CP15/rows/13/traits/17",
+      "previousEventId": null,
+      "status": "SUPERSEDED",
+      "source": {
+        "file": "optimization-all-character-audit-15.json",
+        "pointer": "/rows/13/changes/5"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/13/traits/17"
+        },
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/13/changes/5"
+        }
+      ],
+      "reason": "同角色同維度同標籤的明示候選修訂取代舊盤點值；僅舊值不再獨立派工，修訂候選仍待橫向校正。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "不採用候選值，不關閉修訂子項或證據風險。",
+      "remaining": [],
+      "relatedIds": [
+        "CP15/rows/13/changes/5"
+      ]
+    },
+    {
+      "eventId": "CP49-00-R04-07",
+      "targetId": "CP15/rows/13/traits/19",
+      "previousEventId": null,
+      "status": "SUPERSEDED",
+      "source": {
+        "file": "optimization-all-character-audit-15.json",
+        "pointer": "/rows/13/changes/4"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/13/traits/19"
+        },
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/13/changes/4"
+        }
+      ],
+      "reason": "同角色同維度同標籤的明示候選修訂取代舊盤點值；僅舊值不再獨立派工，修訂候選仍待橫向校正。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "不採用候選值，不關閉修訂子項或證據風險。",
+      "remaining": [],
+      "relatedIds": [
+        "CP15/rows/13/changes/4"
+      ]
     }
   ]
 }
