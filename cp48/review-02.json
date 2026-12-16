@@ -1,0 +1,1181 @@
+{
+  "L5": [
+    {
+      "blockedRefs": {
+        "15:/details/0:1:romance_enthusiasm": "unknown"
+      },
+      "detailRefs": [
+        "15:/details/0:1:romance_enthusiasm"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": false
+    },
+    {
+      "blockedRefs": {
+        "15:/details/1:2:flower_arrangement_self_expression": "unknown"
+      },
+      "detailRefs": [
+        "15:/details/1:2:flower_arrangement_self_expression"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": false
+    },
+    {
+      "blockedRefs": {
+        "15:/details/3:4:academic_talent": "unknown"
+      },
+      "detailRefs": [
+        "15:/details/3:4:academic_talent"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": false
+    },
+    {
+      "blockedRefs": {
+        "15:/details/4:4:morning_difficulty": "unknown"
+      },
+      "detailRefs": [
+        "15:/details/4:4:morning_difficulty"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": false
+    },
+    {
+      "blockedRefs": {
+        "15:/details/5:7:student_council_coordination": "unknown"
+      },
+      "detailRefs": [
+        "15:/details/5:7:student_council_coordination"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": false
+    },
+    {
+      "blockedRefs": {
+        "15:/details/6:9:social_blind_spot": "unknown"
+      },
+      "detailRefs": [
+        "15:/details/6:9:social_blind_spot"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": false
+    },
+    {
+      "blockedRefs": {
+        "15:/details/7:10:short_temper": "unknown"
+      },
+      "detailRefs": [
+        "15:/details/7:10:short_temper"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": false
+    },
+    {
+      "blockedRefs": {
+        "15:/details/9:12:roman_history": "unknown"
+      },
+      "detailRefs": [
+        "15:/details/9:12:roman_history"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": false
+    },
+    {
+      "blockedRefs": {
+        "15:/details/10:13:wwii_german_history": "unknown"
+      },
+      "detailRefs": [
+        "15:/details/10:13:wwii_german_history"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": false
+    },
+    {
+      "blockedRefs": {
+        "15:/details/11:15:bakumatsu_history": "unknown"
+      },
+      "detailRefs": [
+        "15:/details/11:15:bakumatsu_history"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": false
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "18:/details/0:16:crew_growth"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "18:/details/1:17:crew_growth"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "18:/details/2:18:crew_growth"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "18:/details/3:19:crew_growth"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "18:/details/4:20:crew_growth"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "18:/details/5:21:crew_growth"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "18:/details/6:17:gunnery_development"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "18:/details/7:21:gunnery_development"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "18:/details/8:18:loading_development"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "18:/details/9:20:loading_development"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "18:/details/10:16:cautious_leadership"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "18:/details/11:16:leadership_development"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "18:/details/12:18:laconic_crucial_insight"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "18:/details/13:19:digital_storage_concern"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "18:/details/14:21:quirky_collecting"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "18:/details/15:29:online_tank_game"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "18:/details/16:29:crew_growth"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "18:/details/17:30:online_tank_game"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "18:/details/18:30:crew_growth"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "18:/details/19:31:online_tank_game"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "18:/details/20:31:crew_growth"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "18:/details/21:29:modest_reserved"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "18:/details/22:30:novice_real_vehicle"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "18:/details/23:31:accommodating"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "20:/leopon/details/0:25:rally_interest"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "20:/leopon/details/1:25:rainy_day_interest"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "20:/leopon/details/2:26:professional_team_owner_aspiration"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "20:/leopon/details/3:27:driving_skill"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "20:/leopon/details/4:28:drifting_interest"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "20:/leopon/details/5:28:friday_drink_bar_interest"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "22:/details/0:0:adaptive_tactics"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "22:/details/1:0:friend_centered_leadership"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "22:/details/3:1:amateur_radio_qualification"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "22:/details/5:2:cross_domain_concentration"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "22:/details/6:2:gentle_but_strong_willed"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "22:/details/7:2:friendly_banter"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "22:/details/9:3:solo_reconnaissance"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "22:/details/10:3:initiative_courage"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "22:/details/11:4:rapid_learning_talent"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "22:/details/12:4:driving_skill"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "22:/details/13:5:school_commitment"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "22:/details/14:5:forceful_leadership"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "22:/details/17:7:admiration_for_senior"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "22:/details/19:7:panic_under_pressure"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "25:/details/0:8:club_revival_aspiration"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "25:/details/1:8:daily_volleyball_practice"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "25:/details/2:8:motivational_leadership"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "25:/details/3:9:volleyball_jump_serve"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "25:/details/4:9:calm_straight_man"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "25:/details/7:11:volleyball_blocking"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "25:/details/8:11:patience"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "25:/crewEvidence/0:None:club_revival_shared_goal"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "25:/crewEvidence/1:None:crew_perseverance"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "28:/details/0:12:roman_history_knowledge"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "28:/details/1:12:history_group_leadership"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "28:/details/2:14:sengoku_history_knowledge"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "28:/details/3:14:historical_reference_in_daily_life"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "28:/details/5:15:bakumatsu_history_knowledge"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "28:/details/6:15:driving_skill"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "28:/details/7:32:pirate_persona"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "28:/details/8:32:rough_exterior_respect_for_senior"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "28:/details/9:32:crew_leadership"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "30:/ogin:32:giri"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "31:/details/0:33:elegant_manner"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "31:/details/1:34:accurate_loading"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "31:/details/2:35:enjoys_jokes"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "31:/details/3:36:speed_enthusiasm"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "31:/details/4:36:aspiration_to_elegance_vs_rough_manner"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "31:/details/6:64:hot_blooded_rough_speech"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "33:/details/0:37:fairness_despite_cost"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "33:/details/1:37:positive_team_leadership"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "33:/details/2:37:enjoyment_of_competition"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "33:/details/3:37:principled_highlight"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "33:/details/4:38:gunnery_skill"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "33:/details/5:38:competence_rescues_teammate"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "33:/details/6:39:competitive_information_advantage"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "33:/details/7:39:scheming_backfires"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "33:/details/8:39:comic_panic"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "33:/details/9:39:flawed_but_endearing"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "33:/details/10:39:romantic_frustration"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "34:/members/0:39:overconfidence_comic_setback"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "38:/details/0:43:overconfidence_comic_setback"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "38:/details/5:44:maternal_care_toward_katyusha"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "38:/details/6:45:maternal_care_toward_katyusha"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "39:/details/0:47:finding_own_way_after_inheritance"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "39:/details/1:47:adaptive_command_development"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "39:/details/4:46:sibling_combat_coordination"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "39:/details/6:63:supportive_followership"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "41:/details/1:48:premature_judgment"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "41:/details/2:48:receptive_to_juniors"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "41:/details/3:48:leading_team_reform"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "41:/details/4:49:learning_from_observation"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "41:/details/5:49:questioning_convention"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "41:/details/6:49:junior_emerging_contribution"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "41:/details/7:49:catalyst_for_team_growth"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "41:/details/8:50:impatience"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "41:/details/9:50:learned_restraint"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "41:/details/10:50:retaining_conviction_after_growth"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "42:/details/0:48:polite_manner"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "42:/details/2:50:rough_manners"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "42:/details/5:51:modern_period_beauty"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "46:/details/0:60:physical_ability"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "46:/details/1:60:body_control_balance"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "46:/details/2:60:graceful_movement"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "46:/details/3:60:leisure_physical_ability_contrast"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    },
+    {
+      "blockedRefs": {},
+      "detailRefs": [
+        "46:/details/4:60:leisure_leadership_contrast"
+      ],
+      "formalMappingEligible": false,
+      "reviewOnly": true
+    }
+  ],
+  "acceptances": [
+    {
+      "allEvidenceVerified": false,
+      "candidate": {
+        "blob": "e7b147e9854d551d1eb69d2d46e4017ce2fb4adb",
+        "cp": 30,
+        "file": "optimization-giri-intent-30.json",
+        "original": {
+          "evidence": [
+            "敬重桃與報恩",
+            "鯊魚組主動承擔友軍風險，個人指令尚未確認"
+          ],
+          "id": 32,
+          "rule": "Behavioral evidence for giri does not independently add duplicate score; preserve crew scope.",
+          "status": "editorial candidate based on user interpretation",
+          "value": 1
+        },
+        "pointer": "/ogin"
+      },
+      "candidateSource": [
+        30,
+        "/ogin"
+      ],
+      "characterId": 32,
+      "citation": {
+        "blob": "eb5250986db5f2ad5e013cf00a86c79bb4f0c6a2",
+        "cp": 31,
+        "file": "optimization-st-gloriana-evidence-31.json",
+        "original": {
+          "previousBlob": "e7b147e9854d551d1eb69d2d46e4017ce2fb4adb",
+          "status": "user accepted CP30 candidate"
+        },
+        "pointer": "/giri"
+      },
+      "detailId": "30:/ogin:32:giri",
+      "evidence": [
+        {
+          "quote": "敬重桃與報恩",
+          "scope": "behavior"
+        },
+        {
+          "quote": "鯊魚組主動承擔友軍風險，個人指令尚未確認",
+          "scope": "crew"
+        }
+      ],
+      "evidenceScopes": [
+        "behavior",
+        "crew"
+      ],
+      "independentScoring": false,
+      "individualOrder": "unconfirmed",
+      "source": [
+        31,
+        "/giri"
+      ],
+      "status": "user_accepted_candidate"
+    }
+  ],
+  "blockedL5": 10,
+  "candidateDictionary": {
+    "p/maternal_personality": {
+      "citation": {
+        "blob": "affb1d0f75dc8e0451464e776f3aabaca07f0e96",
+        "cp": 38,
+        "file": "optimization-pravda-evidence-38.json",
+        "original": {
+          "intent": "一般母性魅力",
+          "members": {
+            "44": 0.95,
+            "45": 0.95
+          },
+          "required": true,
+          "rule": "同一母性選項連結所有具母性魅力的角色，包括中嶋；不按照顧對象細分選項。與普遍照顧及外型母性感區分。證據細項不獨立計分。",
+          "source": "user calibration after revised backup"
+        },
+        "pointer": "/maternalMapping"
+      },
+      "distinctFrom": [
+        "a/caretaking",
+        "母性外型"
+      ],
+      "label": "母性個性",
+      "mappingEnabled": false,
+      "source": [
+        38,
+        "/maternalMapping"
+      ]
+    }
+  },
+  "evidenceReview": {
+    "cause": "source_lacks_atomic_details",
+    "characterId": 52,
+    "citation": {
+      "blob": "34f35431b593874f94730792484356483acb4727",
+      "cp": 43,
+      "file": "optimization-continuation-evidence-43.json",
+      "original": {
+        "changes": {
+          "a": {
+            "chemistry": 0.95,
+            "own": 0.25,
+            "persist": 0.45,
+            "showcase": 0.9,
+            "teamwork": 0.95
+          },
+          "p": {
+            "easygoing": 1,
+            "free": 1,
+            "individual": 0.95,
+            "mystery": 1,
+            "resourceful": 0.95
+          }
+        },
+        "id": 52,
+        "name": "米卡",
+        "notes": "既有自我哲學非尋找道路；領導表現不直接視為成長。",
+        "sources": [
+          "https://girls-und-panzer-finale.jp/chara/mika/",
+          "https://www.bnfw.co.jp/eye/articles/n26446/"
+        ]
+      },
+      "pointer": "/characters/0"
+    },
+    "owner": "理乃",
+    "researchOnly": [
+      "悠然自在的處世態度",
+      "已經確立的自我哲學",
+      "自由且不受拘束的行事風格",
+      "神秘感",
+      "臨機應變的戰術指揮"
+    ],
+    "source": [
+      43,
+      "/characters/0"
+    ],
+    "status": "needs_research"
+  },
+  "formalMappingEligible": 0,
+  "isolatedCounts": {
+    "hypothesis_not_scoring": 3,
+    "superseded": 33,
+    "unknown": 15,
+    "withdrawn": 5
+  },
+  "isolatedL3": {
+    "12:/erwin/proposed/self_persona:13:self_persona": "superseded",
+    "12:/erwin/proposed/shared_interest:13:shared_interest": "superseded",
+    "14:/erwin/detailCandidates/tactical_innovation:13:tactical_innovation": "unknown",
+    "15:/details/0:1:romance_enthusiasm": "unknown",
+    "15:/details/10:13:wwii_german_history": "unknown",
+    "15:/details/11:15:bakumatsu_history": "unknown",
+    "15:/details/12:21:quirky_collecting": "superseded",
+    "15:/details/1:2:flower_arrangement_self_expression": "unknown",
+    "15:/details/2:3:tank_knowledge": "superseded",
+    "15:/details/3:4:academic_talent": "unknown",
+    "15:/details/4:4:morning_difficulty": "unknown",
+    "15:/details/5:7:student_council_coordination": "unknown",
+    "15:/details/6:9:social_blind_spot": "unknown",
+    "15:/details/7:10:short_temper": "unknown",
+    "15:/details/8:11:patience": "superseded",
+    "15:/details/9:12:roman_history": "unknown",
+    "22:/details/15:6:administrative_competence": "superseded",
+    "22:/details/16:6:unexpected_driving_talent": "superseded",
+    "22:/details/18:7:responsibility_under_anxiety": "superseded",
+    "22:/details/2:1:communication_skill": "superseded",
+    "22:/details/4:2:artistic_self_expression": "superseded",
+    "22:/details/8:3:tank_knowledge": "superseded",
+    "24:/characters/5/withdraw/0:7:responsibility_under_anxiety": "withdrawn",
+    "24:/yuzuRecovery/withdraw/0:6:unexpected_driving_talent": "withdrawn",
+    "25:/crewEvidence/2:None:crew_loss_of_purpose": "superseded",
+    "25:/details/10:22:loss_and_recovery_of_purpose": "superseded",
+    "25:/details/11:22:unexpected_mutual_understanding": "superseded",
+    "25:/details/12:22:rule_behavior_contrast": "superseded",
+    "25:/details/13:23:patient_straight_man": "superseded",
+    "25:/details/14:24:quiet_mischief": "superseded",
+    "25:/details/5:10:driving_development": "superseded",
+    "25:/details/6:11:gunnery_accuracy": "superseded",
+    "25:/details/9:22:rule_identity": "superseded",
+    "28:/details/10:32:crew_hospitality_comedy": "superseded",
+    "28:/details/4:14:composed_exterior_bold_behavior": "superseded",
+    "31:/details/5:36:growing_restraint_and_junior_guidance": "superseded",
+    "34:/members/1:43:overconfidence_comic_setback": "superseded",
+    "37:/members/0/details/giri:40:giri": "withdrawn",
+    "37:/members/1/details/giri:41:giri": "withdrawn",
+    "37:/members/2/details/giri:42:giri": "withdrawn",
+    "39:/details/2:46:supporting_younger_sister": "superseded",
+    "39:/details/3:46:encouraging_successor_independence": "superseded",
+    "39:/details/5:63:expressing_gratitude": "superseded",
+    "41:/details/0:48:hot_blooded_warmhearted": "superseded",
+    "41:/details/11:51:polite_manner": "superseded",
+    "41:/details/12:51:classical_beauty": "superseded",
+    "42:/details/4:51:classical_beauty": "superseded",
+    "44:/characters/2/atomic_details/fashion_interest:58:fashion_interest": "unknown",
+    "45:/characters/1/atomic_details/bickering_chemistry:61:bickering_chemistry": "superseded",
+    "45:/characters/2/atomic_details/bickering_chemistry:62:bickering_chemistry": "superseded",
+    "45:/prior_user_calibration/57/cute_small_things_preference:57:cute_small_things_preference": "hypothesis_not_scoring",
+    "45:/prior_user_calibration/57/general_caretaking:57:general_caretaking": "unknown",
+    "45:/prior_user_calibration/58/cute_small_things_preference:58:cute_small_things_preference": "hypothesis_not_scoring",
+    "45:/prior_user_calibration/58/general_caretaking:58:general_caretaking": "unknown",
+    "45:/prior_user_calibration/59/cute_small_things_preference:59:cute_small_things_preference": "hypothesis_not_scoring",
+    "45:/prior_user_calibration/59/general_caretaking:59:general_caretaking": "unknown"
+  },
+  "roleCorrections": [
+    {
+      "baselineEvidence": "TV：排球部成員，擔任裝填手。",
+      "characterId": 11,
+      "citation": {
+        "blob": "690d04a0f38eab64dd5350aa124ab0c0d150c768",
+        "cp": 25,
+        "file": "optimization-duck-mallard-evidence-25.json",
+        "original": {
+          "field": "role",
+          "id": 11,
+          "note": "RC04 evidence erroneously calls her loader; Noriko is commander/loader.",
+          "source": "https://girls-und-panzer-finale.jp/chara/akebi/",
+          "value": "gunner"
+        },
+        "pointer": "/corrections/0"
+      },
+      "new": "gunner",
+      "old": "loader",
+      "source": [
+        25,
+        "/corrections/0"
+      ]
+    }
+  ],
+  "stage": "CP48C-02",
+  "unregisteredL2": []
+}

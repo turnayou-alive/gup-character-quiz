@@ -1,0 +1,31 @@
+{
+  "ticket": "GUP-CP48C-02",
+  "base": "27e61854ea514f796f155c0555653775736e0dc0",
+  "candidateSha256": "c8e620953399168e84f0ca0e1e74986af61bd29904bd9e769ee4d30282c8e1ad",
+  "roleCorrection": {
+    "characterId": 11, "old": "loader", "new": "gunner",
+    "source": [25, "/corrections/0"]
+  },
+  "acceptance": {
+    "characterId": 32, "detailId": "30:/ogin:32:giri",
+    "status": "user_accepted_candidate",
+    "source": [31, "/giri"], "candidateSource": [30, "/ogin"],
+    "independentScoring": false, "allEvidenceVerified": false,
+    "individualOrder": "unconfirmed",
+    "evidenceScopes": ["behavior", "crew"]
+  },
+  "dictionary": {
+    "p/maternal_personality": {
+      "label": "母性個性",
+      "distinctFrom": ["a/caretaking", "母性外型"],
+      "source": [38, "/maternalMapping"],
+      "mappingEnabled": false
+    }
+  },
+  "evidenceReview": {
+    "characterId": 52, "source": [43, "/characters/0"],
+    "status": "needs_research", "cause": "source_lacks_atomic_details",
+    "owner": "理乃",
+    "researchOnly": ["悠然自在的處世態度", "已經確立的自我哲學", "自由且不受拘束的行事風格", "神秘感", "臨機應變的戰術指揮"]
+  }
+}
