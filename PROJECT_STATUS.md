@@ -1,3 +1,19 @@
+# 最新狀態｜CP49-00 FOUNDATION-05 待驗收
+
+2026-12-16，核准基準 main `4c22d89fda3ee65b958799d5c09d22b4408be4b3`。CP48 已結案，不重開。PR #12 已合併 `f33f754e2858e609516e02521c0dfaa21878670c`，繼承 [FOUNDATION-04](cp49/CP49-00-FOUNDATION-04-REPORT.md)，不重做。逐角色舊排程已由 [ROADMAP.md](ROADMAP.md) 取代。
+
+- [FOUNDATION-05 工程報告](cp49/CP49-00-FOUNDATION-05-REPORT.md) 記錄 Codex 在固定基準的正式重播及 97/97 回歸。理乃先前比對 JSON 前綴，本輪工程結果待理乃驗收。
+- [D-20261216-06](DECISION_LOG.md) 已同步 CP49-00-R06-01，159 事件保留 R05 前 158 筆。動畫版納入，漫畫補充研究。CP44 僅核個人演出，不再詢問範圍、不重複追加。
+- 有效狀態及快照界線見 [FOUNDATION.md](FOUNDATION.md)。維持 142 主項及 1,588 子項。未裁定不自動派工，候選不採用。
+- V2 管理入口已於此變更集同步。下一步由理乃審查，製作人另核 PR 合併。合併後從最新 main 以 [HAT-003 提示](HANDOFF_TEST_LOG.md) 啟動真正新對話，交製作人驗收。CP49-00 尚未結案，不進 CP49A 或 CP50。
+- 逐次寫入授權及正式 HTML、候選矩陣、計分公式、提案數值凍結持續有效。正式 Codex 工單結尾 PANZER VOR！
+
+---
+
+## 歷史封存
+
+以下所有段落含舊「最新」標題、待同步、待複驗與排程均為當時紀錄，已由上方狀態取代。
+
 # 專案最新狀態｜CP49-00 FOUNDATION-04 交接準備
 
 2026-12-16。CP48 已結案。PR12 已合併 f33f754e2858e609516e02521c0dfaa21878670c，七檔blob回讀一致；工程報告 cp49/CP49-00-FOUNDATION-04-REPORT.md，97測試通過為Codex報告，理乃未獨立重跑。cp49/foundation-review-04.md 與 revision-audit-03.json 為固定R05查閱快照，29方向20特徵、212候選197組、66缺口175風險202組，不等於正式採用或獨立工單。
