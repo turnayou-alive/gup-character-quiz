@@ -1,0 +1,70 @@
+{
+  "ticket": "GUP-CP48C-03B Rev.2",
+  "batchRemainder": "individual",
+  "exceptions": {
+    "shared_individual": [
+      [13,13,"shared_interest"], [34,39,"overconfidence_comic_setback"],
+      [38,43,"overconfidence_comic_setback"]
+    ],
+    "crew": [
+      [13,13,"group_bond"], [25,null,"club_revival_shared_goal"],
+      [25,null,"crew_perseverance"], [26,null,"crew_loss_of_purpose"],
+      [29,32,"crew_hospitality_comedy"], [29,32,"voluntary_risk_for_allies"],
+      [29,32,"repaying_debt_to_momo"], [37,40,"crew_daily_chemistry"],
+      [37,41,"crew_daily_chemistry"], [37,42,"crew_daily_chemistry"]
+    ],
+    "pair": [
+      [22,2,"friendly_banter"], [26,22,"unexpected_mutual_understanding"],
+      [36,41,"friendship_across_rival_teams"], [43,53,"common_sense_reaction"]
+    ],
+    "directed": [
+      [22,5,"school_commitment"], [22,7,"admiration_for_senior"],
+      [24,2,"received_recognition"], [24,7,"school_devotion"],
+      [28,32,"rough_exterior_respect_for_senior"], [38,44,"composed_teasing"],
+      [41,48,"receptive_to_juniors"], [45,62,"admiration_for_captain"]
+    ],
+    "mixed": [
+      [13,13,"practical_adaptation"], [13,13,"learning_from_failure"],
+      [13,13,"consistent_professional_performance"], [13,13,"reconnaissance"],
+      [14,13,"tactical_application"], [14,13,"cross_school_tactical_learning"],
+      [26,22,"loss_and_recovery_of_purpose"], [30,32,"giri"],
+      [32,36,"growing_restraint_and_junior_guidance"], [32,36,"high_speed_tactical_highlight"],
+      [32,36,"protecting_commander_under_risk"], [32,35,"analysis_trusted_by_team"],
+      [36,40,"reconnaissance_contribution"], [38,43,"trusted_by_subordinates"],
+      [39,63,"supportive_followership"], [41,48,"leading_team_reform"],
+      [41,49,"junior_emerging_contribution"], [41,49,"catalyst_for_team_growth"],
+      [44,56,"respected_rival"], [45,57,"maternal_candidate"],
+      [45,58,"maternal_candidate"], [45,59,"maternal_candidate"],
+      [45,60,"conflict_mediation"], [45,60,"post_match_hospitality"]
+    ]
+  },
+  "relationships": [
+    [[22,2,"friendly_banter"],"character",1,"unknown"],
+    [[22,7,"admiration_for_senior"],"character",5,"subject_to_target"],
+    [[24,2,"received_recognition"],"person","五十鈴華的母親","target_to_subject"],
+    [[36,41,"friendship_across_rival_teams"],"character",12,"bidirectional"],
+    [[43,53,"common_sense_reaction"],"character",52,"unknown"],
+    [[45,62,"admiration_for_captain"],"character",60,"subject_to_target"],
+    [[46,61,"bickering_chemistry"],"character",62,"bidirectional"],
+    [[46,62,"bickering_chemistry"],"character",61,"bidirectional"],
+    [[38,44,"composed_teasing"],"character",43,"subject_to_target"],
+    [[38,44,"maternal_care_toward_katyusha"],"character",43,"subject_to_target"],
+    [[38,45,"maternal_care_toward_katyusha"],"character",43,"subject_to_target"],
+    [[45,57,"specific_captain_doting"],"character",56,"subject_to_target"],
+    [[45,58,"specific_captain_doting"],"character",56,"subject_to_target"],
+    [[45,59,"specific_captain_doting"],"character",56,"subject_to_target"],
+    [[40,46,"supporting_younger_sister"],"character",0,"subject_to_target"]
+  ],
+  "mixedEvidence": [
+    [[30,32,"giri"],"group",30,"/ogin/evidence/1"]
+  ],
+  "extend": {
+    "HANA-IKEBANA": [[24,2,"personal_aspiration"],[24,2,"received_recognition"]]
+  },
+  "groups": {
+    "KAY-FAIRPLAY": [[33,37,"fairness_despite_cost"],[33,37,"principled_highlight"]],
+    "COMIC-SETBACK": [[34,39,"overconfidence_comic_setback"],[38,43,"overconfidence_comic_setback"]],
+    "FUKUDA-REFORM": [[41,49,"learning_from_observation"],[41,49,"questioning_convention"],[41,49,"junior_emerging_contribution"],[41,49,"catalyst_for_team_growth"]],
+    "ERWIN-TACTICS": [[13,13,"practical_adaptation"],[13,13,"learning_from_failure"],[14,13,"tactical_application"],[14,13,"cross_school_tactical_learning"]]
+  }
+}
