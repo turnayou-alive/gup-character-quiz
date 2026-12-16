@@ -97,3 +97,41 @@ test -z "$(git status --porcelain)"
 |revision-audit-03.json|29f5cba7e1fdddbcbde228905d476bbbddfc836f963d0d9bdf8c00083a5cd4f7|
 |cp48/matrix.csv|7a525ce5b206a2ff6bbefe4eb0702d7e54623f09799cccd4abc6695e8a85fa81|
 |cp48/candidate.json|c8e620953399168e84f0ca0e1e74986af61bd29904bd9e769ee4d30282c8e1ad|
+
+## 關卡 B 與交付
+
+[PR #13](https://github.com/turnayou-alive/gup-character-quiz/pull/13) 的管理同步及關卡 A 證據 commit 為 `62eb59e7f08db0e74ba5ee6ee0016cecc8b838be`。後續提交僅補此報告。最終送審 SHA 記於 PR 說明，核對時讀取 `gh pr view 13 --json headRefOid,baseRefName,state,files`，避免在同一提交中自引其雜湊。
+
+|完整變更清單|同步內容|
+|---|---|
+|AGENTS.md|V2 啟動順序、即時版本、HAT 與停止條件|
+|PROJECT_STATUS.md|最新驗證、下一步與已取代歷史分區|
+|FOUNDATION.md|固定台帳、追加事件、有效狀態與 R05 快照分開；29 筆方向及 212 筆候選的 197 組索引均不採值|
+|WORKING_PROTOCOL.md|取代 PR #7 前置排程，保留雙軌交付與逐次授權|
+|DECISION_LOG.md|附 D-06 同步識別碼、來源與證據，不改原裁定|
+|CHANGE_CONTROL.md|未結案同狀態修訂及已結案重開界線|
+|HANDOFF_TEST_LOG.md|保留歷史，新增 HAT-003 待執行提示|
+|cp49/CP49-00-FOUNDATION-05-REPORT.md|本輪工程證據、限制與送審資訊|
+
+沿用 V2-HAT-003-DRAFT.md。核對 8 份入口含 ROADMAP.md，26 個本地 Markdown 連結均存在。ROADMAP.md 無須修改。舊狀態、決策與 HAT 歷史全文仍可回讀。同步後重新用 previous 載入，1,730 列序列化結果與關卡 A 完全一致。以下命令應無差異，涵蓋台帳、正式覆層、HTML、矩陣、公式、提案、既有工程程式及測試。
+
+```bash
+git diff --exit-code 4c22d89fda3ee65b958799d5c09d22b4408be4b3 HEAD -- . \
+  ':!AGENTS.md' ':!PROJECT_STATUS.md' ':!FOUNDATION.md' ':!WORKING_PROTOCOL.md' \
+  ':!DECISION_LOG.md' ':!CHANGE_CONTROL.md' ':!HANDOFF_TEST_LOG.md' \
+  ':!cp49/CP49-00-FOUNDATION-05-REPORT.md'
+```
+
+同對話靜態核對 2026-12-16，依核准基準與本分支文件，七項均可定位。① PASS 進度與 PR 見 PROJECT_STATUS.md 及 GitHub。② PASS 繼承見 D-06、R06。③ PASS 工程測試來源見關卡 A，理乃曾核 JSON 前綴。④ PASS 本工單限複驗、文件、PR，合併另核。⑤ PASS ROADMAP.md 凍結維持。⑥ PASS 下一步理乃驗收、製作人核准合併後才在 main 啟動新對話。⑦ PASS 未解見 CP44 具體演出及 HANDOFF_TEST_LOG.md。無阻塞缺檔，未執行真正跨對話測試。
+
+### HAT-003 新對話提示
+
+> 請唯讀執行 turnayou-alive/gup-character-quiz 的 HAT-003。從 GitHub 即時 main 的 AGENTS.md 開始，僅依正式文件、最新裁定及即時 PR 狀態作答。逐項列 PASS、FAIL 或 UNKNOWN，附日期、基準 SHA、路徑與理由。說明①目前進度與 PR；②有效裁定、作品範圍與不得重做事項；③驗收範圍、測試來源及限制；④已授權與待授權；⑤凍結；⑥下一步；⑦未解事項及其來源。分辨歷史快照、正式事件及有效狀態，說明重開條件。禁止寫入、合併或開始下階段。明示存取與記憶隔離限制。
+
+### 限制與資源
+
+完整重現需可取得歷史 Git 物件，淺層副本可能不足。執行者為 Codex，未代替理乃獨立驗收、製作人授權或場景考據。HAT-003 尚待真正新對話及製作人驗收。CP49-00 未結案，不啟動 CP49A 或 CP50。
+
+14:26:59 至 14:30:07 UTC 從啟動核對到建立 PR 共 3 分 8 秒，另計報告補記與遠端回讀。關卡 A 7.853 秒，完整回歸 1 次，兩種種子重播及快照比較，失敗返工 0 次。AI 額度未知。
+
+PANZER VOR！
