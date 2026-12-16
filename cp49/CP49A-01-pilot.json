@@ -1,0 +1,2002 @@
+{
+  "adopted": false,
+  "base": "dabb8992bcf5669cf7d57f83b3e45687bc861d88",
+  "characters": {
+    "13": {
+      "L2": {
+        "showcase": {
+          "baseline": 1,
+          "candidate": 0.9,
+          "dimension": "a",
+          "history": [
+            {
+              "cp": 13,
+              "file": "optimization-erwin-user-review-13.json",
+              "original": 0.75,
+              "pointer": "/character/proposedExisting/showcase",
+              "previous": 1,
+              "value": 0.75
+            },
+            {
+              "cp": 14,
+              "file": "optimization-history-team-review-14.json",
+              "original": 0.9,
+              "pointer": "/erwin/proposedOverrides/showcase",
+              "previous": 0.75,
+              "value": 0.9
+            },
+            {
+              "cp": 15,
+              "file": "optimization-all-character-audit-15.json",
+              "original": {
+                "d": "a",
+                "id": 13,
+                "old": 1,
+                "reason": "先前使用者角色校正與戰術證據討論",
+                "source": "optimization-erwin-user-review-13.json; optimization-history-team-review-14.json",
+                "t": "showcase",
+                "value": 0.9
+              },
+              "pointer": "/changes/15",
+              "previous": 0.9,
+              "value": 0.9
+            },
+            {
+              "cp": 17,
+              "file": "optimization-salience-handoff-17.json",
+              "original": 0.9,
+              "pointer": "/erwin/pendingCandidateOverrides/showcase",
+              "previous": 0.9,
+              "value": 0.9
+            }
+          ],
+          "issueIds": [
+            "CP15/rows/13/changes/5",
+            "CP15/rows/13/traits/17"
+          ],
+          "state": "candidate"
+        },
+        "skill": {
+          "baseline": 0.85,
+          "candidate": 0.9,
+          "dimension": "p",
+          "history": [
+            {
+              "cp": 14,
+              "file": "optimization-history-team-review-14.json",
+              "original": 0.9,
+              "pointer": "/erwin/proposedOverrides/skill",
+              "previous": 0.85,
+              "value": 0.9
+            },
+            {
+              "cp": 15,
+              "file": "optimization-all-character-audit-15.json",
+              "original": {
+                "d": "p",
+                "id": 13,
+                "old": 0.85,
+                "reason": "先前使用者角色校正與戰術證據討論",
+                "source": "optimization-erwin-user-review-13.json; optimization-history-team-review-14.json",
+                "t": "skill",
+                "value": 0.9
+              },
+              "pointer": "/changes/18",
+              "previous": 0.9,
+              "value": 0.9
+            },
+            {
+              "cp": 17,
+              "file": "optimization-salience-handoff-17.json",
+              "original": 0.9,
+              "pointer": "/erwin/pendingCandidateOverrides/skill",
+              "previous": 0.9,
+              "value": 0.9
+            }
+          ],
+          "issueIds": [
+            "CP15/rows/13/changes/8",
+            "CP15/rows/13/traits/3"
+          ],
+          "state": "candidate"
+        }
+      },
+      "name": "艾爾文（松本里子）"
+    },
+    "3": {
+      "L2": {
+        "showcase": {
+          "baseline": null,
+          "candidate": 0.65,
+          "dimension": "a",
+          "history": [
+            {
+              "cp": 22,
+              "file": "optimization-ankou-turtle-evidence-22.json",
+              "original": {
+                "d": "a",
+                "id": 3,
+                "old": null,
+                "reason": "獨自偵察敵隊的個人貢獻",
+                "source": "https://girls-und-panzer-finale.jp/chara/yukari/",
+                "status": "candidate",
+                "t": "showcase",
+                "value": 0.95
+              },
+              "pointer": "/changes/8",
+              "previous": null,
+              "value": 0.95
+            },
+            {
+              "cp": 24,
+              "file": "optimization-ankou-turtle-user-calibration-24.json",
+              "original": 0.65,
+              "pointer": "/characters/2/overrides/a/showcase",
+              "previous": 0.95,
+              "value": 0.65
+            }
+          ],
+          "issueIds": [],
+          "state": "candidate"
+        },
+        "skill": {
+          "baseline": null,
+          "candidate": 0.65,
+          "dimension": "p",
+          "history": [
+            {
+              "cp": 15,
+              "file": "optimization-all-character-audit-15.json",
+              "original": {
+                "d": "p",
+                "id": 3,
+                "old": null,
+                "reason": "官方明示戰車知識支援團隊；既有TV偵察紀錄",
+                "source": "https://girls-und-panzer.jp/chara/yukari/",
+                "t": "skill",
+                "value": 0.9
+              },
+              "pointer": "/changes/0",
+              "previous": null,
+              "value": 0.9
+            },
+            {
+              "cp": 22,
+              "file": "optimization-ankou-turtle-evidence-22.json",
+              "original": {
+                "d": "p",
+                "id": 3,
+                "old": null,
+                "reason": "覆蓋CP15的.90候選；裝填與偵察",
+                "source": "https://girls-und-panzer-finale.jp/chara/yukari/",
+                "status": "candidate",
+                "t": "skill",
+                "value": 0.95
+              },
+              "pointer": "/changes/7",
+              "previous": 0.9,
+              "value": 0.95
+            },
+            {
+              "cp": 24,
+              "file": "optimization-ankou-turtle-user-calibration-24.json",
+              "original": 0.65,
+              "pointer": "/characters/2/overrides/p/skill",
+              "previous": 0.95,
+              "value": 0.65
+            }
+          ],
+          "issueIds": [
+            "CP15/rows/3/changes/0"
+          ],
+          "state": "candidate"
+        }
+      },
+      "name": "秋山優花里"
+    },
+    "36": {
+      "L2": {
+        "showcase": {
+          "baseline": 0.4,
+          "candidate": 0.85,
+          "dimension": "a",
+          "history": [
+            {
+              "cp": 32,
+              "file": "optimization-assam-rosehip-calibration-32.json",
+              "original": {
+                "d": "a",
+                "previous": 0.4,
+                "tag": "showcase",
+                "value": 0.85
+              },
+              "pointer": "/rosehip/overrides/1",
+              "previous": 0.4,
+              "value": 0.85
+            }
+          ],
+          "issueIds": [
+            "CP15/rows/36/traits/20"
+          ],
+          "state": "candidate"
+        },
+        "skill": {
+          "baseline": 0.8,
+          "candidate": 0.65,
+          "dimension": "p",
+          "history": [
+            {
+              "cp": 31,
+              "file": "optimization-st-gloriana-evidence-31.json",
+              "original": {
+                "d": "p",
+                "id": 36,
+                "old": 0.8,
+                "reason": "commander, not driver; generic operational skill not signature driving",
+                "tag": "skill",
+                "value": 0.65
+              },
+              "pointer": "/overrides/8",
+              "previous": 0.8,
+              "value": 0.65
+            }
+          ],
+          "issueIds": [
+            "CP15/rows/36/traits/7"
+          ],
+          "state": "candidate"
+        }
+      },
+      "name": "玫瑰果"
+    },
+    "6": {
+      "L2": {
+        "showcase": {
+          "baseline": null,
+          "candidate": null,
+          "dimension": "a",
+          "history": [
+            {
+              "cp": 22,
+              "file": "optimization-ankou-turtle-evidence-22.json",
+              "original": {
+                "d": "a",
+                "id": 6,
+                "old": null,
+                "reason": "真理戰具體個人駕駛貢獻",
+                "source": "https://girls-und-panzer-finale.jp/chara/yuzuko/",
+                "status": "candidate",
+                "t": "showcase",
+                "value": 0.95
+              },
+              "pointer": "/changes/10",
+              "previous": null,
+              "value": 0.95
+            },
+            {
+              "cp": 24,
+              "file": "optimization-ankou-turtle-user-calibration-24.json",
+              "original": null,
+              "pointer": "/yuzuRecovery/overrides/a/showcase",
+              "previous": 0.95,
+              "value": null
+            }
+          ],
+          "issueIds": [],
+          "state": "withdrawn"
+        },
+        "skill": {
+          "baseline": 0.8,
+          "candidate": 0.8,
+          "dimension": "p",
+          "history": [
+            {
+              "cp": 22,
+              "file": "optimization-ankou-turtle-evidence-22.json",
+              "original": {
+                "d": "p",
+                "id": 6,
+                "old": 0.8,
+                "reason": "行政與駕駛專業",
+                "source": "https://girls-und-panzer-finale.jp/chara/yuzuko/",
+                "status": "candidate",
+                "t": "skill",
+                "value": 0.9
+              },
+              "pointer": "/changes/9",
+              "previous": 0.8,
+              "value": 0.9
+            },
+            {
+              "cp": 24,
+              "file": "optimization-ankou-turtle-user-calibration-24.json",
+              "original": 0.8,
+              "pointer": "/yuzuRecovery/overrides/p/skill",
+              "previous": 0.9,
+              "value": 0.8
+            }
+          ],
+          "issueIds": [
+            "CP15/rows/6/traits/5"
+          ],
+          "state": "candidate"
+        }
+      },
+      "name": "小山柚子"
+    }
+  },
+  "directions": {
+    "inherited": [
+      {
+        "characterIds": [
+          13
+        ],
+        "direction": "retain_unknown_nonblocking",
+        "id": "constraint/3",
+        "source": "/index/producer/decisions/3",
+        "valuesAdopted": false
+      },
+      {
+        "characterIds": [
+          6
+        ],
+        "direction": "意外駕駛天賦撤回",
+        "id": "constraint/6",
+        "source": "cp48/handoffs/CP48-CLOSE.md#驗收",
+        "valuesAdopted": false
+      }
+    ],
+    "producerDecision": {
+      "characterId": 13,
+      "decision": "retain_unknown_nonblocking",
+      "detailId": "14:/erwin/detailCandidates/tactical_innovation:13:tactical_innovation",
+      "note": "無確切發明權證據；保留學習、運用、指揮，勿推定發明",
+      "proposedValue": null
+    },
+    "rules": [
+      {
+        "cp": 24,
+        "file": "optimization-ankou-turtle-user-calibration-24.json",
+        "original": "All numerical values editorial proposals; source is user interpretation, not independently verified scene research.",
+        "pointer": "/constraints/2"
+      },
+      {
+        "cp": 17,
+        "file": "optimization-salience-handoff-17.json",
+        "original": "Latest scale proposals accepted in principle; individual numbers are editorial candidates, not explicit individual approvals. Preserve prior evidence. Macaroni II command user-observed; inventor and transfer route unresolved.",
+        "pointer": "/erwin/note"
+      },
+      {
+        "cp": 32,
+        "file": "optimization-assam-rosehip-calibration-32.json",
+        "original": "Credit command and crew maneuver, not individual driving skill.",
+        "pointer": "/rosehip/rules/0"
+      }
+    ],
+    "source": "DECISION_LOG.md D-20261216-05/06/07"
+  },
+  "dispatch": false,
+  "formalMappingEligible": false,
+  "issues": {
+    "CP15/rows/13/changes/5": {
+      "effectiveStatus": null,
+      "eventIds": [],
+      "itemId": "item/CP15/rows/13",
+      "permanentRestriction": null,
+      "relatedIds": [],
+      "remaining": null,
+      "source": {
+        "cp": 15,
+        "file": "optimization-all-character-audit-15.json",
+        "original": {
+          "d": "a",
+          "id": 13,
+          "old": 1,
+          "reason": "先前使用者角色校正與戰術證據討論",
+          "source": "optimization-erwin-user-review-13.json; optimization-history-team-review-14.json",
+          "t": "showcase",
+          "value": 0.9
+        },
+        "pointer": "/rows/13/changes/5"
+      }
+    },
+    "CP15/rows/13/changes/8": {
+      "effectiveStatus": null,
+      "eventIds": [],
+      "itemId": "item/CP15/rows/13",
+      "permanentRestriction": null,
+      "relatedIds": [],
+      "remaining": null,
+      "source": {
+        "cp": 15,
+        "file": "optimization-all-character-audit-15.json",
+        "original": {
+          "d": "p",
+          "id": 13,
+          "old": 0.85,
+          "reason": "先前使用者角色校正與戰術證據討論",
+          "source": "optimization-erwin-user-review-13.json; optimization-history-team-review-14.json",
+          "t": "skill",
+          "value": 0.9
+        },
+        "pointer": "/rows/13/changes/8"
+      }
+    },
+    "CP15/rows/13/traits/17": {
+      "effectiveStatus": "SUPERSEDED",
+      "eventIds": [
+        "CP49-00-R04-06"
+      ],
+      "itemId": "item/CP15/rows/13",
+      "permanentRestriction": null,
+      "relatedIds": [
+        "CP15/rows/13/changes/5"
+      ],
+      "remaining": [],
+      "source": {
+        "cp": 15,
+        "file": "optimization-all-character-audit-15.json",
+        "original": {
+          "d": "a",
+          "risk": "semantic-or-attribution-review",
+          "status": "candidate-corrected",
+          "t": "showcase",
+          "value": 1
+        },
+        "pointer": "/rows/13/traits/17"
+      }
+    },
+    "CP15/rows/13/traits/3": {
+      "effectiveStatus": "SUPERSEDED",
+      "eventIds": [
+        "CP49-00-R04-03"
+      ],
+      "itemId": "item/CP15/rows/13",
+      "permanentRestriction": null,
+      "relatedIds": [
+        "CP15/rows/13/changes/8"
+      ],
+      "remaining": [],
+      "source": {
+        "cp": 15,
+        "file": "optimization-all-character-audit-15.json",
+        "original": {
+          "d": "p",
+          "risk": null,
+          "status": "candidate-corrected",
+          "t": "skill",
+          "value": 0.85
+        },
+        "pointer": "/rows/13/traits/3"
+      }
+    },
+    "CP15/rows/3/changes/0": {
+      "effectiveStatus": null,
+      "eventIds": [],
+      "itemId": "item/CP15/rows/3",
+      "permanentRestriction": null,
+      "relatedIds": [],
+      "remaining": null,
+      "source": {
+        "cp": 15,
+        "file": "optimization-all-character-audit-15.json",
+        "original": {
+          "d": "p",
+          "id": 3,
+          "old": null,
+          "reason": "官方明示戰車知識支援團隊；既有TV偵察紀錄",
+          "source": "https://girls-und-panzer.jp/chara/yukari/",
+          "t": "skill",
+          "value": 0.9
+        },
+        "pointer": "/rows/3/changes/0"
+      }
+    },
+    "CP15/rows/3/details/0": {
+      "effectiveStatus": null,
+      "eventIds": [],
+      "itemId": "item/CP15/rows/3",
+      "permanentRestriction": null,
+      "relatedIds": [],
+      "remaining": null,
+      "source": {
+        "cp": 15,
+        "file": "optimization-all-character-audit-15.json",
+        "original": {
+          "e": "戰車知識支援隊伍",
+          "id": 3,
+          "scoring": false,
+          "source": "https://girls-und-panzer.jp/chara/yukari/",
+          "tag": "tank_knowledge"
+        },
+        "pointer": "/rows/3/details/0"
+      }
+    },
+    "CP15/rows/36/traits/20": {
+      "effectiveStatus": null,
+      "eventIds": [],
+      "itemId": "item/CP15/rows/36",
+      "permanentRestriction": null,
+      "relatedIds": [],
+      "remaining": null,
+      "source": {
+        "cp": 15,
+        "file": "optimization-all-character-audit-15.json",
+        "original": {
+          "d": "a",
+          "risk": "semantic-or-attribution-review",
+          "status": "unverified",
+          "t": "showcase",
+          "value": 0.4
+        },
+        "pointer": "/rows/36/traits/20"
+      }
+    },
+    "CP15/rows/36/traits/7": {
+      "effectiveStatus": null,
+      "eventIds": [],
+      "itemId": "item/CP15/rows/36",
+      "permanentRestriction": null,
+      "relatedIds": [],
+      "remaining": null,
+      "source": {
+        "cp": 15,
+        "file": "optimization-all-character-audit-15.json",
+        "original": {
+          "d": "p",
+          "risk": null,
+          "status": "unverified",
+          "t": "skill",
+          "value": 0.8
+        },
+        "pointer": "/rows/36/traits/7"
+      }
+    },
+    "CP15/rows/6/traits/5": {
+      "effectiveStatus": null,
+      "eventIds": [],
+      "itemId": "item/CP15/rows/6",
+      "permanentRestriction": null,
+      "relatedIds": [],
+      "remaining": null,
+      "source": {
+        "cp": 15,
+        "file": "optimization-all-character-audit-15.json",
+        "original": {
+          "d": "p",
+          "risk": null,
+          "status": "unverified",
+          "t": "skill",
+          "value": 0.8
+        },
+        "pointer": "/rows/6/traits/5"
+      }
+    },
+    "item/CP15/rows/13": {
+      "effectiveStatus": "CALIBRATION",
+      "eventIds": [
+        "CP49-00-R03-006"
+      ],
+      "itemId": "item/CP15/rows/13",
+      "permanentRestriction": null,
+      "relatedIds": [],
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "source": {
+        "cp": 15,
+        "file": "optimization-all-character-audit-15.json",
+        "original": {
+          "changes": [
+            {
+              "d": "p",
+              "id": 13,
+              "old": 0.85,
+              "reason": "官方明示歐洲史、德國及二戰興趣；使用者校正",
+              "source": "https://girls-und-panzer.jp/chara/elvin/",
+              "t": "hobby",
+              "value": 1
+            },
+            {
+              "d": "v",
+              "id": 13,
+              "old": 0.85,
+              "reason": "先前使用者角色校正與戰術證據討論",
+              "source": "optimization-erwin-user-review-13.json; optimization-history-team-review-14.json",
+              "t": "bookish",
+              "value": 0.1
+            },
+            {
+              "d": "p",
+              "id": 13,
+              "old": 0.85,
+              "reason": "先前使用者角色校正與戰術證據討論",
+              "source": "optimization-erwin-user-review-13.json; optimization-history-team-review-14.json",
+              "t": "loyal",
+              "value": 0.4
+            },
+            {
+              "d": "p",
+              "id": 13,
+              "old": 0.4,
+              "reason": "先前使用者角色校正與戰術證據討論",
+              "source": "optimization-erwin-user-review-13.json; optimization-history-team-review-14.json",
+              "t": "enthusiasm",
+              "value": 0.4
+            },
+            {
+              "d": "a",
+              "id": 13,
+              "old": 0.7,
+              "reason": "先前使用者角色校正與戰術證據討論",
+              "source": "optimization-erwin-user-review-13.json; optimization-history-team-review-14.json",
+              "t": "resilience",
+              "value": 0.25
+            },
+            {
+              "d": "a",
+              "id": 13,
+              "old": 1,
+              "reason": "先前使用者角色校正與戰術證據討論",
+              "source": "optimization-erwin-user-review-13.json; optimization-history-team-review-14.json",
+              "t": "showcase",
+              "value": 0.9
+            },
+            {
+              "d": "a",
+              "id": 13,
+              "old": 0.85,
+              "reason": "先前使用者角色校正與戰術證據討論",
+              "source": "optimization-erwin-user-review-13.json; optimization-history-team-review-14.json",
+              "t": "teamwork",
+              "value": 0.85
+            },
+            {
+              "d": "p",
+              "id": 13,
+              "old": 0.85,
+              "reason": "先前使用者角色校正與戰術證據討論",
+              "source": "optimization-erwin-user-review-13.json; optimization-history-team-review-14.json",
+              "t": "individual",
+              "value": 1
+            },
+            {
+              "d": "p",
+              "id": 13,
+              "old": 0.85,
+              "reason": "先前使用者角色校正與戰術證據討論",
+              "source": "optimization-erwin-user-review-13.json; optimization-history-team-review-14.json",
+              "t": "skill",
+              "value": 0.9
+            }
+          ],
+          "details": [
+            {
+              "e": "歐洲史、德國及二戰",
+              "id": 13,
+              "scoring": false,
+              "source": "https://girls-und-panzer.jp/chara/elvin/",
+              "tag": "wwii_german_history"
+            }
+          ],
+          "id": 13,
+          "name": "艾爾文（松本里子）",
+          "traits": [
+            {
+              "d": "p",
+              "risk": null,
+              "status": "unverified",
+              "t": "easygoing",
+              "value": 0.85
+            },
+            {
+              "d": "p",
+              "risk": null,
+              "status": "candidate-corrected",
+              "t": "individual",
+              "value": 0.85
+            },
+            {
+              "d": "p",
+              "risk": null,
+              "status": "candidate-corrected",
+              "t": "hobby",
+              "value": 0.85
+            },
+            {
+              "d": "p",
+              "risk": null,
+              "status": "candidate-corrected",
+              "t": "skill",
+              "value": 0.85
+            },
+            {
+              "d": "p",
+              "risk": "semantic-or-attribution-review",
+              "status": "candidate-corrected",
+              "t": "loyal",
+              "value": 0.85
+            },
+            {
+              "d": "p",
+              "risk": null,
+              "status": "candidate-corrected",
+              "t": "enthusiasm",
+              "value": 0.4
+            },
+            {
+              "d": "p",
+              "risk": null,
+              "status": "unverified",
+              "t": "focus",
+              "value": 0.7
+            },
+            {
+              "d": "v",
+              "risk": "semantic-or-attribution-review",
+              "status": "candidate-corrected",
+              "t": "bookish",
+              "value": 0.85
+            },
+            {
+              "d": "v",
+              "risk": null,
+              "status": "unverified",
+              "t": "boyish",
+              "value": 0.9
+            },
+            {
+              "d": "v",
+              "risk": null,
+              "status": "unverified",
+              "t": "relaxed",
+              "value": 0.85
+            },
+            {
+              "d": "v",
+              "risk": null,
+              "status": "unverified",
+              "t": "distinct",
+              "value": 0.95
+            },
+            {
+              "d": "v",
+              "risk": null,
+              "status": "unverified",
+              "t": "cool",
+              "value": 0.8
+            },
+            {
+              "d": "v",
+              "risk": null,
+              "status": "unverified",
+              "t": "low",
+              "value": 0.8
+            },
+            {
+              "d": "v",
+              "risk": null,
+              "status": "unverified",
+              "t": "military",
+              "value": 1
+            },
+            {
+              "d": "v",
+              "risk": null,
+              "status": "unverified",
+              "t": "personalcostume",
+              "value": 1
+            },
+            {
+              "d": "v",
+              "risk": null,
+              "status": "unverified",
+              "t": "petite",
+              "value": 0.13
+            },
+            {
+              "d": "v",
+              "risk": null,
+              "status": "unverified",
+              "t": "tall",
+              "value": 0.3
+            },
+            {
+              "d": "a",
+              "risk": "semantic-or-attribution-review",
+              "status": "candidate-corrected",
+              "t": "showcase",
+              "value": 1
+            },
+            {
+              "d": "a",
+              "risk": null,
+              "status": "candidate-corrected",
+              "t": "teamwork",
+              "value": 0.85
+            },
+            {
+              "d": "a",
+              "risk": "semantic-or-attribution-review",
+              "status": "candidate-corrected",
+              "t": "resilience",
+              "value": 0.7
+            },
+            {
+              "d": "a",
+              "risk": "semantic-or-attribution-review",
+              "status": "unverified",
+              "t": "chemistry",
+              "value": 1
+            }
+          ]
+        },
+        "pointer": "/rows/13"
+      }
+    },
+    "item/CP15/rows/3": {
+      "effectiveStatus": "CALIBRATION",
+      "eventIds": [
+        "CP49-00-R03-024"
+      ],
+      "itemId": "item/CP15/rows/3",
+      "permanentRestriction": null,
+      "relatedIds": [],
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "source": {
+        "cp": 15,
+        "file": "optimization-all-character-audit-15.json",
+        "original": {
+          "changes": [
+            {
+              "d": "p",
+              "id": 3,
+              "old": null,
+              "reason": "官方明示戰車知識支援團隊；既有TV偵察紀錄",
+              "source": "https://girls-und-panzer.jp/chara/yukari/",
+              "t": "skill",
+              "value": 0.9
+            }
+          ],
+          "details": [
+            {
+              "e": "戰車知識支援隊伍",
+              "id": 3,
+              "scoring": false,
+              "source": "https://girls-und-panzer.jp/chara/yukari/",
+              "tag": "tank_knowledge"
+            }
+          ],
+          "id": 3,
+          "name": "秋山優花里",
+          "traits": [
+            {
+              "d": "p",
+              "risk": null,
+              "status": "unverified",
+              "t": "lively",
+              "value": 0.85
+            },
+            {
+              "d": "p",
+              "risk": null,
+              "status": "unverified",
+              "t": "friendly",
+              "value": 0.85
+            },
+            {
+              "d": "p",
+              "risk": null,
+              "status": "unverified",
+              "t": "hobby",
+              "value": 1
+            },
+            {
+              "d": "p",
+              "risk": "semantic-or-attribution-review",
+              "status": "unverified",
+              "t": "loyal",
+              "value": 0.9
+            },
+            {
+              "d": "p",
+              "risk": null,
+              "status": "unverified",
+              "t": "energy",
+              "value": 0.8
+            },
+            {
+              "d": "p",
+              "risk": null,
+              "status": "unverified",
+              "t": "wit",
+              "value": 0.8
+            },
+            {
+              "d": "p",
+              "risk": null,
+              "status": "unverified",
+              "t": "bond",
+              "value": 0.95
+            },
+            {
+              "d": "p",
+              "risk": null,
+              "status": "unverified",
+              "t": "enthusiasm",
+              "value": 1
+            },
+            {
+              "d": "p",
+              "risk": null,
+              "status": "unverified",
+              "t": "focus",
+              "value": 0.7
+            },
+            {
+              "d": "v",
+              "risk": null,
+              "status": "unverified",
+              "t": "playful",
+              "value": 0.75
+            },
+            {
+              "d": "v",
+              "risk": null,
+              "status": "unverified",
+              "t": "distinct",
+              "value": 0.85
+            },
+            {
+              "d": "v",
+              "risk": null,
+              "status": "unverified",
+              "t": "sunny",
+              "value": 0.65
+            },
+            {
+              "d": "v",
+              "risk": null,
+              "status": "unverified",
+              "t": "soft",
+              "value": 0.8
+            },
+            {
+              "d": "v",
+              "risk": null,
+              "status": "unverified",
+              "t": "bright",
+              "value": 0.8
+            },
+            {
+              "d": "v",
+              "risk": null,
+              "status": "unverified",
+              "t": "warmlook",
+              "value": 1
+            },
+            {
+              "d": "v",
+              "risk": null,
+              "status": "unverified",
+              "t": "cute",
+              "value": 0.85
+            },
+            {
+              "d": "v",
+              "risk": null,
+              "status": "unverified",
+              "t": "petite",
+              "value": 0.17
+            },
+            {
+              "d": "v",
+              "risk": null,
+              "status": "unverified",
+              "t": "tall",
+              "value": 0.25
+            },
+            {
+              "d": "a",
+              "risk": "semantic-or-attribution-review",
+              "status": "unverified",
+              "t": "belong",
+              "value": 0.95
+            },
+            {
+              "d": "a",
+              "risk": "semantic-or-attribution-review",
+              "status": "unverified",
+              "t": "recognition",
+              "value": 0.85
+            },
+            {
+              "d": "a",
+              "risk": null,
+              "status": "unverified",
+              "t": "effort",
+              "value": 0.65
+            },
+            {
+              "d": "a",
+              "risk": null,
+              "status": "unverified",
+              "t": "teamwork",
+              "value": 0.85
+            },
+            {
+              "d": "a",
+              "risk": "semantic-or-attribution-review",
+              "status": "unverified",
+              "t": "acceptance",
+              "value": 1
+            },
+            {
+              "d": "a",
+              "risk": null,
+              "status": "unverified",
+              "t": "support",
+              "value": 0.9
+            }
+          ]
+        },
+        "pointer": "/rows/3"
+      }
+    },
+    "item/CP15/rows/36": {
+      "effectiveStatus": "CALIBRATION",
+      "eventIds": [
+        "CP49-00-R03-031"
+      ],
+      "itemId": "item/CP15/rows/36",
+      "permanentRestriction": null,
+      "relatedIds": [],
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "source": {
+        "cp": 15,
+        "file": "optimization-all-character-audit-15.json",
+        "original": {
+          "changes": [],
+          "details": [],
+          "id": 36,
+          "name": "玫瑰果",
+          "traits": [
+            {
+              "d": "p",
+              "risk": null,
+              "status": "unverified",
+              "t": "lively",
+              "value": 1
+            },
+            {
+              "d": "p",
+              "risk": null,
+              "status": "unverified",
+              "t": "competitive",
+              "value": 0.85
+            },
+            {
+              "d": "p",
+              "risk": null,
+              "status": "unverified",
+              "t": "individual",
+              "value": 0.95
+            },
+            {
+              "d": "p",
+              "risk": null,
+              "status": "unverified",
+              "t": "eccentric",
+              "value": 0.85
+            },
+            {
+              "d": "p",
+              "risk": null,
+              "status": "unverified",
+              "t": "energy",
+              "value": 0.8
+            },
+            {
+              "d": "p",
+              "risk": null,
+              "status": "unverified",
+              "t": "free",
+              "value": 0.8
+            },
+            {
+              "d": "p",
+              "risk": null,
+              "status": "unverified",
+              "t": "odd",
+              "value": 0.8
+            },
+            {
+              "d": "p",
+              "risk": null,
+              "status": "unverified",
+              "t": "skill",
+              "value": 0.8
+            },
+            {
+              "d": "p",
+              "risk": null,
+              "status": "unverified",
+              "t": "enthusiasm",
+              "value": 1
+            },
+            {
+              "d": "p",
+              "risk": null,
+              "status": "unverified",
+              "t": "direct",
+              "value": 0.95
+            },
+            {
+              "d": "p",
+              "risk": "semantic-or-attribution-review",
+              "status": "unverified",
+              "t": "loyal",
+              "value": 0.8
+            },
+            {
+              "d": "v",
+              "risk": null,
+              "status": "unverified",
+              "t": "playful",
+              "value": 0.85
+            },
+            {
+              "d": "v",
+              "risk": null,
+              "status": "unverified",
+              "t": "distinct",
+              "value": 0.85
+            },
+            {
+              "d": "v",
+              "risk": null,
+              "status": "unverified",
+              "t": "sport",
+              "value": 0.8
+            },
+            {
+              "d": "v",
+              "risk": null,
+              "status": "unverified",
+              "t": "bold",
+              "value": 0.8
+            },
+            {
+              "d": "v",
+              "risk": null,
+              "status": "unverified",
+              "t": "bright",
+              "value": 0.8
+            },
+            {
+              "d": "v",
+              "risk": null,
+              "status": "unverified",
+              "t": "military",
+              "value": 0.15
+            },
+            {
+              "d": "v",
+              "risk": null,
+              "status": "unverified",
+              "t": "personalcostume",
+              "value": 0.7
+            },
+            {
+              "d": "v",
+              "risk": null,
+              "status": "unverified",
+              "t": "petite",
+              "value": 0.31
+            },
+            {
+              "d": "v",
+              "risk": null,
+              "status": "unverified",
+              "t": "tall",
+              "value": 0.13
+            },
+            {
+              "d": "a",
+              "risk": "semantic-or-attribution-review",
+              "status": "unverified",
+              "t": "showcase",
+              "value": 0.4
+            },
+            {
+              "d": "a",
+              "risk": "semantic-or-attribution-review",
+              "status": "unverified",
+              "t": "chemistry",
+              "value": 0.95
+            }
+          ]
+        },
+        "pointer": "/rows/36"
+      }
+    },
+    "item/CP15/rows/6": {
+      "effectiveStatus": "CALIBRATION",
+      "eventIds": [
+        "CP49-00-R03-057"
+      ],
+      "itemId": "item/CP15/rows/6",
+      "permanentRestriction": null,
+      "relatedIds": [],
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "按原子特徵逐項核對既有裁定及引用；未核實項保留未知，避免同一特徵重複派工。"
+        }
+      ],
+      "source": {
+        "cp": 15,
+        "file": "optimization-all-character-audit-15.json",
+        "original": {
+          "changes": [],
+          "details": [],
+          "id": 6,
+          "name": "小山柚子",
+          "traits": [
+            {
+              "d": "p",
+              "risk": null,
+              "status": "unverified",
+              "t": "kind",
+              "value": 0.85
+            },
+            {
+              "d": "p",
+              "risk": null,
+              "status": "unverified",
+              "t": "dependable",
+              "value": 0.9
+            },
+            {
+              "d": "p",
+              "risk": null,
+              "status": "unverified",
+              "t": "friendly",
+              "value": 0.85
+            },
+            {
+              "d": "p",
+              "risk": null,
+              "status": "unverified",
+              "t": "care",
+              "value": 0.8
+            },
+            {
+              "d": "p",
+              "risk": "semantic-or-attribution-review",
+              "status": "unverified",
+              "t": "loyal",
+              "value": 0.85
+            },
+            {
+              "d": "p",
+              "risk": null,
+              "status": "unverified",
+              "t": "skill",
+              "value": 0.8
+            },
+            {
+              "d": "p",
+              "risk": null,
+              "status": "unverified",
+              "t": "bond",
+              "value": 0.8
+            },
+            {
+              "d": "v",
+              "risk": null,
+              "status": "unverified",
+              "t": "maternal",
+              "value": 0.95
+            },
+            {
+              "d": "v",
+              "risk": null,
+              "status": "unverified",
+              "t": "soft",
+              "value": 0.8
+            },
+            {
+              "d": "v",
+              "risk": null,
+              "status": "unverified",
+              "t": "gentle",
+              "value": 0.8
+            },
+            {
+              "d": "v",
+              "risk": null,
+              "status": "unverified",
+              "t": "warmlook",
+              "value": 1
+            },
+            {
+              "d": "v",
+              "risk": null,
+              "status": "unverified",
+              "t": "mature",
+              "value": 1
+            },
+            {
+              "d": "v",
+              "risk": null,
+              "status": "unverified",
+              "t": "petite",
+              "value": 0.17
+            },
+            {
+              "d": "v",
+              "risk": null,
+              "status": "unverified",
+              "t": "tall",
+              "value": 0.25
+            },
+            {
+              "d": "a",
+              "risk": "semantic-or-attribution-review",
+              "status": "unverified",
+              "t": "belong",
+              "value": 0.8
+            },
+            {
+              "d": "a",
+              "risk": null,
+              "status": "unverified",
+              "t": "teamwork",
+              "value": 0.4
+            },
+            {
+              "d": "a",
+              "risk": null,
+              "status": "unverified",
+              "t": "support",
+              "value": 0.95
+            }
+          ]
+        },
+        "pointer": "/rows/6"
+      }
+    },
+    "item/CP31/holds/3": {
+      "effectiveStatus": "RESOLVED",
+      "eventIds": [
+        "CP49-00-R01-06"
+      ],
+      "itemId": "item/CP31/holds/3",
+      "permanentRestriction": "保留 CP32 玫瑰果修正，不歸給個人駕駛功勞",
+      "relatedIds": [],
+      "remaining": [],
+      "source": {
+        "cp": 31,
+        "file": "optimization-st-gloriana-evidence-31.json",
+        "original": "Rosehip showcase .4 retained pending specific individual command feat; no direct driving credit; growth separate from generic effort.",
+        "pointer": "/holds/3"
+      }
+    }
+  },
+  "overlayBlob": "cedbf0641cb48764084b0e8f5fe25873c192e901",
+  "policy": "L3 無獨立基準；L2 僅並列同角色脈絡。候選及分組不計分、不映射、不派工。",
+  "samples": [
+    {
+      "axis": "知識",
+      "baseline": null,
+      "candidate": 1,
+      "characterId": 3,
+      "contextIssueIds": [
+        "item/CP15/rows/3"
+      ],
+      "detailId": "24:/characters/2/details/tank_knowledge:3:tank_knowledge",
+      "dimension": null,
+      "directIssueIds": [
+        "CP15/rows/3/details/0"
+      ],
+      "evidence": [
+        {
+          "contextOnly": true,
+          "cp": 24,
+          "file": "optimization-ankou-turtle-user-calibration-24.json",
+          "layer": "context",
+          "original": "User: exceptional knowledge, humorous presentation; distinguish knowledge, skill, highlight.",
+          "pointer": "/characters/2/evidence"
+        }
+      ],
+      "evidenceStatus": "not_independently_verified",
+      "history": [
+        {
+          "cp": 15,
+          "detailId": "15:/details/2:3:tank_knowledge",
+          "file": "optimization-all-character-audit-15.json",
+          "original": {
+            "e": "戰車知識支援隊伍",
+            "id": 3,
+            "scoring": false,
+            "source": "https://girls-und-panzer.jp/chara/yukari/",
+            "tag": "tank_knowledge"
+          },
+          "pointer": "/details/2",
+          "state": "unknown",
+          "supersededBy": "22:/details/8:3:tank_knowledge",
+          "value": null
+        },
+        {
+          "cp": 22,
+          "detailId": "22:/details/8:3:tank_knowledge",
+          "file": "optimization-ankou-turtle-evidence-22.json",
+          "original": {
+            "evidence": "裝填能力、豐富戰車知識、單獨進行敵隊偵察的膽識",
+            "id": 3,
+            "scoring": false,
+            "source": "https://girls-und-panzer-finale.jp/chara/yukari/",
+            "tag": "tank_knowledge",
+            "value": 1
+          },
+          "pointer": "/details/8",
+          "state": "candidate",
+          "supersededBy": "24:/characters/2/details/tank_knowledge:3:tank_knowledge",
+          "value": 1
+        },
+        {
+          "cp": 24,
+          "detailId": "24:/characters/2/details/tank_knowledge:3:tank_knowledge",
+          "file": "optimization-ankou-turtle-user-calibration-24.json",
+          "original": 1,
+          "pointer": "/characters/2/details/tank_knowledge",
+          "state": "candidate",
+          "supersededBy": null,
+          "value": 1
+        }
+      ],
+      "isolation": null,
+      "layer": "L3",
+      "limitation": null,
+      "name": "秋山優花里",
+      "reviewNote": "戰車知識與職務能力分開，舊空值不回填。",
+      "reviewStatus": "scope_confirmed",
+      "scope": "individual",
+      "state": "candidate",
+      "suggestedStage": "CP49B",
+      "tag": "tank_knowledge"
+    },
+    {
+      "axis": "知識",
+      "baseline": null,
+      "candidate": 1,
+      "characterId": 13,
+      "contextIssueIds": [
+        "item/CP15/rows/13"
+      ],
+      "detailId": "13:/character/proposedDetailed/0/military_history_knowledge:13:military_history_knowledge",
+      "dimension": null,
+      "directIssueIds": [],
+      "evidence": [
+        {
+          "contextOnly": true,
+          "cp": 12,
+          "file": "optimization-trait-granularity-12.json",
+          "layer": "context",
+          "original": "Hobby is history knowledge, specifically WWII German military",
+          "pointer": "/erwin/userEvidence/0"
+        }
+      ],
+      "evidenceStatus": "not_independently_verified",
+      "history": [
+        {
+          "cp": 13,
+          "detailId": "13:/character/proposedDetailed/0/military_history_knowledge:13:military_history_knowledge",
+          "file": "optimization-erwin-user-review-13.json",
+          "original": [
+            "military_history_knowledge",
+            1
+          ],
+          "pointer": "/character/proposedDetailed/0",
+          "state": "candidate",
+          "supersededBy": null,
+          "value": 1
+        }
+      ],
+      "isolation": null,
+      "layer": "L3",
+      "limitation": null,
+      "name": "艾爾文（松本里子）",
+      "reviewNote": "軍事史知識與戰車知識領域不同，同值不證明可互換。",
+      "reviewStatus": "scope_confirmed",
+      "scope": "individual",
+      "state": "candidate",
+      "suggestedStage": "CP49B",
+      "tag": "military_history_knowledge"
+    },
+    {
+      "axis": "專業能力",
+      "baseline": null,
+      "candidate": 0.65,
+      "characterId": 3,
+      "contextIssueIds": [
+        "item/CP15/rows/3"
+      ],
+      "detailId": "24:/characters/2/details/tank_role_skill:3:tank_role_skill",
+      "dimension": null,
+      "directIssueIds": [],
+      "evidence": [
+        {
+          "contextOnly": true,
+          "cp": 24,
+          "file": "optimization-ankou-turtle-user-calibration-24.json",
+          "layer": "context",
+          "original": "User: exceptional knowledge, humorous presentation; distinguish knowledge, skill, highlight.",
+          "pointer": "/characters/2/evidence"
+        },
+        {
+          "contextOnly": true,
+          "cp": 22,
+          "file": "optimization-ankou-turtle-evidence-22.json",
+          "layer": "context",
+          "original": {
+            "evidence": "裝填能力、豐富戰車知識、單獨進行敵隊偵察的膽識",
+            "id": 3,
+            "scoring": false,
+            "source": "https://girls-und-panzer-finale.jp/chara/yukari/",
+            "tag": "tank_knowledge",
+            "value": 1
+          },
+          "pointer": "/details/8"
+        }
+      ],
+      "evidenceStatus": "not_independently_verified",
+      "history": [
+        {
+          "cp": 24,
+          "detailId": "24:/characters/2/details/tank_role_skill:3:tank_role_skill",
+          "file": "optimization-ankou-turtle-user-calibration-24.json",
+          "original": 0.65,
+          "pointer": "/characters/2/details/tank_role_skill",
+          "state": "candidate",
+          "supersededBy": null,
+          "value": 0.65
+        }
+      ],
+      "isolation": null,
+      "layer": "L3",
+      "limitation": null,
+      "name": "秋山優花里",
+      "reviewNote": "職務技能與知識分列，與通用能力同值不代表等價。",
+      "reviewStatus": "scope_confirmed",
+      "scope": "individual",
+      "state": "candidate",
+      "suggestedStage": "CP49B",
+      "tag": "tank_role_skill"
+    },
+    {
+      "axis": "專業能力",
+      "baseline": null,
+      "candidate": 0.7,
+      "characterId": 6,
+      "contextIssueIds": [
+        "item/CP15/rows/6"
+      ],
+      "detailId": "24:/yuzuRecovery/details/driving_skill:6:driving_skill",
+      "dimension": null,
+      "directIssueIds": [],
+      "evidence": [
+        {
+          "contextOnly": true,
+          "cp": 24,
+          "file": "optimization-ankou-turtle-user-calibration-24.json",
+          "layer": "context",
+          "original": "User emphasizes quiet administrative work rather than signature driving highlight; earlier assistant reported qualitative fan impressions, not independently reverified here.",
+          "pointer": "/yuzuRecovery/evidence"
+        }
+      ],
+      "evidenceStatus": "not_independently_verified",
+      "history": [
+        {
+          "cp": 24,
+          "detailId": "24:/yuzuRecovery/details/driving_skill:6:driving_skill",
+          "file": "optimization-ankou-turtle-user-calibration-24.json",
+          "original": 0.7,
+          "pointer": "/yuzuRecovery/details/driving_skill",
+          "state": "candidate",
+          "supersededBy": null,
+          "value": 0.7
+        }
+      ],
+      "isolation": null,
+      "layer": "L3",
+      "limitation": null,
+      "name": "小山柚子",
+      "reviewNote": "駕駛技能仍是候選，幕後行政支援與駕駛高光分開。",
+      "reviewStatus": "scope_confirmed",
+      "scope": "individual",
+      "state": "candidate",
+      "suggestedStage": "CP49B",
+      "tag": "driving_skill"
+    },
+    {
+      "axis": "專業能力",
+      "baseline": null,
+      "candidate": 0.9,
+      "characterId": 13,
+      "contextIssueIds": [
+        "item/CP15/rows/13"
+      ],
+      "detailId": "14:/erwin/detailCandidates/tactical_application:13:tactical_application",
+      "dimension": null,
+      "directIssueIds": [],
+      "evidence": [
+        {
+          "contextOnly": true,
+          "cp": 17,
+          "file": "optimization-salience-handoff-17.json",
+          "layer": "context",
+          "original": "Latest scale proposals accepted in principle; individual numbers are editorial candidates, not explicit individual approvals. Preserve prior evidence. Macaroni II command user-observed; inventor and transfer route unresolved.",
+          "pointer": "/erwin/note"
+        },
+        {
+          "contextOnly": false,
+          "cp": 14,
+          "file": "optimization-history-team-review-14.json",
+          "layer": "individual",
+          "original": {
+            "claim": "Macaroni II command spoken by Erwin",
+            "source": "user observation of film",
+            "status": "pending primary transcript verification"
+          },
+          "pointer": "/erwin/evidence/0"
+        },
+        {
+          "contextOnly": false,
+          "cp": 14,
+          "file": "optimization-history-team-review-14.json",
+          "layer": "group",
+          "original": {
+            "claim": "History team adapted Macaroni operation",
+            "source": "https://w.atwiki.jp/aniwotawiki/pages/45034.html",
+            "status": "secondary fan account"
+          },
+          "pointer": "/erwin/evidence/1"
+        }
+      ],
+      "evidenceStatus": "not_independently_verified",
+      "history": [
+        {
+          "cp": 14,
+          "detailId": "14:/erwin/detailCandidates/tactical_application:13:tactical_application",
+          "file": "optimization-history-team-review-14.json",
+          "original": 0.9,
+          "pointer": "/erwin/detailCandidates/tactical_application",
+          "state": "candidate",
+          "supersededBy": null,
+          "value": 0.9
+        }
+      ],
+      "isolation": null,
+      "layer": "L3",
+      "limitation": "使用者觀察指令與二手改編記述分列，發令人待核原作，不證發明權",
+      "name": "艾爾文（松本里子）",
+      "reviewNote": "分開核對指令觀察與團隊運用，不推定戰術發明權。",
+      "reviewStatus": "scope_confirmed",
+      "scope": "mixed",
+      "state": "candidate",
+      "suggestedStage": "CP49B",
+      "tag": "tactical_application"
+    },
+    {
+      "axis": "展演高光",
+      "baseline": null,
+      "candidate": 1,
+      "characterId": 3,
+      "contextIssueIds": [
+        "item/CP15/rows/3"
+      ],
+      "detailId": "22:/details/9:3:solo_reconnaissance",
+      "dimension": null,
+      "directIssueIds": [],
+      "evidence": [
+        {
+          "contextOnly": true,
+          "cp": 22,
+          "file": "optimization-ankou-turtle-evidence-22.json",
+          "layer": "context",
+          "original": {
+            "evidence": "裝填能力、豐富戰車知識、單獨進行敵隊偵察的膽識",
+            "id": 3,
+            "scoring": false,
+            "source": "https://girls-und-panzer-finale.jp/chara/yukari/",
+            "tag": "solo_reconnaissance",
+            "value": 1
+          },
+          "pointer": "/details/9"
+        }
+      ],
+      "evidenceStatus": "not_independently_verified",
+      "history": [
+        {
+          "cp": 22,
+          "detailId": "22:/details/9:3:solo_reconnaissance",
+          "file": "optimization-ankou-turtle-evidence-22.json",
+          "original": {
+            "evidence": "裝填能力、豐富戰車知識、單獨進行敵隊偵察的膽識",
+            "id": 3,
+            "scoring": false,
+            "source": "https://girls-und-panzer-finale.jp/chara/yukari/",
+            "tag": "solo_reconnaissance",
+            "value": 1
+          },
+          "pointer": "/details/9",
+          "state": "candidate",
+          "supersededBy": null,
+          "value": 1
+        }
+      ],
+      "isolation": null,
+      "layer": "L3",
+      "limitation": null,
+      "name": "秋山優花里",
+      "reviewNote": "個人偵察記錄不等於通用高光，也不與共同偵察預設同場。",
+      "reviewStatus": "scope_confirmed",
+      "scope": "individual",
+      "state": "candidate",
+      "suggestedStage": "CP49E",
+      "tag": "solo_reconnaissance"
+    },
+    {
+      "axis": "展演高光",
+      "baseline": null,
+      "candidate": 0.7,
+      "characterId": 13,
+      "contextIssueIds": [
+        "item/CP15/rows/13"
+      ],
+      "detailId": "13:/character/proposedDetailed/8/reconnaissance:13:reconnaissance",
+      "dimension": null,
+      "directIssueIds": [],
+      "evidence": [
+        {
+          "contextOnly": true,
+          "cp": 13,
+          "file": "optimization-erwin-user-review-13.json",
+          "layer": "context",
+          "original": "Macaroni operation proposer uncertain (Erwin or Caesar); reconnaissance with Yukari, whose performance was most prominent.",
+          "pointer": "/character/userEvidence/showcase"
+        },
+        {
+          "contextOnly": false,
+          "cp": 13,
+          "file": "optimization-erwin-user-review-13.json",
+          "layer": "individual",
+          "original": "Macaroni operation proposer uncertain (Erwin or Caesar); reconnaissance with Yukari, whose performance was most prominent.",
+          "pointer": "/character/userEvidence/showcase"
+        }
+      ],
+      "evidenceStatus": "not_independently_verified",
+      "history": [
+        {
+          "cp": 13,
+          "detailId": "13:/character/proposedDetailed/8/reconnaissance:13:reconnaissance",
+          "file": "optimization-erwin-user-review-13.json",
+          "original": [
+            "reconnaissance",
+            0.7
+          ],
+          "pointer": "/character/proposedDetailed/8",
+          "state": "candidate",
+          "supersededBy": null,
+          "value": 0.7
+        }
+      ],
+      "isolation": null,
+      "layer": "L3",
+      "limitation": "個人參與觀察，優花里較突出，不認定獨立完成",
+      "name": "艾爾文（松本里子）",
+      "reviewNote": "參與共同偵察不代表獨立完成，勿與優花里重複歸功。",
+      "reviewStatus": "scope_confirmed",
+      "scope": "mixed",
+      "state": "candidate",
+      "suggestedStage": "CP49E",
+      "tag": "reconnaissance"
+    },
+    {
+      "axis": "展演高光",
+      "baseline": null,
+      "candidate": 0.95,
+      "characterId": 36,
+      "contextIssueIds": [
+        "item/CP15/rows/36",
+        "item/CP31/holds/3"
+      ],
+      "detailId": "32:/rosehip/details/1:36:high_speed_tactical_highlight",
+      "dimension": null,
+      "directIssueIds": [],
+      "evidence": [
+        {
+          "contextOnly": true,
+          "cp": 32,
+          "file": "optimization-assam-rosehip-calibration-32.json",
+          "layer": "context",
+          "original": "Credit command and crew maneuver, not individual driving skill.",
+          "pointer": "/rosehip/rules/0"
+        },
+        {
+          "contextOnly": false,
+          "cp": 32,
+          "file": "optimization-assam-rosehip-calibration-32.json",
+          "layer": "inseparable",
+          "original": {
+            "description": "高速加速飛車攻擊，形成關鍵演出效果",
+            "source": "user observation",
+            "work": "劇場版"
+          },
+          "pointer": "/rosehip/evidence/0"
+        }
+      ],
+      "evidenceStatus": "not_independently_verified",
+      "history": [
+        {
+          "cp": 32,
+          "detailId": "32:/rosehip/details/1:36:high_speed_tactical_highlight",
+          "file": "optimization-assam-rosehip-calibration-32.json",
+          "original": {
+            "tag": "high_speed_tactical_highlight",
+            "value": 0.95
+          },
+          "pointer": "/rosehip/details/1",
+          "state": "candidate",
+          "supersededBy": null,
+          "value": 0.95
+        }
+      ],
+      "isolation": null,
+      "layer": "L3",
+      "limitation": "製作人觀察，指揮與駕駛不可拆分，不給個人駕駛功勞",
+      "name": "玫瑰果",
+      "reviewNote": "保留車組演出界線，不能拆成個人駕駛功勞。",
+      "reviewStatus": "scope_confirmed",
+      "scope": "mixed",
+      "state": "candidate",
+      "suggestedStage": "CP49E",
+      "tag": "high_speed_tactical_highlight"
+    },
+    {
+      "axis": "隔離對照",
+      "baseline": null,
+      "candidate": null,
+      "characterId": 13,
+      "contextIssueIds": [
+        "item/CP15/rows/13"
+      ],
+      "detailId": "14:/erwin/detailCandidates/tactical_innovation:13:tactical_innovation",
+      "dimension": null,
+      "directIssueIds": [],
+      "evidence": [
+        {
+          "contextOnly": true,
+          "cp": 14,
+          "file": "optimization-history-team-review-14.json",
+          "layer": "context",
+          "original": [
+            "Authorship of Macaroni II",
+            "Whether knowledge transferred through Carpaccio or match experience"
+          ],
+          "pointer": "/erwin/unresolved"
+        }
+      ],
+      "evidenceStatus": "insufficient_evidence",
+      "history": [
+        {
+          "cp": 14,
+          "detailId": "14:/erwin/detailCandidates/tactical_innovation:13:tactical_innovation",
+          "file": "optimization-history-team-review-14.json",
+          "original": null,
+          "pointer": "/erwin/detailCandidates/tactical_innovation",
+          "state": "unknown",
+          "supersededBy": null,
+          "value": null
+        }
+      ],
+      "isolation": {
+        "action": "insufficient_evidence",
+        "originalValue": null,
+        "retainIsolation": true,
+        "sourceIds": []
+      },
+      "layer": "L3",
+      "limitation": null,
+      "name": "艾爾文（松本里子）",
+      "reviewNote": "發明權證據不足，與運用分開，維持未知。",
+      "reviewStatus": "pending",
+      "scope": "unresolved",
+      "state": "unknown",
+      "suggestedStage": null,
+      "tag": "tactical_innovation"
+    },
+    {
+      "axis": "隔離對照",
+      "baseline": null,
+      "candidate": null,
+      "characterId": 6,
+      "contextIssueIds": [
+        "item/CP15/rows/6"
+      ],
+      "detailId": "24:/yuzuRecovery/withdraw/0:6:unexpected_driving_talent",
+      "dimension": null,
+      "directIssueIds": [],
+      "evidence": [
+        {
+          "contextOnly": true,
+          "cp": 24,
+          "file": "optimization-ankou-turtle-user-calibration-24.json",
+          "layer": "context",
+          "original": "User emphasizes quiet administrative work rather than signature driving highlight; earlier assistant reported qualitative fan impressions, not independently reverified here.",
+          "pointer": "/yuzuRecovery/evidence"
+        }
+      ],
+      "evidenceStatus": "not_independently_verified",
+      "history": [
+        {
+          "cp": 22,
+          "detailId": "22:/details/16:6:unexpected_driving_talent",
+          "file": "optimization-ankou-turtle-evidence-22.json",
+          "original": {
+            "evidence": "代替杏經營學生會，真理戰駕駛38(t)協助擊破強敵",
+            "id": 6,
+            "scoring": false,
+            "source": "https://girls-und-panzer-finale.jp/chara/yuzuko/",
+            "tag": "unexpected_driving_talent",
+            "value": 0.95
+          },
+          "pointer": "/details/16",
+          "state": "candidate",
+          "supersededBy": "24:/yuzuRecovery/withdraw/0:6:unexpected_driving_talent",
+          "value": 0.95
+        },
+        {
+          "cp": 24,
+          "detailId": "24:/yuzuRecovery/withdraw/0:6:unexpected_driving_talent",
+          "file": "optimization-ankou-turtle-user-calibration-24.json",
+          "original": "unexpected_driving_talent",
+          "pointer": "/yuzuRecovery/withdraw/0",
+          "state": "withdrawn",
+          "supersededBy": null,
+          "value": null
+        }
+      ],
+      "isolation": {
+        "action": "keep_withdrawn",
+        "originalValue": null,
+        "retainIsolation": true
+      },
+      "layer": "L3",
+      "limitation": null,
+      "name": "小山柚子",
+      "reviewNote": "意外駕駛天賦撤回，不由駕駛技能恢復。",
+      "reviewStatus": "pending",
+      "scope": "unresolved",
+      "state": "withdrawn",
+      "suggestedStage": null,
+      "tag": "unexpected_driving_talent"
+    }
+  ],
+  "trustedPrevious": "bc0b99700d4f5448a9710fc0713767a0477c0498"
+}
