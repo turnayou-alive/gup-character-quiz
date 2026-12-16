@@ -401,6 +401,1276 @@
       "impact": "永久限制持續有效；不改數值，不關閉其他主項或子項。",
       "remaining": [],
       "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R02-01",
+      "targetId": "item/CP22/holds/0",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP22~1holds~10/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-ankou-turtle-evidence-22.json",
+          "pointer": "/holds/0"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP22~1holds~10/unfinished"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP22~1holds~10/stages"
+        }
+      ],
+      "reason": "繼承既有方向：依 CP24 分開美穗資源運用與犧牲；剩餘事項依原索引路由，非重新考據或採用數值。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "僅主項路由；永久限制與子項獨立。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "複核兩者強度"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R02-02",
+      "targetId": "item/CP22/holds/1",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP22~1holds~11/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-ankou-turtle-evidence-22.json",
+          "pointer": "/holds/1"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP22~1holds~11/unfinished"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP22~1holds~11/stages"
+        }
+      ],
+      "reason": "繼承既有方向：CP24 已降低沙織歸屬弧光；剩餘事項依原索引路由，非重新考據或採用數值。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "僅主項路由；永久限制與子項獨立。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "複核歸屬"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R02-03",
+      "targetId": "item/CP22/holds/2",
+      "previousEventId": null,
+      "status": "DEFERRED",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP22~1holds~12/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-ankou-turtle-evidence-22.json",
+          "pointer": "/holds/2"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP22~1holds~12/unfinished"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP22~1holds~12/stages"
+        }
+      ],
+      "reason": "繼承既有方向：保留華獲母親認同的企劃裁定；剩餘事項依原索引路由，非重新考據或採用數值。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "僅主項路由；永久限制與子項獨立。",
+      "remaining": [
+        {
+          "route": "research",
+          "work": "核對精確場景"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R02-04",
+      "targetId": "item/CP22/holds/4",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP22~1holds~14/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-ankou-turtle-evidence-22.json",
+          "pointer": "/holds/4"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP22~1holds~14/unfinished"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP22~1holds~14/stages"
+        }
+      ],
+      "reason": "繼承既有方向：保留 CP24 桃的修正；剩餘事項依原索引路由，非重新考據或採用數值。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "僅主項路由；永久限制與子項獨立。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "校正部分：核對錄取結果及個人認同；複核強度"
+        },
+        {
+          "route": "research",
+          "work": "證據核對部分：核對錄取結果及個人認同；複核強度"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R02-05",
+      "targetId": "item/CP25/holds/0",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP25~1holds~10/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-duck-mallard-evidence-25.json",
+          "pointer": "/holds/0"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP25~1holds~10/unfinished"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP25~1holds~10/stages"
+        }
+      ],
+      "reason": "繼承既有方向：producer-04 /decisions/1 溫和優先，短氣仍隔離，駕駛成長分開；剩餘事項依原索引路由，非重新考據或採用數值。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "僅主項路由；永久限制與子項獨立。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "複核耐心，不推論人格成長"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R02-06",
+      "targetId": "item/CP25/holds/1",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP25~1holds~11/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-duck-mallard-evidence-25.json",
+          "pointer": "/holds/1"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP25~1holds~11/unfinished"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP25~1holds~11/stages"
+        }
+      ],
+      "reason": "繼承既有方向：木通耐心與活潑維持候選；剩餘事項依原索引路由，非重新考據或採用數值。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "僅主項路由；永久限制與子項獨立。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "校正人格強度"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R02-07",
+      "targetId": "item/CP25/holds/3",
+      "previousEventId": null,
+      "status": "DEFERRED",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP25~1holds~13/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-duck-mallard-evidence-25.json",
+          "pointer": "/holds/3"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP25~1holds~13/unfinished"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP25~1holds~13/stages"
+        }
+      ],
+      "reason": "繼承既有方向：パゾ美電影興趣保留未知；剩餘事項依原索引路由，非重新考據或採用數值。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "僅主項路由；永久限制與子項獨立。",
+      "remaining": [
+        {
+          "route": "research",
+          "work": "缺動畫證據"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R02-08",
+      "targetId": "item/CP28/holds/0",
+      "previousEventId": null,
+      "status": "DEFERRED",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP28~1holds~10/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-hippo-shark-evidence-28.json",
+          "pointer": "/holds/0"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP28~1holds~10/unfinished"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP28~1holds~10/stages"
+        }
+      ],
+      "reason": "繼承既有方向：歷女共同興趣互動與賽後友情分離；剩餘事項依原索引路由，非重新考據或採用數值。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "僅主項路由；永久限制與子項獨立。",
+      "remaining": [
+        {
+          "route": "CP50",
+          "work": "核對題意"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R02-09",
+      "targetId": "item/CP28/holds/1",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP28~1holds~11/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-hippo-shark-evidence-28.json",
+          "pointer": "/holds/1"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP28~1holds~11/unfinished"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP28~1holds~11/stages"
+        }
+      ],
+      "reason": "繼承既有方向：凱薩閱讀興趣不等於書卷氣外型；剩餘事項依原索引路由，非重新考據或採用數值。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "僅主項路由；永久限制與子項獨立。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "分開校正"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R02-10",
+      "targetId": "item/CP28/holds/3",
+      "previousEventId": null,
+      "status": "DEFERRED",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP28~1holds~13/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-hippo-shark-evidence-28.json",
+          "pointer": "/holds/3"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP28~1holds~13/unfinished"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP28~1holds~13/stages"
+        }
+      ],
+      "reason": "繼承既有方向：其他鯊魚組成員個人貢獻未知；剩餘事項依原索引路由，非重新考據或採用數值。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "僅主項路由；永久限制與子項獨立。",
+      "remaining": [
+        {
+          "route": "research",
+          "work": "缺個人證據"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R02-11",
+      "targetId": "item/CP31/holds/0",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP31~1holds~10/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-st-gloriana-evidence-31.json",
+          "pointer": "/holds/0"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP31~1holds~10/unfinished"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP31~1holds~10/stages"
+        }
+      ],
+      "reason": "繼承既有方向：大吉嶺優雅與反差保留；剩餘事項依原索引路由，非重新考據或採用數值。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "僅主項路由；永久限制與子項獨立。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "複核領導與犧牲"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R02-12",
+      "targetId": "item/CP31/holds/1",
+      "previousEventId": null,
+      "status": "DEFERRED",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP31~1holds~11/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-st-gloriana-evidence-31.json",
+          "pointer": "/holds/1"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP31~1holds~11/unfinished"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP31~1holds~11/stages"
+        }
+      ],
+      "reason": "繼承既有方向：橙黃白毫第5話待核；剩餘事項依原索引路由，非重新考據或採用數值。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "僅主項路由；永久限制與子項獨立。",
+      "remaining": [
+        {
+          "route": "research",
+          "work": "個人指揮；認同證據"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R02-13",
+      "targetId": "item/CP31/holds/2",
+      "previousEventId": null,
+      "status": "DEFERRED",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP31~1holds~12/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-st-gloriana-evidence-31.json",
+          "pointer": "/holds/2"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP31~1holds~12/unfinished"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP31~1holds~12/stages"
+        }
+      ],
+      "reason": "繼承既有方向：依 CP32 分開阿薩姆分析人格與分析貢獻；剩餘事項依原索引路由，非重新考據或採用數值。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "僅主項路由；永久限制與子項獨立。",
+      "remaining": [
+        {
+          "route": "research",
+          "work": "補動畫場景"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R02-14",
+      "targetId": "item/CP31/holds/4",
+      "previousEventId": null,
+      "status": "DEFERRED",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP31~1holds~14/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-st-gloriana-evidence-31.json",
+          "pointer": "/holds/4"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP31~1holds~14/unfinished"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP31~1holds~14/stages"
+        }
+      ],
+      "reason": "繼承既有方向：優克莉莉與排球組笑點不新增數值；剩餘事項依原索引路由，非重新考據或採用數值。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "僅主項路由；永久限制與子項獨立。",
+      "remaining": [
+        {
+          "route": "research",
+          "work": "核實重複笑點"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R02-15",
+      "targetId": "item/CP31/holds/6",
+      "previousEventId": null,
+      "status": "DEFERRED",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP31~1holds~16/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-st-gloriana-evidence-31.json",
+          "pointer": "/holds/6"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP31~1holds~16/unfinished"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP31~1holds~16/stages"
+        }
+      ],
+      "reason": "繼承既有方向：沿用 CP44 愛里壽盤點；剩餘事項依原索引路由，非重新考據或採用數值。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "僅主項路由；永久限制與子項獨立。",
+      "remaining": [
+        {
+          "route": "research",
+          "work": "核對第5話詳細演出"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R02-16",
+      "targetId": "item/CP33/holds/0",
+      "previousEventId": null,
+      "status": "DEFERRED",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP33~1holds~10/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-saunders-evidence-33.json",
+          "pointer": "/holds/0"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP33~1holds~10/unfinished"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP33~1holds~10/stages"
+        }
+      ],
+      "reason": "繼承既有方向：亞理紗不增加成長分數；剩餘事項依原索引路由，非重新考據或採用數值。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "僅主項路由；永久限制與子項獨立。",
+      "remaining": [
+        {
+          "route": "research",
+          "work": "公平一對一場景未核"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R02-17",
+      "targetId": "item/CP33/retained/37",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP33~1retained~137/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-saunders-evidence-33.json",
+          "pointer": "/retained/37"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP33~1retained~137/unfinished"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP33~1retained~137/stages"
+        }
+      ],
+      "reason": "繼承既有方向：保留原候選、依據及限制；剩餘事項依原索引路由，非重新考據或採用數值。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "僅主項路由；永久限制與子項獨立。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "逐項複核既有候選"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R02-18",
+      "targetId": "item/CP33/retained/38",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP33~1retained~138/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-saunders-evidence-33.json",
+          "pointer": "/retained/38"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP33~1retained~138/unfinished"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP33~1retained~138/stages"
+        }
+      ],
+      "reason": "繼承既有方向：保留原候選、依據及限制；剩餘事項依原索引路由，非重新考據或採用數值。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "僅主項路由；永久限制與子項獨立。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "逐項複核既有候選"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R02-19",
+      "targetId": "item/CP36/holds/1",
+      "previousEventId": null,
+      "status": "DEFERRED",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP36~1holds~11/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-anzio-evidence-36.json",
+          "pointer": "/holds/1"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP36~1holds~11/unfinished"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP36~1holds~11/stages"
+        }
+      ],
+      "reason": "繼承既有方向：卡爾帕喬個人貢獻待核；剩餘事項依原索引路由，非重新考據或採用數值。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "僅主項路由；永久限制與子項獨立。",
+      "remaining": [
+        {
+          "route": "research",
+          "work": "戰鬥高光；Napoli turn 歸屬"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R02-20",
+      "targetId": "item/CP36/holds/2",
+      "previousEventId": null,
+      "status": "DEFERRED",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP36~1holds~12/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-anzio-evidence-36.json",
+          "pointer": "/holds/2"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP36~1holds~12/unfinished"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP36~1holds~12/stages"
+        }
+      ],
+      "reason": "繼承既有方向：佩帕羅尼粗心失誤不自動映射自負吃癟；剩餘事項依原索引路由，非重新考據或採用數值。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "僅主項路由；永久限制與子項獨立。",
+      "remaining": [
+        {
+          "route": "CP50",
+          "work": "確認選項邊界"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R02-21",
+      "targetId": "item/CP36/holds/3",
+      "previousEventId": null,
+      "status": "DEFERRED",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP36~1holds~13/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-anzio-evidence-36.json",
+          "pointer": "/holds/3"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP36~1holds~13/unfinished"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP36~1holds~13/stages"
+        }
+      ],
+      "reason": "繼承既有方向：安齊奧日常互動與賽後敵手友情分離；剩餘事項依原索引路由，非重新考據或採用數值。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "僅主項路由；永久限制與子項獨立。",
+      "remaining": [
+        {
+          "route": "CP50",
+          "work": "確認意圖"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R02-22",
+      "targetId": "item/CP36/holds/4",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP36~1holds~14/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-anzio-evidence-36.json",
+          "pointer": "/holds/4"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP36~1holds~14/unfinished"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP36~1holds~14/stages"
+        }
+      ],
+      "reason": "繼承既有方向：安丘比刻意幽默證據不足；剩餘事項依原索引路由，非重新考據或採用數值。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "僅主項路由；永久限制與子項獨立。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "校正部分：校正既有候選；補核意圖"
+        },
+        {
+          "route": "research",
+          "work": "證據核對部分：校正既有候選；補核意圖"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R02-23",
+      "targetId": "item/CP36/retained/40",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP36~1retained~140/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-anzio-evidence-36.json",
+          "pointer": "/retained/40"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP36~1retained~140/unfinished"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP36~1retained~140/stages"
+        }
+      ],
+      "reason": "繼承既有方向：保留原候選、依據及限制；剩餘事項依原索引路由，非重新考據或採用數值。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "僅主項路由；永久限制與子項獨立。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "逐項複核既有候選"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R02-24",
+      "targetId": "item/CP36/retained/42",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP36~1retained~142/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-anzio-evidence-36.json",
+          "pointer": "/retained/42"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP36~1retained~142/unfinished"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP36~1retained~142/stages"
+        }
+      ],
+      "reason": "繼承既有方向：保留原候選、依據及限制；剩餘事項依原索引路由，非重新考據或採用數值。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "僅主項路由；永久限制與子項獨立。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "逐項複核既有候選"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R02-25",
+      "targetId": "item/CP38/holds/0",
+      "previousEventId": null,
+      "status": "DEFERRED",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP38~1holds~10/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-pravda-evidence-38.json",
+          "pointer": "/holds/0"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP38~1holds~10/unfinished"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP38~1holds~10/stages"
+        }
+      ],
+      "reason": "繼承既有方向：卡秋莎掩護場景待核；剩餘事項依原索引路由，非重新考據或採用數值。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "僅主項路由；永久限制與子項獨立。",
+      "remaining": [
+        {
+          "route": "research",
+          "work": "犧牲意圖；個人歸屬"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R02-26",
+      "targetId": "item/CP38/holds/3",
+      "previousEventId": null,
+      "status": "DEFERRED",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP38~1holds~13/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-pravda-evidence-38.json",
+          "pointer": "/holds/3"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP38~1holds~13/unfinished"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP38~1holds~13/stages"
+        }
+      ],
+      "reason": "繼承既有方向：保留 CP21 全場去重與 CP36 復原的中性吃癟題意；剩餘事項依原索引路由，非重新考據或採用數值。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "僅主項路由；永久限制與子項獨立。",
+      "remaining": [
+        {
+          "route": "CP50",
+          "work": "驗證跳過選項仍去重"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R02-27",
+      "targetId": "item/CP39/holds/0",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP39~1holds~10/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-kuromorimine-evidence-39.json",
+          "pointer": "/holds/0"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP39~1holds~10/unfinished"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP39~1holds~10/stages"
+        }
+      ],
+      "reason": "繼承既有方向：艾莉卡傳統起點與突破敘事分離；剩餘事項依原索引路由，非重新考據或採用數值。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "僅主項路由；永久限制與子項獨立。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "校正部分：分開校正；分開映射"
+        },
+        {
+          "route": "CP50",
+          "work": "映射部分：分開校正；分開映射"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R02-28",
+      "targetId": "item/CP39/holds/1",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP39~1holds~11/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-kuromorimine-evidence-39.json",
+          "pointer": "/holds/1"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP39~1holds~11/unfinished"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP39~1holds~11/stages"
+        }
+      ],
+      "reason": "繼承既有方向：真穗戰術交換不等於刻意犧牲；剩餘事項依原索引路由，非重新考據或採用數值。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "僅主項路由；永久限制與子項獨立。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "複核犧牲 0.4 候選"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R02-29",
+      "targetId": "item/CP39/holds/2",
+      "previousEventId": null,
+      "status": "DEFERRED",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP39~1holds~12/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-kuromorimine-evidence-39.json",
+          "pointer": "/holds/2"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP39~1holds~12/unfinished"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP39~1holds~12/stages"
+        }
+      ],
+      "reason": "繼承既有方向：小梅感恩不等於義氣；剩餘事項依原索引路由，非重新考據或採用數值。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "僅主項路由；永久限制與子項獨立。",
+      "remaining": [
+        {
+          "route": "research",
+          "work": "技術高光未確認"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R02-30",
+      "targetId": "item/CP39/holds/3",
+      "previousEventId": null,
+      "status": "DEFERRED",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP39~1holds~13/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-kuromorimine-evidence-39.json",
+          "pointer": "/holds/3"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP39~1holds~13/unfinished"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP39~1holds~13/stages"
+        }
+      ],
+      "reason": "繼承既有方向：保留 CP38 母性共同選項；剩餘事項依原索引路由，非重新考據或採用數值。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "僅主項路由；永久限制與子項獨立。",
+      "remaining": [
+        {
+          "route": "CP50",
+          "work": "避免按關係對象拆題"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R02-31",
+      "targetId": "item/CP41/holds/1",
+      "previousEventId": null,
+      "status": "DEFERRED",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP41~1holds~11/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-chihatan-evidence-41.json",
+          "pointer": "/holds/1"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP41~1holds~11/unfinished"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP41~1holds~11/stages"
+        }
+      ],
+      "reason": "繼承既有方向：遵循與突破傳統分開；剩餘事項依原索引路由，非重新考據或採用數值。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "僅主項路由；永久限制與子項獨立。",
+      "remaining": [
+        {
+          "route": "CP50",
+          "work": "核對題意"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R02-32",
+      "targetId": "item/CP41/holds/2",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP41~1holds~12/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-chihatan-evidence-41.json",
+          "pointer": "/holds/2"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP41~1holds~12/unfinished"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP41~1holds~12/stages"
+        }
+      ],
+      "reason": "繼承既有方向：細見外型沿用 CP42 修正；剩餘事項依原索引路由，非重新考據或採用數值。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "僅主項路由；永久限制與子項獨立。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "複核個人弧光"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R02-33",
+      "targetId": "item/CP42/retained/0",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP42~1retained~10/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-chihatan-calibration-42.json",
+          "pointer": "/retained/0"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP42~1retained~10/unfinished"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP42~1retained~10/stages"
+        }
+      ],
+      "reason": "繼承既有方向：保留原候選、依據及限制；剩餘事項依原索引路由，非重新考據或採用數值。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "僅主項路由；永久限制與子項獨立。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "逐項複核既有候選"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R02-34",
+      "targetId": "item/CP42/retained/1",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP42~1retained~11/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-chihatan-calibration-42.json",
+          "pointer": "/retained/1"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP42~1retained~11/unfinished"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP42~1retained~11/stages"
+        }
+      ],
+      "reason": "繼承既有方向：保留原候選、依據及限制；剩餘事項依原索引路由，非重新考據或採用數值。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "僅主項路由；永久限制與子項獨立。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "逐項複核既有候選"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R02-35",
+      "targetId": "item/CP42/retained/2",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP42~1retained~12/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-chihatan-calibration-42.json",
+          "pointer": "/retained/2"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP42~1retained~12/unfinished"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP42~1retained~12/stages"
+        }
+      ],
+      "reason": "繼承既有方向：保留原候選、依據及限制；剩餘事項依原索引路由，非重新考據或採用數值。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "僅主項路由；永久限制與子項獨立。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "逐項複核既有候選"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R02-36",
+      "targetId": "item/CP44/pending_evidence/0",
+      "previousEventId": null,
+      "status": "DEFERRED",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP44~1pending_evidence~10/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-university-evidence-44.json",
+          "pointer": "/pending_evidence/0"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP44~1pending_evidence~10/unfinished"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP44~1pending_evidence~10/stages"
+        }
+      ],
+      "reason": "繼承既有方向：衍生動畫第4話百慕達宣傳仍待審，不賦值，不推定母性或忠誠；剩餘事項依原索引路由，非重新考據或採用數值。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "僅主項路由；永久限制與子項獨立。",
+      "remaining": [
+        {
+          "route": "research",
+          "work": "裁定衍生作品範圍"
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R02-37",
+      "targetId": "item/CP45/prior_user_calibration",
+      "previousEventId": null,
+      "status": "CALIBRATION",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP45~1prior_user_calibration/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-bc-freedom-evidence-45.json",
+          "pointer": "/prior_user_calibration"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP45~1prior_user_calibration/unfinished"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP45~1prior_user_calibration/stages"
+        }
+      ],
+      "reason": "繼承既有方向：producer-04 /decisions/4 成熟與大姊姊外型勿雙計，寵愛不外推一般照顧，母性0.60為候選，嬌小興趣為隔離假設；剩餘事項依原索引路由，非重新考據或採用數值。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "僅主項路由；永久限制與子項獨立。",
+      "remaining": [
+        {
+          "route": "CP49",
+          "work": "寵愛反差0.45僅為提案，與惠反差分開"
+        }
+      ],
+      "relatedIds": []
     }
   ]
 }
