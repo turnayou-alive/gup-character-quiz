@@ -1,3 +1,17 @@
+# 最新狀態｜V2.0 正式採用，CP49-00 結案方案已核准
+
+2026-12-16，依 [D-20261216-07](DECISION_LOG.md) 記錄。製作人已核定 HAT-003 資訊恢復 7 PASS、0 FAIL、0 UNKNOWN，接受已揭露的非阻斷性限制。詳見 [核定紀錄](HANDOFF_TEST_LOG.md)。
+
+- [PR #13](https://github.com/turnayou-alive/gup-character-quiz/pull/13) 已合併至 main，merge `535f67c68d4926e8899fa9dfe5352325f69925c9`。[R06 複驗](cp49/CP49-00-FOUNDATION-05-REPORT.md) 由 Codex 執行，97/97 通過，理乃未獨立重跑。
+- [CP49-00-CLOSE](cp49/CP49-00-CLOSE.md) 記錄本階段交接。**結案持久化以製作人另行核准並將本 PR 合併至 main 為生效條件。** 請核對即時 PR 狀態。既有基盤不重做，不追加工程。
+- 下一步為 CP49A 啟動計畫，須另行授權才可製作。CP50 未啟動。維持逐次寫入授權與正式 HTML、候選矩陣、計分公式、提案數值凍結。
+
+---
+
+## 已取代的歷史全文
+
+以下各段均保留當時版本，含 PR #13 待合併及 HAT-003 待測描述。現況以上方紀錄為準。
+
 # 最新狀態｜CP49-00 FOUNDATION-05 待驗收
 
 2026-12-16，核准基準 main `4c22d89fda3ee65b958799d5c09d22b4408be4b3`。CP48 已結案，不重開。PR #12 已合併 `f33f754e2858e609516e02521c0dfaa21878670c`，繼承 [FOUNDATION-04](cp49/CP49-00-FOUNDATION-04-REPORT.md)，不重做。逐角色舊排程已由 [ROADMAP.md](ROADMAP.md) 取代。
