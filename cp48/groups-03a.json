@@ -1,0 +1,145 @@
+[
+  {
+    "groupId": "ERWIN-HISTORY",
+    "detailIds": [
+      "12:/erwin/proposed/history:13:history",
+      "12:/erwin/proposed/military_history:13:military_history",
+      "12:/erwin/proposed/wwii_german:13:wwii_german",
+      "13:/character/proposedDetailed/0/military_history_knowledge:13:military_history_knowledge"
+    ],
+    "basis": "CP12、13 的歷史興趣與軍事史知識待區分。",
+    "kind": "semantic_candidate",
+    "reviewStatus": "pending",
+    "independentScoring": false
+  },
+  {
+    "groupId": "RABBIT-GROWTH",
+    "detailIds": [
+      "18:/details/0:16:crew_growth",
+      "18:/details/1:17:crew_growth",
+      "18:/details/2:18:crew_growth",
+      "18:/details/3:19:crew_growth",
+      "18:/details/4:20:crew_growth",
+      "18:/details/5:21:crew_growth",
+      "18:/details/6:17:gunnery_development",
+      "18:/details/7:21:gunnery_development",
+      "18:/details/8:18:loading_development",
+      "18:/details/9:20:loading_development"
+    ],
+    "basis": "CP18 成長盤點，車組與混合歸屬分列。",
+    "kind": "semantic_candidate",
+    "reviewStatus": "pending",
+    "independentScoring": false
+  },
+  {
+    "groupId": "ANTEATER-GAMING",
+    "detailIds": [
+      "18:/details/15:29:online_tank_game",
+      "18:/details/17:30:online_tank_game",
+      "18:/details/19:31:online_tank_game"
+    ],
+    "basis": "CP18 三人共有的個人遊戲經驗。",
+    "kind": "semantic_candidate",
+    "reviewStatus": "pending",
+    "independentScoring": false
+  },
+  {
+    "groupId": "NEKONYA-RESCUE",
+    "detailIds": [
+      "20:/nekonya/details/physical_growth_through_training:29:physical_growth_through_training",
+      "20:/nekonya/details/accumulated_effort_payoff:29:accumulated_effort_payoff",
+      "20:/nekonya/details/unexpected_capability_reveal:29:unexpected_capability_reveal",
+      "20:/nekonya/details/initiative_rescue:29:initiative_rescue",
+      "20:/nekonya/details/physical_ability:29:physical_ability",
+      "20:/nekonya/details/appearance_ability_contrast:29:appearance_ability_contrast"
+    ],
+    "basis": "CP20 /nekonya/scene 的救援脈絡，不推定六項均由同一場景證實。",
+    "kind": "semantic_candidate",
+    "reviewStatus": "pending",
+    "independentScoring": false
+  },
+  {
+    "groupId": "HANA-IKEBANA",
+    "detailIds": [
+      "24:/characters/1/details/flower_arrangement_skill:2:flower_arrangement_skill",
+      "24:/characters/1/details/artistic_self_expression:2:artistic_self_expression",
+      "24:/characters/1/details/cross_domain_creative_inspiration:2:cross_domain_creative_inspiration"
+    ],
+    "basis": "CP24 /characters/1/evidence 的花道與跨域創作脈絡。",
+    "kind": "semantic_candidate",
+    "reviewStatus": "pending",
+    "independentScoring": false
+  },
+  {
+    "groupId": "ASSAM-ANALYSIS",
+    "detailIds": [
+      "32:/assam/details/data_driven:35:data_driven",
+      "32:/assam/details/data_collection_analysis:35:data_collection_analysis",
+      "32:/assam/details/evidence_based_judgment:35:evidence_based_judgment",
+      "32:/assam/details/analysis_trusted_by_team:35:analysis_trusted_by_team"
+    ],
+    "basis": "CP32 /assam/rules 要求辨別資料分析相關細項。",
+    "kind": "semantic_candidate",
+    "reviewStatus": "pending",
+    "independentScoring": false
+  },
+  {
+    "groupId": "OGIN-GIRI",
+    "detailIds": [
+      "29:/ogin/details/repaying_debt_to_momo:32:repaying_debt_to_momo",
+      "29:/ogin/details/voluntary_risk_for_allies:32:voluntary_risk_for_allies",
+      "30:/ogin:32:giri"
+    ],
+    "basis": "CP30 /ogin/evidence 同列報恩及車組風險，個人指令未證。",
+    "kind": "semantic_candidate",
+    "reviewStatus": "pending",
+    "independentScoring": false
+  },
+  {
+    "groupId": "ANZIO-DAILY",
+    "detailIds": [
+      "37:/members/0/details/crew_daily_chemistry:40:crew_daily_chemistry",
+      "37:/members/1/details/crew_daily_chemistry:41:crew_daily_chemistry",
+      "37:/members/2/details/crew_daily_chemistry:42:crew_daily_chemistry"
+    ],
+    "basis": "CP37 /rules 的車組日常互動，排除義氣推論。",
+    "kind": "semantic_candidate",
+    "reviewStatus": "pending",
+    "independentScoring": false
+  },
+  {
+    "groupId": "BERMUDA-APPEARANCE",
+    "detailIds": [
+      "45:/prior_user_calibration/57/older_sister_appearance:57:older_sister_appearance",
+      "45:/prior_user_calibration/58/older_sister_appearance:58:older_sister_appearance",
+      "45:/prior_user_calibration/59/older_sister_appearance:59:older_sister_appearance"
+    ],
+    "basis": "CP45 共用外型校準，與 mature 不重複計分。",
+    "kind": "semantic_candidate",
+    "reviewStatus": "pending",
+    "independentScoring": false
+  },
+  {
+    "groupId": "MARY-PHYSICAL",
+    "detailIds": [
+      "46:/details/0:60:physical_ability",
+      "46:/details/1:60:body_control_balance",
+      "46:/details/2:60:graceful_movement"
+    ],
+    "basis": "CP46 三筆身體表現均為使用者觀察，未確認場景一致。",
+    "kind": "semantic_candidate",
+    "reviewStatus": "pending",
+    "independentScoring": false
+  },
+  {
+    "groupId": "BC-BICKERING",
+    "detailIds": [
+      "46:/details/5:61:bickering_chemistry",
+      "46:/details/6:62:bickering_chemistry"
+    ],
+    "basis": "CP46 兩筆互動限定規則，排除通用化學反應。",
+    "kind": "semantic_candidate",
+    "reviewStatus": "pending",
+    "independentScoring": false
+  }
+]

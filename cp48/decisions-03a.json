@@ -1,0 +1,968 @@
+[
+  {
+    "detailId": "18:/details/6:17:gunnery_development",
+    "attributionScope": "mixed",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [
+      "RABBIT-GROWTH"
+    ],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 18,
+        "characterId": 17,
+        "tag": "gunnery_development",
+        "pointer": "/details/6"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "18:/details/7:21:gunnery_development",
+    "attributionScope": "mixed",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [
+      "RABBIT-GROWTH"
+    ],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 18,
+        "characterId": 21,
+        "tag": "gunnery_development",
+        "pointer": "/details/7"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "18:/details/8:18:loading_development",
+    "attributionScope": "mixed",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [
+      "RABBIT-GROWTH"
+    ],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 18,
+        "characterId": 18,
+        "tag": "loading_development",
+        "pointer": "/details/8"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "18:/details/9:20:loading_development",
+    "attributionScope": "mixed",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [
+      "RABBIT-GROWTH"
+    ],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 18,
+        "characterId": 20,
+        "tag": "loading_development",
+        "pointer": "/details/9"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "18:/details/0:16:crew_growth",
+    "attributionScope": "crew",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [
+      "RABBIT-GROWTH"
+    ],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 18,
+        "characterId": 16,
+        "tag": "crew_growth",
+        "pointer": "/details/0"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "18:/details/1:17:crew_growth",
+    "attributionScope": "crew",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [
+      "RABBIT-GROWTH"
+    ],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 18,
+        "characterId": 17,
+        "tag": "crew_growth",
+        "pointer": "/details/1"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "18:/details/2:18:crew_growth",
+    "attributionScope": "crew",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [
+      "RABBIT-GROWTH"
+    ],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 18,
+        "characterId": 18,
+        "tag": "crew_growth",
+        "pointer": "/details/2"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "18:/details/3:19:crew_growth",
+    "attributionScope": "crew",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [
+      "RABBIT-GROWTH"
+    ],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 18,
+        "characterId": 19,
+        "tag": "crew_growth",
+        "pointer": "/details/3"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "18:/details/4:20:crew_growth",
+    "attributionScope": "crew",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [
+      "RABBIT-GROWTH"
+    ],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 18,
+        "characterId": 20,
+        "tag": "crew_growth",
+        "pointer": "/details/4"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "18:/details/5:21:crew_growth",
+    "attributionScope": "crew",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [
+      "RABBIT-GROWTH"
+    ],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 18,
+        "characterId": 21,
+        "tag": "crew_growth",
+        "pointer": "/details/5"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "18:/details/16:29:crew_growth",
+    "attributionScope": "crew",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 18,
+        "characterId": 29,
+        "tag": "crew_growth",
+        "pointer": "/details/16"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "18:/details/18:30:crew_growth",
+    "attributionScope": "crew",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 18,
+        "characterId": 30,
+        "tag": "crew_growth",
+        "pointer": "/details/18"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "18:/details/20:31:crew_growth",
+    "attributionScope": "crew",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 18,
+        "characterId": 31,
+        "tag": "crew_growth",
+        "pointer": "/details/20"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "18:/details/15:29:online_tank_game",
+    "attributionScope": "shared_individual",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [
+      "ANTEATER-GAMING"
+    ],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 18,
+        "characterId": 29,
+        "tag": "online_tank_game",
+        "pointer": "/details/15"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "18:/details/17:30:online_tank_game",
+    "attributionScope": "shared_individual",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [
+      "ANTEATER-GAMING"
+    ],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 18,
+        "characterId": 30,
+        "tag": "online_tank_game",
+        "pointer": "/details/17"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "18:/details/19:31:online_tank_game",
+    "attributionScope": "shared_individual",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [
+      "ANTEATER-GAMING"
+    ],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 18,
+        "characterId": 31,
+        "tag": "online_tank_game",
+        "pointer": "/details/19"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "20:/nekonya/details/physical_growth_through_training:29:physical_growth_through_training",
+    "attributionScope": "individual",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [
+      "NEKONYA-RESCUE"
+    ],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 20,
+        "characterId": 29,
+        "tag": "physical_growth_through_training",
+        "pointer": "/nekonya/details/physical_growth_through_training"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "20:/nekonya/details/accumulated_effort_payoff:29:accumulated_effort_payoff",
+    "attributionScope": "individual",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [
+      "NEKONYA-RESCUE"
+    ],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 20,
+        "characterId": 29,
+        "tag": "accumulated_effort_payoff",
+        "pointer": "/nekonya/details/accumulated_effort_payoff"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "20:/nekonya/details/unexpected_capability_reveal:29:unexpected_capability_reveal",
+    "attributionScope": "individual",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [
+      "NEKONYA-RESCUE"
+    ],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 20,
+        "characterId": 29,
+        "tag": "unexpected_capability_reveal",
+        "pointer": "/nekonya/details/unexpected_capability_reveal"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "20:/nekonya/details/initiative_rescue:29:initiative_rescue",
+    "attributionScope": "individual",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [
+      "NEKONYA-RESCUE"
+    ],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 20,
+        "characterId": 29,
+        "tag": "initiative_rescue",
+        "pointer": "/nekonya/details/initiative_rescue"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "20:/nekonya/details/physical_ability:29:physical_ability",
+    "attributionScope": "individual",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [
+      "NEKONYA-RESCUE"
+    ],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 20,
+        "characterId": 29,
+        "tag": "physical_ability",
+        "pointer": "/nekonya/details/physical_ability"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "20:/nekonya/details/appearance_ability_contrast:29:appearance_ability_contrast",
+    "attributionScope": "individual",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [
+      "NEKONYA-RESCUE"
+    ],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 20,
+        "characterId": 29,
+        "tag": "appearance_ability_contrast",
+        "pointer": "/nekonya/details/appearance_ability_contrast"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "38:/details/5:44:maternal_care_toward_katyusha",
+    "attributionScope": "directed",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 38,
+        "characterId": 44,
+        "tag": "maternal_care_toward_katyusha",
+        "pointer": "/details/5"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "38:/details/3:44:devotion_to_specific_person",
+    "attributionScope": "directed",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 38,
+        "characterId": 44,
+        "tag": "devotion_to_specific_person",
+        "pointer": "/details/3"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "38:/details/6:45:maternal_care_toward_katyusha",
+    "attributionScope": "directed",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 38,
+        "characterId": 45,
+        "tag": "maternal_care_toward_katyusha",
+        "pointer": "/details/6"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "38:/details/4:45:devotion_to_specific_person",
+    "attributionScope": "directed",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 38,
+        "characterId": 45,
+        "tag": "devotion_to_specific_person",
+        "pointer": "/details/4"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "39:/details/4:46:sibling_combat_coordination",
+    "attributionScope": "pair",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 39,
+        "characterId": 46,
+        "tag": "sibling_combat_coordination",
+        "pointer": "/details/4"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "40:/details/0:46:supporting_younger_sister",
+    "attributionScope": "directed",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 40,
+        "characterId": 46,
+        "tag": "supporting_younger_sister",
+        "pointer": "/details/0"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "40:/details/1:46:respect_for_independent_path",
+    "attributionScope": "directed",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 40,
+        "characterId": 46,
+        "tag": "respect_for_independent_path",
+        "pointer": "/details/1"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "40:/details/2:46:encouraging_successor_independence",
+    "attributionScope": "directed",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 40,
+        "characterId": 46,
+        "tag": "encouraging_successor_independence",
+        "pointer": "/details/2"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "40:/details/3:63:expressing_gratitude",
+    "attributionScope": "directed",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 40,
+        "characterId": 63,
+        "tag": "expressing_gratitude",
+        "pointer": "/details/3"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "43:/characters/1/atomic_details/multiple_professional_roles:53:multiple_professional_roles",
+    "attributionScope": "individual",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 43,
+        "characterId": 53,
+        "tag": "multiple_professional_roles",
+        "pointer": "/characters/1/atomic_details/multiple_professional_roles"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "43:/characters/2/atomic_details/driving:54:driving",
+    "attributionScope": "individual",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 43,
+        "characterId": 54,
+        "tag": "driving",
+        "pointer": "/characters/2/atomic_details/driving"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "43:/characters/3/atomic_details/gunnery:55:gunnery",
+    "attributionScope": "individual",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 43,
+        "characterId": 55,
+        "tag": "gunnery",
+        "pointer": "/characters/3/atomic_details/gunnery"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "44:/characters/1/atomic_details/bermuda_team_coordination:57:bermuda_team_coordination",
+    "attributionScope": "crew",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 44,
+        "characterId": 57,
+        "tag": "bermuda_team_coordination",
+        "pointer": "/characters/1/atomic_details/bermuda_team_coordination"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "44:/characters/2/atomic_details/bermuda_team_coordination:58:bermuda_team_coordination",
+    "attributionScope": "crew",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 44,
+        "characterId": 58,
+        "tag": "bermuda_team_coordination",
+        "pointer": "/characters/2/atomic_details/bermuda_team_coordination"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "44:/characters/3/atomic_details/bermuda_team_coordination:59:bermuda_team_coordination",
+    "attributionScope": "crew",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 44,
+        "characterId": 59,
+        "tag": "bermuda_team_coordination",
+        "pointer": "/characters/3/atomic_details/bermuda_team_coordination"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "45:/prior_user_calibration/57/older_sister_appearance:57:older_sister_appearance",
+    "attributionScope": "shared_individual",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [
+      "BERMUDA-APPEARANCE"
+    ],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 45,
+        "characterId": 57,
+        "tag": "older_sister_appearance",
+        "pointer": "/prior_user_calibration/older_sister_appearance"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "45:/prior_user_calibration/58/older_sister_appearance:58:older_sister_appearance",
+    "attributionScope": "shared_individual",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [
+      "BERMUDA-APPEARANCE"
+    ],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 45,
+        "characterId": 58,
+        "tag": "older_sister_appearance",
+        "pointer": "/prior_user_calibration/older_sister_appearance"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "45:/prior_user_calibration/59/older_sister_appearance:59:older_sister_appearance",
+    "attributionScope": "shared_individual",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [
+      "BERMUDA-APPEARANCE"
+    ],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 45,
+        "characterId": 59,
+        "tag": "older_sister_appearance",
+        "pointer": "/prior_user_calibration/older_sister_appearance"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "45:/prior_user_calibration/57/specific_captain_doting:57:specific_captain_doting",
+    "attributionScope": "directed",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 45,
+        "characterId": 57,
+        "tag": "specific_captain_doting",
+        "pointer": "/prior_user_calibration/specific_captain_doting"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "45:/prior_user_calibration/58/specific_captain_doting:58:specific_captain_doting",
+    "attributionScope": "directed",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 45,
+        "characterId": 58,
+        "tag": "specific_captain_doting",
+        "pointer": "/prior_user_calibration/specific_captain_doting"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "45:/prior_user_calibration/59/specific_captain_doting:59:specific_captain_doting",
+    "attributionScope": "directed",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 45,
+        "characterId": 59,
+        "tag": "specific_captain_doting",
+        "pointer": "/prior_user_calibration/specific_captain_doting"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "46:/details/0:60:physical_ability",
+    "attributionScope": "individual",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [
+      "MARY-PHYSICAL"
+    ],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 46,
+        "characterId": 60,
+        "tag": "physical_ability",
+        "pointer": "/details/0"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "46:/details/1:60:body_control_balance",
+    "attributionScope": "individual",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [
+      "MARY-PHYSICAL"
+    ],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 46,
+        "characterId": 60,
+        "tag": "body_control_balance",
+        "pointer": "/details/1"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "46:/details/2:60:graceful_movement",
+    "attributionScope": "individual",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [
+      "MARY-PHYSICAL"
+    ],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 46,
+        "characterId": 60,
+        "tag": "graceful_movement",
+        "pointer": "/details/2"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "46:/details/5:61:bickering_chemistry",
+    "attributionScope": "pair",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [
+      "BC-BICKERING"
+    ],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 46,
+        "characterId": 61,
+        "tag": "bickering_chemistry",
+        "pointer": "/details/5"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  },
+  {
+    "detailId": "46:/details/6:62:bickering_chemistry",
+    "attributionScope": "pair",
+    "evidenceStatus": "not_independently_verified",
+    "calibrationStatus": "pending",
+    "evidenceGroupIds": [
+      "BC-BICKERING"
+    ],
+    "appealIntent": null,
+    "overlapPolicy": null,
+    "reviewStatus": "scope_confirmed",
+    "sourceReferences": [
+      {
+        "cp": 46,
+        "characterId": 62,
+        "tag": "bickering_chemistry",
+        "pointer": "/details/6"
+      }
+    ],
+    "decisionReason": "GUP-CP48C-03A 第一批企劃裁定，僅確認語意歸屬。"
+  }
+]
