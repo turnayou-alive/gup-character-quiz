@@ -18,9 +18,9 @@ V2 依 [ROADMAP.md](ROADMAP.md) 排程。歷史 D-20261216-01 的 PR #7 前置�
 記錄可取得的實際工時、交付、測試、返工與 AI 額度；缺值標未知，百分比不換算固定 token。避免重複工單。
 
 ## 現階段
-CP48 已結案。依 PROJECT_STATUS.md、cp48/handoffs/CP48-CLOSE.md 與 FOUNDATION.md 恢復 CP49-00。沿用 cp48/final_review.py load()，搭配正式覆層及裁定紀錄。基盤工程審查、管理同步、真正跨對話 HAT-003 及製作人驗收完成後，另依授權進入 CP49A。CP50 尚未啟動。
+依 [D-20261216-07](DECISION_LOG.md)，製作人已核准 HAT-003 七項結果並正式採用 V2.0。CP48 已結案。CP49-00 實質驗收及結案方案已核准，[結案紀錄](cp49/CP49-00-CLOSE.md) 經製作人另行核准並合併至 main 後生效。維持逐次授權與凍結，不增加基盤工程。下一步為 CP49A 啟動計畫，製作另行授權。CP50 未啟動。
 
-交接時按 CHANGE_CONTROL.md 核對成果繼承、禁止重做、重開條件及未解事項。見 HANDOFF_TEST_LOG.md 的新對話提示，未核准前不得宣稱 HAT-003 通過。
+依 PROJECT_STATUS.md、cp48/handoffs/CP48-CLOSE.md 與 FOUNDATION.md 繼承成果。沿用 cp48/final_review.py load()，搭配正式覆層及裁定紀錄。交接時按 CHANGE_CONTROL.md 核對禁止重做事項、重開條件及未解問題。HAT-003 的原始提示及核定紀錄見 HANDOFF_TEST_LOG.md。
 
 ## Handoff Acceptance Test (HAT)
 每次交接及新對話啟動，以 GitHub main 的實際 SHA 為基準，依 AGENTS.md 讀取狀態、規範、決策及指定 checkpoint（未合併文件須用 PR head SHA）。輸出七項：目前 checkpoint；有效裁定及 ID；已驗收範圍及測試來源；已授權與待授權；凍結範圍；下一步；未解問題及來源。逐項標記 PASS/FAIL/UNKNOWN 並附文件路徑或 SHA。核對 PR 實際狀態，不以狀態文件取代即時查詢。缺漏、衝突或無法存取時停止受影響工作，列出修復項；不得以記憶補足。工程測試、企劃驗收、合併與結案分開。交接前依授權更新狀態及決策，提交並回讀。真正跨對話測試須由新對話僅依 GitHub 文件完成；同對話回讀只能稱靜態演練。記錄日期、基準 SHA、七項結果、缺漏、修復及重測結果。
