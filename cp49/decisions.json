@@ -1,5 +1,406 @@
 {
   "schema": 1,
   "ledgerSha256": "dce459897ae12f429d945c47d04379679b29bfa6237038fa1616cb421828e31a",
-  "events": []
+  "events": [
+    {
+      "eventId": "CP49-00-R01-01",
+      "targetId": "item/CP22/holds/3",
+      "previousEventId": null,
+      "status": "RESOLVED",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP22~1holds~13/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-ankou-turtle-evidence-22.json",
+          "pointer": "/holds/3"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP22~1holds~13/unfinished"
+        }
+      ],
+      "reason": "繼承已驗收永久限制：杏的學園使命與犧牲分離；原索引無剩餘工作。僅結束此歷史規則的待辦，不證明個人特徵或原作場景已查證。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "永久限制持續有效；不改數值，不關閉其他主項或子項。",
+      "remaining": [],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R01-02",
+      "targetId": "item/CP22/holds/5",
+      "previousEventId": null,
+      "status": "RESOLVED",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP22~1holds~15/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-ankou-turtle-evidence-22.json",
+          "pointer": "/holds/5"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP22~1holds~15/unfinished"
+        }
+      ],
+      "reason": "繼承已驗收永久限制：代行會長職責不等於自我犧牲；原索引無剩餘工作。僅結束此歷史規則的待辦，不證明個人特徵或原作場景已查證。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "永久限制持續有效；不改數值，不關閉其他主項或子項。",
+      "remaining": [],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R01-03",
+      "targetId": "item/CP25/holds/2",
+      "previousEventId": null,
+      "status": "RESOLVED",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP25~1holds~12/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-duck-mallard-evidence-25.json",
+          "pointer": "/holds/2"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP25~1holds~12/unfinished"
+        }
+      ],
+      "reason": "繼承已驗收永久限制：風紀組共同身分不證明個人歸屬弧光；原索引無剩餘工作。僅結束此歷史規則的待辦，不證明個人特徵或原作場景已查證。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "永久限制持續有效；不改數值，不關閉其他主項或子項。",
+      "remaining": [],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R01-04",
+      "targetId": "item/CP25/holds/4",
+      "previousEventId": null,
+      "status": "RESOLVED",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP25~1holds~14/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-duck-mallard-evidence-25.json",
+          "pointer": "/holds/4"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP25~1holds~14/unfinished"
+        }
+      ],
+      "reason": "繼承已驗收永久限制：排球組戰績不自動提高個人高光；原索引無剩餘工作。僅結束此歷史規則的待辦，不證明個人特徵或原作場景已查證。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "永久限制持續有效；不改數值，不關閉其他主項或子項。",
+      "remaining": [],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R01-05",
+      "targetId": "item/CP28/holds/2",
+      "previousEventId": null,
+      "status": "RESOLVED",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP28~1holds~12/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-hippo-shark-evidence-28.json",
+          "pointer": "/holds/2"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP28~1holds~12/unfinished"
+        }
+      ],
+      "reason": "繼承已驗收永久限制：阿銀車組合作不自動構成個人犧牲；原索引無剩餘工作。僅結束此歷史規則的待辦，不證明個人特徵或原作場景已查證。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "永久限制持續有效；不改數值，不關閉其他主項或子項。",
+      "remaining": [],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R01-06",
+      "targetId": "item/CP31/holds/3",
+      "previousEventId": null,
+      "status": "RESOLVED",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP31~1holds~13/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-st-gloriana-evidence-31.json",
+          "pointer": "/holds/3"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP31~1holds~13/unfinished"
+        }
+      ],
+      "reason": "繼承已驗收永久限制：保留 CP32 玫瑰果修正，不歸給個人駕駛功勞；原索引無剩餘工作。僅結束此歷史規則的待辦，不證明個人特徵或原作場景已查證。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "永久限制持續有效；不改數值，不關閉其他主項或子項。",
+      "remaining": [],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R01-07",
+      "targetId": "item/CP31/holds/5",
+      "previousEventId": null,
+      "status": "RESOLVED",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP31~1holds~15/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-st-gloriana-evidence-31.json",
+          "pointer": "/holds/5"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP31~1holds~15/unfinished"
+        }
+      ],
+      "reason": "繼承已驗收永久限制：崇敬前輩不等於義氣；原索引無剩餘工作。僅結束此歷史規則的待辦，不證明個人特徵或原作場景已查證。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "永久限制持續有效；不改數值，不關閉其他主項或子項。",
+      "remaining": [],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R01-08",
+      "targetId": "item/CP33/holds/1",
+      "previousEventId": null,
+      "status": "RESOLVED",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP33~1holds~11/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-saunders-evidence-33.json",
+          "pointer": "/holds/1"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP33~1holds~11/unfinished"
+        }
+      ],
+      "reason": "繼承已驗收永久限制：亞理紗情報利用與阿薩姆資料分析分開，凱伊公平不等於義氣；原索引無剩餘工作。僅結束此歷史規則的待辦，不證明個人特徵或原作場景已查證。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "永久限制持續有效；不改數值，不關閉其他主項或子項。",
+      "remaining": [],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R01-09",
+      "targetId": "item/CP33/holds/2",
+      "previousEventId": null,
+      "status": "RESOLVED",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP33~1holds~12/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-saunders-evidence-33.json",
+          "pointer": "/holds/2"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP33~1holds~12/unfinished"
+        }
+      ],
+      "reason": "繼承已驗收永久限制：亞理紗意外喜劇不等於刻意幽默或技術高光；原索引無剩餘工作。僅結束此歷史規則的待辦，不證明個人特徵或原作場景已查證。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "永久限制持續有效；不改數值，不關閉其他主項或子項。",
+      "remaining": [],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R01-10",
+      "targetId": "item/CP33/holds/3",
+      "previousEventId": null,
+      "status": "RESOLVED",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP33~1holds~13/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-saunders-evidence-33.json",
+          "pointer": "/holds/3"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP33~1holds~13/unfinished"
+        }
+      ],
+      "reason": "繼承已驗收永久限制：凱伊公平人格與場景證據不得重複計分；原索引無剩餘工作。僅結束此歷史規則的待辦，不證明個人特徵或原作場景已查證。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "永久限制持續有效；不改數值，不關閉其他主項或子項。",
+      "remaining": [],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R01-11",
+      "targetId": "item/CP36/holds/0",
+      "previousEventId": null,
+      "status": "RESOLVED",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP36~1holds~10/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-anzio-evidence-36.json",
+          "pointer": "/holds/0"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP36~1holds~10/unfinished"
+        }
+      ],
+      "reason": "繼承已驗收永久限制：遵循 CP37 義氣撤回，未定不作零分；原索引無剩餘工作。僅結束此歷史規則的待辦，不證明個人特徵或原作場景已查證。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "永久限制持續有效；不改數值，不關閉其他主項或子項。",
+      "remaining": [],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R01-12",
+      "targetId": "item/CP38/holds/1",
+      "previousEventId": null,
+      "status": "RESOLVED",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP38~1holds~11/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-pravda-evidence-38.json",
+          "pointer": "/holds/1"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP38~1holds~11/unfinished"
+        }
+      ],
+      "reason": "繼承已驗收永久限制：忠誠與奉獻不等於義氣；原索引無剩餘工作。僅結束此歷史規則的待辦，不證明個人特徵或原作場景已查證。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "永久限制持續有效；不改數值，不關閉其他主項或子項。",
+      "remaining": [],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R01-13",
+      "targetId": "item/CP38/holds/2",
+      "previousEventId": null,
+      "status": "RESOLVED",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP38~1holds~12/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-pravda-evidence-38.json",
+          "pointer": "/holds/2"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP38~1holds~12/unfinished"
+        }
+      ],
+      "reason": "繼承已驗收永久限制：無個人場景證據不新增技術高光；原索引無剩餘工作。僅結束此歷史規則的待辦，不證明個人特徵或原作場景已查證。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "永久限制持續有效；不改數值，不關閉其他主項或子項。",
+      "remaining": [],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R01-14",
+      "targetId": "item/CP41/holds/0",
+      "previousEventId": null,
+      "status": "RESOLVED",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP41~1holds~10/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-chihatan-evidence-41.json",
+          "pointer": "/holds/0"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP41~1holds~10/unfinished"
+        }
+      ],
+      "reason": "繼承已驗收永久限制：團隊成長不自動給予個人成長；原索引無剩餘工作。僅結束此歷史規則的待辦，不證明個人特徵或原作場景已查證。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "永久限制持續有效；不改數值，不關閉其他主項或子項。",
+      "remaining": [],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R01-15",
+      "targetId": "item/CP41/holds/3",
+      "previousEventId": null,
+      "status": "RESOLVED",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP41~1holds~13/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-chihatan-evidence-41.json",
+          "pointer": "/holds/3"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP41~1holds~13/unfinished"
+        }
+      ],
+      "reason": "繼承已驗收永久限制：保留 CP38、CP40 母性限制，不新增子題；原索引無剩餘工作。僅結束此歷史規則的待辦，不證明個人特徵或原作場景已查證。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "永久限制持續有效；不改數值，不關閉其他主項或子項。",
+      "remaining": [],
+      "relatedIds": []
+    },
+    {
+      "eventId": "CP49-00-R01-16",
+      "targetId": "item/CP41/holds/4",
+      "previousEventId": null,
+      "status": "RESOLVED",
+      "source": {
+        "file": "cp48/review-04.json",
+        "pointer": "/holdIndex/item~1CP41~1holds~14/disposition"
+      },
+      "basis": [
+        {
+          "file": "optimization-chihatan-evidence-41.json",
+          "pointer": "/holds/4"
+        },
+        {
+          "file": "cp48/review-04.json",
+          "pointer": "/holdIndex/item~1CP41~1holds~14/unfinished"
+        }
+      ],
+      "reason": "繼承已驗收永久限制：凍結計分及 HTML，CP21 全場語意去重持續有效；原索引無剩餘工作。僅結束此歷史規則的待辦，不證明個人特徵或原作場景已查證。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "永久限制持續有效；不改數值，不關閉其他主項或子項。",
+      "remaining": [],
+      "relatedIds": []
+    }
+  ]
 }
