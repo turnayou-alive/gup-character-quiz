@@ -1,0 +1,128 @@
+{
+  "stage": "CP48C-04",
+  "date": "2026-12-16",
+  "baseCommit": "d2a1d88454f8543b65b70fb4ad26a5ab3b4d8e5c",
+  "kind": "producer_observation_and_planning_proposals",
+  "producerQuote": "米卡的神秘發言跟處事態度同樣重要，神秘發言跟大吉嶺的“妳知道英國有這麼一句名言嗎？”很像\n彈琴肯定是她的大特徵，琴聲不止是情緒表達，甚至有琴聲為聲納的說法。\n在橡實特遣隊中掩護其他的隊友一打多絕對是劇場版對大學選拔隊戰前半段的mvp。\n忍應該偏溫和。且沒有注意到轉變過。\n安雲的時尚可能是ova，當前的電視版與，劇場版，最終章都沒有表現，先不用。\n艾爾文沒有戰術發明的切確證據。\n百慕達三人組就很粉愛里壽，對其他人還好，但這點有一定程度的反差，但不算是很令人驚喜的那種反差，所以反差的得分不用設置太多。",
+  "source": "製作人原作觀察；未獨立重播；原話與下列企劃提案分離",
+  "decisions": [
+    {
+      "characterId": 52,
+      "existingSupplementProposals": [
+        {
+          "detailId": "CP48C-03C:52:unruffled_demeanor",
+          "proposedValue": 1
+        },
+        {
+          "detailId": "CP48C-03C:52:enigmatic_personality",
+          "proposedValue": 1
+        },
+        {
+          "detailId": "CP48C-03C:52:philosophical_speech",
+          "proposedValue": 1
+        },
+        {
+          "detailId": "CP48C-03C:52:kantele_interest",
+          "proposedValue": 1
+        },
+        {
+          "detailId": "CP48C-03C:52:established_personal_philosophy",
+          "proposedValue": 1
+        },
+        {
+          "detailId": "CP48C-03C:52:philosophical_banter",
+          "proposedValue": 0.95
+        }
+      ],
+      "newProposals": [
+        {
+          "tag": "adaptive_tactical_command",
+          "proposedValue": 0.95,
+          "scope": "mixed",
+          "note": "個人指揮貢獻須與車組操作區分，待場景證據確認"
+        },
+        {
+          "tag": "outnumbered_covering_combat_highlight",
+          "proposedValue": 1,
+          "scope": "crew",
+          "crewIds": [
+            52,
+            53,
+            54
+          ],
+          "note": "劇場版橡實特遣隊掩護友軍；MVP為製作人評價，非正式獎項"
+        }
+      ],
+      "showcaseReview": {
+        "previousCandidate": 0.9,
+        "direction": "review_upward",
+        "newValue": null
+      },
+      "sonarInterpretation": {
+        "status": "unverified",
+        "note": "琴聲作聲納為待查演出解讀，非已確認設定"
+      },
+      "sharedIntentProposal": {
+        "withCharacterId": 33,
+        "tag": "distinctive_worldview_speech",
+        "text": "有一套獨特的言談風格，總能用格言或意味深長的話語，表達自己看待世界的方式。",
+        "stage": "CP50",
+        "note": "米卡與大吉嶺各自保留原子特徵，不自動加分"
+      }
+    },
+    {
+      "characterId": 10,
+      "detailId": "15:/details/7:10:short_temper",
+      "decision": "prefer_gentle_profile",
+      "note": "溫和優先，耐心納入候選審查；短氣保留歷史描述及隔離，不推定性格成長；駕駛成長獨立",
+      "proposedValue": null
+    },
+    {
+      "characterId": 58,
+      "detailId": "44:/characters/2/atomic_details/fashion_interest:58:fashion_interest",
+      "decision": "retain_unknown_nonblocking",
+      "note": "OVA可能性未核，暫不採用",
+      "proposedValue": null
+    },
+    {
+      "characterId": 13,
+      "detailId": "14:/erwin/detailCandidates/tactical_innovation:13:tactical_innovation",
+      "decision": "retain_unknown_nonblocking",
+      "note": "無確切發明權證據；保留學習、運用、指揮，勿推定發明",
+      "proposedValue": null
+    },
+    {
+      "characterIds": [
+        57,
+        58,
+        59
+      ],
+      "decision": "specific_captain_doting_not_general_care",
+      "targetId": 56,
+      "retain": {
+        "matureAppearance": 0.95,
+        "olderSisterAppearance": 0.95,
+        "specificCaptainDoting": 0.95,
+        "maternalCandidate": 0.6,
+        "generalCaretaking": null,
+        "cuteSmallThingsHypothesis": 0.85
+      },
+      "newProposal": {
+        "tag": "specific_captain_doting_contrast",
+        "proposedValue": 0.45,
+        "scope": "directed",
+        "note": "反差不強；與惠外型個性反差分離，不自動提高通用REVEAL或母性"
+      },
+      "note": "一般照顧維持未知，嬌小事物假設維持隔離"
+    }
+  ],
+  "restrictions": {
+    "valuesAreAssistantProposalsNotProducerScores": true,
+    "applyToCandidateMatrix": false,
+    "formalMappingEligible": false,
+    "scoring": false,
+    "originalSnapshotsImmutable": true,
+    "calibrationStage": "CP49",
+    "mappingStage": "CP50"
+  }
+}
