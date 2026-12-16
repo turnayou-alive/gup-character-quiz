@@ -4530,6 +4530,249 @@
       "relatedIds": [
         "CP15/rows/13/changes/4"
       ]
+    },
+    {
+      "eventId": "CP49-00-R05-01",
+      "targetId": "CP15/rows/10/traits/1",
+      "previousEventId": null,
+      "status": "SUPERSEDED",
+      "source": {
+        "file": "optimization-all-character-audit-15.json",
+        "pointer": "/rows/10/changes/0"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/10/traits/1"
+        },
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/10/changes/0"
+        }
+      ],
+      "reason": "明示候選修訂取代原盤點值；不認定修訂值為現行正式值，後續裁定優先。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "只取消舊值獨立派工；保留修訂子項、證據風險及後續限制。",
+      "remaining": [],
+      "relatedIds": [
+        "CP15/rows/10/changes/0"
+      ]
+    },
+    {
+      "eventId": "CP49-00-R05-02",
+      "targetId": "CP15/rows/10/traits/5",
+      "previousEventId": null,
+      "status": "SUPERSEDED",
+      "source": {
+        "file": "optimization-all-character-audit-15.json",
+        "pointer": "/rows/10/changes/1"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/10/traits/5"
+        },
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/10/changes/1"
+        }
+      ],
+      "reason": "明示候選修訂取代原盤點值；不認定修訂值為現行正式值，後續裁定優先。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "只取消舊值獨立派工；保留修訂子項、證據風險及後續限制。",
+      "remaining": [],
+      "relatedIds": [
+        "CP15/rows/10/changes/1"
+      ]
+    },
+    {
+      "eventId": "CP49-00-R05-03",
+      "targetId": "CP15/rows/11/traits/0",
+      "previousEventId": null,
+      "status": "SUPERSEDED",
+      "source": {
+        "file": "optimization-all-character-audit-15.json",
+        "pointer": "/rows/11/changes/0"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/11/traits/0"
+        },
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/11/changes/0"
+        }
+      ],
+      "reason": "明示候選修訂取代原盤點值；不認定修訂值為現行正式值，後續裁定優先。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "只取消舊值獨立派工；保留修訂子項、證據風險及後續限制。",
+      "remaining": [],
+      "relatedIds": [
+        "CP15/rows/11/changes/0"
+      ]
+    },
+    {
+      "eventId": "CP49-00-R05-04",
+      "targetId": "CP15/rows/12/traits/2",
+      "previousEventId": null,
+      "status": "SUPERSEDED",
+      "source": {
+        "file": "optimization-all-character-audit-15.json",
+        "pointer": "/rows/12/changes/2"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/12/traits/2"
+        },
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/12/changes/2"
+        }
+      ],
+      "reason": "明示候選修訂取代原盤點值；不認定修訂值為現行正式值，後續裁定優先。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "只取消舊值獨立派工；保留修訂子項、證據風險及後續限制。",
+      "remaining": [],
+      "relatedIds": [
+        "CP15/rows/12/changes/2"
+      ]
+    },
+    {
+      "eventId": "CP49-00-R05-05",
+      "targetId": "CP15/rows/12/traits/3",
+      "previousEventId": null,
+      "status": "SUPERSEDED",
+      "source": {
+        "file": "optimization-all-character-audit-15.json",
+        "pointer": "/rows/12/changes/1"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/12/traits/3"
+        },
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/12/changes/1"
+        }
+      ],
+      "reason": "明示候選修訂取代原盤點值；不認定修訂值為現行正式值，後續裁定優先。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "只取消舊值獨立派工；保留修訂子項、證據風險及後續限制。",
+      "remaining": [],
+      "relatedIds": [
+        "CP15/rows/12/changes/1"
+      ]
+    },
+    {
+      "eventId": "CP49-00-R05-06",
+      "targetId": "CP15/rows/14/traits/2",
+      "previousEventId": null,
+      "status": "SUPERSEDED",
+      "source": {
+        "file": "optimization-all-character-audit-15.json",
+        "pointer": "/rows/14/changes/0"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/14/traits/2"
+        },
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/14/changes/0"
+        }
+      ],
+      "reason": "明示候選修訂取代原盤點值；不認定修訂值為現行正式值，後續裁定優先。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "只取消舊值獨立派工；保留修訂子項、證據風險及後續限制。",
+      "remaining": [],
+      "relatedIds": [
+        "CP15/rows/14/changes/0"
+      ]
+    },
+    {
+      "eventId": "CP49-00-R05-07",
+      "targetId": "CP15/rows/15/traits/0",
+      "previousEventId": null,
+      "status": "SUPERSEDED",
+      "source": {
+        "file": "optimization-all-character-audit-15.json",
+        "pointer": "/rows/15/changes/1"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/15/traits/0"
+        },
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/15/changes/1"
+        }
+      ],
+      "reason": "明示候選修訂取代原盤點值；不認定修訂值為現行正式值，後續裁定優先。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "只取消舊值獨立派工；保留修訂子項、證據風險及後續限制。",
+      "remaining": [],
+      "relatedIds": [
+        "CP15/rows/15/changes/1"
+      ]
+    },
+    {
+      "eventId": "CP49-00-R05-08",
+      "targetId": "CP15/rows/15/traits/2",
+      "previousEventId": null,
+      "status": "SUPERSEDED",
+      "source": {
+        "file": "optimization-all-character-audit-15.json",
+        "pointer": "/rows/15/changes/0"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/15/traits/2"
+        },
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/15/changes/0"
+        }
+      ],
+      "reason": "明示候選修訂取代原盤點值；不認定修訂值為現行正式值，後續裁定優先。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "只取消舊值獨立派工；保留修訂子項、證據風險及後續限制。",
+      "remaining": [],
+      "relatedIds": [
+        "CP15/rows/15/changes/0"
+      ]
+    },
+    {
+      "eventId": "CP49-00-R05-09",
+      "targetId": "CP15/rows/21/traits/0",
+      "previousEventId": null,
+      "status": "SUPERSEDED",
+      "source": {
+        "file": "optimization-all-character-audit-15.json",
+        "pointer": "/rows/21/changes/0"
+      },
+      "basis": [
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/21/traits/0"
+        },
+        {
+          "file": "optimization-all-character-audit-15.json",
+          "pointer": "/rows/21/changes/0"
+        }
+      ],
+      "reason": "明示候選修訂取代原盤點值；不認定修訂值為現行正式值，後續裁定優先。",
+      "authorization": "2026-12-16 製作人核准CP49-00歷史問題清理及正式裁定",
+      "impact": "只取消舊值獨立派工；保留修訂子項、證據風險及後續限制。",
+      "remaining": [],
+      "relatedIds": [
+        "CP15/rows/21/changes/0"
+      ]
     }
   ]
 }
