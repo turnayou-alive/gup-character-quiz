@@ -1,0 +1,30 @@
+{
+  "eventId": "DRAFT-CP44-FOUNDATION-04",
+  "targetId": "item/CP44/pending_evidence/0",
+  "previousEventId": "CP49-00-R02-36",
+  "status": "DEFERRED",
+  "source": {
+    "file": "DECISION_LOG.md",
+    "quote": "取代 item/CP44/pending_evidence/0 的作品範圍未決部分，具體個人演出仍待核，不賦值。"
+  },
+  "basis": [
+    {
+      "file": "DECISION_LOG.md",
+      "quote": "TV、劇場版、OVA、最終章及《更加相親相愛作戰》動畫版正式納入證據範圍；漫畫版及其他衍生漫畫暫列補充研究。"
+    },
+    {
+      "file": "optimization-university-evidence-44.json",
+      "pointer": "/pending_evidence/0"
+    }
+  ],
+  "reason": "D-20261216-06 已定作品範圍，僅保留個人演出考據。",
+  "authorization": "D-20261216-06 製作人確認作品範圍。此為待理乃核准的覆層範例。",
+  "impact": "不重問範圍，不賦值，不推定母性或忠誠，永久限制保留。",
+  "remaining": [
+    {
+      "route": "research",
+      "work": "核對《更加相親相愛作戰》動畫第4話宣傳場景中惠、安曇、留美各自的具體演出，區分搞笑語境與團體行為。"
+    }
+  ],
+  "relatedIds": []
+}

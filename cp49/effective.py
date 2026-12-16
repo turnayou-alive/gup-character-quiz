@@ -64,6 +64,11 @@ def resolve(ref, cache):
             node = node[key]
 
 
+def work_set(tasks):
+    """Ordering, duplicates and whitespace do not change the work."""
+    return {(task['route'], ' '.join(task['work'].split())) for task in tasks}
+
+
 def validate(event, rows, seen, cache):
     require(isinstance(event, dict) and FIELDS <= event.keys(), 'incomplete event')
     for field in ('targetId', 'eventId', 'status', 'reason', 'authorization', 'impact'):
@@ -75,7 +80,7 @@ def validate(event, rows, seen, cache):
     before, after = row['effectiveStatus'], event['status']
     require(event['previousEventId'] == (old['eventId'] if old else None),
             f'duplicate or out-of-order ruling: {key}')
-    require(after in STATES and before != after, f'invalid or redundant status: {key}')
+    require(after in STATES, f'invalid status: {key}')
     require(set(event) == (FIELDS | {'trigger'} if before in CLOSED else FIELDS),
             'unexpected fields or missing reopening trigger')
     require(isinstance(event['basis'], list) and event['basis'], 'basis required')
@@ -90,6 +95,11 @@ def validate(event, rows, seen, cache):
         require(isinstance(task, dict) and set(task) == {'route', 'work'}
                 and text(task['route']) and task['route'] in ROUTES and text(task['work']),
                 'invalid remaining work')
+    if before == after:
+        # Amend open work only. Closed states still require a real transition.
+        require(before not in CLOSED and todo and work_set(todo) != work_set(old['remaining']),
+                f'closed or unchanged work: {key}')
+        require(set(links) == set(old['relatedIds']), 'work amendment changed relations')
     if old:
         require(before not in CLOSED or text(event['trigger']), 'missing reopening trigger')
         check_transition(before, after, dict(event, oldBasis=old['basis'], newBasis=event['basis']))
