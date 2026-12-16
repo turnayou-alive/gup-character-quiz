@@ -42,3 +42,12 @@ HAT-003 非完全記憶隔離盲測，未獨立重跑 97 項、逐筆核前綴�
 核准及啟動基準 main `847b5bb5f6c0f2e2203477dbb71a8e714bb62bc3`，同為 HAT-003 報告提交，報告 Blob `661c93d0d8320db449d2f16bf1b737954ce06327`。工作分支 `cp49-00/close`。
 
 本次七檔為 [AGENTS.md](../AGENTS.md)、[PROJECT_STATUS.md](../PROJECT_STATUS.md)、[DECISION_LOG.md](../DECISION_LOG.md)、[HANDOFF_TEST_LOG.md](../HANDOFF_TEST_LOG.md)、[WORKING_PROTOCOL.md](../WORKING_PROTOCOL.md)、[ROADMAP.md](../ROADMAP.md) 及本文件 `cp49/CP49-00-CLOSE.md`。本文件兼作持久化交付報告。
+
+[PR #14](https://github.com/turnayou-alive/gup-character-quiz/pull/14) 送理乃審查。按工單 A–H 驗收，初次交付 8 項通過、0 失敗。
+
+- A、B：以核准基準比對完整 Git diff，僅上列七份 Markdown。清單外檔案無差異，包含台帳、覆層、程式、測試、R05 快照、HAT-003 原報告及全部凍結項。
+- C、D：七檔共 59 處本地連結均能定位。核對 D-07、進度、凍結、逐次授權及下一步，無現行指示衝突。
+- E、F：逐字檢查原狀態全文、裁定與測試紀錄保留。PR #13 已合併；V2.0 正式採用與本 PR 合併生效條件分列。
+- G、H：首版 `0a5d98ed7b6a8a0457385b50c38af8d27a90e693` 推送後重新 fetch，比對 head 及七檔 Blob 與內容，7/7 相符。本次僅文件驗收，未重跑 97 項。此後僅補本段交付證據，最終 head 及逐檔遠端 Blob 核對以 PR 說明為準，避免自引雜湊。
+
+2026-12-16 14:49:45–14:52:11 UTC 啟動至首輪遠端回讀 2 分 26 秒，另計本段補記與最終回讀。返工 0 次，AI 額度未知。交付後停止，等待理乃審查與製作人另行核准合併。
