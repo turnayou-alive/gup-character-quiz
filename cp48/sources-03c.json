@@ -1,0 +1,15 @@
+{
+  "authority": "GUP-CP48C-03C 工單所載裁定與查證結果，未由程式重新查證原作",
+  "profileReview": {"reviewer":"理乃","date":"2026-12-16","sources":["saori","mako","momo","taeko"]},
+  "references": {
+    "saori":"https://girls-und-panzer.jp/chara/saori/",
+    "mako":"https://girls-und-panzer.jp/chara/mako/",
+    "momo":"https://girls-und-panzer.jp/chara/momo/",
+    "taeko":"https://girls-und-panzer.jp/chara/taeko/",
+    "shinobuTV":"https://girls-und-panzer.jp/chara/shinobu/",
+    "shinobuFinale":"https://girls-und-panzer-finale.jp/chara/shinobu/",
+    "mika":"https://girls-und-panzer-finale.jp/chara/mika/",
+    "aki":"https://girls-und-panzer-finale.jp/chara/aki/",
+    "cp43":{"cp":43,"pointer":"/characters/0","role":"既有企劃脈絡，原件未提供 atomic_details"}
+  }
+}

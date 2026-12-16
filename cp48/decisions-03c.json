@@ -1,0 +1,42 @@
+{
+  "relations": [
+    [22,5,"school_commitment",["大洗女子學園"],"subject_to_target"],
+    [24,7,"school_devotion",["大洗女子學園"],"subject_to_target"],
+    [26,22,"unexpected_mutual_understanding",[4],"bidirectional"],
+    [28,32,"rough_exterior_respect_for_senior",[7],"subject_to_target"],
+    [38,44,"devotion_to_specific_person",[43],"subject_to_target"],
+    [38,45,"devotion_to_specific_person",[43],"subject_to_target"],
+    [39,46,"sibling_combat_coordination",[0],"bidirectional"],
+    [40,46,"respect_for_independent_path",[0,47],"subject_to_target"],
+    [40,46,"encouraging_successor_independence",[47],"subject_to_target"],
+    [40,63,"expressing_gratitude",[0],"subject_to_target"],
+    [41,48,"receptive_to_juniors",[49],"subject_to_target"],
+    [22,2,"friendly_banter",[1],"subject_to_target"],
+    [43,53,"common_sense_reaction",[52],"subject_to_target"]
+  ],
+  "specificity": {
+    "exclusive":[38,44,"composed_teasing"],
+    "representative":[41,48,"receptive_to_juniors"]
+  },
+  "interpretation":[40,46,"respect_for_independent_path","企劃綜合解讀，兩個對象不代表同一場景證據。"],
+  "isolation": {
+    "keep_withdrawn":[[24,7,"responsibility_under_anxiety"],[24,6,"unexpected_driving_talent"],[37,40,"giri"],[37,41,"giri"],[37,42,"giri"]],
+    "keep_superseded":[[42,51,"classical_beauty",42,"modern_period_beauty"]],
+    "keep_hypothesis":[[45,57,"cute_small_things_preference"],[45,58,"cute_small_things_preference"],[45,59,"cute_small_things_preference"]],
+    "official_profile_supported":[[15,1,"romance_enthusiasm","saori"],[15,4,"academic_talent","mako"],[15,4,"morning_difficulty","mako"],[15,7,"student_council_coordination","momo"],[15,9,"social_blind_spot","taeko"]],
+    "related_detail":[[15,2,"flower_arrangement_self_expression",24,"artistic_self_expression"],[15,12,"roman_history",28,"roman_history_knowledge"],[15,13,"wwii_german_history",12,"wwii_german"],[15,15,"bakumatsu_history",28,"bakumatsu_history_knowledge"]],
+    "profile_description_conflict":[[15,10,"short_temper","shinobuTV","shinobuFinale"]],
+    "insufficient_evidence":[[14,13,"tactical_innovation"],[44,58,"fashion_interest"],[45,57,"general_caretaking"],[45,58,"general_caretaking"],[45,59,"general_caretaking"]]
+  },
+  "conflictNote":"TV 版積極但短氣，最終章溫和且有耐心。保留描述差異，不推論成長。",
+  "mika":[
+    ["unruffled_demeanor","悠然飄逸的態度","official_profile_supported",["mika"]],
+    ["enigmatic_personality","難以捉摸的神秘感","official_profile_supported",["mika"]],
+    ["philosophical_speech","哲學式發言","official_profile_supported",["mika"]],
+    ["kantele_interest","康特勒琴興趣","official_profile_supported",["mika"]],
+    ["established_personal_philosophy","已確立的自我哲學","historical_planning_interpretation",["cp43"]],
+    ["philosophical_banter","與亞紀的哲學式互動","official_interaction_supported",["mika","aki"]]
+  ],
+  "interactionNote":"米卡發言，亞紀感到困惑。不推定雙方同有哲學興趣。",
+  "researchOnly":["臨機戰術指揮"]
+}
