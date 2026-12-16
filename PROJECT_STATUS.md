@@ -1,3 +1,12 @@
+# 專案最新狀態｜CP49-00 FOUNDATION-04 交接準備
+
+2026-12-16。CP48 已結案。PR12 已合併 f33f754e2858e609516e02521c0dfaa21878670c，七檔blob回讀一致；工程報告 cp49/CP49-00-FOUNDATION-04-REPORT.md，97測試通過為Codex報告，理乃未獨立重跑。cp49/foundation-review-04.md 與 revision-audit-03.json 為固定R05查閱快照，29方向20特徵、212候選197組、66缺口175風險202組，不等於正式採用或獨立工單。
+
+正式覆層 R06 commit 23afe7dd0aab9324f28e286ee6a4600ee99ec346，blob cedbf0641cb48764084b0e8f5fe25873c192e901，159事件，前158完整保留且回讀一致。142主項（16 RESOLVED、108 CALIBRATION、18 DEFERRED），16子項SUPERSEDED，1572子項未裁定不等於新待辦。D-20261216-06 動畫版更加相親相愛作戰納入、漫畫補充研究；CP49-00-R06-01 已同步CP44，僅個人演出待核。正式R06 Python複驗尚待執行。
+
+管理同步狀態：AGENTS.md仍為原blob 0affacb6b6f707fbd032c0b7f265b1ffeeef2e10，先前寫入因警示及串流中斷未完成。其餘V2同步依已合併草案 cp49/V2-HAT-003-DRAFT.md；ROADMAP、FOUNDATION、CHANGE_CONTROL、WORKING_PROTOCOL、DECISION_LOG及本狀態為交接依據。下一步為正式R06複驗、管理入口同步、真正新對話HAT-003及製作人驗收；尚未結案，不進CP49A或CP50。既有凍結（HTML、候選矩陣、公式、提案值）及逐次寫入授權維持。正式Codex工單結尾PANZER VOR！
+
+## 歷史狀態（以下由最新段取代）
 # 專案最新狀態｜CP49-00 LEDGER-03 已驗收合併
 
 CP48 已結案，不重開。CP49-00 基盤鞏固進行中。PR11 已核准合併，merge aa8d04101566f393066f38f7f520b874a189f38c，三檔blob回讀一致。報告 cp49/CP49-00-LEDGER-03-REPORT.md；一次性快照 cp49/revision-audit-03.json（基準R05，不是即時狀態）。Codex複驗90/90、158事件歷史前綴、1588子項及兩次建置一致；理乃讀腳本與報告、抽讀JSON，未獨立重跑。
