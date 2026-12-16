@@ -1,0 +1,20 @@
+{
+  "detailId": "38:/details/2:44:composed_teasing",
+  "date": "2026-12-16",
+  "source": "製作人原作觀察",
+  "quote": "她只會調侃（作弄她想看她反應）卡秋莎。",
+  "decision": {
+    "subjectId": 44,
+    "targetId": 43,
+    "direction": "subject_to_target",
+    "behavior": "刻意調侃或作弄卡秋莎，以觀察她的反應為趣。",
+    "attributionScope": "directed",
+    "reviewStatus": "scope_confirmed",
+    "independentlyVerified": false,
+    "display": false,
+    "generalizationAllowed": false,
+    "genericTraitUpdates": [],
+    "futureUse": "exact_selected_intent_only",
+    "formalMappingEligible": false
+  }
+}
