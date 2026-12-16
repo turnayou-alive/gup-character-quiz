@@ -1,3 +1,7 @@
+# 專案最新狀態｜CP49-00
+製作人核准基盤鞏固V2.0，取代逐角色ID校正排程。CP48已結案；CP49橫向校正待基盤驗收。ROADMAP.md、FOUNDATION.md、CHANGE_CONTROL.md已建立。下一步：Codex執行 cp48/handoffs/CP49-00-LEDGER-01.md（commit ef241310b4c3605d6f56924bccc31ce034145dbe），理乃驗收並判定歷史問題狀態、同步管理入口及防返工HAT。ISSUE_LEDGER.json尚未建立。凍結正式HTML、候選矩陣、計分公式、提案數值。CP50未啟動。
+
+## 歷史狀態（以下已被最新狀態取代）
 # 專案最新狀態｜2026-12-16
 CP48 已結案，PR7/8 已合併。CP49 已啟動，首角色尚未校正。正式 checkpoint：cp48/handoffs/CP48-CLOSE.md，commit 39cea7c5c67d093b2637011e3f0896e60dbd8520。唯一入口 cp48/final_review.py load()。下一步依角色ID 0開始校正提案。凍結正式HTML、候選矩陣、計分公式、提案數值。CP50未啟動。
 
