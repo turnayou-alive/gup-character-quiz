@@ -1,0 +1,408 @@
+{
+  "schemaVersion": 1,
+  "stage": "CP49A-03",
+  "date": "2026-12-17",
+  "baseCommit": "1c925c212ecef912d565a2cdab438ae3237d1ee6",
+  "sourceBlob": "93729b3c1d5e6ee8bcb7b0614e9012f43d3798f4",
+  "kind": "producer_approved_candidate_decisions",
+  "producerApproval": {
+    "quote": "忍那邊我數值跑掉弄不回來，都請設0.75, 其餘如同妳的設定的數值",
+    "context": "核准前一則理乃八筆候選數值及其理由、歸屬限制；本次文字優先於表單。",
+    "writeAuthorization": "我核准理乃以 main 1c925c212ecef912d565a2cdab438ae3237d1ee6 為基準，僅新增 cp49/CP49A-03-DECISIONS.json，持久化本次8筆已核准候選數值、修訂理由及來源，Commit 並回讀驗證。正式矩陣、HTML 及計分公式維持凍結。後續有效候選查閱工具的整合另行授權。PANZER VOR！"
+  },
+  "policy": {
+    "approvedCount": 8,
+    "applyToEffectiveView": false,
+    "applyToCandidateMatrix": false,
+    "formalMappingEligible": false,
+    "scoring": false,
+    "dispatch": false,
+    "historyImmutable": true,
+    "integrationAuthorizationRequired": true,
+    "notes": "核准候選值不是正式採值；本檔尚未被查閱工具載入。只覆蓋指定八筆有效候選，須另行授權整合，保留其餘隔離、提案及永久限制。新三軸尺度未啟用。"
+  },
+  "decisions": [
+    {
+      "decisionId": "CP49A-03-D01",
+      "originalId": "L2/10/p/calm",
+      "characterId": 10,
+      "members": [
+        10
+      ],
+      "tag": "calm",
+      "layer": "L2",
+      "previous": {
+        "baseline": 0.8,
+        "recorded": 0.4,
+        "effective": null,
+        "proposedValue": null,
+        "category": "C"
+      },
+      "approvedCandidate": 0.75,
+      "authority": "producer_approved_candidate",
+      "status": "approved_pending_integration",
+      "reason": "溫和優先；原先以短氣描述下修的依據受質疑，製作人核准折衷候選0.75。",
+      "restriction": "不推定性格成長；溫和不等同冷靜，客觀能力及事實證據仍未獨立確認；駕駛另論。",
+      "scope": null,
+      "targets": [],
+      "previousLimitation": "矩陣鍵不證明個人歸屬",
+      "permanentRuleIds": [
+        "item/CP25/holds/0",
+        "item/CP25/holds/4"
+      ],
+      "sourceRefs": [
+        "cp49/CP49A-03-reconciliation.json#/rows/L2~110~1p~1calm",
+        "cp49/CP49A-02-index.json#/rows/L2~110~1p~1calm",
+        "DECISION_LOG.md#d-20261216-07",
+        "cp48/producer-04.json#/decisions/1",
+        "optimization-all-character-audit-15.json#/changes/2",
+        "optimization-duck-mallard-evidence-25.json#/holds/0",
+        "optimization-all-character-audit-15.json#/changes/3"
+      ],
+      "previousHistory": [
+        {
+          "action": "replace",
+          "basis": {
+            "reason": "同上；不代表不能在駕駛時保持冷靜",
+            "reportedPrevious": 0.8
+          },
+          "context": [
+            "optimization-all-character-audit-15.json#/changes/3/source"
+          ],
+          "previous": 0.8,
+          "source": "optimization-all-character-audit-15.json#/changes/3",
+          "value": 0.4
+        }
+      ]
+    },
+    {
+      "decisionId": "CP49A-03-D02",
+      "originalId": "L2/10/p/composed",
+      "characterId": 10,
+      "members": [
+        10
+      ],
+      "tag": "composed",
+      "layer": "L2",
+      "previous": {
+        "baseline": 0.85,
+        "recorded": 0.4,
+        "effective": null,
+        "proposedValue": null,
+        "category": "C"
+      },
+      "approvedCandidate": 0.75,
+      "authority": "producer_approved_candidate",
+      "status": "approved_pending_integration",
+      "reason": "溫和優先；撤銷以短氣描述為由的大幅下修，製作人核准折衷候選0.75。",
+      "restriction": "不推定性格成長；溫和不等同沉著，客觀能力及事實證據仍未獨立確認。",
+      "scope": null,
+      "targets": [],
+      "previousLimitation": "矩陣鍵不證明個人歸屬",
+      "permanentRuleIds": [
+        "item/CP25/holds/0",
+        "item/CP25/holds/4"
+      ],
+      "sourceRefs": [
+        "cp49/CP49A-03-reconciliation.json#/rows/L2~110~1p~1composed",
+        "cp49/CP49A-02-index.json#/rows/L2~110~1p~1composed",
+        "DECISION_LOG.md#d-20261216-07",
+        "cp48/producer-04.json#/decisions/1",
+        "optimization-all-character-audit-15.json#/changes/2",
+        "optimization-duck-mallard-evidence-25.json#/holds/0"
+      ],
+      "previousHistory": [
+        {
+          "action": "replace",
+          "basis": {
+            "reason": "官方描述性格積極但短氣；冷靜沉著高值不宜保留",
+            "reportedPrevious": 0.85
+          },
+          "context": [
+            "optimization-all-character-audit-15.json#/changes/2/source"
+          ],
+          "previous": 0.85,
+          "source": "optimization-all-character-audit-15.json#/changes/2",
+          "value": 0.4
+        }
+      ]
+    },
+    {
+      "decisionId": "CP49A-03-D03",
+      "originalId": "CP48C-03C:52:unruffled_demeanor",
+      "characterId": 52,
+      "members": [
+        52
+      ],
+      "tag": "unruffled_demeanor",
+      "layer": "L3",
+      "previous": {
+        "baseline": null,
+        "recorded": null,
+        "effective": null,
+        "proposedValue": 1,
+        "category": "C"
+      },
+      "approvedCandidate": 1,
+      "authority": "producer_approved_candidate",
+      "status": "approved_pending_integration",
+      "reason": "製作人指出米卡的處事態度與神秘發言同樣重要，核准核心魅力候選1.00。",
+      "restriction": "個人魅力代表性，不是客觀能力滿分。",
+      "scope": "individual",
+      "targets": [],
+      "previousLimitation": "補充未賦值，提案隔離",
+      "permanentRuleIds": [],
+      "sourceRefs": [
+        "cp49/CP49A-03-reconciliation.json#/rows/CP48C-03C:52:unruffled_demeanor",
+        "cp49/CP49A-02-index.json#/rows/CP48C-03C:52:unruffled_demeanor",
+        "DECISION_LOG.md#d-20261216-07",
+        "cp48/producer-04.json#/decisions/0/existingSupplementProposals/0",
+        "cp48/review-03c.json#/supplements/0"
+      ],
+      "previousHistory": [
+        {
+          "action": "unvalued_candidate",
+          "basis": {
+            "operationBasis": "依 /supplements/0 的 unvalued_candidate 操作繼承，無逐值理由欄，參見 context 與原件"
+          },
+          "context": [],
+          "detailId": "CP48C-03C:52:unruffled_demeanor",
+          "previous": null,
+          "source": "cp48/review-03c.json#/supplements/0",
+          "supersededBy": null,
+          "supersedes": null,
+          "value": null
+        }
+      ]
+    },
+    {
+      "decisionId": "CP49A-03-D04",
+      "originalId": "CP48C-03C:52:philosophical_speech",
+      "characterId": 52,
+      "members": [
+        52
+      ],
+      "tag": "philosophical_speech",
+      "layer": "L3",
+      "previous": {
+        "baseline": null,
+        "recorded": null,
+        "effective": null,
+        "proposedValue": 1,
+        "category": "C"
+      },
+      "approvedCandidate": 1,
+      "authority": "producer_approved_candidate",
+      "status": "approved_pending_integration",
+      "reason": "製作人指出米卡神秘發言為重要特徵，與大吉嶺的獨特言談方式相似，核准候選1.00。",
+      "restriction": "不與神秘個性或人生哲學自動合算；共同題意待CP50。",
+      "scope": "individual",
+      "targets": [],
+      "previousLimitation": "補充未賦值，提案隔離",
+      "permanentRuleIds": [],
+      "sourceRefs": [
+        "cp49/CP49A-03-reconciliation.json#/rows/CP48C-03C:52:philosophical_speech",
+        "cp49/CP49A-02-index.json#/rows/CP48C-03C:52:philosophical_speech",
+        "DECISION_LOG.md#d-20261216-07",
+        "cp48/producer-04.json#/decisions/0/existingSupplementProposals/2",
+        "cp48/review-03c.json#/supplements/2"
+      ],
+      "previousHistory": [
+        {
+          "action": "unvalued_candidate",
+          "basis": {
+            "operationBasis": "依 /supplements/2 的 unvalued_candidate 操作繼承，無逐值理由欄，參見 context 與原件"
+          },
+          "context": [],
+          "detailId": "CP48C-03C:52:philosophical_speech",
+          "previous": null,
+          "source": "cp48/review-03c.json#/supplements/2",
+          "supersededBy": null,
+          "supersedes": null,
+          "value": null
+        }
+      ]
+    },
+    {
+      "decisionId": "CP49A-03-D05",
+      "originalId": "CP48C-03C:52:kantele_interest",
+      "characterId": 52,
+      "members": [
+        52
+      ],
+      "tag": "kantele_interest",
+      "layer": "L3",
+      "previous": {
+        "baseline": null,
+        "recorded": null,
+        "effective": null,
+        "proposedValue": 1,
+        "category": "C"
+      },
+      "approvedCandidate": 1,
+      "authority": "producer_approved_candidate",
+      "status": "approved_pending_integration",
+      "reason": "製作人指出彈琴肯定是米卡的大特徵，核准核心魅力候選1.00。",
+      "restriction": "不認定世界級演奏能力；琴聲作聲納未核實。",
+      "scope": "individual",
+      "targets": [],
+      "previousLimitation": "補充未賦值，提案隔離",
+      "permanentRuleIds": [],
+      "sourceRefs": [
+        "cp49/CP49A-03-reconciliation.json#/rows/CP48C-03C:52:kantele_interest",
+        "cp49/CP49A-02-index.json#/rows/CP48C-03C:52:kantele_interest",
+        "DECISION_LOG.md#d-20261216-07",
+        "cp48/producer-04.json#/decisions/0/existingSupplementProposals/3",
+        "cp48/review-03c.json#/supplements/3"
+      ],
+      "previousHistory": [
+        {
+          "action": "unvalued_candidate",
+          "basis": {
+            "operationBasis": "依 /supplements/3 的 unvalued_candidate 操作繼承，無逐值理由欄，參見 context 與原件"
+          },
+          "context": [],
+          "detailId": "CP48C-03C:52:kantele_interest",
+          "previous": null,
+          "source": "cp48/review-03c.json#/supplements/3",
+          "supersededBy": null,
+          "supersedes": null,
+          "value": null
+        }
+      ]
+    },
+    {
+      "decisionId": "CP49A-03-D06",
+      "originalId": "L2/52/a/showcase",
+      "characterId": 52,
+      "members": [
+        52
+      ],
+      "tag": "showcase",
+      "layer": "L2",
+      "previous": {
+        "baseline": 1,
+        "recorded": 0.9,
+        "effective": 0.9,
+        "proposedValue": null,
+        "category": "C"
+      },
+      "approvedCandidate": 0.95,
+      "authority": "producer_approved_candidate",
+      "status": "approved_pending_integration",
+      "reason": "製作人指出橡實特遣隊掩護友軍的展演值得向上檢討，核准通用高光由0.90調至0.95。",
+      "restriction": "不得將車組整體功績歸為米卡個人能力；不與車組高光自動重複計分。",
+      "scope": null,
+      "targets": [],
+      "previousLimitation": "矩陣鍵不證明個人歸屬",
+      "permanentRuleIds": [
+        "item/CP38/holds/2"
+      ],
+      "sourceRefs": [
+        "cp49/CP49A-03-reconciliation.json#/rows/L2~152~1a~1showcase",
+        "cp49/CP49A-02-index.json#/rows/L2~152~1a~1showcase",
+        "DECISION_LOG.md#d-20261216-07",
+        "cp48/producer-04.json#/decisions/0/showcaseReview",
+        "optimization-continuation-evidence-43.json#/characters/0/changes/a/showcase"
+      ],
+      "previousHistory": [
+        {
+          "action": "replace",
+          "basis": {
+            "contextOnly": {
+              "optimization-continuation-evidence-43.json#/characters/0/notes": "既有自我哲學非尋找道路；領導表現不直接視為成長。"
+            },
+            "operationBasis": "依 /characters/0/changes/a/showcase 的 replace 操作繼承，無逐值理由欄，參見 context 與原件"
+          },
+          "context": [
+            "optimization-continuation-evidence-43.json#/characters/0/sources",
+            "optimization-continuation-evidence-43.json#/characters/0/notes",
+            "optimization-continuation-evidence-43.json#/rules"
+          ],
+          "previous": 1,
+          "source": "optimization-continuation-evidence-43.json#/characters/0/changes/a/showcase",
+          "value": 0.9
+        }
+      ]
+    },
+    {
+      "decisionId": "CP49A-03-D07",
+      "originalId": "cp48/producer-04.json#/decisions/0/newProposals/1",
+      "characterId": null,
+      "members": [
+        52,
+        53,
+        54
+      ],
+      "tag": "outnumbered_covering_combat_highlight",
+      "layer": "proposal",
+      "previous": {
+        "baseline": null,
+        "recorded": null,
+        "effective": null,
+        "proposedValue": 1,
+        "category": "C"
+      },
+      "approvedCandidate": 1,
+      "authority": "producer_approved_candidate",
+      "status": "approved_pending_integration",
+      "reason": "製作人認為劇場版橡實特遣隊掩護友軍是一打多的重要高光，核准車組候選1.00。",
+      "restriction": "車組共同歸屬52、53、54；MVP為製作人評價，非正式獎項；不拆為個人滿分或額外加分。",
+      "scope": "crew",
+      "targets": [],
+      "previousLimitation": "劇場版橡實特遣隊掩護友軍；MVP為製作人評價，非正式獎項",
+      "permanentRuleIds": [],
+      "sourceRefs": [
+        "cp49/CP49A-03-reconciliation.json#/rows/cp48~1producer-04.json#~1decisions~10~1newProposals~11",
+        "cp48/producer-04.json#/decisions/0/newProposals/1",
+        "DECISION_LOG.md#d-20261216-07"
+      ],
+      "previousHistory": []
+    },
+    {
+      "decisionId": "CP49A-03-D08",
+      "originalId": "cp48/producer-04.json#/decisions/4/newProposal",
+      "characterId": null,
+      "members": [
+        57,
+        58,
+        59
+      ],
+      "tag": "specific_captain_doting_contrast",
+      "layer": "proposal",
+      "previous": {
+        "baseline": null,
+        "recorded": null,
+        "effective": null,
+        "proposedValue": 0.45,
+        "category": "C"
+      },
+      "approvedCandidate": 0.45,
+      "authority": "producer_approved_candidate",
+      "status": "approved_pending_integration",
+      "reason": "製作人指出百慕達三人組疼愛愛里壽，但反差不算令人驚喜，核准限定反差候選0.45。",
+      "restriction": "限定對象56；不外推一般母性或照顧，不與惠外型個性反差重複計分，不自動提高通用REVEAL。",
+      "scope": "directed",
+      "targets": [
+        {
+          "direction": "subject_to_target",
+          "target": {
+            "id": 56,
+            "type": "character"
+          }
+        }
+      ],
+      "previousLimitation": "反差不強；與惠外型個性反差分離，不自動提高通用REVEAL或母性",
+      "permanentRuleIds": [
+        "item/CP44/pending_evidence/0",
+        "item/CP45/prior_user_calibration"
+      ],
+      "sourceRefs": [
+        "cp49/CP49A-03-reconciliation.json#/rows/cp48~1producer-04.json#~1decisions~14~1newProposal",
+        "cp48/producer-04.json#/decisions/4/newProposal",
+        "DECISION_LOG.md#d-20261216-07"
+      ],
+      "previousHistory": []
+    }
+  ]
+}
