@@ -4,6 +4,10 @@ CP48 結案依據：cp48/handoffs/CP48-CLOSE.md，commit 39cea7c5c67d093b2637011
 
 資料入口：cp48/final_review.py load()。原始歷史保留。DECISION_LOG.md 為裁定與權限索引。producer-04 原話與提案分離。
 
+CP49A 查閱入口為 [close_candidates.build()](cp49/close_candidates.py)，重用 [04](cp49/approved_candidates.py)。[索引](cp49/CP49A-CLOSE-index.json) 的 close 區分本輪六筆核准、其中三筆比較隔離及其餘十八筆未核准。 [CSV](cp49/CP49A-CLOSE-effective.csv) 的 approvedCandidate 供查閱，僅依 effective、comparison、歸屬及限制比較。原始層級和歷史提案保留。參閱[送審報告](cp49/CP49A-CLOSE-REPORT.md)，待理乃驗收、製作人另核合併及結案。後續 CP49B 強度基準企劃另行授權，未啟動。
+
+下段為 CP49-00 歷史方向，數值進度已由 [03 裁定](cp49/CP49A-03-DECISIONS.json) 與[追加裁定](cp49/CP49A-ADDITIONAL-DECISIONS.json)更新，證據限制繼續有效。
+
 已繼承方向：忍溫和優先；艾爾文發明權及安曇時尚未知；百慕達特定寵愛非一般照顧；米卡神秘言談與琴聲方向保留，數值仍為提案；CP36 偵察限制有效。
 
 其餘既有裁定由原件逐項索引，本摘要不取代原件。
