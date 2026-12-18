@@ -1,0 +1,356 @@
+{
+  "schemaVersion": 1,
+  "stage": "CP49A",
+  "date": "2026-12-19",
+  "baseCommit": "5066ddea97974acb35e09187a8c78fa9cd183056",
+  "sourceBlob": "d52e5086b34eecd89ccd68c221c131ed6974ae50",
+  "kind": "producer_approved_candidate_decisions",
+  "producerApproval": {
+    "quote": "好啊，我想說這都是我們可以馬上核准的，\n米卡的神祕個性、獨特人生哲學、哲理互動我認為舊提案數值可直接套用，臨機戰術指揮先設0.9即可\n安丘比的偵查貢獻0.95可以接受，展演高光請以0.9設置",
+    "context": "六筆候選值核准；後續寫入授權明示保留D-02及個人、車組歸屬限制。",
+    "writeAuthorization": "我核准理乃以 main 5066ddea97974acb35e09187a8c78fa9cd183056 為基準，僅新增 cp49/CP49A-ADDITIONAL-DECISIONS.json，持久化本次六筆候選數值、核准原文、歷史值與證據限制，Commit 並回讀驗證。保留 D-02 及個人、車組歸屬限制。有效候選入口整合併入後續 CP49A 結案工單，維持正式矩陣、HTML、計分公式凍結。PANZER VOR！"
+  },
+  "policy": {
+    "approvedCount": 6,
+    "applyToEffectiveView": false,
+    "applyToCandidateMatrix": false,
+    "formalMappingEligible": false,
+    "scoring": false,
+    "dispatch": false,
+    "historyImmutable": true,
+    "integrationAuthorizationRequired": true,
+    "retainD02": true,
+    "notes": "只存檔；後續整合併入CP49A結案工單，須另核。核准候選值與證據有效性、比較資格分離。proposedComparisonAfterIntegration 為理乃依既有限制提出的整合建議，非新的製作人證據裁定；偵察有效比較值須保持null，通用高光不得用未核偵察作證，臨機指揮保留場景證據待核及mixed限制。若整合時仍缺獨立支持，保留比較隔離，不以核准值自動解除限制。不得修改其餘資料或啟用三軸尺度。"
+  },
+  "decisions": [
+    {
+      "decisionId": "CP49A-AD-D01",
+      "originalId": "CP48C-03C:52:enigmatic_personality",
+      "characterId": 52,
+      "members": [
+        52
+      ],
+      "tag": "enigmatic_personality",
+      "layer": "L3",
+      "previous": {
+        "baseline": null,
+        "recorded": null,
+        "effective": null,
+        "proposedValue": 1,
+        "category": "E",
+        "comparison": "excluded",
+        "state": "unvalued_candidate",
+        "authority": "historical_record",
+        "proposalAuthority": "assistant_only"
+      },
+      "approvedCandidate": 1,
+      "authority": "producer_approved_candidate",
+      "status": "approved_pending_integration",
+      "reason": "製作人同意沿用神秘個性的既有提案。",
+      "restriction": "與哲理式言談、人生哲學分開保留，不自動重複計分。",
+      "scope": "individual",
+      "targets": [],
+      "previousLimitation": "補充未賦值，提案隔離",
+      "permanentRuleIds": [],
+      "proposedComparisonAfterIntegration": "same_key",
+      "evidenceRestrictionRetained": true,
+      "sourceRefs": [
+        "cp49/CP49A-04-index.json#/rows/CP48C-03C:52:enigmatic_personality",
+        "cp49/CP49A-02-index.json#/rows/CP48C-03C:52:enigmatic_personality",
+        "DECISION_LOG.md#d-20261216-07",
+        "cp48/producer-04.json#/decisions/0/existingSupplementProposals/1",
+        "cp48/review-03c.json#/supplements/1"
+      ],
+      "previousHistory": [
+        {
+          "action": "unvalued_candidate",
+          "basis": {
+            "operationBasis": "依 /supplements/1 的 unvalued_candidate 操作繼承，無逐值理由欄，參見 context 與原件"
+          },
+          "context": [],
+          "detailId": "CP48C-03C:52:enigmatic_personality",
+          "previous": null,
+          "source": "cp48/review-03c.json#/supplements/1",
+          "supersededBy": null,
+          "supersedes": null,
+          "value": null
+        }
+      ]
+    },
+    {
+      "decisionId": "CP49A-AD-D02",
+      "originalId": "CP48C-03C:52:established_personal_philosophy",
+      "characterId": 52,
+      "members": [
+        52
+      ],
+      "tag": "established_personal_philosophy",
+      "layer": "L3",
+      "previous": {
+        "baseline": null,
+        "recorded": null,
+        "effective": null,
+        "proposedValue": 1,
+        "category": "E",
+        "comparison": "excluded",
+        "state": "unvalued_candidate",
+        "authority": "historical_record",
+        "proposalAuthority": "assistant_only"
+      },
+      "approvedCandidate": 1,
+      "authority": "producer_approved_candidate",
+      "status": "approved_pending_integration",
+      "reason": "製作人同意沿用獨特人生哲學的既有提案。",
+      "restriction": "價值觀與言談方式分開，不自動推定哲學興趣或角色成長。",
+      "scope": "individual",
+      "targets": [],
+      "previousLimitation": "補充未賦值，提案隔離",
+      "permanentRuleIds": [],
+      "proposedComparisonAfterIntegration": "same_key",
+      "evidenceRestrictionRetained": true,
+      "sourceRefs": [
+        "cp49/CP49A-04-index.json#/rows/CP48C-03C:52:established_personal_philosophy",
+        "cp49/CP49A-02-index.json#/rows/CP48C-03C:52:established_personal_philosophy",
+        "DECISION_LOG.md#d-20261216-07",
+        "cp48/producer-04.json#/decisions/0/existingSupplementProposals/4",
+        "cp48/review-03c.json#/supplements/4"
+      ],
+      "previousHistory": [
+        {
+          "action": "unvalued_candidate",
+          "basis": {
+            "operationBasis": "依 /supplements/4 的 unvalued_candidate 操作繼承，無逐值理由欄，參見 context 與原件"
+          },
+          "context": [],
+          "detailId": "CP48C-03C:52:established_personal_philosophy",
+          "previous": null,
+          "source": "cp48/review-03c.json#/supplements/4",
+          "supersededBy": null,
+          "supersedes": null,
+          "value": null
+        }
+      ]
+    },
+    {
+      "decisionId": "CP49A-AD-D03",
+      "originalId": "CP48C-03C:52:philosophical_banter",
+      "characterId": 52,
+      "members": [
+        52
+      ],
+      "tag": "philosophical_banter",
+      "layer": "L3",
+      "previous": {
+        "baseline": null,
+        "recorded": null,
+        "effective": null,
+        "proposedValue": 0.95,
+        "category": "E",
+        "comparison": "excluded",
+        "state": "unvalued_candidate",
+        "authority": "historical_record",
+        "proposalAuthority": "assistant_only"
+      },
+      "approvedCandidate": 0.95,
+      "authority": "producer_approved_candidate",
+      "status": "approved_pending_integration",
+      "reason": "製作人同意沿用哲理互動的既有提案。",
+      "restriction": "保留與亞紀（53）的 pair 歸屬及原有 unspecified 對象限定性，不外推為排他關係或個人獨立加分。",
+      "scope": "pair",
+      "targets": [
+        {
+          "direction": "subject_to_target",
+          "subjectId": 52,
+          "target": {
+            "id": 53,
+            "type": "character"
+          },
+          "targetSpecificity": "unspecified"
+        }
+      ],
+      "previousLimitation": "補充未賦值，提案隔離",
+      "permanentRuleIds": [],
+      "proposedComparisonAfterIntegration": "scope_review",
+      "evidenceRestrictionRetained": true,
+      "sourceRefs": [
+        "cp49/CP49A-04-index.json#/rows/CP48C-03C:52:philosophical_banter",
+        "cp49/CP49A-02-index.json#/rows/CP48C-03C:52:philosophical_banter",
+        "DECISION_LOG.md#d-20261216-07",
+        "cp48/producer-04.json#/decisions/0/existingSupplementProposals/5",
+        "cp48/review-03c.json#/supplements/5"
+      ],
+      "previousHistory": [
+        {
+          "action": "unvalued_candidate",
+          "basis": {
+            "operationBasis": "依 /supplements/5 的 unvalued_candidate 操作繼承，無逐值理由欄，參見 context 與原件"
+          },
+          "context": [],
+          "detailId": "CP48C-03C:52:philosophical_banter",
+          "previous": null,
+          "source": "cp48/review-03c.json#/supplements/5",
+          "supersededBy": null,
+          "supersedes": null,
+          "value": null
+        }
+      ]
+    },
+    {
+      "decisionId": "CP49A-AD-D04",
+      "originalId": "cp48/producer-04.json#/decisions/0/newProposals/0",
+      "characterId": 52,
+      "members": [
+        52
+      ],
+      "tag": "adaptive_tactical_command",
+      "layer": "proposal",
+      "previous": {
+        "baseline": null,
+        "recorded": null,
+        "effective": null,
+        "proposedValue": 0.95,
+        "category": "E",
+        "comparison": "excluded",
+        "state": "proposal_only",
+        "authority": "assistant_only",
+        "proposalAuthority": "assistant_only"
+      },
+      "approvedCandidate": 0.9,
+      "authority": "producer_approved_candidate",
+      "status": "approved_pending_integration",
+      "reason": "製作人裁定臨機戰術指揮先設0.90，取代AI提案0.95。",
+      "restriction": "保留 mixed 歸屬；個人指揮貢獻須與車組操作區分，場景證據仍待確認，不得視為已核實個人客觀能力。",
+      "scope": "mixed",
+      "targets": [],
+      "previousLimitation": "個人指揮貢獻須與車組操作區分，待場景證據確認",
+      "permanentRuleIds": [],
+      "proposedComparisonAfterIntegration": "scope_review",
+      "evidenceRestrictionRetained": true,
+      "sourceRefs": [
+        "cp49/CP49A-04-index.json#/rows/cp48~1producer-04.json#~1decisions~10~1newProposals~10",
+        "cp48/producer-04.json#/decisions/0/newProposals/0",
+        "DECISION_LOG.md#d-20261216-07"
+      ],
+      "previousHistory": []
+    },
+    {
+      "decisionId": "CP49A-AD-D05",
+      "originalId": "36:/details/1:40:reconnaissance_contribution",
+      "characterId": 40,
+      "members": [
+        40
+      ],
+      "tag": "reconnaissance_contribution",
+      "layer": "L3",
+      "previous": {
+        "baseline": null,
+        "recorded": 0.95,
+        "effective": null,
+        "proposedValue": null,
+        "category": "E",
+        "comparison": "excluded",
+        "state": "candidate",
+        "authority": "historical_record",
+        "proposalAuthority": null
+      },
+      "approvedCandidate": 0.95,
+      "authority": "producer_approved_candidate",
+      "status": "approved_pending_integration",
+      "reason": "製作人接受偵察貢獻候選0.95；數值核准不構成事實證實或解除D-02。",
+      "restriction": "D-20261216-02 持續有效：未核實偵察歸屬不採用；/sources/7 僅線索、/8 動向判讀、/9 非安丘比支持證據；保留 mixed，不認定獨立操作。核准值可查閱但有效比較仍隔離，待獨立證據與另行裁定。",
+      "scope": "mixed",
+      "targets": [],
+      "previousLimitation": "D-20261216-02 不採未核實偵察。二手摘錄 /8 為動向判讀，/9 為其他角色不採用。偵察索引待理乃核對，不認定獨立操作",
+      "permanentRuleIds": [
+        "item/CP36/holds/0",
+        "item/CP38/holds/2"
+      ],
+      "proposedComparisonAfterIntegration": "excluded",
+      "evidenceRestrictionRetained": true,
+      "sourceRefs": [
+        "cp49/CP49A-04-index.json#/rows/36:~1details~11:40:reconnaissance_contribution",
+        "cp49/CP49A-02-index.json#/rows/36:~1details~11:40:reconnaissance_contribution",
+        "DECISION_LOG.md#d-20261216-02",
+        "DECISION_LOG.md#d-20261216-07",
+        "optimization-anzio-evidence-36.json#/details/1"
+      ],
+      "previousHistory": [
+        {
+          "action": "candidate",
+          "basis": {
+            "contextOnly": {
+              "optimization-anzio-evidence-36.json#/details/1/scope": "individual supported by crew"
+            },
+            "operationBasis": "依 /details/1 的 candidate 操作繼承，無逐值理由欄，參見 context 與原件"
+          },
+          "context": [
+            "optimization-anzio-evidence-36.json#/details/1/scope",
+            "optimization-anzio-evidence-36.json#/sources"
+          ],
+          "detailId": "36:/details/1:40:reconnaissance_contribution",
+          "previous": null,
+          "source": "optimization-anzio-evidence-36.json#/details/1",
+          "supersededBy": null,
+          "supersedes": null,
+          "value": 0.95
+        }
+      ]
+    },
+    {
+      "decisionId": "CP49A-AD-D06",
+      "originalId": "L2/40/a/showcase",
+      "characterId": 40,
+      "members": [
+        40
+      ],
+      "tag": "showcase",
+      "layer": "L2",
+      "previous": {
+        "baseline": 0.95,
+        "recorded": 0.95,
+        "effective": null,
+        "proposedValue": null,
+        "category": "E",
+        "comparison": "excluded",
+        "state": "candidate",
+        "authority": "historical_record",
+        "proposalAuthority": null
+      },
+      "approvedCandidate": 0.9,
+      "authority": "producer_approved_candidate",
+      "status": "approved_pending_integration",
+      "reason": "製作人裁定通用展演高光0.90，取代原候選0.95。",
+      "restriction": "通用高光與偵察貢獻分離；D-02 持續有效，不得用未核偵察支撐通用高光；保留個人場景證據限制。本值屬核准通用魅力候選，非個人技術高光證明。",
+      "scope": null,
+      "targets": [],
+      "previousLimitation": "矩陣鍵不證明個人歸屬",
+      "permanentRuleIds": [
+        "item/CP36/holds/0",
+        "item/CP38/holds/2"
+      ],
+      "proposedComparisonAfterIntegration": "same_key",
+      "evidenceRestrictionRetained": true,
+      "sourceRefs": [
+        "cp49/CP49A-04-index.json#/rows/L2~140~1a~1showcase",
+        "cp49/CP49A-02-index.json#/rows/L2~140~1a~1showcase",
+        "DECISION_LOG.md#d-20261216-02",
+        "DECISION_LOG.md#d-20261216-07",
+        "optimization-anzio-evidence-36.json#/retained/40/a/showcase"
+      ],
+      "previousHistory": [
+        {
+          "action": "retain",
+          "basis": {
+            "operationBasis": "依 /retained/40/a/showcase 的 retain 操作繼承，無逐值理由欄，參見 context 與原件"
+          },
+          "context": [
+            "optimization-anzio-evidence-36.json#/sources"
+          ],
+          "previous": 0.95,
+          "source": "optimization-anzio-evidence-36.json#/retained/40/a/showcase",
+          "value": 0.95
+        }
+      ]
+    }
+  ]
+}
