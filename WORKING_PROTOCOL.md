@@ -17,8 +17,12 @@ V2 依 [ROADMAP.md](ROADMAP.md) 排程。歷史 D-20261216-01 的 PR #7 前置�
 ## 成本
 記錄可取得的實際工時、交付、測試、返工與 AI 額度；缺值標未知，百分比不換算固定 token。避免重複工單。
 
+## 工單摘要與完整文件
+
+依 [CP49A-CLOSE 第 5 節](cp49/CP49A-CLOSE.md) 的製作人指示，核准前提供精簡摘要，核准後提供完整 Markdown 工單。維持逐次寫入授權、合併另核及雙軌交付。
+
 ## 現階段
-依 [D-20261216-07](DECISION_LOG.md)，製作人已核准 HAT-003 七項結果並正式採用 V2.0。CP48 已結案。CP49-00 實質驗收及結案方案已核准，[結案紀錄](cp49/CP49-00-CLOSE.md) 經製作人另行核准並合併至 main 後生效。維持逐次授權與凍結，不增加基盤工程。下一步為 CP49A 啟動計畫，製作另行授權。CP50 未啟動。
+依 [D-20261216-07](DECISION_LOG.md)，製作人已核准 HAT-003 七項結果並正式採用 V2.0。CP48 已結案。CP49-00 實質驗收及結案方案已核准，[結案紀錄](cp49/CP49-00-CLOSE.md) 已由 PR #14 合併。維持逐次授權與凍結，不增加基盤工程。CP49A-01 至 04 已合併，[結案準備](cp49/CP49A-CLOSE-REPORT.md) 待理乃驗收及製作人另核合併與結案。下一步為 CP49B 強度基準企劃與另行授權，CP49B–G、CP50 未啟動。
 
 依 PROJECT_STATUS.md、cp48/handoffs/CP48-CLOSE.md 與 FOUNDATION.md 繼承成果。沿用 cp48/final_review.py load()，搭配正式覆層及裁定紀錄。交接時按 CHANGE_CONTROL.md 核對禁止重做事項、重開條件及未解問題。HAT-003 的原始提示及核定紀錄見 HANDOFF_TEST_LOG.md。
 

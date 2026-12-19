@@ -1,4 +1,10 @@
-# 最新狀態｜V2.0 正式採用，CP49-00 結案方案已核准
+# 最新狀態｜CP49A-CLOSE 送審
+
+2026-12-19（台灣）。PR #14 已合併 CP49-00 結案紀錄。PR #15–18 分別合併試作、全矩陣、最新裁定核對及八筆候選整合。基準 `9bd0647f55f606edfb42a6792b1554a4878543fe`，本輪依[工單](cp49/CP49A-CLOSE.md)整合[追加六筆](cp49/CP49A-ADDITIONAL-DECISIONS.json)。本 PR 尚待理乃驗收，製作人另核合併及結案生效。
+
+查閱 [close_candidates.build()](cp49/close_candidates.py)、[結案索引](cp49/CP49A-CLOSE-index.json) 與[逐項移交](cp49/CP49A-CLOSE-REPORT.md)。18 筆未核准與 3 筆核准但比較隔離分列。D-02、D-06、R06、27 項永久限制與凍結持續。下一步為 CP49B 強度基準企劃及另行授權。CP49B–G、CP50 均未啟動。
+
+## 已取代的 CP49-00 進度全文｜V2.0 正式採用，CP49-00 結案方案已核准
 
 2026-12-16，依 [D-20261216-07](DECISION_LOG.md) 記錄。製作人已核定 HAT-003 資訊恢復 7 PASS、0 FAIL、0 UNKNOWN，接受已揭露的非阻斷性限制。詳見 [核定紀錄](HANDOFF_TEST_LOG.md)。
 
