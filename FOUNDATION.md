@@ -6,7 +6,11 @@ CP48 結案依據：cp48/handoffs/CP48-CLOSE.md，commit 39cea7c5c67d093b2637011
 
 CP49A 查閱入口為 [close_candidates.build()](cp49/close_candidates.py)，重用 [04](cp49/approved_candidates.py)。[索引](cp49/CP49A-CLOSE-index.json) 的 close 區分本輪六筆核准、其中三筆比較隔離及其餘十八筆未核准。 [CSV](cp49/CP49A-CLOSE-effective.csv) 的 approvedCandidate 供查閱，僅依 effective、comparison、歸屬及限制比較。原始層級和歷史提案保留。參閱[結案報告](cp49/CP49A-CLOSE-REPORT.md)。製作人於 2026-12-19 核准 CP49A 結案，PR #19 已合併（`23f999112e94653dbf529f4757f30310553aa551`）。
 
-依[直接繼承方向](ROADMAP.md)及[核准工單](cp49/CP49B-01.md)，[CP49B-01](cp49/CP49B-01-REPORT.md) 只提供[唯讀繼承索引](cp49/CP49B-01-index.json)，待理乃驗收及製作人另核合併。[score_inheritance.build()](cp49/score_inheritance.py) 按原 ID 區分核准、歸屬、基準、歷史候選及隔離。futureMappingValue 僅供後續對應題意，三軸維持空值。查閱表無正式採值權限。
+PR #20 已合併，CP49B 已結案。理乃完成[外型來源驗證](PROJECT_STATUS.md)，製作人明示核准 CP49C 結案，520 筆直接繼承。依[核准工單](cp49/CP49DE-CLOSE.md)，[D/E 結案查閱](cp49/CP49DE-CLOSE-index.json)與[工程報告](cp49/CP49DE-CLOSE-REPORT.md)送審，待理乃驗收及製作人另核合併與結案。
+
+[close_de.build()](cp49/close_de.py) 的 decisions 以原 ID 查兩筆核准候選、五筆引用及一筆描述。rows 與 classes 保留原快照，舊未知值仍空。stages 和 evidence 顯示本輪剩餘路由。五筆引用只讀原授權與歸屬，不複製數值或自動合算。
+
+[score_inheritance.build()](cp49/score_inheritance.py) 按原 ID 區分核准、歸屬、基準、歷史候選及隔離。futureMappingValue 僅供後續對應題意，三軸維持空值。查閱表無正式採值權限。
 
 下段為 CP49-00 歷史方向，數值進度已由 [03 裁定](cp49/CP49A-03-DECISIONS.json) 與[追加裁定](cp49/CP49A-ADDITIONAL-DECISIONS.json)更新，證據限制繼續有效。
 
