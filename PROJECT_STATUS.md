@@ -1,21 +1,17 @@
-# GUP 專案最新狀態｜CP49D/E 結案
-
-2026-12-22（台灣）補記。製作人已於12/21核准 PR #21 合併及 D/E 正式結案。PR #21 已合併，理乃確認合併前基準、head、mergeable 與十檔白名單，合併後十檔 Git Blob 全部吻合。工程驗收 A–F 通過。
+# GUP 專案最新狀態｜MGMT-V21 送審
 
 ## 現行進度
 
-CP48、CP49-00、CP49A/B/C/D/E 均已結案。D/E 八筆裁定為兩筆核准候選、五筆既有成果引用、一筆描述保留；查閱缺口均為零。原1647列不變。外型520、個性530、弧光333筆為既有 A 類繼承成果，另有200筆未指定維度及64筆隔離。企劃審定成果無須重新審定；正式採用權限與工程驗收仍分開。
+2026-12-22（台灣）。**正式制度仍為 V2.0**（[D-20261216-07](DECISION_LOG.md#d-20261216-07)）。製作人核准[工單](cp49/MGMT-V21.md)執行，基準 `7167c2ed383e1a0ae6cafeaffed2389cb79e5fd9`。分支 `mgmt/v21` 的 V2.1 文件為候選，見[工程報告](cp49/MGMT-V21-REPORT.md)。核對 PR 時請分列即時 main 與送審 head。
 
-- [PR #21](https://github.com/turnayou-alive/gup-character-quiz/pull/21)
-- [核准工單](cp49/CP49DE-CLOSE.md)
-- [工程與歷史驗證報告](cp49/CP49DE-CLOSE-REPORT.md)
-- [結案索引](cp49/CP49DE-CLOSE-index.json)；入口 cp49/close_de.py
-- [前版完整狀態與歷史紀錄](https://github.com/turnayou-alive/gup-character-quiz/blob/c74967c132b027a99b06c3a05e08de6519b45e3a/PROJECT_STATUS.md)（含 B/C 結案與 C 的520筆歷史來源驗證）
+CP48、CP49-00、CP49A–E 已結案，不重開。[PR #19](https://github.com/turnayou-alive/gup-character-quiz/pull/19)、[#20](https://github.com/turnayou-alive/gup-character-quiz/pull/20)、[#21](https://github.com/turnayou-alive/gup-character-quiz/pull/21) 已合併。最新產品資料查[結案索引](cp49/CP49DE-CLOSE-index.json)、[入口](cp49/close_de.py)、[裁定原件](cp49/CP49DE-CLOSE.md)及[驗證報告](cp49/CP49DE-CLOSE-REPORT.md)。原 1,647 列不變。R06、27 項永久限制、D-02、D-06 持續有效。
 
-Codex 實測163項通過、雙種子重建一致、290秒至送審、返工0、額度未知。理乃獨立比對索引與歷史修訂鏈，未獨立重跑Python。歷史比對起點為CP03復原版。
+**凍結**：正式 HTML、矩陣、公式、角色資料、候選數值、歷史、工程程式及測試均不變。CP49F/G、CP50 未啟動。F 保留 10 筆證據路由、3 筆核准隔離及 6 項跨列限制。G 保留 469 筆整批權限與兩組三個條件選鍵，不重派。
 
 ## 下一步
 
-先提出最小管理優化 V2.1 方案，經製作人核准後執行，再進 CP49F。目標為精簡現行狀態、歷史可追溯、審定結果跨AI直接繼承、避免重複審定與重複傳輸；維持安全檢查及逐次授權。本次僅補結案，不代表 V2.1 已採用。其他管理文件的 D/E 送審文字屬合併前狀態，以本頁為準。
+理乃獨立驗收，在真正新對話以即時 main 及已核對的 PR head 唯讀執行 HAT-004，不預給答案，揭露記憶隔離限制。通過後請製作人另核合併、正式採用與結案。測試及採用紀錄須另獲明示寫入授權。正式採用後仍須另核 CP49F 啟動。
 
-CP49F/G、CP50 未啟動。F 保留10筆證據路由、3筆核准隔離、6項跨列限制；G 保留469筆整批權限及三項條件選鍵。R06、27項永久限制、正式HTML、矩陣、計分公式及候選採用權限維持凍結。不得重做已結案階段。下一輪從 AGENTS.md 及本頁恢復。
+## GUP 專案最新狀態｜CP49D/E 結案
+
+歷史標題保留供舊連結定位。[核准基準的 D/E 結案與驗收記錄](https://github.com/turnayou-alive/gup-character-quiz/blob/0226605f182a478fd9d8e4c757f171c315a2bf5e/PROJECT_STATUS.md)及[更早完整歷史與 B/C 驗證](https://github.com/turnayou-alive/gup-character-quiz/blob/c74967c132b027a99b06c3a05e08de6519b45e3a/PROJECT_STATUS.md)僅供追溯。
