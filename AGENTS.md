@@ -1,4 +1,4 @@
-# GUP 專案工作入口 V2
+# GUP 專案工作入口 V2.1
 
 1. 唯讀查 GitHub 即時 main SHA、開放 PR 與相關 PR 的合併狀態。比對核准基準，先釐清差異。未合併內容按查證過的 PR head SHA 固定讀取，與 main 分列。
 2. 讀本頁、[現況與最新入口](PROJECT_STATUS.md)、[適用流程](WORKING_PROTOCOL.md)、[相關裁定](DECISION_LOG.md)與本輪授權原件。核對凍結、動作及白名單。逐項完成七項 HAT，保留所有必要安全與權限檢查。

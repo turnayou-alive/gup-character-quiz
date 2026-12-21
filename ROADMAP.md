@@ -1,4 +1,4 @@
-# Roadmap V2.0
+# Roadmap V2.1
 
 階段目標與順序如下。進度及待授權事項只查[現況](PROJECT_STATUS.md)。
 
